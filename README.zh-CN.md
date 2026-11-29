@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-707-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-713-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -46,18 +46,18 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (10)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (45)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (34)
-  - [1.5 3D 与 CAD](#s1-5) (91)
+  - [1.5 3D 与 CAD](#s1-5) (93)
   - [1.6 游戏与可执行游戏世界](#s1-6) (43)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (12)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (4)
-  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (12)
+  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (13)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (11)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (13)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (7)
   - [2.6 动作模型 × 机器人操作](#s2-6) (15)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (101)
+  - [3.1 具身框架（Harness）](#s3-1) (104)
   - [3.2 仿真器构建](#s3-2) (71)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
@@ -1084,10 +1084,22 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 #### 评测与数据
 
+<!-- mmac-record: {"id": "2611.10063", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[代码]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[项目页]](https://zenodo.org/records/22312792)
+  > 测量 Agent 在几何检查未通过时仍宣称完成的比例，并评估「先测量、再确认完成」机制。<br>
+  > 🖥️ **仿真** OpenCascade
+
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[代码]](https://github.com/Einsia/Frontier3D) [[项目页]](https://lab.einsia.ai/frontier3dbench/)
   > 跨 Blender 与 Unreal Engine 评测代码生成的物体、场景和交互世界，连接可视化产物与可执行任务要求。
+
+<!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-15789"></a>`2026.11` **[VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](https://arxiv.org/abs/2611.15789)** [[项目页]](https://vibeprevisbench.github.io/) [[代码]](https://github.com/vibeprevisbench/vibeprevisbench) [[数据集]](https://huggingface.co/datasets/Kling-Keye/vibeprevisbench)
+  > 评测 coding agent 如何看预览并修订 Blender 场景，再分别检查场景事实和它们在画面中的可辨识度。<br>
+  > 🖥️ **仿真** Blender
 
 <!-- mmac-record: {"id": "2610.38231", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1332,7 +1344,7 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[文档]](https://zoo.dev/docs/developer-tools/mcp)
   > 将语言驱动的 KCL 工作流连接到几何执行、快照、检查和调试。
 
-*另见:* [MAGPIE](#paper-2611-32462)
+*另见:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -1701,6 +1713,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 <a id="s2-2"></a>
 
 ### 2.2 视频生成模型 × 视频创作与编辑
+
+<!-- mmac-record: {"id": "2611.16221", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-16221"></a>`2026.11` **[BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221)** [[项目页]](https://bwm-forge.github.io/) [[代码]](https://github.com/Lcixs/BWM-Forge)
+  > 根据预览与运动证据修订可执行的 Blender 机器人场景，再用代理渲染引导视频生成模型。<br>
+  > 🖥️ **仿真** Blender
 
 <!-- mmac-record: {"id": "2611.06518", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -2496,6 +2514,18 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 在仿真器与真实 Tello 飞行中评测图像条件动作及指挥员—子 Agent 协作，分析延迟与到达声明失误。<br>
   > 🖥️ **仿真** AirSim + Isaac Sim · 🦾 **真机** DJI Tello
 
+<!-- mmac-record: {"id": "web:robocurve-stationerybench", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-robocurve-stationerybench"></a>`2026.09` **[GPT-6 Astra vs MolmoAct2 on bimanual robotic manipulation](https://openai.robocurve.org/stationerybench/)** [[代码]](https://github.com/robocurve/stationerybench)
+  > 在按分步量表评分的双臂文具任务上，对比位姿工具指令与学习得到的关节空间动作。<br>
+  > 🦾 **真机** I2RT YAM
+
+<!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[项目页]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+  > 记录一项独立 RoboDojo 仿真试验，展示视觉引导的动作工具和原生评测得分。<br>
+  > 🖥️ **仿真** Isaac Sim
+
 <!-- mmac-record: {"id": "2609.39507", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-39507"></a>`2026.09` **[LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation](https://arxiv.org/abs/2609.39507)** [[代码]](https://github.com/dzj441/Libero-Agent)
@@ -2601,6 +2631,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 - <a id="paper-dimos"></a>**[DimOS](https://github.com/dimensionalOS/dimos)**
   > 以 Python 模块、感知流和机器人控制接口构成 Agent 可编排的机器人软件底座，并提供 CLI 与工具调用入口。
+
+<!-- mmac-record: {"id": "web:inspect-robots", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-web-inspect-robots"></a>**[Inspect Robots](https://github.com/robocurve/inspect-robots)**
+  > 用可替换的实机和仿真后端运行 Agent 或 VLA 策略，记录观测、动作及任务指标。
 
 <!-- mmac-record: {"id": "nvidia-robot-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 

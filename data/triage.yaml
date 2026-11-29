@@ -228,6 +228,15 @@ runs:
   note: 'Added Real2Worlds2Real (3.2) and EmbodiedBench (3.1), SAM 3 as a capability resource (2.5), and Astranomy as
     background reading (3.1). Queued 12 cited works. Retrieval partial: announcement-batch visibility, deeper primary-source
     review and historical backfill remain open. Real2Worlds2Real may inform a Stage 3 world construction guide.'
+- date: '2026-11-29'
+  trigger: sweep
+  covered: Reviewed the oldest seven pending entries and rechecked one deferred source. Checked November 15–29 revision
+    metadata across nine arXiv categories, 18 announcement and recent listing pages, all 160 latest visible cs.RO titles,
+    HF Daily Papers, the public suggestions queue, official releases and benchmark watchlists, and 24 short queries including
+    the Sunday review.
+  note: Added VibePrevisBench and Done Is Not Correct (1.5), BWM-Forge (2.2), Inspect Robots (3.1), and StationeryBench
+    and the independent RoboDojo pilot as reading (3.1). Excluded one commentary under the scope rule. Queued 8 citations.
+    Pending announcement visibility, older backfill and under-reviewed official details remain recorded.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -497,52 +506,87 @@ candidates:
   url: https://openai.robocurve.org/stationerybench/
   found: '2026-11-15'
   via: cited by 2610.35817 [83]
-  decision: pending
-  note: Blog post with a head-to-head evaluation. Possibly a Demo or Reading.
+  decision: added
+  note: Official evaluation write-up with physical task rubrics and public implementation; the agent emits motion-tool
+    targets, and the non-blinded trial scores are article evidence.
+  decided: '2026-11-29'
+  precedent:
+  - web:astranomy
+  - '2607.04434'
+  - '2610.35817'
 - id: web:cookiegg-llm-as-policies
   title: 'GPT-6 Astra × RoboDojo: an independent simulation pilot of LLMs as policies'
   url: https://cookiegg.github.io/llm-as-policies/
   found: '2026-11-15'
   via: cited by 2610.35817 [84]
-  decision: pending
-  note: Independent project page. Possibly a Demo.
+  decision: added
+  note: Independent documented application with public trial rows and representative recordings. Pre-existing RoboDojo
+    evaluates the simulation; the source site and data bundle do not release the full controller.
+  decided: '2026-11-29'
+  precedent:
+  - web:astranomy
+  - '2607.04434'
+  - '2610.35817'
 - id: web:inspect-robots
   title: 'Inspect Robots: The open-source evaluation framework for physical AI'
   url: https://github.com/robocurve/inspect-robots
   found: '2026-11-15'
   via: cited by 2610.35817 [13]
-  decision: pending
-  note: Evaluation harness used for the real-robot baseline in 2610.35817. Possibly a Resource.
+  decision: added
+  note: Implementation and public adapters document reusable policy and embodiment interfaces plus evaluation logging.
+  decided: '2026-11-29'
+  precedent:
+  - resource:roboagentlab
+  - dimos
+  - ros-mcp-server
 - id: web:understandingrobots-astra
   title: OpenAI's Astra model is shockingly good at robotics
   url: https://www.understandingrobots.org/p/openais-astra-model-is-shockingly
   found: '2026-11-15'
   via: cited by 2610.35817 [4]
-  decision: pending
+  decision: excluded
   note: Commentary on Substack. Possibly a Reading.
+  decided: '2026-11-29'
+  reason: A commentary synthesizing third-party evaluations. The catalog tracks the original studies and benchmark artifacts.
 - id: '2611.15789'
   title: 'VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender'
   url: https://arxiv.org/abs/2611.15789
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.AI, cs.CV)
-  decision: pending
-  note: Possible 1.5 evaluation. Check the observation available to the generating agent separately from the benchmark
-    evaluator.
+  decision: added
+  note: The evaluated construction harness executes and edits Blender programs using its own rendered previews; hidden
+    grading is a separate two-stage evaluation.
+  decided: '2026-11-29'
+  precedent:
+  - '2610.03715'
+  - system:blenderworld
+  - '2609.15478'
 - id: '2611.16221'
   title: 'BWM-Forge: Agentic World Programming for Embodied Intelligence'
   url: https://arxiv.org/abs/2611.16221
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible editable scene construction or agent-generated robot video. Verify the post-render feedback and source
-    program revisions.
+  decision: added
+  note: Review images and execution traces trigger changes to Blender source artifacts. A separately called video model
+    renders the result, making video model orchestration the primary contribution.
+  decided: '2026-11-29'
+  precedent:
+  - '2611.16217'
+  - '2607.16355'
+  - '2611.10768'
 - id: '2611.10063'
   title: 'Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions'
   url: https://arxiv.org/abs/2611.10063
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.SE)
-  decision: pending
-  note: Possible 1.5 evaluation. Check the CAD oracle, what is returned to the agent, and which cases include refinement.
+  decision: added
+  note: The CAD development loop uses executed geometry measurements. The agent sees structured numeric reports, with
+    visual feedback not established in that configuration.
+  decided: '2026-11-29'
+  precedent:
+  - '2611.02659'
+  - '2605.07807'
+  - '2609.16251'
 - id: '2611.11136'
   title: 'From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models'
   url: https://arxiv.org/abs/2611.11136
@@ -4262,3 +4306,59 @@ candidates:
   via: HF Daily Papers November 27
   decision: pending
   note: Discovery lead. Verify its official title, full contribution, and released artifacts before routing.
+- id: '2610.26711'
+  title: 'PVBench: Quantifying Physical Plausibility in Video Generation with Object-Level Physical Measurements'
+  url: https://arxiv.org/abs/2610.26711
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2610.02205'
+  title: 'PROWBench: Do Video Models Render What the Program Specifies?'
+  url: https://arxiv.org/abs/2610.02205
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2610.30753'
+  title: 'FilmFlow: Agentic System for 3D Virtual Film Cinematography'
+  url: https://arxiv.org/abs/2610.30753
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2610.09254'
+  title: 'RoboRender: Robot-Oriented Video Generation for Visual Sim-to-Real Transfer'
+  url: https://arxiv.org/abs/2610.09254
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2610.17651'
+  title: 'Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation'
+  url: https://arxiv.org/abs/2610.17651
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2607.09191'
+  title: 'GenVid2Robot: From Video Generation to Robot Manipulation via Rigid-Geometric Consistency'
+  url: https://arxiv.org/abs/2607.09191
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2609.26458'
+  title: 'Code Plans, Diffusion Renders: Open-Ended Generative World Modeling'
+  url: https://arxiv.org/abs/2609.26458
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2607.26910'
+  title: 'CinemaTraj: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents'
+  url: https://arxiv.org/abs/2607.26910
+  found: '2026-11-29'
+  via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
+  decision: pending
+  note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.

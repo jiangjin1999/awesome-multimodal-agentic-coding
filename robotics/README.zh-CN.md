@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-370-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-373-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -41,7 +41,7 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (101)<br>[工具与控制接口](#s3-1-tools-interfaces) (41) · [委派已有策略](#s3-1-delegation) (11) · [Agent 能力评测](#s3-1-capability-eval) (34) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (15)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (15) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (104)<br>[工具与控制接口](#s3-1-tools-interfaces) (41) · [委派已有策略](#s3-1-delegation) (11) · [Agent 能力评测](#s3-1-capability-eval) (36) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (15) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (71)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
 | **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (88)<br>[程序与策略研发](#s3-5-program-policy) (26) · [经验、记忆与技能学习](#s3-5-experience-skill) (51) · [Coding Agent 后训练](#s3-5-post-training) (11) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 数据"
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 370 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 373 项"
   checkout main
-  commit id: "…" tag: "上游 707 项"
+  commit id: "…" tag: "上游 713 项"
 ```
 
 <a id="stage-3"></a>
@@ -534,6 +534,18 @@ gitGraph
   > 在仿真器与真实 Tello 飞行中评测图像条件动作及指挥员—子 Agent 协作，分析延迟与到达声明失误。<br>
   > 🖥️ **仿真** AirSim + Isaac Sim · 🦾 **真机** DJI Tello
 
+<!-- mmac-record: {"id": "web:robocurve-stationerybench", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-robocurve-stationerybench"></a>`2026.09` **[GPT-6 Astra vs MolmoAct2 on bimanual robotic manipulation](https://openai.robocurve.org/stationerybench/)** [[代码]](https://github.com/robocurve/stationerybench)
+  > 在按分步量表评分的双臂文具任务上，对比位姿工具指令与学习得到的关节空间动作。<br>
+  > 🦾 **真机** I2RT YAM
+
+<!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[项目页]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+  > 记录一项独立 RoboDojo 仿真试验，展示视觉引导的动作工具和原生评测得分。<br>
+  > 🖥️ **仿真** Isaac Sim
+
 <!-- mmac-record: {"id": "2609.39507", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-39507"></a>`2026.09` **[LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation](https://arxiv.org/abs/2609.39507)** [[代码]](https://github.com/dzj441/Libero-Agent)
@@ -641,6 +653,11 @@ gitGraph
 
 - <a id="paper-dimos"></a>**[DimOS](https://github.com/dimensionalOS/dimos)**
   > 以 Python 模块、感知流和机器人控制接口构成 Agent 可编排的机器人软件底座，并提供 CLI 与工具调用入口。
+
+<!-- mmac-record: {"id": "web:inspect-robots", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-web-inspect-robots"></a>**[Inspect Robots](https://github.com/robocurve/inspect-robots)**
+  > 用可替换的实机和仿真后端运行 Agent 或 VLA 策略，记录观测、动作及任务指标。
 
 <!-- mmac-record: {"id": "nvidia-robot-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -2459,4 +2476,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-28</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-29</sub></p>

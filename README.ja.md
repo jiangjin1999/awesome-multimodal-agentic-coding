@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-707-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-713-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -49,18 +49,18 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (10)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (45)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (34)
-  - [1.5 3D と CAD](#s1-5) (91)
+  - [1.5 3D と CAD](#s1-5) (93)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (43)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (12)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (4)
-  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (12)
+  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (13)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (11)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (13)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (7)
   - [2.6 行動モデル × ロボット操作](#s2-6) (15)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (101)
+  - [3.1 身体性ハーネス](#s3-1) (104)
   - [3.2 シミュレータ構築](#s3-2) (71)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
@@ -1087,10 +1087,22 @@
 
 #### 評価とデータ
 
+<!-- mmac-record: {"id": "2611.10063", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[コード]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[プロジェクトページ]](https://zenodo.org/records/22312792)
+  > 幾何学的な要件を満たさなくてもエージェントが CAD 作業の完了を宣言する頻度を測定し、完了前に計測を必須にする手法を評価する。<br>
+  > 🖥️ **シミュレーション** OpenCascade
+
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[コード]](https://github.com/Einsia/Frontier3D) [[プロジェクトページ]](https://lab.einsia.ai/frontier3dbench/)
   > Blender と Unreal Engine でコード生成した物体、場面、対話世界を評価し、視覚成果物と実行可能なタスク要件を結び付ける。
+
+<!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-15789"></a>`2026.11` **[VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](https://arxiv.org/abs/2611.15789)** [[プロジェクトページ]](https://vibeprevisbench.github.io/) [[コード]](https://github.com/vibeprevisbench/vibeprevisbench) [[データセット]](https://huggingface.co/datasets/Kling-Keye/vibeprevisbench)
+  > プレビューを見て Blender シーンを修正するコーディングエージェントを評価し、実行可能なシーンの要件と画面上での見え方を個別に採点する。<br>
+  > 🖥️ **シミュレーション** Blender
 
 <!-- mmac-record: {"id": "2610.38231", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1335,7 +1347,7 @@
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[ドキュメント]](https://zoo.dev/docs/developer-tools/mcp)
   > 言語で指示する KCL ワークフローを、幾何実行、スナップショット、検査、デバッグにつなぐ。
 
-*関連:* [MAGPIE](#paper-2611-32462)
+*関連:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -1704,6 +1716,12 @@
 <a id="s2-2"></a>
 
 ### 2.2 動画生成モデル × 動画制作・編集
+
+<!-- mmac-record: {"id": "2611.16221", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-16221"></a>`2026.11` **[BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221)** [[プロジェクトページ]](https://bwm-forge.github.io/) [[コード]](https://github.com/Lcixs/BWM-Forge)
+  > プレビューと動作の記録を基に実行可能な Blender のロボットシーンを修正し、プロキシ映像で動画生成モデルを誘導する。<br>
+  > 🖥️ **シミュレーション** Blender
 
 <!-- mmac-record: {"id": "2611.06518", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -2499,6 +2517,18 @@
   > シミュレータと実際の Tello 飛行で、画像条件付き行動と指揮役・下位エージェントの協調を評価し、遅延と到達宣言の誤りを分析する。<br>
   > 🖥️ **シミュレーション** AirSim + Isaac Sim · 🦾 **実機** DJI Tello
 
+<!-- mmac-record: {"id": "web:robocurve-stationerybench", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-robocurve-stationerybench"></a>`2026.09` **[GPT-6 Astra vs MolmoAct2 on bimanual robotic manipulation](https://openai.robocurve.org/stationerybench/)** [[コード]](https://github.com/robocurve/stationerybench)
+  > 文房具を使う両腕操作を段階別ルーブリックで評価し、姿勢ツールの指令と学習済みの関節空間行動を比較する。<br>
+  > 🦾 **実機** I2RT YAM
+
+<!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[プロジェクトページ]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+  > カメラ画像に基づく動作ツールを使った独立の RoboDojo 予備実験と、標準評価器によるスコアを公開する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim
+
 <!-- mmac-record: {"id": "2609.39507", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-39507"></a>`2026.09` **[LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation](https://arxiv.org/abs/2609.39507)** [[コード]](https://github.com/dzj441/Libero-Agent)
@@ -2604,6 +2634,11 @@
 
 - <a id="paper-dimos"></a>**[DimOS](https://github.com/dimensionalOS/dimos)**
   > Python モジュール、知覚ストリーム、ロボット制御インターフェースで、エージェントが編成できる基盤を作り、CLI とツール呼び出しを提供する。
+
+<!-- mmac-record: {"id": "web:inspect-robots", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-web-inspect-robots"></a>**[Inspect Robots](https://github.com/robocurve/inspect-robots)**
+  > 実機とシミュレーターのバックエンドを切り替えてエージェントや VLA 方策を実行し、観測、行動、タスク指標を記録する。
 
 <!-- mmac-record: {"id": "nvidia-robot-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 

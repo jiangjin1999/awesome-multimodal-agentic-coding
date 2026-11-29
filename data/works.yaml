@@ -16970,3 +16970,134 @@
     - PhysX
     real_robots:
     - Dexmate
+- id: web:robocurve-stationerybench
+  title: GPT-6 Astra vs MolmoAct2 on bimanual robotic manipulation
+  url: https://openai.robocurve.org/stationerybench/
+  date: '2026.09'
+  section: '3.1'
+  sub: capability-eval
+  type: reading
+  scope: reading
+  tldr:
+    en: Compares pose-tool commands with learned joint-space actions on rubric-scored bimanual stationery tasks.
+    zh: 在按分步量表评分的双臂文具任务上，对比位姿工具指令与学习得到的关节空间动作。
+    ja: 文房具を使う両腕操作を段階別ルーブリックで評価し、姿勢ツールの指令と学習済みの関節空間行動を比較する。
+  sources:
+  - https://openai.robocurve.org/stationerybench/
+  - https://github.com/robocurve/stationerybench
+  setup:
+    real_robots:
+    - I2RT YAM
+- id: web:cookiegg-llm-as-policies
+  title: GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials
+  url: https://cookiegg.github.io/llm-as-policies/
+  date: '2026.09'
+  section: '3.1'
+  sub: capability-eval
+  type: reading
+  scope: reading
+  tldr:
+    en: Documents an independent RoboDojo pilot with camera-guided motion tools and native evaluator scores.
+    zh: 记录一项独立 RoboDojo 仿真试验，展示视觉引导的动作工具和原生评测得分。
+    ja: カメラ画像に基づく動作ツールを使った独立の RoboDojo 予備実験と、標準評価器によるスコアを公開する。
+  sources:
+  - https://cookiegg.github.io/llm-as-policies/
+  - https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv
+  setup:
+    engines:
+    - Isaac Sim
+- id: web:inspect-robots
+  title: Inspect Robots
+  url: https://github.com/robocurve/inspect-robots
+  date: null
+  section: '3.1'
+  sub: skills-runtime
+  type: resource
+  scope: resource
+  tldr:
+    en: Runs agent and VLA policies against swappable robot and simulator backends, recording observations, actions and
+      task metrics.
+    zh: 用可替换的实机和仿真后端运行 Agent 或 VLA 策略，记录观测、动作及任务指标。
+    ja: 実機とシミュレーターのバックエンドを切り替えてエージェントや VLA 方策を実行し、観測、行動、タスク指標を記録する。
+  sources:
+  - https://github.com/robocurve/inspect-robots
+- id: '2611.15789'
+  title: 'VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender'
+  url: https://arxiv.org/abs/2611.15789
+  date: '2026.11'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Tests coding agents that revise Blender scenes from previews, then scores executable scene facts and their legibility
+      on screen.
+    zh: 评测 coding agent 如何看预览并修订 Blender 场景，再分别检查场景事实和它们在画面中的可辨识度。
+    ja: プレビューを見て Blender シーンを修正するコーディングエージェントを評価し、実行可能なシーンの要件と画面上での見え方を個別に採点する。
+  sources:
+  - https://arxiv.org/abs/2611.15789
+  - https://vibeprevisbench.github.io/
+  - https://github.com/vibeprevisbench/vibeprevisbench
+  - https://huggingface.co/datasets/Kling-Keye/vibeprevisbench
+  verification:
+    en: Blender 5.2 agents run generated code, view preview frames and revise (§4.1). A separate hidden scorer reruns
+      deliverables and checks scene facts and their legibility in the video (§3). The dataset spans 242 tasks, and the
+      11-agent study examines which errors persist after inspection (§§3, 4.3; Appendix C).
+    zh: Agent 在 Blender 5.2 运行所写代码，查看预览帧再修改（§4.1）。独立隐蔽评分器重跑交付物，分别检查场景事实及画面可辨识度（§3）。共 242 项任务，11 个 Agent 的试验分析了观察后仍未修正的误差（§§3、4.3，附录
+      C）。
+  setup:
+    engines:
+    - Blender
+- id: '2611.16221'
+  title: 'BWM-Forge: Agentic World Programming for Embodied Intelligence'
+  url: https://arxiv.org/abs/2611.16221
+  date: '2026.11'
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: Repairs executable Blender robot scenes from preview and motion evidence, then uses proxy renders to guide a video
+      generator.
+    zh: 根据预览与运动证据修订可执行的 Blender 机器人场景，再用代理渲染引导视频生成模型。
+    ja: プレビューと動作の記録を基に実行可能な Blender のロボットシーンを修正し、プロキシ映像で動画生成モデルを誘導する。
+  sources:
+  - https://arxiv.org/abs/2611.16221
+  - https://bwm-forge.github.io/
+  - https://github.com/Lcixs/BWM-Forge
+  verification:
+    en: A building agent executes Blender scripts. A review agent inspects keyframes, sampled frames and motion logs,
+      then applies local corrections and rechecks the scene (§§3.2–3.5, Figure 4). Afterward, a separate video model adds
+      appearance from proxy renders. VBench-Long and RoboJudge-9B evaluate the generated videos over 15 tasks (§4.1).
+    zh: 构建 Agent 执行 Blender 脚本，审核 Agent 查看关键帧、采样帧和运动日志，局部修订并回查（§§3.2–3.5，图 4）。独立视频模型根据代理渲染生成外观，VBench-Long 与 RoboJudge-9B
+      评估 15 项任务的生成视频（§4.1）。
+  see_also:
+  - '1.5'
+  setup:
+    engines:
+    - Blender
+- id: '2611.10063'
+  title: 'Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions'
+  url: https://arxiv.org/abs/2611.10063
+  date: '2026.11'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Measures when agents declare CAD work complete despite failed geometry checks, and tests requiring measurement
+      before completion.
+    zh: 测量 Agent 在几何检查未通过时仍宣称完成的比例，并评估「先测量、再确认完成」机制。
+    ja: 幾何学的な要件を満たさなくてもエージェントが CAD 作業の完了を宣言する頻度を測定し、完了前に計測を必須にする手法を評価する。
+  sources:
+  - https://arxiv.org/abs/2611.10063
+  - https://github.com/rodriguescarson/cad-silent-failure-bench
+  - https://zenodo.org/records/22312792
+  verification:
+    en: The harness runs build123d Python and returns measured geometry properties, while target tolerances and pass/fail
+      verdicts stay with the grader (§3). A measure-before-claim contract takes silent failures from 22/156 to 5/156 in
+      the primary comparison (Table 1); the author archive contains attempts and feedback transcripts (§7).
+    zh: 框架运行 build123d Python，将内核的几何测量值回传给 Agent，目标公差与通过判定由独立评分器保留（§3）。主要对照中，要求先测量再宣称完成，静默失败从 22/156 降为 5/156（表 1）；作者归档提供试验与反馈记录（§7）。
+  setup:
+    engines:
+    - OpenCascade

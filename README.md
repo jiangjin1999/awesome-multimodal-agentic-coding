@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-707-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-713-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -46,18 +46,18 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (10)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (45)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (34)
-  - [1.5 3D and CAD](#s1-5) (91)
+  - [1.5 3D and CAD](#s1-5) (93)
   - [1.6 Games and executable game worlds](#s1-6) (43)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (12)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (4)
-  - [2.2 Video generation models × video creation and editing](#s2-2) (12)
+  - [2.2 Video generation models × video creation and editing](#s2-2) (13)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (11)
   - [2.4 Generative world models × interactive environments](#s2-4) (13)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (7)
   - [2.6 Action models × robot manipulation](#s2-6) (15)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (101)
+  - [3.1 Embodied harnesses](#s3-1) (104)
   - [3.2 Simulator construction](#s3-2) (71)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
@@ -1084,10 +1084,22 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Evaluation & data
 
+<!-- mmac-record: {"id": "2611.10063", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[Code]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[Project page]](https://zenodo.org/records/22312792)
+  > Measures when agents declare CAD work complete despite failed geometry checks, and tests requiring measurement before completion.<br>
+  > 🖥️ **Sim** OpenCascade
+
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[Code]](https://github.com/Einsia/Frontier3D) [[Project page]](https://lab.einsia.ai/frontier3dbench/)
   > Evaluates code-authored objects, scenes and interactive worlds across Blender and Unreal Engine.
+
+<!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-15789"></a>`2026.11` **[VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](https://arxiv.org/abs/2611.15789)** [[Project page]](https://vibeprevisbench.github.io/) [[Code]](https://github.com/vibeprevisbench/vibeprevisbench) [[Dataset]](https://huggingface.co/datasets/Kling-Keye/vibeprevisbench)
+  > Tests coding agents that revise Blender scenes from previews, then scores executable scene facts and their legibility on screen.<br>
+  > 🖥️ **Sim** Blender
 
 <!-- mmac-record: {"id": "2610.38231", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1332,7 +1344,7 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[Documentation]](https://zoo.dev/docs/developer-tools/mcp)
   > Connects language-driven KCL workflows to geometric execution, snapshots, inspection, and debugging.
 
-*See also:* [MAGPIE](#paper-2611-32462)
+*See also:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -1701,6 +1713,12 @@ The agent **calls other models through code** — image, video and world generat
 <a id="s2-2"></a>
 
 ### 2.2 Video generation models × video creation and editing
+
+<!-- mmac-record: {"id": "2611.16221", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-16221"></a>`2026.11` **[BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221)** [[Project page]](https://bwm-forge.github.io/) [[Code]](https://github.com/Lcixs/BWM-Forge)
+  > Repairs executable Blender robot scenes from preview and motion evidence, then uses proxy renders to guide a video generator.<br>
+  > 🖥️ **Sim** Blender
 
 <!-- mmac-record: {"id": "2611.06518", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -2496,6 +2514,18 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Evaluates image-conditioned drone actions and commander–sub-agent coordination across simulators and real Tello flights, exposing latency and arrival-declaration failures.<br>
   > 🖥️ **Sim** AirSim + Isaac Sim · 🦾 **Real** DJI Tello
 
+<!-- mmac-record: {"id": "web:robocurve-stationerybench", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-robocurve-stationerybench"></a>`2026.09` **[GPT-6 Astra vs MolmoAct2 on bimanual robotic manipulation](https://openai.robocurve.org/stationerybench/)** [[Code]](https://github.com/robocurve/stationerybench)
+  > Compares pose-tool commands with learned joint-space actions on rubric-scored bimanual stationery tasks.<br>
+  > 🦾 **Real** I2RT YAM
+
+<!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
+
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[Project page]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+  > Documents an independent RoboDojo pilot with camera-guided motion tools and native evaluator scores.<br>
+  > 🖥️ **Sim** Isaac Sim
+
 <!-- mmac-record: {"id": "2609.39507", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-39507"></a>`2026.09` **[LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation](https://arxiv.org/abs/2609.39507)** [[Code]](https://github.com/dzj441/Libero-Agent)
@@ -2601,6 +2631,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 - <a id="paper-dimos"></a>**[DimOS](https://github.com/dimensionalOS/dimos)**
   > Combines Python modules, perception streams and robot control interfaces into a runtime that agents can orchestrate.
+
+<!-- mmac-record: {"id": "web:inspect-robots", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-web-inspect-robots"></a>**[Inspect Robots](https://github.com/robocurve/inspect-robots)**
+  > Runs agent and VLA policies against swappable robot and simulator backends, recording observations, actions and task metrics.
 
 <!-- mmac-record: {"id": "nvidia-robot-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 

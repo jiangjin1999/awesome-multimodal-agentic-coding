@@ -237,6 +237,15 @@ runs:
   note: Added VibePrevisBench and Done Is Not Correct (1.5), BWM-Forge (2.2), Inspect Robots (3.1), and StationeryBench
     and the independent RoboDojo pilot as reading (3.1). Excluded one commentary under the scope rule. Queued 8 citations.
     Pending announcement visibility, older backfill and under-reviewed official details remain recorded.
+- date: '2026-11-30'
+  trigger: sweep
+  covered: Read the three oldest pending papers and rechecked the deferred anonymous report. Checked 18 listings from
+    nine arXiv categories, all 160 titles in the latest visible cs.RO batch, and October and November official monthly
+    indexes as a fallback for the Monday window. Searched HF Daily Papers, official and benchmark pages, suggestions,
+    three awesome lists, community sources, and 28 queries. Revision API throttling and timeouts remain logged.
+  note: Added SceneRig (3.2), Script2Play (1.6), Interactive Visual Gym (1.2), and queued 38 leads. Fixed the RoboDojo
+    pilot data link label. Archive title coverage is separate from missing revision feeds. SceneRig is a lead for the
+    curated simulator guide.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -592,22 +601,41 @@ candidates:
   url: https://arxiv.org/abs/2611.11136
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.CV)
-  decision: pending
-  note: Possible 1.6 generation or training. Distinguish the environment builder from the trained player.
+  decision: added
+  note: Executable skill-conditioned game generation and verifier-guided tolerance repair precede training of a separate
+    player. The frame gate is automatic; evidence does not establish that the builder itself sees rendered frames for
+    the repairs.
+  decided: '2026-11-30'
+  precedent:
+  - '2610.26098'
+  - '2610.02563'
+  - '2609.21562'
 - id: '2610.28585'
   title: 'SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images'
   url: https://arxiv.org/abs/2610.28585
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.AI, cs.CV, cs.RO)
-  decision: pending
-  note: Possible simulation-ready scene construction. Compare what is editable and what physics was actually run.
+  decision: added
+  note: The construction agent edits executable scene artifacts based on visual comparison and physics execution evidence
+    in the same persistent scene. The paired fidelity study supports a 3.3 reference.
+  decided: '2026-11-30'
+  precedent:
+  - '2610.10479'
+  - '2611.31098'
+  - '2609.37089'
 - id: '2611.08286'
   title: 'Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds'
   url: https://arxiv.org/abs/2611.08286
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.CV)
-  decision: pending
-  note: Possible interactive environment evaluation. Identify who receives visual feedback and which policy is trained.
+  decision: added
+  note: A closed-loop executable environment and user simulation evaluate assistant guidance, including the mobile interface.
+    The assistant gives advice, and the simulated user issues actions.
+  decided: '2026-11-30'
+  precedent:
+  - '2610.37567'
+  - '2610.26828'
+  - '2605.25624'
 - id: '2610.34370'
   title: 'ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation'
   url: https://arxiv.org/abs/2610.34370
@@ -4362,3 +4390,308 @@ candidates:
   via: November 29 reference audit from VibePrevisBench and BWM-Forge; official arXiv entry inspected
   decision: pending
   note: Check full original evidence for controllable video, editable simulation, or render-based evaluation.
+- id: '2608.26200'
+  title: 'GameWAM: A World Action Model for Video Games'
+  url: https://arxiv.org/abs/2608.26200
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2606.09826'
+  title: 'OmniGameArena: A Unified UE5 Benchmark for VLM Game Agents with Improvement Dynamics'
+  url: https://arxiv.org/abs/2606.09826
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2610.31162'
+  title: 'HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games'
+  url: https://arxiv.org/abs/2610.31162
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2610.40276'
+  title: 'TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents'
+  url: https://arxiv.org/abs/2610.40276
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2606.08402'
+  title: 'SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration'
+  url: https://arxiv.org/abs/2606.08402
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2606.03994'
+  title: 'SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image'
+  url: https://arxiv.org/abs/2606.03994
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2607.21017'
+  title: 'TableVerse: A Large-scale Tabletop Dataset with Real-world Grounded Layouts for Generalizable Manipulation'
+  url: https://arxiv.org/abs/2607.21017
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2607.06699'
+  title: 'RoboSnap: One-Shot Real-to-Sim Scene Generation for Generalizable Robot Learning and Evaluation'
+  url: https://arxiv.org/abs/2607.06699
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2607.02991'
+  title: 'GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video'
+  url: https://arxiv.org/abs/2607.02991
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2606.18558'
+  title: 'MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction'
+  url: https://arxiv.org/abs/2606.18558
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2608.03571'
+  title: 'Beyond Simply Environment Scaling: Designing Effective Environment Distributions for Multimodal Agent Learning'
+  url: https://arxiv.org/abs/2608.03571
+  found: '2026-11-30'
+  via: November 30 citation audit; author arXiv entry checked
+  decision: pending
+  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
+    multimodal capabilities.
+- id: '2611.04974'
+  title: 'LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation'
+  url: https://arxiv.org/abs/2611.04974
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.11690'
+  title: 'A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop
+    Color Formulation Task'
+  url: https://arxiv.org/abs/2611.11690
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.30997'
+  title: Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation
+  url: https://arxiv.org/abs/2611.30997
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.12333'
+  title: 'AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation'
+  url: https://arxiv.org/abs/2611.12333
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.13710'
+  title: 'AutoManifold: Agentic Design of Data Visualisation Algorithms via Manifold Embedding'
+  url: https://arxiv.org/abs/2611.13710
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.16991'
+  title: 'AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design'
+  url: https://arxiv.org/abs/2611.16991
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.17681'
+  title: 'OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation'
+  url: https://arxiv.org/abs/2611.17681
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.17797'
+  title: 'Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding'
+  url: https://arxiv.org/abs/2611.17797
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.20535'
+  title: 'VAHBench: A Harness Benchmark for Agentic Long-Video Generation'
+  url: https://arxiv.org/abs/2611.20535
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.20688'
+  title: 'VIVID: A Visual Harness for Agentic Video Editing'
+  url: https://arxiv.org/abs/2611.20688
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.27483'
+  title: 'From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation'
+  url: https://arxiv.org/abs/2611.27483
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.28902'
+  title: 'StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation'
+  url: https://arxiv.org/abs/2611.28902
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.29969'
+  title: 'CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes'
+  url: https://arxiv.org/abs/2611.29969
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.31559'
+  title: 'COGENT: A Modular Cognitive Architecture for Agentic User Simulation'
+  url: https://arxiv.org/abs/2611.31559
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.31974'
+  title: 'Coding4Games: Can Modern Coding Agents Play Modern Video Games?'
+  url: https://arxiv.org/abs/2611.31974
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.14571'
+  title: 'MechFoundry: An agentic loop that poses and performs engineering analyses and optimization of real-world objects'
+  url: https://arxiv.org/abs/2611.14571
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.18078'
+  title: 'TelePhysica: Agentic Reconstruction of Physically Interactive Scenes'
+  url: https://arxiv.org/abs/2611.18078
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.21095'
+  title: 'SWE-WhatIf: Simulating Real Users of Coding Agents from Recorded Session'
+  url: https://arxiv.org/abs/2611.21095
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.21845'
+  title: 'EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware'
+  url: https://arxiv.org/abs/2611.21845
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.23473'
+  title: 'Reliability by Architecture: Agentic Workflows for Validated Multi-Physics Simulation from Natural Language'
+  url: https://arxiv.org/abs/2611.23473
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.28194'
+  title: 'HEP-Ex-Bench: Evaluating Agentic Performance in High Energy Physics Experiment Data Analyses with Sealed Worlds'
+  url: https://arxiv.org/abs/2611.28194
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.28558'
+  title: From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use
+  url: https://arxiv.org/abs/2611.28558
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.31883'
+  title: 'Rethinking Video Agents: When and Why Video Harnesses Work'
+  url: https://arxiv.org/abs/2611.31883
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.10013'
+  title: 'From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video'
+  url: https://arxiv.org/abs/2611.10013
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.25340'
+  title: 'SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video'
+  url: https://arxiv.org/abs/2611.25340
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.16245'
+  title: 'Agentic Dashboards: A New Design Paradigm for Visual Analytics'
+  url: https://arxiv.org/abs/2611.16245
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.
+- id: '2611.16293'
+  title: 'Rasoi: Visual Diffs for Evaluating Structural Changes Made by Coding Agents'
+  url: https://arxiv.org/abs/2611.16293
+  found: '2026-11-30'
+  via: November 30 official arXiv archive title screening
+  decision: pending
+  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
+    admission.

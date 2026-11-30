@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1288 2670" width="1288" height="2670" role="img" aria-label="3.2 全部工作逐步对照" font-family="&#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans CJK SC&#x27;, &#x27;Noto Sans SC&#x27;, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1288 2700" width="1288" height="2700" role="img" aria-label="3.2 全部工作逐步对照" font-family="&#x27;PingFang SC&#x27;, &#x27;Hiragino Sans GB&#x27;, &#x27;Microsoft YaHei&#x27;, &#x27;Noto Sans CJK SC&#x27;, &#x27;Noto Sans SC&#x27;, sans-serif">
 <title>3.2 全部工作逐步对照</title>
 <defs>
 <pattern id="hatch-a" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FBEAD2"/><rect width="2.2" height="7" fill="#A35C0A"/></pattern>
@@ -8,7 +8,7 @@
 <pattern id="hatch-e" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#E7E0F6"/><rect width="2.2" height="7" fill="#6748B2"/></pattern>
 <pattern id="hatch-legend" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.2" height="7" fill="#59636E"/></pattern>
 </defs>
-<rect x="0.5" y="0.5" width="1287" height="2669" rx="10" fill="#FFFFFF" stroke="#D1D9E0"/>
+<rect x="0.5" y="0.5" width="1287" height="2699" rx="10" fill="#FFFFFF" stroke="#D1D9E0"/>
 <rect x="22" y="26" width="26" height="16" rx="3" fill="#59636E"/>
 <text x="56" y="39" font-size="13" fill="#59636E">Agent 或 VLM 自己做</text>
 <rect x="202.1" y="26" width="26" height="16" rx="3" fill="url(#hatch-legend)" stroke="#59636E"/>
@@ -54,69 +54,69 @@
 <text x="805" y="138" text-anchor="middle" font-size="11" font-weight="600" fill="#1F2328">修订</text>
 <text x="863" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#1F2328">变体扩增</text>
 <text x="906" y="124" font-size="11" font-weight="600" fill="#1F2328">具体做法</text>
-<text x="22" y="162" font-size="12" fill="#59636E">69 项合计</text>
+<text x="22" y="162" font-size="12" fill="#59636E">70 项合计</text>
 <rect x="244" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="244" y="148" width="43.8261" height="8" fill="#A35C0A"/>
-<rect x="287.826" y="148" width="0.782609" height="8" fill="url(#hatch-a)"/>
-<rect x="288.609" y="148" width="4.69565" height="8" fill="#FBEAD2"/>
+<rect x="244" y="148" width="43.2" height="8" fill="#A35C0A"/>
+<rect x="287.2" y="148" width="0.771429" height="8" fill="url(#hatch-a)"/>
+<rect x="287.971" y="148" width="4.62857" height="8" fill="#FBEAD2"/>
 <text x="271" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">56</tspan></text>
 <text x="271" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">1</tspan></text>
 <rect x="302" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="302" y="148" width="2.34783" height="8" fill="#A35C0A"/>
-<rect x="304.348" y="148" width="25.8261" height="8" fill="url(#hatch-a)"/>
-<rect x="330.174" y="148" width="0.782609" height="8" fill="#FBEAD2"/>
+<rect x="302" y="148" width="2.31429" height="8" fill="#A35C0A"/>
+<rect x="304.314" y="148" width="26.2286" height="8" fill="url(#hatch-a)"/>
+<rect x="330.543" y="148" width="0.771429" height="8" fill="#FBEAD2"/>
 <text x="329" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">3</tspan></text>
-<text x="329" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">33</tspan></text>
+<text x="329" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">34</tspan></text>
 <rect x="360" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="360" y="148" width="20.3478" height="8" fill="#0B7266"/>
-<rect x="380.348" y="148" width="29.7391" height="8" fill="url(#hatch-b)"/>
-<rect x="410.087" y="148" width="3.91304" height="8" fill="#D2EEEA"/>
+<rect x="360" y="148" width="20.0571" height="8" fill="#0B7266"/>
+<rect x="380.057" y="148" width="30.0857" height="8" fill="url(#hatch-b)"/>
+<rect x="410.143" y="148" width="3.85714" height="8" fill="#D2EEEA"/>
 <text x="387" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">26</tspan></text>
-<text x="387" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">38</tspan></text>
+<text x="387" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">39</tspan></text>
 <rect x="418" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="418" y="148" width="11.7391" height="8" fill="#0B7266"/>
-<rect x="429.739" y="148" width="5.47826" height="8" fill="url(#hatch-b)"/>
+<rect x="418" y="148" width="11.5714" height="8" fill="#0B7266"/>
+<rect x="429.571" y="148" width="5.4" height="8" fill="url(#hatch-b)"/>
 <text x="445" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">15</tspan></text>
 <text x="445" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">7</tspan></text>
 <rect x="476" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="476" y="148" width="34.4348" height="8" fill="#0B7266"/>
-<rect x="510.435" y="148" width="8.6087" height="8" fill="url(#hatch-b)"/>
-<rect x="519.043" y="148" width="0.782609" height="8" fill="#D2EEEA"/>
-<text x="503" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">44</tspan></text>
+<rect x="476" y="148" width="34.7143" height="8" fill="#0B7266"/>
+<rect x="510.714" y="148" width="8.48571" height="8" fill="url(#hatch-b)"/>
+<rect x="519.2" y="148" width="0.771429" height="8" fill="#D2EEEA"/>
+<text x="503" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">45</tspan></text>
 <text x="503" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">11</tspan></text>
 <rect x="534" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="534" y="148" width="20.3478" height="8" fill="#2B57A4"/>
-<rect x="554.348" y="148" width="8.6087" height="8" fill="url(#hatch-c)"/>
-<text x="561" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">26</tspan></text>
+<rect x="534" y="148" width="20.8286" height="8" fill="#2B57A4"/>
+<rect x="554.829" y="148" width="8.48571" height="8" fill="url(#hatch-c)"/>
+<text x="561" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">27</tspan></text>
 <text x="561" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">11</tspan></text>
 <rect x="592" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="592" y="148" width="0.782609" height="8" fill="#2B57A4"/>
-<rect x="592.783" y="148" width="36" height="8" fill="url(#hatch-c)"/>
-<rect x="628.783" y="148" width="7.04348" height="8" fill="#DCE5F6"/>
-<rect x="635.826" y="148" width="7.82609" height="8" fill="#A5324D"/>
-<text x="619" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">引擎 <tspan font-weight="700" fill="#1F2328">47</tspan></text>
+<rect x="592" y="148" width="0.771429" height="8" fill="#2B57A4"/>
+<rect x="592.771" y="148" width="36.2571" height="8" fill="url(#hatch-c)"/>
+<rect x="629.029" y="148" width="6.94286" height="8" fill="#DCE5F6"/>
+<rect x="635.971" y="148" width="7.71429" height="8" fill="#A5324D"/>
+<text x="619" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">引擎 <tspan font-weight="700" fill="#1F2328">48</tspan></text>
 <text x="619" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">无引擎 <tspan font-weight="700" fill="#1F2328">10</tspan></text>
 <text x="619" y="195" text-anchor="middle" font-size="10.5" fill="#59636E">就绪 <tspan font-weight="700" fill="#1F2328">9</tspan></text>
 <rect x="650" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="650" y="148" width="17.2174" height="8" fill="#A5324D"/>
-<rect x="667.217" y="148" width="12.5217" height="8" fill="url(#hatch-d)"/>
-<rect x="679.739" y="148" width="2.34783" height="8" fill="#F6DCE2"/>
+<rect x="650" y="148" width="16.9714" height="8" fill="#A5324D"/>
+<rect x="666.971" y="148" width="12.3429" height="8" fill="url(#hatch-d)"/>
+<rect x="679.314" y="148" width="2.31429" height="8" fill="#F6DCE2"/>
 <text x="677" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">22</tspan></text>
 <text x="677" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">16</tspan></text>
 <rect x="708" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="708" y="148" width="11.7391" height="8" fill="#A5324D"/>
-<rect x="719.739" y="148" width="6.26087" height="8" fill="#F6DCE2"/>
+<rect x="708" y="148" width="11.5714" height="8" fill="#A5324D"/>
+<rect x="719.571" y="148" width="6.17143" height="8" fill="#F6DCE2"/>
 <text x="735" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">15</tspan></text>
 <text x="735" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">0</tspan></text>
 <rect x="778" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="778" y="148" width="39.1304" height="8" fill="#6748B2"/>
-<rect x="817.13" y="148" width="0.782609" height="8" fill="url(#hatch-e)"/>
-<rect x="817.913" y="148" width="0.782609" height="8" fill="#E7E0F6"/>
-<text x="805" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">50</tspan></text>
+<rect x="778" y="148" width="39.3429" height="8" fill="#6748B2"/>
+<rect x="817.343" y="148" width="0.771429" height="8" fill="url(#hatch-e)"/>
+<rect x="818.114" y="148" width="0.771429" height="8" fill="#E7E0F6"/>
+<text x="805" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">51</tspan></text>
 <text x="805" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">1</tspan></text>
 <rect x="836" y="148" width="54" height="8" rx="3" fill="#F0F3F6"/>
-<rect x="836" y="148" width="7.82609" height="8" fill="#6748B2"/>
-<rect x="843.826" y="148" width="0.782609" height="8" fill="url(#hatch-e)"/>
+<rect x="836" y="148" width="7.71429" height="8" fill="#6748B2"/>
+<rect x="843.714" y="148" width="0.771429" height="8" fill="url(#hatch-e)"/>
 <text x="863" y="169" text-anchor="middle" font-size="10.5" fill="#59636E">Agent <tspan font-weight="700" fill="#1F2328">10</tspan></text>
 <text x="863" y="182" text-anchor="middle" font-size="10.5" fill="#59636E">工具 <tspan font-weight="700" fill="#1F2328">1</tspan></text>
 <line x1="22" y1="203" x2="1266" y2="203" stroke="#D1D9E0"/>
@@ -504,161 +504,161 @@
 <rect x="778" y="1026" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1026.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <text x="906" y="1043" font-size="12" fill="#59636E">给 Agent 用的 MuJoCo 运行、渲染、检查工具</text>
-<text x="22" y="1079" font-size="14.0" font-weight="700" fill="#1F2328">Closed-loop Workflow · 分工事先定好，出错回到对应步骤<tspan font-weight="400" fill="#59636E" dx="10">20 项</tspan></text>
+<text x="22" y="1079" font-size="14.0" font-weight="700" fill="#1F2328">Closed-loop Workflow · 分工事先定好，出错回到对应步骤<tspan font-weight="400" fill="#59636E" dx="10">21 项</tspan></text>
 <line x1="502.258" y1="1074" x2="1266" y2="1074" stroke="#D1D9E0"/>
-<text x="22" y="1107.5" font-size="13" font-weight="700" fill="#1F2328">WorldSketch</text>
-<rect x="117.59" y="1094.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="124.09" y="1106.5" font-size="11.5" fill="#59636E">只建场景</text>
-<rect x="244" y="1090" width="54" height="26" rx="4" fill="#A35C0A"/>
+<text x="22" y="1107.5" font-size="13" font-weight="700" fill="#1F2328">SceneRig</text>
+<rect x="93.9392" y="1094" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="100.939" y="1106.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="302.75" y="1090.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360" y="1090" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418" y="1090" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="360.75" y="1090.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="1090" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="593" y="1091" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
-<rect x="650.75" y="1090.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.75" y="1090.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="534" y="1090" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="1090.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1090" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1090.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1107" font-size="12" fill="#59636E">VLM 建运动学草图，深度后端测量，规划器求动作</text>
-<text x="22" y="1137.5" font-size="13" font-weight="700" fill="#1F2328">Gym-Anything</text>
-<rect x="124.806" y="1124" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="131.806" y="1136.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1107" font-size="12" fill="#59636E">从单图重建可编辑场景，按渲染与物理检查修订摆放</text>
+<text x="22" y="1137.5" font-size="13" font-weight="700" fill="#1F2328">WorldSketch</text>
+<rect x="117.59" y="1124.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="124.09" y="1136.5" font-size="11.5" fill="#59636E">只建场景</text>
 <rect x="244" y="1120" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1120.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302.75" y="1120.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360" y="1120" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418.5" y="1120.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="418" y="1120" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="476" y="1120" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1120" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1120.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1120" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708" y="1120" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="534.5" y="1120.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="593" y="1121" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="650.75" y="1120.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.75" y="1120.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778" y="1120" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1120.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1137" font-size="12" fill="#59636E">创建、任务、审计三类 Agent，审计报告交回</text>
-<text x="22" y="1167.5" font-size="13" font-weight="700" fill="#1F2328">WorldMirror</text>
-<rect x="117.09" y="1154" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="124.09" y="1166.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.75" y="1150.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="302.75" y="1150.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1150.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<text x="906" y="1137" font-size="12" fill="#59636E">VLM 建运动学草图，深度后端测量，规划器求动作</text>
+<text x="22" y="1167.5" font-size="13" font-weight="700" fill="#1F2328">Gym-Anything</text>
+<rect x="124.806" y="1154" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="131.806" y="1166.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1150" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1150.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="1150" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="418.5" y="1150.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="1150" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1150.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534" y="1150" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="1150.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1150.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.5" y="1150.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="1150" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="708" y="1150" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="778" y="1150" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1150.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1167" font-size="12" fill="#59636E">路由 Agent 沿依赖图调度，失败回退到对应阶段</text>
-<text x="22" y="1197.5" font-size="13" font-weight="700" fill="#1F2328">MARC</text>
-<rect x="65.7768" y="1184.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="72.2768" y="1196.5" font-size="11.5" fill="#59636E">只建场景</text>
-<rect x="244" y="1180" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1180" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418" y="1180" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1167" font-size="12" fill="#59636E">创建、任务、审计三类 Agent，审计报告交回</text>
+<text x="22" y="1197.5" font-size="13" font-weight="700" fill="#1F2328">WorldMirror</text>
+<rect x="117.09" y="1184" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="124.09" y="1196.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="302.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1180" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="593" y="1181" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
-<rect x="650.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="592.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="1180.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1180" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1180.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1197" font-size="12" fill="#59636E">Judge / Executor / Reviewer，运动学求解</text>
-<text x="22" y="1227.5" font-size="13" font-weight="700" fill="#1F2328">D-World</text>
-<rect x="86.2224" y="1214" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="93.2224" y="1226.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1197" font-size="12" fill="#59636E">路由 Agent 沿依赖图调度，失败回退到对应阶段</text>
+<text x="22" y="1227.5" font-size="13" font-weight="700" fill="#1F2328">MARC</text>
+<rect x="65.7768" y="1214.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="72.2768" y="1226.5" font-size="11.5" fill="#59636E">只建场景</text>
 <rect x="244" y="1210" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302" y="1210" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360" y="1210" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1210" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1210" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1210.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1210" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708.75" y="1210.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="418" y="1210" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="593" y="1211" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="650.75" y="1210.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1210" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1210.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1227" font-size="12" fill="#59636E">Sense–Plan–Act，真实测量修参数或返回重建</text>
-<text x="22" y="1257.5" font-size="13" font-weight="700" fill="#1F2328">Artisan</text>
-<rect x="85.12" y="1244" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="92.12" y="1256.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1227" font-size="12" fill="#59636E">Judge / Executor / Reviewer，运动学求解</text>
+<text x="22" y="1257.5" font-size="13" font-weight="700" fill="#1F2328">D-World</text>
+<rect x="86.2224" y="1244" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="93.2224" y="1256.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1240" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302" y="1240" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="360" y="1240" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418" y="1240" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="418.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1240" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534" y="1240" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="1240.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="1240" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="708.75" y="1240.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778" y="1240" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1240.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1257" font-size="12" fill="#59636E">设计、编码、审阅 Agent，MuJoCo 检查</text>
-<text x="22" y="1286" font-size="13" font-weight="700" fill="#1F2328">Awomo-SimDataEngine</text>
-<rect x="22" y="1292" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="29" y="1304.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1270" width="54" height="43" rx="4" fill="#A35C0A"/>
-<rect x="302.75" y="1270.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1270.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418" y="1270" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="476" y="1270" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1270.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1270.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1270.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708" y="1270" width="54" height="43" rx="4" fill="#A5324D"/>
-<rect x="778" y="1270" width="54" height="43" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="1270.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1295.5" font-size="12" fill="#59636E">ISArt / Unravel / SimForge 三个模块，按失败归属回退</text>
-<text x="22" y="1334.5" font-size="13" font-weight="700" fill="#1F2328">Text2Sim</text>
-<rect x="95.0416" y="1321" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="102.042" y="1333.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1317" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1317.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="1317.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="1317.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1317" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1317" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1317.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1317" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708.5" y="1317.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="1317" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="1317.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1334" font-size="12" fill="#59636E">Planner 分派 Scene / Body / Action Writer，Critic 审查</text>
-<text x="22" y="1364.5" font-size="13" font-weight="700" fill="#1F2328">DiagGen</text>
-<rect x="86.2224" y="1351" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="93.2224" y="1363.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.75" y="1347.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="302.75" y="1347.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<text x="906" y="1257" font-size="12" fill="#59636E">Sense–Plan–Act，真实测量修参数或返回重建</text>
+<text x="22" y="1287.5" font-size="13" font-weight="700" fill="#1F2328">Artisan</text>
+<rect x="85.12" y="1274" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="92.12" y="1286.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1270" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1270.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="1270" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="418" y="1270" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476.5" y="1270.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534" y="1270" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="1270.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1270.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="1270.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="1270" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1270.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1287" font-size="12" fill="#59636E">设计、编码、审阅 Agent，MuJoCo 检查</text>
+<text x="22" y="1316" font-size="13" font-weight="700" fill="#1F2328">Awomo-SimDataEngine</text>
+<rect x="22" y="1322" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="29" y="1334.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1300" width="54" height="43" rx="4" fill="#A35C0A"/>
+<rect x="302.75" y="1300.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1300.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418" y="1300" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="476" y="1300" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="1300.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1300.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="1300.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="1300" width="54" height="43" rx="4" fill="#A5324D"/>
+<rect x="778" y="1300" width="54" height="43" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1300.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1325.5" font-size="12" fill="#59636E">ISArt / Unravel / SimForge 三个模块，按失败归属回退</text>
+<text x="22" y="1364.5" font-size="13" font-weight="700" fill="#1F2328">Text2Sim</text>
+<rect x="95.0416" y="1351" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="102.042" y="1363.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1347" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1347.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="1347.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1347.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.5" y="1347.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534.75" y="1347.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="476" y="1347" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534" y="1347" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="1347.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650" y="1347" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="708.5" y="1347.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1347" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1347.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1364" font-size="12" fill="#59636E">固定资产流水线，诊断 Agent 抓取探测并路由回上游</text>
-<text x="22" y="1394.5" font-size="13" font-weight="700" fill="#1F2328">DeformSmith</text>
-<rect x="117.09" y="1381" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="124.09" y="1393.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1377" width="54" height="26" rx="4" fill="#A35C0A"/>
+<text x="906" y="1364" font-size="12" fill="#59636E">Planner 分派 Scene / Body / Action Writer，Critic 审查</text>
+<text x="22" y="1394.5" font-size="13" font-weight="700" fill="#1F2328">DiagGen</text>
+<rect x="86.2224" y="1381" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="93.2224" y="1393.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="302.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1377.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1377" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1377" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="476.5" y="1377.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="592.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650" y="1377" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708.75" y="1377.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.5" y="1377.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1377" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1377.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1394" font-size="12" fill="#59636E">L0–L3 分层，MPM 选材料，抓取测试</text>
-<text x="22" y="1424.5" font-size="13" font-weight="700" fill="#1F2328">Agentic Real2Sim</text>
-<rect x="154.296" y="1411" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="161.296" y="1423.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1394" font-size="12" fill="#59636E">固定资产流水线，诊断 Agent 抓取探测并路由回上游</text>
+<text x="22" y="1424.5" font-size="13" font-weight="700" fill="#1F2328">DeformSmith</text>
+<rect x="117.09" y="1411" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="124.09" y="1423.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1407" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.75" y="1407.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="1407.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
@@ -666,541 +666,556 @@
 <rect x="476" y="1407" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534" y="1407" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="1407.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1407.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.5" y="1407.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="1407" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="708.75" y="1407.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778" y="1407" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1407.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1424" font-size="12" fill="#59636E">视觉、场景、物理 Agent 分工，MuJoCo 重放对照</text>
-<text x="22" y="1454.5" font-size="13" font-weight="700" fill="#1F2328">SimWorlds</text>
-<rect x="102.156" y="1441.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="108.656" y="1453.5" font-size="11.5" fill="#59636E">只建场景</text>
+<text x="906" y="1424" font-size="12" fill="#59636E">L0–L3 分层，MPM 选材料，抓取测试</text>
+<text x="22" y="1454.5" font-size="13" font-weight="700" fill="#1F2328">Agentic Real2Sim</text>
+<rect x="154.296" y="1441" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="161.296" y="1453.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1437" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1437.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1437" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="302.75" y="1437.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1437.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1437.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="1437" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534" y="1437" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="593" y="1438" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
-<rect x="650" y="1437" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="592.75" y="1437.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="1437.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708.5" y="1437.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1437" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1437.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1454" font-size="12" fill="#59636E">规划、编码、验证、评审，Blender 内置求解器</text>
-<text x="22" y="1484.5" font-size="13" font-weight="700" fill="#1F2328">MUSE</text>
-<rect x="65.7768" y="1471.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="72.2768" y="1483.5" font-size="11.5" fill="#59636E">只建场景</text>
+<text x="906" y="1454" font-size="12" fill="#59636E">视觉、场景、物理 Agent 分工，MuJoCo 重放对照</text>
+<text x="22" y="1484.5" font-size="13" font-weight="700" fill="#1F2328">SimWorlds</text>
+<rect x="102.156" y="1471.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="108.656" y="1483.5" font-size="11.5" fill="#59636E">只建场景</text>
 <rect x="244" y="1467" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="1467.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="360" y="1467" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="418.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="1467" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534" y="1467" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="593" y="1468" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
-<rect x="650.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="1467" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="708.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1467" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1467.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1484" font-size="12" fill="#59636E">Architect / Sculptor / Inspector，结构化场景</text>
-<text x="22" y="1514.5" font-size="13" font-weight="700" fill="#1F2328">ChronoAgentic</text>
-<rect x="132.523" y="1501" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="139.523" y="1513.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1484" font-size="12" fill="#59636E">规划、编码、验证、评审，Blender 内置求解器</text>
+<text x="22" y="1514.5" font-size="13" font-weight="700" fill="#1F2328">MUSE</text>
+<rect x="65.7768" y="1501.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="72.2768" y="1513.5" font-size="11.5" fill="#59636E">只建场景</text>
 <rect x="244" y="1497" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="1497.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="1497" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1497" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1497.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1497" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="534.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="593" y="1498" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="650.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1497" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1497.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1514" font-size="12" fill="#59636E">Plan / Code Agent，PyChrono 程序与审查补丁</text>
-<text x="22" y="1544.5" font-size="13" font-weight="700" fill="#1F2328">ArtiCAD</text>
-<rect x="88.9272" y="1531.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="95.4272" y="1543.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<text x="906" y="1514" font-size="12" fill="#59636E">Architect / Sculptor / Inspector，结构化场景</text>
+<text x="22" y="1544.5" font-size="13" font-weight="700" fill="#1F2328">ChronoAgentic</text>
+<rect x="132.523" y="1531" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="139.523" y="1543.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1527" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1527" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418" y="1527" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476.75" y="1527.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1527.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360.75" y="1527.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1527" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534" y="1527" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="1527.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650" y="1527" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="708.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1527" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1527.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1544" font-size="12" fill="#59636E">设计、生成 Agent，确定性装配器，错误路由回滚</text>
-<text x="22" y="1574.5" font-size="13" font-weight="700" fill="#1F2328">SceneSmith</text>
-<rect x="109.373" y="1561" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="116.373" y="1573.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1544" font-size="12" fill="#59636E">Plan / Code Agent，PyChrono 程序与审查补丁</text>
+<text x="22" y="1574.5" font-size="13" font-weight="700" fill="#1F2328">ArtiCAD</text>
+<rect x="88.9272" y="1561.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="95.4272" y="1573.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
 <rect x="244" y="1557" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="1557.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="1557.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.75" y="1557.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="476" y="1557" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="1557" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1557.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="360" y="1557" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="418" y="1557" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476.75" y="1557.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="1557.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1557.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.5" y="1557.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="1557.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="1557" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="1557.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1574" font-size="12" fill="#59636E">Designer 布局，Critic 和 Orchestrator 决定改或回退</text>
-<text x="22" y="1603" font-size="13" font-weight="700" fill="#1F2328">Perceptual Self-Reflection</text>
-<rect x="22" y="1609" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="29" y="1621.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1587" width="54" height="43" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1587.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1587" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="418.5" y="1587.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1587" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="534" y="1587" width="54" height="43" rx="4" fill="#2B57A4"/>
-<rect x="592" y="1587" width="54" height="43" rx="4" fill="#2B57A4"/>
-<rect x="650" y="1587" width="54" height="43" rx="4" fill="#A5324D"/>
-<rect x="708.5" y="1587.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="1587" width="54" height="43" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="1587.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1612.5" font-size="12" fill="#59636E">四个专用 Agent，自写数值仿真，渲染帧验证</text>
-<text x="22" y="1651.5" font-size="13" font-weight="700" fill="#1F2328">GRS</text>
-<rect x="56.4576" y="1638" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="63.4576" y="1650.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1634" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.75" y="1634.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1634.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="1634.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1634" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1634.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1634.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1634.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708" y="1634" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="778" y="1634" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="1634.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1651" font-size="12" fill="#59636E">SAM2 与深度，资产匹配，VLM 写任务和测试，路由修订</text>
-<text x="22" y="1680" font-size="13" font-weight="700" fill="#1F2328">Articulate-Anything</text>
-<rect x="22" y="1686" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="29" y="1698.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1664" width="54" height="43" rx="4" fill="#A35C0A"/>
-<rect x="302.75" y="1664.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1664.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418" y="1664" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="476" y="1664" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1664.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1664.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1664.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="1664.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="1664" width="54" height="43" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="1664.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1689.5" font-size="12" fill="#59636E">Actor 写关节代码，Critic 对照视频判断</text>
-<text x="22" y="1728.5" font-size="13" font-weight="700" fill="#1F2328">OMNI-EPIC</text>
-<rect x="108.27" y="1715" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="115.27" y="1727.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1711" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1711.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1711" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418.5" y="1711.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1711" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1711.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1711.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1711.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708" y="1711" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="778" y="1711" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836" y="1711" width="54" height="26" rx="4" fill="#6748B2"/>
-<text x="906" y="1728" font-size="12" fill="#59636E">任务与环境生成器，DreamerV3 学习，档案驱动</text>
-<text x="22" y="1764" font-size="14.0" font-weight="700" fill="#1F2328">Open-loop Workflow · 固定流程，LLM 负责其中几步<tspan font-weight="400" fill="#59636E" dx="10">13 项</tspan></text>
-<line x1="459.222" y1="1759" x2="1266" y2="1759" stroke="#D1D9E0"/>
-<text x="22" y="1792.5" font-size="13" font-weight="700" fill="#1F2328">Spatial Harness</text>
-<rect x="144.374" y="1779" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="151.374" y="1791.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1775" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.75" y="1775.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360" y="1775" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="418.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1775" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1775.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="836.5" y="1775.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1792" font-size="12" fill="#59636E">感知器建代理世界，MuJoCo 只用于测量</text>
-<text x="22" y="1822.5" font-size="13" font-weight="700" fill="#1F2328">LabWorld</text>
-<rect x="94.4392" y="1809.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="100.939" y="1821.5" font-size="11.5" fill="#59636E">只建场景</text>
+<text x="906" y="1574" font-size="12" fill="#59636E">设计、生成 Agent，确定性装配器，错误路由回滚</text>
+<text x="22" y="1604.5" font-size="13" font-weight="700" fill="#1F2328">SceneSmith</text>
+<rect x="109.373" y="1591" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="116.373" y="1603.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1587" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1587.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360.75" y="1587.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.75" y="1587.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476" y="1587" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534" y="1587" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="1587.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1587.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="1587.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="1587" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1587.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1604" font-size="12" fill="#59636E">Designer 布局，Critic 和 Orchestrator 决定改或回退</text>
+<text x="22" y="1633" font-size="13" font-weight="700" fill="#1F2328">Perceptual Self-Reflection</text>
+<rect x="22" y="1639" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="29" y="1651.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1617" width="54" height="43" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1617.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="1617" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="418.5" y="1617.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1617" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="534" y="1617" width="54" height="43" rx="4" fill="#2B57A4"/>
+<rect x="592" y="1617" width="54" height="43" rx="4" fill="#2B57A4"/>
+<rect x="650" y="1617" width="54" height="43" rx="4" fill="#A5324D"/>
+<rect x="708.5" y="1617.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="1617" width="54" height="43" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1617.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1642.5" font-size="12" fill="#59636E">四个专用 Agent，自写数值仿真，渲染帧验证</text>
+<text x="22" y="1681.5" font-size="13" font-weight="700" fill="#1F2328">GRS</text>
+<rect x="56.4576" y="1668" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="63.4576" y="1680.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1664" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.75" y="1664.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1664.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1664.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1664" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="1664.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1664.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="1664.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="1664" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="778" y="1664" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1664.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1681" font-size="12" fill="#59636E">SAM2 与深度，资产匹配，VLM 写任务和测试，路由修订</text>
+<text x="22" y="1710" font-size="13" font-weight="700" fill="#1F2328">Articulate-Anything</text>
+<rect x="22" y="1716" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="29" y="1728.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1694" width="54" height="43" rx="4" fill="#A35C0A"/>
+<rect x="302.75" y="1694.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1694.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418" y="1694" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="476" y="1694" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="1694.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1694.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1694.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="1694.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="1694" width="54" height="43" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="1694.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1719.5" font-size="12" fill="#59636E">Actor 写关节代码，Critic 对照视频判断</text>
+<text x="22" y="1758.5" font-size="13" font-weight="700" fill="#1F2328">OMNI-EPIC</text>
+<rect x="108.27" y="1745" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="115.27" y="1757.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1741" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1741.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="1741" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="418.5" y="1741.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="1741" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="1741.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1741.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="1741.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="1741" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="778" y="1741" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836" y="1741" width="54" height="26" rx="4" fill="#6748B2"/>
+<text x="906" y="1758" font-size="12" fill="#59636E">任务与环境生成器，DreamerV3 学习，档案驱动</text>
+<text x="22" y="1794" font-size="14.0" font-weight="700" fill="#1F2328">Open-loop Workflow · 固定流程，LLM 负责其中几步<tspan font-weight="400" fill="#59636E" dx="10">13 项</tspan></text>
+<line x1="459.222" y1="1789" x2="1266" y2="1789" stroke="#D1D9E0"/>
+<text x="22" y="1822.5" font-size="13" font-weight="700" fill="#1F2328">Spatial Harness</text>
+<rect x="144.374" y="1809" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="151.374" y="1821.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1805" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.75" y="1805.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1805.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="360" y="1805" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="418.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="1805.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476" y="1805" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="593" y="1806" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
-<rect x="650.75" y="1805.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="592.75" y="1805.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="1805.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1822" font-size="12" fill="#59636E">VLM 组织对象与事件，轨迹优化导出 4D 状态</text>
-<text x="22" y="1852.5" font-size="13" font-weight="700" fill="#1F2328">SceneBloom</text>
-<rect x="109.873" y="1839.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="116.373" y="1851.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<text x="906" y="1822" font-size="12" fill="#59636E">感知器建代理世界，MuJoCo 只用于测量</text>
+<text x="22" y="1852.5" font-size="13" font-weight="700" fill="#1F2328">LabWorld</text>
+<rect x="94.4392" y="1839.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="100.939" y="1851.5" font-size="11.5" fill="#59636E">只建场景</text>
 <rect x="244" y="1835" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.75" y="1835.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="1835.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476.75" y="1835.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="534.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="1835.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="593" y="1836" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="650.75" y="1835.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="1835.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1852" font-size="12" fill="#59636E">FLUX 布局图，感知提升 3D，编译器拟合</text>
-<text x="22" y="1882.5" font-size="13" font-weight="700" fill="#1F2328">AgentDreamer</text>
-<rect x="124.806" y="1869" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="131.806" y="1881.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1852" font-size="12" fill="#59636E">VLM 组织对象与事件，轨迹优化导出 4D 状态</text>
+<text x="22" y="1882.5" font-size="13" font-weight="700" fill="#1F2328">SceneBloom</text>
+<rect x="109.873" y="1869.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="116.373" y="1881.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
 <rect x="244" y="1865" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="302.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="592.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1865" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="476.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="1865.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="1865.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1882" font-size="12" fill="#59636E">LLM 给运动先验，可微 MPM 拟合参数</text>
-<text x="22" y="1912.5" font-size="13" font-weight="700" fill="#1F2328">EmbodiedGen V2</text>
-<rect x="138.862" y="1899" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="145.862" y="1911.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="1882" font-size="12" fill="#59636E">FLUX 布局图，感知提升 3D，编译器拟合</text>
+<text x="22" y="1912.5" font-size="13" font-weight="700" fill="#1F2328">AgentDreamer</text>
+<rect x="124.806" y="1899" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="131.806" y="1911.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="1895" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="360.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="534.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="592.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="1895" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="708.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="836.75" y="1895.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-e)" stroke="#6748B2" stroke-width="1.5"/>
-<text x="906" y="1912" font-size="12" fill="#59636E">资产流水线补物理，BFS 放置，SAPIEN 沉降，多引擎导出</text>
-<text x="22" y="1948.5" font-size="13" font-weight="700" fill="#1F2328">PerceptTwin</text>
-<rect x="117.59" y="1935.5" width="70.5" height="16" rx="8" fill="none" stroke="#D1D9E0"/>
-<text x="124.09" y="1947.5" font-size="11.5" fill="#59636E">引擎未写明</text>
-<rect x="244.75" y="1925.75" width="52.5" height="36.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="302.75" y="1925.75" width="52.5" height="36.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1925.75" width="52.5" height="36.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="1925.75" width="52.5" height="36.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="650.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708" y="1925" width="54" height="38" rx="4" fill="#A5324D"/>
-<rect x="778.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="836.5" y="1925.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1940.5" font-size="12" fill="#59636E">输入是语义地图，检索或 TRELLIS</text>
-<text x="906" y="1955.5" font-size="12" fill="#59636E">生成，ICP 放置，LLM 赋交互语义</text>
-<text x="22" y="1984.5" font-size="13" font-weight="700" fill="#1F2328">Phys2Real</text>
-<rect x="102.758" y="1971" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="109.758" y="1983.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.5" y="1967.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="302.75" y="1967.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="1967.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="1967.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.5" y="1967.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534" y="1967" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="1967.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="1967.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.75" y="1967.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="778.5" y="1967.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="836.5" y="1967.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="1984" font-size="12" fill="#59636E">3DGS 重建，VLM 先验加在线估计，Isaac Lab 训练</text>
-<text x="22" y="2014.5" font-size="13" font-weight="700" fill="#1F2328">FactorSim</text>
-<rect x="101.656" y="2001" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="108.656" y="2013.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="1997" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="1997" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="836.5" y="1895.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1912" font-size="12" fill="#59636E">LLM 给运动先验，可微 MPM 拟合参数</text>
+<text x="22" y="1942.5" font-size="13" font-weight="700" fill="#1F2328">EmbodiedGen V2</text>
+<rect x="138.862" y="1929" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="145.862" y="1941.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="1925" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="1925.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360.75" y="1925.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1925.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.75" y="1925.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.75" y="1925.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="592.75" y="1925.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="1925.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="1925.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778.5" y="1925.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="836.75" y="1925.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-e)" stroke="#6748B2" stroke-width="1.5"/>
+<text x="906" y="1942" font-size="12" fill="#59636E">资产流水线补物理，BFS 放置，SAPIEN 沉降，多引擎导出</text>
+<text x="22" y="1978.5" font-size="13" font-weight="700" fill="#1F2328">PerceptTwin</text>
+<rect x="117.59" y="1965.5" width="70.5" height="16" rx="8" fill="none" stroke="#D1D9E0"/>
+<text x="124.09" y="1977.5" font-size="11.5" fill="#59636E">引擎未写明</text>
+<rect x="244.75" y="1955.75" width="52.5" height="36.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="302.75" y="1955.75" width="52.5" height="36.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1955.75" width="52.5" height="36.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.75" y="1955.75" width="52.5" height="36.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708" y="1955" width="54" height="38" rx="4" fill="#A5324D"/>
+<rect x="778.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="836.5" y="1955.5" width="53" height="37" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="1970.5" font-size="12" fill="#59636E">输入是语义地图，检索或 TRELLIS</text>
+<text x="906" y="1985.5" font-size="12" fill="#59636E">生成，ICP 放置，LLM 赋交互语义</text>
+<text x="22" y="2014.5" font-size="13" font-weight="700" fill="#1F2328">Phys2Real</text>
+<rect x="102.758" y="2001" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="109.758" y="2013.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302.75" y="1997.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="1997.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="1997" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="534" y="1997" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="1997.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650" y="1997" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708" y="1997" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="650.75" y="1997.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.75" y="1997.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="1997.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2014" font-size="12" fill="#59636E">因子化地生成仿真代码，含转移与奖励</text>
-<text x="22" y="2044.5" font-size="13" font-weight="700" fill="#1F2328">RoboTwin</text>
-<rect x="94.4392" y="2031.5" width="70.5" height="16" rx="8" fill="none" stroke="#D1D9E0"/>
-<text x="100.939" y="2043.5" font-size="11.5" fill="#59636E">引擎未写明</text>
+<text x="906" y="2014" font-size="12" fill="#59636E">3DGS 重建，VLM 先验加在线估计，Isaac Lab 训练</text>
+<text x="22" y="2044.5" font-size="13" font-weight="700" fill="#1F2328">FactorSim</text>
+<rect x="101.656" y="2031" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="108.656" y="2043.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="2027" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="2027.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="360" y="2027" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="418.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="2027" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534" y="2027" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="2027.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650" y="2027" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="708.75" y="2027.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="2027" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="778.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2027.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2044" font-size="12" fill="#59636E">Rodin 生成 mesh，GPT-4 写轨迹规划程序</text>
-<text x="22" y="2074.5" font-size="13" font-weight="700" fill="#1F2328">Holodeck</text>
-<rect x="92.8368" y="2061" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="99.8368" y="2073.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2044" font-size="12" fill="#59636E">因子化地生成仿真代码，含转移与奖励</text>
+<text x="22" y="2074.5" font-size="13" font-weight="700" fill="#1F2328">RoboTwin</text>
+<rect x="94.4392" y="2061.5" width="70.5" height="16" rx="8" fill="none" stroke="#D1D9E0"/>
+<text x="100.939" y="2073.5" font-size="11.5" fill="#59636E">引擎未写明</text>
 <rect x="244" y="2057" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="2057.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="2057.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="534.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="2057.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650" y="2057" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="708.75" y="2057.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2057.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2074" font-size="12" fill="#59636E">GPT-4 设计房间，约束求解器摆放 Objaverse 资产</text>
-<text x="22" y="2104.5" font-size="13" font-weight="700" fill="#1F2328">RoboGen</text>
-<rect x="86.2224" y="2091" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="93.2224" y="2103.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2074" font-size="12" fill="#59636E">Rodin 生成 mesh，GPT-4 写轨迹规划程序</text>
+<text x="22" y="2104.5" font-size="13" font-weight="700" fill="#1F2328">Holodeck</text>
+<rect x="92.8368" y="2091" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="99.8368" y="2103.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="2087" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="2087.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418" y="2087" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476" y="2087" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="418.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.75" y="2087.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="534.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="592.75" y="2087.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="2087.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708" y="2087" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="650.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2087.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2104" font-size="12" fill="#59636E">GPT-4 提任务配场景，RL / 规划生成技能</text>
-<text x="22" y="2134.5" font-size="13" font-weight="700" fill="#1F2328">Gen2Sim</text>
-<rect x="87.3248" y="2121" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="94.3248" y="2133.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2104" font-size="12" fill="#59636E">GPT-4 设计房间，约束求解器摆放 Objaverse 资产</text>
+<text x="22" y="2134.5" font-size="13" font-weight="700" fill="#1F2328">RoboGen</text>
+<rect x="86.2224" y="2121" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="93.2224" y="2133.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="2117" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="2117.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534" y="2117" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="418" y="2117" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476" y="2117" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="592.75" y="2117.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.75" y="2117.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708" y="2117" width="54" height="26" rx="4" fill="#A5324D"/>
 <rect x="778.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2117.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2134" font-size="12" fill="#59636E">图像到 mesh，GPT-4 定质量和奖励，PPO 学习</text>
-<text x="22" y="2164.5" font-size="13" font-weight="700" fill="#1F2328">GenSim</text>
-<rect x="78.5056" y="2151" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="85.5056" y="2163.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2134" font-size="12" fill="#59636E">GPT-4 提任务配场景，RL / 规划生成技能</text>
+<text x="22" y="2164.5" font-size="13" font-weight="700" fill="#1F2328">Gen2Sim</text>
+<rect x="87.3248" y="2151" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="94.3248" y="2163.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="2147" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360.75" y="2147.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="360.75" y="2147.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="2147" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534" y="2147" width="54" height="26" rx="4" fill="#2B57A4"/>
 <rect x="592.75" y="2147.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.75" y="2147.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708" y="2147" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="778.75" y="2147.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#6748B2" stroke-width="1.5"/>
-<rect x="836" y="2147" width="54" height="26" rx="4" fill="#6748B2"/>
-<text x="906" y="2164" font-size="12" fill="#59636E">GPT-4 写任务代码，执行筛选，再扩出新任务</text>
-<text x="22" y="2200" font-size="14.0" font-weight="700" fill="#1F2328">Open-loop Workflow · 固定流程，末段有局部 Agent 精修<tspan font-weight="400" fill="#59636E" dx="10">8 项</tspan></text>
-<line x1="492.761" y1="2195" x2="1266" y2="2195" stroke="#D1D9E0"/>
-<text x="22" y="2228.5" font-size="13" font-weight="700" fill="#1F2328">GIF</text>
-<rect x="56.4576" y="2215" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="63.4576" y="2227.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="2211" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.75" y="2211.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="2211.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="2211.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="2211.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="2211.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="2211.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="2211.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.5" y="2211.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="2211" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="2211.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2228" font-size="12" fill="#59636E">生成参考图，两路 mesh，GPRM 稳定化，VLM 筛选</text>
-<text x="22" y="2258.5" font-size="13" font-weight="700" fill="#1F2328">SceneMosaic</text>
-<rect x="117.09" y="2245" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="124.09" y="2257.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="778.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="836.5" y="2147.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2164" font-size="12" fill="#59636E">图像到 mesh，GPT-4 定质量和奖励，PPO 学习</text>
+<text x="22" y="2194.5" font-size="13" font-weight="700" fill="#1F2328">GenSim</text>
+<rect x="78.5056" y="2181" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="85.5056" y="2193.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="2177" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="2177.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360.75" y="2177.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="2177.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="2177" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="2177.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="2177.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="2177.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="2177" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="778.75" y="2177.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#6748B2" stroke-width="1.5"/>
+<rect x="836" y="2177" width="54" height="26" rx="4" fill="#6748B2"/>
+<text x="906" y="2194" font-size="12" fill="#59636E">GPT-4 写任务代码，执行筛选，再扩出新任务</text>
+<text x="22" y="2230" font-size="14.0" font-weight="700" fill="#1F2328">Open-loop Workflow · 固定流程，末段有局部 Agent 精修<tspan font-weight="400" fill="#59636E" dx="10">8 项</tspan></text>
+<line x1="492.761" y1="2225" x2="1266" y2="2225" stroke="#D1D9E0"/>
+<text x="22" y="2258.5" font-size="13" font-weight="700" fill="#1F2328">GIF</text>
+<rect x="56.4576" y="2245" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="63.4576" y="2257.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="2241" width="54" height="26" rx="4" fill="#A35C0A"/>
 <rect x="302.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="2241.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476" y="2241" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="534.5" y="2241.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="592.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2241.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650.75" y="2241.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708.5" y="2241.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="2241" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836" y="2241" width="54" height="26" rx="4" fill="#6748B2"/>
-<text x="906" y="2258" font-size="12" fill="#59636E">SAM3 + SAM3D，Agent 修局部布局，组合局部变体</text>
-<text x="22" y="2288.5" font-size="13" font-weight="700" fill="#1F2328">Lucida</text>
-<rect x="77.9032" y="2275.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
-<text x="84.4032" y="2287.5" font-size="11.5" fill="#59636E">只建场景</text>
+<rect x="836.5" y="2241.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2258" font-size="12" fill="#59636E">生成参考图，两路 mesh，GPRM 稳定化，VLM 筛选</text>
+<text x="22" y="2288.5" font-size="13" font-weight="700" fill="#1F2328">SceneMosaic</text>
+<rect x="117.09" y="2275" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="124.09" y="2287.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244.75" y="2271.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="302.75" y="2271.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="2271.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418.5" y="2271.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="476" y="2271" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534.5" y="2271.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="593" y="2272" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="592.75" y="2271.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.5" y="2271.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="2271.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="2271" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="2271.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2288" font-size="12" fill="#59636E">对象图与补全资产，GizmoAct 多轮调位姿</text>
-<text x="22" y="2317" font-size="13" font-weight="700" fill="#1F2328">Usage-Driven Code Scenes</text>
-<rect x="22" y="2323" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="29" y="2335.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="2301" width="54" height="43" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="2301.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="2301" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="418" y="2301" width="54" height="43" rx="4" fill="#0B7266"/>
-<rect x="476.75" y="2301.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="2301.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="2301.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2301.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708" y="2301" width="54" height="43" rx="4" fill="#A5324D"/>
-<rect x="778" y="2301" width="54" height="43" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="2301.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2326.5" font-size="12" fill="#59636E">ArtiCraft 写可动资产，交互规则，几何求解与 Critic</text>
-<text x="22" y="2365.5" font-size="13" font-weight="700" fill="#1F2328">LiteReality-Agent</text>
-<rect x="164.993" y="2352.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="171.493" y="2364.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
-<rect x="244.75" y="2348.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="302.75" y="2348.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="2348.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.75" y="2348.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="476" y="2348" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534" y="2348" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="2348.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2348.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="2348.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="2348" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="2348.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2365" font-size="12" fill="#59636E">前段固定流水线，Coding Agent 改 Room.py，导出 MuJoCo</text>
-<text x="22" y="2395.5" font-size="13" font-weight="700" fill="#1F2328">SimFoundry</text>
-<rect x="109.373" y="2382" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="116.373" y="2394.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244" y="2378" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="836" y="2271" width="54" height="26" rx="4" fill="#6748B2"/>
+<text x="906" y="2288" font-size="12" fill="#59636E">SAM3 + SAM3D，Agent 修局部布局，组合局部变体</text>
+<text x="22" y="2318.5" font-size="13" font-weight="700" fill="#1F2328">Lucida</text>
+<rect x="77.9032" y="2305.5" width="59" height="16" rx="8" fill="none" stroke="#59636E" stroke-dasharray="3 2"/>
+<text x="84.4032" y="2317.5" font-size="11.5" fill="#59636E">只建场景</text>
+<rect x="244.75" y="2301.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="302.75" y="2301.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="2301.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="2301.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476" y="2301" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.5" y="2301.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="593" y="2302" width="52" height="24" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="650.5" y="2301.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="2301.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="2301" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="2301.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2318" font-size="12" fill="#59636E">对象图与补全资产，GizmoAct 多轮调位姿</text>
+<text x="22" y="2347" font-size="13" font-weight="700" fill="#1F2328">Usage-Driven Code Scenes</text>
+<rect x="22" y="2353" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="29" y="2365.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244" y="2331" width="54" height="43" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="2331.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="2331" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="418" y="2331" width="54" height="43" rx="4" fill="#0B7266"/>
+<rect x="476.75" y="2331.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="2331.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="2331.75" width="52.5" height="41.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="2331.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708" y="2331" width="54" height="43" rx="4" fill="#A5324D"/>
+<rect x="778" y="2331" width="54" height="43" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="2331.5" width="53" height="42" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2356.5" font-size="12" fill="#59636E">ArtiCraft 写可动资产，交互规则，几何求解与 Critic</text>
+<text x="22" y="2395.5" font-size="13" font-weight="700" fill="#1F2328">LiteReality-Agent</text>
+<rect x="164.993" y="2382.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="171.493" y="2394.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<rect x="244.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="302.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418" y="2378" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476" y="2378" width="54" height="26" rx="4" fill="#0B7266"/>
 <rect x="534" y="2378" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="592.75" y="2378.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.5" y="2378.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708" y="2378" width="54" height="26" rx="4" fill="#A5324D"/>
-<rect x="778.5" y="2378.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="836" y="2378" width="54" height="26" rx="4" fill="#6748B2"/>
-<text x="906" y="2395" font-size="12" fill="#59636E">感知、生成、关节、位姿模块按序，VLM 定物理参数</text>
-<text x="22" y="2425.5" font-size="13" font-weight="700" fill="#1F2328">SceneCode</text>
-<rect x="102.156" y="2412.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="108.656" y="2424.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<rect x="708.5" y="2378.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="2378" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="2378.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2395" font-size="12" fill="#59636E">前段固定流水线，Coding Agent 改 Room.py，导出 MuJoCo</text>
+<text x="22" y="2425.5" font-size="13" font-weight="700" fill="#1F2328">SimFoundry</text>
+<rect x="109.373" y="2412" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="116.373" y="2424.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244" y="2408" width="54" height="26" rx="4" fill="#A35C0A"/>
-<rect x="302.5" y="2408.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="360" y="2408" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="302.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="418" y="2408" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="476" y="2408" width="54" height="26" rx="4" fill="#0B7266"/>
-<rect x="534.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="592.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="476.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534" y="2408" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="2408.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="650.5" y="2408.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="2408.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778" y="2408" width="54" height="26" rx="4" fill="#6748B2"/>
-<rect x="836.5" y="2408.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2425" font-size="12" fill="#59636E">房间 Agent 布局，逐部件 Blender Python，编译物理属性</text>
-<text x="22" y="2455.5" font-size="13" font-weight="700" fill="#1F2328">Vid2Sid</text>
-<rect x="87.3248" y="2442" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="94.3248" y="2454.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="302.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534" y="2438" width="54" height="26" rx="4" fill="#2B57A4"/>
-<rect x="592.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708" y="2408" width="54" height="26" rx="4" fill="#A5324D"/>
+<rect x="778.5" y="2408.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="836" y="2408" width="54" height="26" rx="4" fill="#6748B2"/>
+<text x="906" y="2425" font-size="12" fill="#59636E">感知、生成、关节、位姿模块按序，VLM 定物理参数</text>
+<text x="22" y="2455.5" font-size="13" font-weight="700" fill="#1F2328">SceneCode</text>
+<rect x="102.156" y="2442.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="108.656" y="2454.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<rect x="244" y="2438" width="54" height="26" rx="4" fill="#A35C0A"/>
+<rect x="302.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360" y="2438" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="418" y="2438" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="476" y="2438" width="54" height="26" rx="4" fill="#0B7266"/>
+<rect x="534.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="592.75" y="2438.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778" y="2438" width="54" height="26" rx="4" fill="#6748B2"/>
 <rect x="836.5" y="2438.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2455" font-size="12" fill="#59636E">感知固定，VLM 对比仿真与真实视频调参数</text>
-<text x="22" y="2491" font-size="14.0" font-weight="700" fill="#1F2328">Model-based (without Agent) · 没有 Agent，模型或优化直接产出<tspan font-weight="400" fill="#59636E" dx="10">5 项</tspan></text>
-<line x1="559.244" y1="2486" x2="1266" y2="2486" stroke="#D1D9E0"/>
-<text x="22" y="2519.5" font-size="13" font-weight="700" fill="#1F2328">UniPhysGen</text>
-<rect x="110.975" y="2506.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="117.475" y="2518.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
-<rect x="244.5" y="2502.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="302.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="476.5" y="2502.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="592.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2502.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="2502.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="778.75" y="2502.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-e)" stroke="#6748B2" stroke-width="1.5"/>
-<rect x="836.5" y="2502.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2519" font-size="12" fill="#59636E">已有资产，感知分组与属性估计，学习模型</text>
-<text x="22" y="2549.5" font-size="13" font-weight="700" fill="#1F2328">Video2Sim2Real</text>
-<rect x="143.547" y="2536" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="150.547" y="2548.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2455" font-size="12" fill="#59636E">房间 Agent 布局，逐部件 Blender Python，编译物理属性</text>
+<text x="22" y="2485.5" font-size="13" font-weight="700" fill="#1F2328">Vid2Sid</text>
+<rect x="87.3248" y="2472" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="94.3248" y="2484.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.5" y="2468.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302.75" y="2468.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="2468.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.5" y="2468.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.5" y="2468.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534" y="2468" width="54" height="26" rx="4" fill="#2B57A4"/>
+<rect x="592.75" y="2468.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="2468.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.5" y="2468.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778" y="2468" width="54" height="26" rx="4" fill="#6748B2"/>
+<rect x="836.5" y="2468.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2485" font-size="12" fill="#59636E">感知固定，VLM 对比仿真与真实视频调参数</text>
+<text x="22" y="2521" font-size="14.0" font-weight="700" fill="#1F2328">Model-based (without Agent) · 没有 Agent，模型或优化直接产出<tspan font-weight="400" fill="#59636E" dx="10">5 项</tspan></text>
+<line x1="559.244" y1="2516" x2="1266" y2="2516" stroke="#D1D9E0"/>
+<text x="22" y="2549.5" font-size="13" font-weight="700" fill="#1F2328">UniPhysGen</text>
+<rect x="110.975" y="2536.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="117.475" y="2548.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
 <rect x="244.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="302.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="360.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="476.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="592.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="708.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
-<rect x="778.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="360.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="592.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778.75" y="2532.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-e)" stroke="#6748B2" stroke-width="1.5"/>
 <rect x="836.5" y="2532.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2549" font-size="12" fill="#59636E">基础模型重建孪生，优化、模仿学习和强化学习</text>
-<text x="22" y="2579.5" font-size="13" font-weight="700" fill="#1F2328">PhysX-Omni</text>
-<rect x="110.975" y="2566.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
-<text x="117.475" y="2578.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
-<rect x="244.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
-<rect x="302.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2549" font-size="12" fill="#59636E">已有资产，感知分组与属性估计，学习模型</text>
+<text x="22" y="2579.5" font-size="13" font-weight="700" fill="#1F2328">Video2Sim2Real</text>
+<rect x="143.547" y="2566" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="150.547" y="2578.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="476.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="534.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="592.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="708.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="418.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="708.75" y="2562.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="778.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2562.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2579" font-size="12" fill="#59636E">微调的 VLM 直接生成带关节和物理属性的资产</text>
-<text x="22" y="2609.5" font-size="13" font-weight="700" fill="#1F2328">DeformMaster</text>
-<rect x="124.806" y="2596" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="131.806" y="2608.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
-<rect x="244.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<rect x="302.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<text x="906" y="2579" font-size="12" fill="#59636E">基础模型重建孪生，优化、模仿学习和强化学习</text>
+<text x="22" y="2609.5" font-size="13" font-weight="700" fill="#1F2328">PhysX-Omni</text>
+<rect x="110.975" y="2596.5" width="59" height="16" rx="8" fill="none" stroke="#2B57A4"/>
+<text x="117.475" y="2608.5" font-size="11.5" fill="#2B57A4">仿真就绪</text>
+<rect x="244.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="302.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="360.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="418.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
 <rect x="476.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="534.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="592.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
+<rect x="592.75" y="2592.75" width="52.5" height="24.5" rx="4" fill="#FFFFFF" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="708.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2592.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2609" font-size="12" fill="#59636E">MPM + 神经残差，从交互视频优化</text>
-<text x="22" y="2639.5" font-size="13" font-weight="700" fill="#1F2328">Real2Code</text>
-<rect x="102.758" y="2626" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
-<text x="109.758" y="2638.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<text x="906" y="2609" font-size="12" fill="#59636E">微调的 VLM 直接生成带关节和物理属性的资产</text>
+<text x="22" y="2639.5" font-size="13" font-weight="700" fill="#1F2328">DeformMaster</text>
+<rect x="124.806" y="2626" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="131.806" y="2638.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
 <rect x="244.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="302.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
 <rect x="360.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="418.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="476.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
-<rect x="534.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="418.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="476.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="534.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
 <rect x="592.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
-<rect x="650.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="650.75" y="2622.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-d)" stroke="#A5324D" stroke-width="1.5"/>
 <rect x="708.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="778.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
 <rect x="836.5" y="2622.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
-<text x="906" y="2639" font-size="12" fill="#59636E">分割、补全后，微调 CodeLlama 写关节代码</text>
+<text x="906" y="2639" font-size="12" fill="#59636E">MPM + 神经残差，从交互视频优化</text>
+<text x="22" y="2669.5" font-size="13" font-weight="700" fill="#1F2328">Real2Code</text>
+<rect x="102.758" y="2656" width="71.5" height="17" rx="8.5" fill="#D2EEEA"/>
+<text x="109.758" y="2668.5" font-size="11.5" fill="#0B7266">完整仿真器</text>
+<rect x="244.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="302.75" y="2652.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-a)" stroke="#A35C0A" stroke-width="1.5"/>
+<rect x="360.75" y="2652.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="418.75" y="2652.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="476.75" y="2652.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-b)" stroke="#0B7266" stroke-width="1.5"/>
+<rect x="534.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="592.75" y="2652.75" width="52.5" height="24.5" rx="4" fill="url(#hatch-c)" stroke="#2B57A4" stroke-width="1.5"/>
+<rect x="650.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="708.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="778.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<rect x="836.5" y="2652.5" width="53" height="25" rx="4" fill="none" stroke="#8C959F" stroke-dasharray="3 3"/>
+<text x="906" y="2669" font-size="12" fill="#59636E">分割、补全后，微调 CodeLlama 写关节代码</text>
 </svg>

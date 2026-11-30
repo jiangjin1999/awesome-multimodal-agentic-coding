@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-373-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-374-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -42,7 +42,7 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 | Step | Sections |
 |---|---|
 | **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (104)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (41) · [Delegation to existing policies](#s3-1-delegation) (11) · [Agent capability evaluation](#s3-1-capability-eval) (36) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[2.6 Action models × robot manipulation](#s2-6)** (15) <sub>⤴ cherry-picked from Stage 2</sub> |
-| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (71)<br>**[3.3 Simulator quality evaluation](#s3-3)** (29) |
+| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (72)<br>**[3.3 Simulator quality evaluation](#s3-3)** (29) |
 | **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 Training and capability improvement](#s3-5)** (88)<br>[Program and policy development](#s3-5-program-policy) (26) · [Experience, memory and skill learning](#s3-5-experience-skill) (51) · [Post-training the coding agent](#s3-5-post-training) (11) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (51)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (13) · [Scientific experiments (AI4Science)](#s3-6-experiments) (27) · [Physical design, fabrication and validation](#s3-6-physical-design) (11) |
 
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 Data"
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "373 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "374 works here"
   checkout main
-  commit id: "…" tag: "713 works upstream"
+  commit id: "…" tag: "716 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -542,7 +542,7 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 <!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
 
-- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[Project page]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[Dataset]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
   > Documents an independent RoboDojo pilot with camera-guided motion tools and native evaluator scores.<br>
   > 🖥️ **Sim** Isaac Sim
 
@@ -837,6 +837,12 @@ All 68 works, step by step, including verification & revision and variant expans
 - <a id="paper-2610-32978"></a>`2026.10` **[SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning](https://arxiv.org/abs/2610.32978)** [[Code]](https://github.com/Tinaliu0123/scenebloom) [[Project page]](https://tinaliu0123.github.io/scenebloom/)
   > Visual layout proposals are compiled into geometrically feasible indoor environments.<br>
   > 🖥️ **Sim** Habitat
+
+<!-- mmac-record: {"id": "2610.28585", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28585"></a>`2026.10` **[SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images](https://arxiv.org/abs/2610.28585)** [[Project page]](https://red-fairy.github.io/SceneRig/) [[Code]](https://github.com/Red-Fairy/SceneRig)
+  > Reconstructs editable scenes from one image and revises placement using rendered comparisons and physics checks.<br>
+  > 🖥️ **Sim** Isaac Sim
 
 <!-- mmac-record: {"id": "2610.13947", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -1337,7 +1343,7 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
   > Tests reconstruction of robot episodes through frozen-scene rendering, action replay and policy execution.<br>
   > 🖥️ **Sim** Franka Panda
 
-*See also:* [Frontier3DBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2610-03715) · [BlenderWorld](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-system-blenderworld) · [BVB](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2609-15478) · [Code4Scene](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2609-36777) · [Parametric CAD Bench v3](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2611-02659) · [IR3D-Bench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2506-23329) · [BlenderGym](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2504-01786)
+*See also:* [Frontier3DBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2610-03715) · [BlenderWorld](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-system-blenderworld) · [SceneRig](#paper-2610-28585) · [BVB](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2609-15478) · [Code4Scene](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2609-36777) · [Parametric CAD Bench v3](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2611-02659) · [IR3D-Bench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2506-23329) · [BlenderGym](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.md#paper-2504-01786)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -2476,4 +2482,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-29</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-30</sub></p>

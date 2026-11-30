@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-713-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-716-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -46,11 +46,11 @@
 
 - [Stage 1 · フィードバックとしての視覚](#stage-1)
   - [1.1 Web・UI・アプリケーション](#s1-1) (51)
-  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (10)
+  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (11)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (45)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (34)
   - [1.5 3D と CAD](#s1-5) (93)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (43)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (44)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (12)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (4)
@@ -61,7 +61,7 @@
   - [2.6 行動モデル × ロボット操作](#s2-6) (15)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (104)
-  - [3.2 シミュレータ構築](#s3-2) (71)
+  - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
   - [3.5 学習と能力向上](#s3-5) (88)
@@ -413,6 +413,13 @@
 
 - <a id="paper-2605-25624"></a>`2026.05` **[CUA-Gym: Scaling Verifiable Training Environments and Tasks for Computer-Use Agents](https://arxiv.org/abs/2605.25624)** [[コード]](https://github.com/xlang-ai/CUA-Gym) [[コード]](https://github.com/xlang-ai/CUA-Gym-Hub) [[データセット]](https://huggingface.co/datasets/xlangai/CUA-Gym)
   > リセット可能なソフトウェア状態、タスク、実行可能な報酬を同時に生成する。ロールアウト画像の判定とプログラム採点の不一致を報酬作成エージェントへ返し、修正後に再実行して検証する。
+
+#### 評価とデータ
+
+<!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-08286"></a>`2026.11` **[Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds](https://arxiv.org/abs/2611.08286)**
+  > 調理、家事、モバイル画面を実行可能な環境にし、模擬ユーザーを使ってリアルタイム視覚アシスタントを評価する。
 
 #### ツールとリソース
 
@@ -1362,6 +1369,12 @@
 *主な実行環境:* [PixiJS](https://pixijs.com/) · [Godot](https://docs.godotengine.org/en/stable/) · [Phaser](https://phaser.io/) · [Unity](https://docs.unity3d.com/Manual/index.html) · [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine)
 
 #### 手法
+
+<!-- mmac-record: {"id": "2611.11136", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-11136"></a>`2026.11` **[From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models](https://arxiv.org/abs/2611.11136)** [[プロジェクトページ]](https://assettool-labs.github.io/script2play/) [[コード]](https://github.com/AssetTool-Labs/script2play-inference) [[モデル]](https://huggingface.co/GameIntelligenceLab/Script2Play-4B)
+  > 実行可能なゲームと検証済みのスクリプトによる実演を生成し、視覚言語行動モデルのゲーム方策を訓練する。<br>
+  > 🖥️ **シミュレーション** Minecraft + Roblox
 
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2525,7 +2538,7 @@
 
 <!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
 
-- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[プロジェクトページ]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[データセット]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
   > カメラ画像に基づく動作ツールを使った独立の RoboDojo 予備実験と、標準評価器によるスコアを公開する。<br>
   > 🖥️ **シミュレーション** Isaac Sim
 
@@ -2823,6 +2836,12 @@
 - <a id="paper-2610-32978"></a>`2026.10` **[SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning](https://arxiv.org/abs/2610.32978)** [[コード]](https://github.com/Tinaliu0123/scenebloom) [[プロジェクトページ]](https://tinaliu0123.github.io/scenebloom/)
   > まずアセットの識別情報を含む視覚的な配置案を生成し、関係制約によって幾何学的に成立する 3D の部屋へ変換する。<br>
   > 🖥️ **シミュレーション** Habitat
+
+<!-- mmac-record: {"id": "2610.28585", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28585"></a>`2026.10` **[SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images](https://arxiv.org/abs/2610.28585)** [[プロジェクトページ]](https://red-fairy.github.io/SceneRig/) [[コード]](https://github.com/Red-Fairy/SceneRig)
+  > 画像一枚から編集可能なシーンを復元し、レンダリングの比較と物理検査を基に物体の配置を修正する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim
 
 <!-- mmac-record: {"id": "2610.13947", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -3328,7 +3347,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > Coding Agent に実機ロボットの動画、カメラ校正、動作記録を与え、対応する模擬シーンを再構成させる。提出後はシーンを固定し、レンダリング、実動作の再生、固定されたロボット方策の閉ループ性能をそれぞれ比較して、外観と利用価値を確認する。<br>
   > 🖥️ **シミュレーション** Franka Panda
 
-*関連:* [Frontier3DBench](#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](#paper-2610-03715) · [BlenderWorld](#paper-system-blenderworld) · [BVB](#paper-2609-15478) · [Code4Scene](#paper-2609-36777) · [Parametric CAD Bench v3](#paper-2611-02659) · [IR3D-Bench](#paper-2506-23329) · [BlenderGym](#paper-2504-01786)
+*関連:* [Frontier3DBench](#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](#paper-2610-03715) · [BlenderWorld](#paper-system-blenderworld) · [SceneRig](#paper-2610-28585) · [BVB](#paper-2609-15478) · [Code4Scene](#paper-2609-36777) · [Parametric CAD Bench v3](#paper-2611-02659) · [IR3D-Bench](#paper-2506-23329) · [BlenderGym](#paper-2504-01786)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

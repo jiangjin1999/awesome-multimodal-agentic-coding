@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-373-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-374-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -42,7 +42,7 @@ Switched to a new branch 'robotics'
 | 步骤 | 章节 |
 |---|---|
 | **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (104)<br>[工具与控制接口](#s3-1-tools-interfaces) (41) · [委派已有策略](#s3-1-delegation) (11) · [Agent 能力评测](#s3-1-capability-eval) (36) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (15) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
-| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (71)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
+| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
 | **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (88)<br>[程序与策略研发](#s3-5-program-policy) (26) · [经验、记忆与技能学习](#s3-5-experience-skill) (51) · [Coding Agent 后训练](#s3-5-post-training) (11) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
 
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 数据"
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 373 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 374 项"
   checkout main
-  commit id: "…" tag: "上游 713 项"
+  commit id: "…" tag: "上游 716 项"
 ```
 
 <a id="stage-3"></a>
@@ -542,7 +542,7 @@ gitGraph
 
 <!-- mmac-record: {"id": "web:cookiegg-llm-as-policies", "scope": "Reading", "primary": "3.1", "stage": 3, "type": "reading"} -->
 
-- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[项目页]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
+- <a id="paper-web-cookiegg-llm-as-policies"></a>`2026.09` **[GPT-6 Astra × RoboDojo — 20 Tasks, 60 Trials](https://cookiegg.github.io/llm-as-policies/)** [[数据集]](https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv)
   > 记录一项独立 RoboDojo 仿真试验，展示视觉引导的动作工具和原生评测得分。<br>
   > 🖥️ **仿真** Isaac Sim
 
@@ -837,6 +837,12 @@ gitGraph
 - <a id="paper-2610-32978"></a>`2026.10` **[SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning](https://arxiv.org/abs/2610.32978)** [[代码]](https://github.com/Tinaliu0123/scenebloom) [[项目页]](https://tinaliu0123.github.io/scenebloom/)
   > 先生成带资产身份的视觉布局提案，再用关系约束把它编译为几何可行的 3D 房间。<br>
   > 🖥️ **仿真** Habitat
+
+<!-- mmac-record: {"id": "2610.28585", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28585"></a>`2026.10` **[SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images](https://arxiv.org/abs/2610.28585)** [[项目页]](https://red-fairy.github.io/SceneRig/) [[代码]](https://github.com/Red-Fairy/SceneRig)
+  > 从单图重建可编辑场景，利用渲染对比与物理检查修订物体摆放。<br>
+  > 🖥️ **仿真** Isaac Sim
 
 <!-- mmac-record: {"id": "2610.13947", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -1337,7 +1343,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 给 Coding Agent 真实机器人片段、相机标定和动作记录，让它重建对应的仿真场景。提交后冻结场景，再分别比较渲染结果、重放真实动作的结果和固定机器人策略的闭环表现，以检查重建世界的外观及使用价值。<br>
   > 🖥️ **仿真** Franka Panda
 
-*另见:* [Frontier3DBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2610-03715) · [BlenderWorld](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-system-blenderworld) · [BVB](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2609-15478) · [Code4Scene](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2609-36777) · [Parametric CAD Bench v3](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2611-02659) · [IR3D-Bench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2506-23329) · [BlenderGym](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2504-01786)
+*另见:* [Frontier3DBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2611-09017) · [RoboBuilder](#paper-2611-23855) · [4DCodeBench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2610-03715) · [BlenderWorld](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-system-blenderworld) · [SceneRig](#paper-2610-28585) · [BVB](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2609-15478) · [Code4Scene](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2609-36777) · [Parametric CAD Bench v3](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2611-02659) · [IR3D-Bench](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2506-23329) · [BlenderGym](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/README.zh-CN.md#paper-2504-01786)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -2476,4 +2482,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-29</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-11-30</sub></p>

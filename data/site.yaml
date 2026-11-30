@@ -9,7 +9,7 @@ languages:
     file: README.ja.md
     label: 日本語
 repo: jiangjin1999/awesome-multimodal-agentic-coding
-updated: '2026-11-29'
+updated: '2026-11-30'
 hero:
   light: assets/hero/hero-light.png
   dark: assets/hero/hero-dark.png
@@ -275,6 +275,7 @@ source_labels:
     zh: 策略训练代码
     ja: 方策学習コード
 source_kind_overrides:
+  https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv: dataset
   https://skill2real.github.io/assets/tasks/programs/two_cans_recovery.py: code
   https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation: project
   https://lab.noematrix.ai/blog/2-roborsi/: article
@@ -1473,7 +1474,7 @@ stage_chart:
 stage_chart_full:
   text:
     title: {en: 'Every Section 3.2 work, step by step', zh: 3.2 全部工作逐步对照}
-    alt: {en: 'Chart of all 69 works in Section 3.2 and two reference benchmarks: for each of the nine build steps, plus verification & revision and variant expansion, whether the Agent or VLM does it, a specialised tool does it, it is given, or it is not involved. Agents take most of task planning (56 works), layout (44) and verification & revision (50), while perception goes to specialised models (33). 47 works run a physics engine, 10 only build a scene, 9 stop at sim-ready and 3 do not name one.', zh: 3.2 全部 69 项和两个参照基准的逐步对照：九个构建步骤加上检查与修订、变体扩增，每一步是 Agent 或 VLM 自己做、交给专用工具、事先给定，还是不涉及。任务规划（56 项）、布局对齐（44 项）和检查与修订（50 项）大多由 Agent 做，感知测量多交给专用模型（33 项）。47 项运行了物理引擎，10 项只建场景，9 项只到仿真就绪，3 项没写明引擎。}
+    alt: {en: 'Chart of all 70 works in Section 3.2 and two reference benchmarks: for each of the nine build steps, plus verification & revision and variant expansion, whether the Agent or VLM does it, a specialised tool does it, it is given, or it is not involved. Agents take most of task planning (56 works), layout (45) and verification & revision (51), while perception goes to specialised models (34). 48 works run a physics engine, 10 only build a scene, 9 stop at sim-ready and 3 do not name one.', zh: 3.2 全部 70 项和两个参照基准的逐步对照：九个构建步骤加上检查与修订、变体扩增，每一步是 Agent 或 VLM 自己做、交给专用工具、事先给定，还是不涉及。任务规划（56 项）、布局对齐（45 项）和检查与修订（51 项）大多由 Agent 做，感知测量多交给专用模型（34 项）。48 项运行了物理引擎，10 项只建场景，9 项只到仿真就绪，3 项没写明引擎。}
     columns:
     - {en: Task planning, zh: 任务规划}
     - {en: Percep-tion, zh: 感知测量}
@@ -1636,6 +1637,11 @@ stage_chart_full:
       how: {en: 'MuJoCo run, render and inspect tools for an Agent', zh: 给 Agent 用的 MuJoCo 运行、渲染、检查工具}
   - title: {en: Closed-loop Workflow · problems go back to the responsible step, zh: Closed-loop Workflow · 分工事先定好，出错回到对应步骤}
     rows:
+    - name: SceneRig
+      id: '2610.28585'
+      tier: F
+      steps: nttnaatnnan
+      how: {en: 'Builds editable scenes from one image; adjusts placement from render and physics checks', zh: 从单图重建可编辑场景，按渲染与物理检查修订摆放}
     - name: WorldSketch
       id: '2611.00513'
       tier: S

@@ -17101,3 +17101,77 @@
   setup:
     engines:
     - OpenCascade
+- id: '2611.11136'
+  title: 'From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2611.11136
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Generates executable games and validated scripted demonstrations to train a vision-language-action game policy.
+    zh: 生成可执行游戏及经验证的脚本示范，用于训练视觉语言动作游戏策略。
+    ja: 実行可能なゲームと検証済みのスクリプトによる実演を生成し、視覚言語行動モデルのゲーム方策を訓練する。
+  sources:
+  - https://arxiv.org/abs/2611.11136
+  - https://assettool-labs.github.io/script2play/
+  - https://github.com/AssetTool-Labs/script2play-inference
+  - https://huggingface.co/GameIntelligenceLab/Script2Play-4B
+  verification:
+    en: The coding agent builds game logic, scripted teachers and success checks, then reruns the audit after changing
+      task tolerances (§3.2, Algorithm S1). The reported visual gate checks that frames change and are nonblank. A separate
+      player learns from 150.3 hours of verified scripted play in Minecraft and Roblox (§4; Appendix C).
+    zh: 构建 Agent 编写游戏逻辑、脚本教师和成功判定，并在调整任务容差后重新审核（§3.2、算法 S1）。视觉门控检查图像随时间变化且非空。独立玩家策略使用 Minecraft 与 Roblox 的 150.3 小时验证通过的脚本示范训练（§4、附录
+      C）。
+  setup:
+    engines:
+    - Minecraft
+    - Roblox
+- id: '2610.28585'
+  title: 'SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images'
+  url: https://arxiv.org/abs/2610.28585
+  date: '2026.10'
+  section: '3.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: Reconstructs editable scenes from one image and revises placement using rendered comparisons and physics checks.
+    zh: 从单图重建可编辑场景，利用渲染对比与物理检查修订物体摆放。
+    ja: 画像一枚から編集可能なシーンを復元し、レンダリングの比較と物理検査を基に物体の配置を修正する。
+  sources:
+  - https://arxiv.org/abs/2610.28585
+  - https://red-fairy.github.io/SceneRig/
+  - https://github.com/Red-Fairy/SceneRig
+  verification:
+    en: The editor modifies scene code and renders for an independent visual verifier. The persistent pose agent receives
+      paired crops, measurements and simulation diagnostics, edits or rolls back, and exports a USD scene (§3). Real-to-sim
+      outcomes agree with the physical outcomes in 69 of 100 paired trials, versus 54 for SimFoundry (§5.1, Tables 6–7).
+    zh: 编辑 Agent 修改场景代码并渲染，独立视觉 verifier 检查对齐。持续运行的位姿 Agent 接收图像裁剪对比、测量值及仿真诊断，据此编辑或回退，再导出 USD 场景（§3）。100 个配对试验中，有 69 个仿真结果与实机一致，SimFoundry
+      有 54 个（§5.1、表 6–7）。
+  see_also:
+  - '3.3'
+  setup:
+    engines:
+    - Isaac Sim
+- id: '2611.08286'
+  title: 'Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds'
+  url: https://arxiv.org/abs/2611.08286
+  date: '2026.11'
+  section: '1.2'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Evaluates real-time visual assistants in executable cooking, household, and mobile environments with simulated
+      users.
+    zh: 在可执行的烹饪、家务和移动界面中，用模拟用户评测实时视觉助理。
+    ja: 調理、家事、モバイル画面を実行可能な環境にし、模擬ユーザーを使ってリアルタイム視覚アシスタントを評価する。
+  sources:
+  - https://arxiv.org/abs/2611.08286
+  verification:
+    en: Executed user actions update a scene graph and render observations for the assistant, whose dialogue can change
+      the simulated user’s action queue (§3). The study evaluates 315 scenarios in three environments with goal checks
+      on engine state and a separate latency analysis (§4).
+    zh: 用户动作更新场景图并渲染为助理的观测，助理的回复可改变模拟用户的动作队列（§3）。三类环境共评测 315 个场景，依据引擎状态判断任务目标，另行分析响应延迟（§4）。

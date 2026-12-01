@@ -263,6 +263,10 @@ runs:
   note: Added 28 Stage 2 entries, including 15 model resources. Resolved 8 existing candidates and queued 12 citation
     leads for full-text review. Deferred three additional works pending version, feedback or identity checks.
     Preserved single canonical rows and routed verified cross-section roles with links.
+- date: '2026-12-01'
+  trigger: issue
+  covered: Checked the S-Agent and S-Agent 2.0 catalog identities after the Stage 2 review. Corrected the catalog
+    ID referenced by the deferred decision for 2606.20515.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -5429,6 +5433,6 @@ candidates:
   via: Stage 2 targeted literature review and arXiv full text
   decision: deferred
   decided: '2026-12-01'
-  reason: Need to compare the trained spatial tool-use policy and evaluation against S-Agent 2.0 (2610.06955) before
+  reason: Need to compare the trained spatial tool-use policy and evaluation against S-Agent 2.0 (2610.28354) before
     assigning a distinct record or linking earlier work.
   note: Likely Stage 2 §2.5.

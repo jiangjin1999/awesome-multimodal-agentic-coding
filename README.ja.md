@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -45,13 +45,13 @@
 ## 目次
 
 - [Stage 1 · フィードバックとしての視覚](#stage-1)
-  - [1.1 Web・UI・アプリケーション](#s1-1) (51)
-  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (11)
-  - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (45)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (34)
-  - [1.5 3D と CAD](#s1-5) (93)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (44)
-  - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (12)
+  - [1.1 Web・UI・アプリケーション](#s1-1) (53)
+  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
+  - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (48)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (36)
+  - [1.5 3D と CAD](#s1-5) (96)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (46)
+  - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (16)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (18)
@@ -269,6 +269,16 @@
 - <a id="paper-2608-03474"></a>`2026.08` **[MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification](https://arxiv.org/abs/2608.03474)**
   > 一度のスクリーンショット模倣ではなく、複数ターンにわたる部分的な Web ページ再構築と編集を評価する。
 
+<!-- mmac-record: {"id": "2607.01728", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-01728"></a>`2026.07` **[Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing](https://arxiv.org/abs/2607.01728)**
+  > 変更前後の Web 画面から、報告すべき変化と無視できる見た目の差を区別して記述できるかを測る。
+
+<!-- mmac-record: {"id": "2605.26144", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-26144"></a>`2026.05` **[VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents](https://arxiv.org/abs/2605.26144)** [[プロジェクトページ]](https://kaboider.github.io/VIS_APP/) [[コード]](https://github.com/kaboider/VISTA_Bench) [[データセット]](https://huggingface.co/datasets/JunJiaGuo/VIS-APP-Bench)
+  > デザイン資料から実装した Web・Android アプリを、部品ごとの配置と操作時の挙動で評価する。
+
 <!-- mmac-record: {"id": "2604.27419", "scope": "Core", "primary": "1.1", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2604-27419"></a>`2026.04` **[InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?](https://arxiv.org/abs/2604.27419)**
@@ -414,12 +424,32 @@
 - <a id="paper-2605-25624"></a>`2026.05` **[CUA-Gym: Scaling Verifiable Training Environments and Tasks for Computer-Use Agents](https://arxiv.org/abs/2605.25624)** [[コード]](https://github.com/xlang-ai/CUA-Gym) [[コード]](https://github.com/xlang-ai/CUA-Gym-Hub) [[データセット]](https://huggingface.co/datasets/xlangai/CUA-Gym)
   > リセット可能なソフトウェア状態、タスク、実行可能な報酬を同時に生成する。ロールアウト画像の判定とプログラム採点の不一致を報酬作成エージェントへ返し、修正後に再実行して検証する。
 
+<!-- mmac-record: {"id": "2605.25160", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-25160"></a>`2026.05` **[ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis](https://arxiv.org/abs/2605.25160)** [[コード]](https://github.com/ScaleWoB/ScaleWoB)
+  > ブラウザで動く模擬アプリを作り、タスクと内部状態に基づく実行可能な報酬判定を追加する。
+
+<!-- mmac-record: {"id": "2602.14093", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2602-14093"></a>`2026.02` **[GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training](https://arxiv.org/abs/2602.14093)**
+  > 操作履歴からタスクに必要な Web 画面を再構築し、アプリの内部状態を読む決定的な報酬を組み込む。
+
 #### 評価とデータ
+
+<!-- mmac-record: {"id": "2611.35635", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-35635"></a>`2026.11` **[GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635)**
+  > 画面だけを手掛かりに、GUI エージェントが既定のテストケースなしで実行中のアプリを巡回し、不具合を報告できるかを測る。
 
 <!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08286"></a>`2026.11` **[Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds](https://arxiv.org/abs/2611.08286)**
   > 調理、家事、モバイル画面を実行可能な環境にし、模擬ユーザーを使ってリアルタイム視覚アシスタントを評価する。
+
+<!-- mmac-record: {"id": "2607.25904", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-25904"></a>`2026.07` **[Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification](https://arxiv.org/abs/2607.25904)**
+  > 指示から GUI タスクの完了条件を導き、画面・ファイル・アプリ状態を調べて条件を検証する。
 
 #### ツールとリソース
 
@@ -447,6 +477,11 @@
 
 - <a id="paper-2611-10840"></a>`2026.11` **[Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics](https://arxiv.org/abs/2611.10840)** [[コード]](https://github.com/guopeiming/plot_to_code_refine)
   > 参考画像と描画画像の差を作図コードの位置へ対応付ける小型検証器を訓練し、再描画を繰り返して局所パッチを導く。
+
+<!-- mmac-record: {"id": "2611.38442", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-38442"></a>`2026.11` **[When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](https://arxiv.org/abs/2611.38442)**
+  > 科学図表の描画結果を記述してから診断をコード修正に変え、どの図表で改善が得られるかを調べる。
 
 <!-- mmac-record: {"id": "2610.08106", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -553,6 +588,11 @@
 - <a id="paper-2604-05514"></a>`2026.04` **[OmniDiagram: Advancing Unified Diagram Code Generation via Visual Interrogation Reward](https://arxiv.org/abs/2604.05514)** [[コード]](https://github.com/Haoyue-Yang/OmniDiagram)
   > 描画された図への質問形式の検証を訓練とデータ選別に使うが、同一推論軌跡での次のコード修復には使わない。
 
+<!-- mmac-record: {"id": "2604.20730", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2604-20730"></a>`2026.04` **[Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback](https://arxiv.org/abs/2604.20730)**
+  > 現在の描画を見ながら SVG を段階的に生成し、見た目が変わらない追加や反復を除いて描き進める。
+
 <!-- mmac-record: {"id": "2603.12597", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2603-12597"></a>`2026.03` **[Feynman: Knowledge-Infused Diagramming Agent for Scalable Visual Designs](https://arxiv.org/abs/2603.12597)**
@@ -615,6 +655,11 @@
   > 科学作図コードを計画・実行し、マルチモーダルなフィードバックで生成した可視化を改善する。
 
 #### 評価とデータ
+
+<!-- mmac-record: {"id": "2611.31345", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31345"></a>`2026.11` **[Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](https://arxiv.org/abs/2611.31345)** [[コード]](https://github.com/bianyh/ChartInt)
+  > 実行可能な ECharts の再現・編集を、決められた操作状態の再現可能なスナップショットで評価する。
 
 <!-- mmac-record: {"id": "2610.19337", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -692,6 +737,16 @@
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[プロジェクトページ]](https://liang-zhengyang.github.io/manimcode/)
   > 描画・批評・修復の軌跡と自身の失敗状態での強化学習により、同じ 4B モデルが Manim プログラムを作成、視覚レビュー、修正するよう訓練する。
+
+<!-- mmac-record: {"id": "2611.25708", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25708"></a>`2026.11` **[Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708)**
+  > スクリーンショットから編集可能な PowerPoint オブジェクトを再構築し、領域別の描画差分で局所修正を提案・検証する。
+
+<!-- mmac-record: {"id": "2611.28010", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-28010"></a>`2026.09` **[Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations](https://arxiv.org/abs/2611.28010)** [[コード]](https://github.com/William030422/WSDM27-SlidesWeaver)
+  > 拡散モデルで構図を探り、レイアウトを確定する順番を変えながら PowerPoint のネイティブな文字と図形を組み立てる。
 
 <!-- mmac-record: {"id": "2609.22086", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
@@ -885,6 +940,11 @@
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[プロジェクトページ]](https://sensetime-fvg.github.io/BlenderFORGE/)
   > 実行可能な編集と描画フィードバックで、明示的な Blender 場面を修正するオープンウェイトのコーディングエージェントを訓練する。
 
+<!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25340"></a>`2026.11` **[SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](https://arxiv.org/abs/2611.25340)**
+  > 動画を基に部品ジェネレーターを組み合わせて編集可能な Blender シーンを再構築し、視点を合わせた映像で修正案を検証する。
+
 <!-- mmac-record: {"id": "2611.09894", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09894"></a>`2026.11` **[Video-Coder: Reinforcing Agentic Coding for Video Generation](https://arxiv.org/abs/2611.09894)** [[コード]](https://github.com/CYWang735/Video-Coder) [[データセット]](https://huggingface.co/datasets/Video-Coder/Train-Data)
@@ -904,6 +964,11 @@
 
 - <a id="paper-2610-04262"></a>`2026.10` **[CADForge: Agentic Single-View CAD Reconstruction with Explicit Geometry Reasoning](https://arxiv.org/abs/2610.04262)**
   > 明示的な幾何計算で単眼画像の物体を部品ごとに CadQuery へ再構築し、強調表示した多視点レビューで修正をパラメータ推論またはコード合成へ振り分ける。
+
+<!-- mmac-record: {"id": "2611.00076", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-00076"></a>`2026.10` **[CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD](https://arxiv.org/abs/2611.00076)** [[コード]](https://github.com/idealab-isu/CRAFT)
+  > 構造化した CAD の設計案を OpenSCAD に変換し、六方向の正投影画像を見て問題箇所の形状を修正する。
 
 <!-- mmac-record: {"id": "2610.11215", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1099,6 +1164,11 @@
 - <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[コード]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[プロジェクトページ]](https://zenodo.org/records/22312792)
   > 幾何学的な要件を満たさなくてもエージェントが CAD 作業の完了を宣言する頻度を測定し、完了前に計測を必須にする手法を評価する。<br>
   > 🖥️ **シミュレーション** OpenCascade
+
+<!-- mmac-record: {"id": "2611.24681", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24681"></a>`2026.11` **[DrawScore: Evaluating Generated CAD Models against Engineering Drawings](https://arxiv.org/abs/2611.24681)** [[コード]](https://github.com/UESTC-Simon/DrawScore)
+  > 生成した CAD を製図の視点に投影し、見える輪郭と隠れた形状の両方を採点する。
 
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1376,6 +1446,16 @@
   > 実行可能なゲームと検証済みのスクリプトによる実演を生成し、視覚言語行動モデルのゲーム方策を訓練する。<br>
   > 🖥️ **シミュレーション** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[コード]](https://github.com/AetherLabsAI/GameAnything) [[コード]](https://github.com/AetherLabsAI/GameAnything-Bench) [[デモ]](https://huggingface.co/spaces/GameAnything/GameAnything)
+  > 画像と文章の参考資料から既存ゲームの遊べる拡張を作り、試遊で見つかった問題をコーディングエージェントに戻して修正する。
+
+<!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[プロジェクトページ]](https://showlab.github.io/Play2Evolve/) [[コード]](https://github.com/showlab/Play2Evolve)
+  > エージェントによる試遊と候補の比較でゲームのコードや素材を修正し、遊び方を発展させる。
+
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-12374"></a>`2026.10` **[AgentGarten: Code Worlds for Evolving Agents](https://arxiv.org/abs/2610.12374)** [[コード]](https://github.com/MirroS-Lab/AgentGarten) [[プロジェクトページ]](https://mirros-lab.github.io/agent-garten) [[記事]](https://mirros.ai/blog/worlds-for-evolving-agents)
@@ -1615,6 +1695,11 @@
 
 #### 手法
 
+<!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[モデル]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
+  > ラスター画像と構造化された成果物を共通の描画手順につなぎ、ブラウザの描画結果から問題を特定してコードや素材を修正する。
+
 <!-- mmac-record: {"id": "2610.38568", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-38568"></a>`2026.10` **[A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement](https://arxiv.org/abs/2610.38568)**
@@ -1637,10 +1722,25 @@
 
 #### 評価とデータ
 
+<!-- mmac-record: {"id": "2611.21382", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-21382"></a>`2026.11` **[VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications](https://arxiv.org/abs/2611.21382)** [[プロジェクトページ]](https://accio-lab.github.io/VisualArtifactSpec/) [[コード]](https://github.com/Accio-Lab/VisualArtifactSpec) [[データセット]](https://huggingface.co/datasets/Accio-Lab/VisualArtifactSpec)
+  > 文書やプレゼンテーションなどの成果物を横断し、明示された要件の達成度と成果物自体の質を分けて評価する。
+
+<!-- mmac-record: {"id": "2610.17895", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-17895"></a>`2026.10` **[Interaction-as-a-Judge](https://arxiv.org/abs/2610.17895)** [[データセット]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness) [[データセット]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences)
+  > コンピューター操作の履歴で実行可能な成果物を評価し、満たせなかった要件をコーディングエージェントに戻して修正する。
+
 <!-- mmac-record: {"id": "2610.22355", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-22355"></a>`2026.10` **[OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling](https://arxiv.org/abs/2610.22355)** [[コード]](https://github.com/Cominclip/OmniVerifier)
   > 視覚要件を個別チェックへ分解して画像生成器の学習用報酬に集約し、規則に従う視覚タスクで実際の目標参考画像を使って目標状態の推論誤りを減らす。
+
+<!-- mmac-record: {"id": "2610.16444", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-16444"></a>`2026.10` **[Pixels or Code? Benchmarking Instruction-Guided Visual Artifact Operation](https://arxiv.org/abs/2610.16444)**
+  > 視覚成果物の編集をピクセル・コード・エージェント方式で比べ、指定箇所の変更、連動する更新、対象外の保持を測る。
 
 <!-- mmac-record: {"id": "2610.15924", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 

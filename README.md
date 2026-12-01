@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -42,13 +42,13 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
 ## Contents
 
 - [Stage 1 · Visual as Feedback](#stage-1)
-  - [1.1 Web, UI and applications](#s1-1) (51)
-  - [1.2 GUI and software training environments](#s1-2) (11)
-  - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (45)
-  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (34)
-  - [1.5 3D and CAD](#s1-5) (93)
-  - [1.6 Games and executable game worlds](#s1-6) (44)
-  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (12)
+  - [1.1 Web, UI and applications](#s1-1) (53)
+  - [1.2 GUI and software training environments](#s1-2) (15)
+  - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
+  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (36)
+  - [1.5 3D and CAD](#s1-5) (96)
+  - [1.6 Games and executable game worlds](#s1-6) (46)
+  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (10)
   - [2.2 Video generation models × video creation and editing](#s2-2) (18)
@@ -266,6 +266,16 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2608-03474"></a>`2026.08` **[MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification](https://arxiv.org/abs/2608.03474)**
   > Benchmarks multi-turn agents on localized web reconstruction and modification instead of one-shot screenshot imitation.
 
+<!-- mmac-record: {"id": "2607.01728", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-01728"></a>`2026.07` **[Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing](https://arxiv.org/abs/2607.01728)**
+  > Benchmarks captions that identify meaningful changes in before-and-after web screenshots and suppress irrelevant visual differences.
+
+<!-- mmac-record: {"id": "2605.26144", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-26144"></a>`2026.05` **[VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents](https://arxiv.org/abs/2605.26144)** [[Project page]](https://kaboider.github.io/VIS_APP/) [[Code]](https://github.com/kaboider/VISTA_Bench) [[Dataset]](https://huggingface.co/datasets/JunJiaGuo/VIS-APP-Bench)
+  > Pairs visual design handoffs with component-level checks of placement and behavior in runnable web and Android applications.
+
 <!-- mmac-record: {"id": "2604.27419", "scope": "Core", "primary": "1.1", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2604-27419"></a>`2026.04` **[InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?](https://arxiv.org/abs/2604.27419)**
@@ -411,12 +421,32 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2605-25624"></a>`2026.05` **[CUA-Gym: Scaling Verifiable Training Environments and Tasks for Computer-Use Agents](https://arxiv.org/abs/2605.25624)** [[Code]](https://github.com/xlang-ai/CUA-Gym) [[Code]](https://github.com/xlang-ai/CUA-Gym-Hub) [[Dataset]](https://huggingface.co/datasets/xlangai/CUA-Gym)
   > Co-generates resettable software states, tasks, and executable rewards, returning disagreements between rollout screenshots and programmatic scores to the reward-writing agent for revision and another rollout.
 
+<!-- mmac-record: {"id": "2605.25160", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-25160"></a>`2026.05` **[ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis](https://arxiv.org/abs/2605.25160)** [[Code]](https://github.com/ScaleWoB/ScaleWoB)
+  > Synthesizes browser-based replicas of apps, then inserts tasks and executable state-based reward checks.
+
+<!-- mmac-record: {"id": "2602.14093", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2602-14093"></a>`2026.02` **[GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training](https://arxiv.org/abs/2602.14093)**
+  > Reconstructs task-specific web interfaces from interaction traces and embeds deterministic rewards that read application state.
+
 #### Evaluation & data
+
+<!-- mmac-record: {"id": "2611.35635", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-35635"></a>`2026.11` **[GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635)**
+  > Tests whether screenshot-driven GUI agents can explore a running application and report defects without scripted test cases.
 
 <!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08286"></a>`2026.11` **[Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds](https://arxiv.org/abs/2611.08286)**
   > Evaluates real-time visual assistants in executable cooking, household, and mobile environments with simulated users.
+
+<!-- mmac-record: {"id": "2607.25904", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-25904"></a>`2026.07` **[Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification](https://arxiv.org/abs/2607.25904)**
+  > Derives GUI task completion conditions from instructions and queries screenshots, files, and application state to verify them.
 
 #### Tools & resources
 
@@ -444,6 +474,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-10840"></a>`2026.11` **[Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics](https://arxiv.org/abs/2611.10840)** [[Code]](https://github.com/guopeiming/plot_to_code_refine)
   > Trains a compact verifier to localize discrepancies between reference and rendered charts in their plotting code, then guides patch-based refinement across repeated renders.
+
+<!-- mmac-record: {"id": "2611.38442", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-38442"></a>`2026.11` **[When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](https://arxiv.org/abs/2611.38442)**
+  > Tests a scientific plotting loop that describes the rendered figure before translating its diagnosis into code edits.
 
 <!-- mmac-record: {"id": "2610.08106", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -550,6 +585,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2604-05514"></a>`2026.04` **[OmniDiagram: Advancing Unified Diagram Code Generation via Visual Interrogation Reward](https://arxiv.org/abs/2604.05514)** [[Code]](https://github.com/Haoyue-Yang/OmniDiagram)
   > Uses rendered-diagram questions as training and data-filtering signals for unified LaTeX, Mermaid, and PlantUML policies rather than as an inference-time repair turn.
 
+<!-- mmac-record: {"id": "2604.20730", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2604-20730"></a>`2026.04` **[Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback](https://arxiv.org/abs/2604.20730)**
+  > Generates SVG in steps from the current rendered canvas, rejecting ineffective or repetitive additions before continuing.
+
 <!-- mmac-record: {"id": "2603.12597", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2603-12597"></a>`2026.03` **[Feynman: Knowledge-Infused Diagramming Agent for Scalable Visual Designs](https://arxiv.org/abs/2603.12597)**
@@ -612,6 +652,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
   > Plans and executes scientific plotting code, then uses multimodal feedback to refine the generated visualization.
 
 #### Evaluation & data
+
+<!-- mmac-record: {"id": "2611.31345", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31345"></a>`2026.11` **[Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](https://arxiv.org/abs/2611.31345)** [[Code]](https://github.com/bianyh/ChartInt)
+  > Benchmarks executable ECharts recreation and editing with reproducible snapshots of preset interaction states.
 
 <!-- mmac-record: {"id": "2610.19337", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -689,6 +734,16 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[Project page]](https://liang-zhengyang.github.io/manimcode/)
   > Trains one 4B model to write, visually review and revise Manim programs using render–critique–repair trajectories and reinforcement learning on its own failures.
+
+<!-- mmac-record: {"id": "2611.25708", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25708"></a>`2026.11` **[Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708)**
+  > Reconstructs editable PowerPoint objects from screenshots and uses region-level render discrepancies to propose and accept targeted edits.
+
+<!-- mmac-record: {"id": "2611.28010", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-28010"></a>`2026.09` **[Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations](https://arxiv.org/abs/2611.28010)** [[Code]](https://github.com/William030422/WSDM27-SlidesWeaver)
+  > Combines diffusion-based composition planning with native PowerPoint text and geometry through different layout commitment schedules.
 
 <!-- mmac-record: {"id": "2609.22086", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
@@ -882,6 +937,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[Project page]](https://sensetime-fvg.github.io/BlenderFORGE/)
   > Trains an open-weight coding agent to revise explicit Blender scenes using executable edits and rendered feedback.
 
+<!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25340"></a>`2026.11` **[SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](https://arxiv.org/abs/2611.25340)**
+  > Reconstructs editable Blender scenes from video with component generators, rejecting candidate revisions that disagree with matched views.
+
 <!-- mmac-record: {"id": "2611.09894", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09894"></a>`2026.11` **[Video-Coder: Reinforcing Agentic Coding for Video Generation](https://arxiv.org/abs/2611.09894)** [[Code]](https://github.com/CYWang735/Video-Coder) [[Dataset]](https://huggingface.co/datasets/Video-Coder/Train-Data)
@@ -901,6 +961,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2610-04262"></a>`2026.10` **[CADForge: Agentic Single-View CAD Reconstruction with Explicit Geometry Reasoning](https://arxiv.org/abs/2610.04262)**
   > Reconstructs single-view objects as component-wise CadQuery programs, using explicit geometry calculations and highlighted multi-view reviews to route corrections back to parameter reasoning or code synthesis.
+
+<!-- mmac-record: {"id": "2611.00076", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-00076"></a>`2026.10` **[CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD](https://arxiv.org/abs/2611.00076)** [[Code]](https://github.com/idealab-isu/CRAFT)
+  > Compiles structured CAD plans to OpenSCAD and uses six orthographic renders to guide targeted geometric corrections.
 
 <!-- mmac-record: {"id": "2610.11215", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1096,6 +1161,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[Code]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[Project page]](https://zenodo.org/records/22312792)
   > Measures when agents declare CAD work complete despite failed geometry checks, and tests requiring measurement before completion.<br>
   > 🖥️ **Sim** OpenCascade
+
+<!-- mmac-record: {"id": "2611.24681", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24681"></a>`2026.11` **[DrawScore: Evaluating Generated CAD Models against Engineering Drawings](https://arxiv.org/abs/2611.24681)** [[Code]](https://github.com/UESTC-Simon/DrawScore)
+  > Scores generated CAD against engineering drawings using projected geometry and distinguishes visible edges from hidden features.
 
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1373,6 +1443,16 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
   > Generates executable games and validated scripted demonstrations to train a vision-language-action game policy.<br>
   > 🖥️ **Sim** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[Code]](https://github.com/AetherLabsAI/GameAnything) [[Code]](https://github.com/AetherLabsAI/GameAnything-Bench) [[Demo]](https://huggingface.co/spaces/GameAnything/GameAnything)
+  > Turns visual and textual references into playable extensions of existing games and returns critic playtest findings for further patches.
+
+<!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[Project page]](https://showlab.github.io/Play2Evolve/) [[Code]](https://github.com/showlab/Play2Evolve)
+  > Uses agent playtests and pairwise judgements to repair game code and assets, then evolve the gameplay.
+
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-12374"></a>`2026.10` **[AgentGarten: Code Worlds for Evolving Agents](https://arxiv.org/abs/2610.12374)** [[Code]](https://github.com/MirroS-Lab/AgentGarten) [[Project page]](https://mirros-lab.github.io/agent-garten) [[Article]](https://mirros.ai/blog/worlds-for-evolving-agents)
@@ -1612,6 +1692,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Methods
 
+<!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[Model]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
+  > Uses shared renderers for raster and structured artifacts, with localized browser feedback driving code or asset revisions.
+
 <!-- mmac-record: {"id": "2610.38568", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-38568"></a>`2026.10` **[A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement](https://arxiv.org/abs/2610.38568)**
@@ -1634,10 +1719,25 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Evaluation & data
 
+<!-- mmac-record: {"id": "2611.21382", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-21382"></a>`2026.11` **[VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications](https://arxiv.org/abs/2611.21382)** [[Project page]](https://accio-lab.github.io/VisualArtifactSpec/) [[Code]](https://github.com/Accio-Lab/VisualArtifactSpec) [[Dataset]](https://huggingface.co/datasets/Accio-Lab/VisualArtifactSpec)
+  > Evaluates documents, presentations and other visual artifacts with separate judgements of requirement fulfillment and artifact quality.
+
+<!-- mmac-record: {"id": "2610.17895", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-17895"></a>`2026.10` **[Interaction-as-a-Judge](https://arxiv.org/abs/2610.17895)** [[Dataset]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness) [[Dataset]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences)
+  > Uses computer-use traces to judge runnable artifacts and returns failed requirements to a coding agent for repair.
+
 <!-- mmac-record: {"id": "2610.22355", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-22355"></a>`2026.10` **[OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling](https://arxiv.org/abs/2610.22355)** [[Code]](https://github.com/Cominclip/OmniVerifier)
   > Decomposes visual requirements into graded checks for training image generators, using ground-truth reference images to reduce target-state reasoning errors in rule-governed visual tasks.
+
+<!-- mmac-record: {"id": "2610.16444", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-16444"></a>`2026.10` **[Pixels or Code? Benchmarking Instruction-Guided Visual Artifact Operation](https://arxiv.org/abs/2610.16444)**
+  > Compares pixel, code, and agent editing of visual artifacts on requested changes, dependent updates, and preservation.
 
 <!-- mmac-record: {"id": "2610.15924", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 

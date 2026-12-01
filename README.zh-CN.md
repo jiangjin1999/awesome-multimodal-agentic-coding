@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -42,13 +42,13 @@
 ## 目录
 
 - [Stage 1 · 视觉作为反馈](#stage-1)
-  - [1.1 网页、UI 与应用](#s1-1) (51)
-  - [1.2 GUI 与软件训练环境](#s1-2) (11)
-  - [1.3 图表、科学可视化与可编辑图形](#s1-3) (45)
-  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (34)
-  - [1.5 3D 与 CAD](#s1-5) (93)
-  - [1.6 游戏与可执行游戏世界](#s1-6) (44)
-  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (12)
+  - [1.1 网页、UI 与应用](#s1-1) (53)
+  - [1.2 GUI 与软件训练环境](#s1-2) (15)
+  - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
+  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (36)
+  - [1.5 3D 与 CAD](#s1-5) (96)
+  - [1.6 游戏与可执行游戏世界](#s1-6) (46)
+  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (18)
@@ -266,6 +266,16 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2608-03474"></a>`2026.08` **[MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification](https://arxiv.org/abs/2608.03474)**
   > 评测多轮 Agent 的局部网页重建与修改，而不是一次性截图模仿。
 
+<!-- mmac-record: {"id": "2607.01728", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-01728"></a>`2026.07` **[Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing](https://arxiv.org/abs/2607.01728)**
+  > 用网页改动前后的截图评测差异描述，区分应报告的界面变化和可忽略的视觉噪声。
+
+<!-- mmac-record: {"id": "2605.26144", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-26144"></a>`2026.05` **[VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents](https://arxiv.org/abs/2605.26144)** [[项目页]](https://kaboider.github.io/VIS_APP/) [[代码]](https://github.com/kaboider/VISTA_Bench) [[数据集]](https://huggingface.co/datasets/JunJiaGuo/VIS-APP-Bench)
+  > 用设计稿评测可运行的网页和 Android 应用，逐个组件检查位置及交互行为。
+
 <!-- mmac-record: {"id": "2604.27419", "scope": "Core", "primary": "1.1", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2604-27419"></a>`2026.04` **[InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?](https://arxiv.org/abs/2604.27419)**
@@ -411,12 +421,32 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2605-25624"></a>`2026.05` **[CUA-Gym: Scaling Verifiable Training Environments and Tasks for Computer-Use Agents](https://arxiv.org/abs/2605.25624)** [[代码]](https://github.com/xlang-ai/CUA-Gym) [[代码]](https://github.com/xlang-ai/CUA-Gym-Hub) [[数据集]](https://huggingface.co/datasets/xlangai/CUA-Gym)
   > 联合生成可重置的软件状态、任务与可执行奖励，将 rollout 截图判断与程序评分之间的分歧反馈给奖励编写 Agent，修改后重新执行验证。
 
+<!-- mmac-record: {"id": "2605.25160", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-25160"></a>`2026.05` **[ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis](https://arxiv.org/abs/2605.25160)** [[代码]](https://github.com/ScaleWoB/ScaleWoB)
+  > 先合成可在浏览器运行的应用，再加入任务及检查内部状态的可执行奖励函数。
+
+<!-- mmac-record: {"id": "2602.14093", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2602-14093"></a>`2026.02` **[GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training](https://arxiv.org/abs/2602.14093)**
+  > 根据交互轨迹重建任务所需的网页界面，并把读取应用状态的确定性奖励写进环境。
+
 #### 评测与数据
+
+<!-- mmac-record: {"id": "2611.35635", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-35635"></a>`2026.11` **[GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635)**
+  > 评测 GUI Agent 能否只根据屏幕观测探索运行中的应用，并在没有预写用例的情况下报告界面缺陷。
 
 <!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08286"></a>`2026.11` **[Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds](https://arxiv.org/abs/2611.08286)**
   > 在可执行的烹饪、家务和移动界面中，用模拟用户评测实时视觉助理。
+
+<!-- mmac-record: {"id": "2607.25904", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2607-25904"></a>`2026.07` **[Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification](https://arxiv.org/abs/2607.25904)**
+  > 从指令提取 GUI 任务的完成条件，再查询截图、文件和应用状态逐项核验。
 
 #### 工具与资源
 
@@ -444,6 +474,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-10840"></a>`2026.11` **[Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics](https://arxiv.org/abs/2611.10840)** [[代码]](https://github.com/guopeiming/plot_to_code_refine)
   > 训练小型验证器，将参考图与渲染图的差异定位到绘图代码，再通过反复渲染驱动局部补丁修复。
+
+<!-- mmac-record: {"id": "2611.38442", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-38442"></a>`2026.11` **[When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation](https://arxiv.org/abs/2611.38442)**
+  > 在科学绘图闭环中先描述渲染结果，再将诊断转成代码修改，并检验哪些图表真正受益。
 
 <!-- mmac-record: {"id": "2610.08106", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -550,6 +585,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2604-05514"></a>`2026.04` **[OmniDiagram: Advancing Unified Diagram Code Generation via Visual Interrogation Reward](https://arxiv.org/abs/2604.05514)** [[代码]](https://github.com/Haoyue-Yang/OmniDiagram)
   > 将渲染 Diagram 的问题式验证用于训练与数据过滤，而不是同一推理轨迹中的下一轮代码修复。
 
+<!-- mmac-record: {"id": "2604.20730", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2604-20730"></a>`2026.04` **[Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback](https://arxiv.org/abs/2604.20730)**
+  > 让模型根据当前画布逐步生成 SVG，在继续绘制前拒绝无可见变化或重复的代码片段。
+
 <!-- mmac-record: {"id": "2603.12597", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2603-12597"></a>`2026.03` **[Feynman: Knowledge-Infused Diagramming Agent for Scalable Visual Designs](https://arxiv.org/abs/2603.12597)**
@@ -612,6 +652,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
   > 规划并执行科学绘图代码，再利用多模态反馈改进生成的可视化。
 
 #### 评测与数据
+
+<!-- mmac-record: {"id": "2611.31345", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31345"></a>`2026.11` **[Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](https://arxiv.org/abs/2611.31345)** [[代码]](https://github.com/bianyh/ChartInt)
+  > 评测可执行 ECharts 的复刻与编辑，用预设交互状态的可复现截图检查图表行为。
 
 <!-- mmac-record: {"id": "2610.19337", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -689,6 +734,16 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[项目页]](https://liang-zhengyang.github.io/manimcode/)
   > 利用渲染—批评—修复轨迹与自身失败状态上的强化学习，训练同一个 4B 模型编写、视觉审阅和修订 Manim 程序。
+
+<!-- mmac-record: {"id": "2611.25708", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25708"></a>`2026.11` **[Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708)**
+  > 从截图重建原生可编辑的 PowerPoint 对象，用区域渲染差异提出并验收局部修改。
+
+<!-- mmac-record: {"id": "2611.28010", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-28010"></a>`2026.09` **[Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations](https://arxiv.org/abs/2611.28010)** [[代码]](https://github.com/William030422/WSDM27-SlidesWeaver)
+  > 用扩散模型探索版式，再按不同的布局确定顺序保留 PowerPoint 原生文字和几何对象。
 
 <!-- mmac-record: {"id": "2609.22086", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
@@ -882,6 +937,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[项目页]](https://sensetime-fvg.github.io/BlenderFORGE/)
   > 通过可执行编辑与渲染反馈，训练开放权重 Coding Agent 修订显式 Blender 场景。
 
+<!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-25340"></a>`2026.11` **[SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](https://arxiv.org/abs/2611.25340)**
+  > 从视频协调多个组件生成器重建可编辑 Blender 场景，用对齐的参考帧与渲染检验候选修订。
+
 <!-- mmac-record: {"id": "2611.09894", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-09894"></a>`2026.11` **[Video-Coder: Reinforcing Agentic Coding for Video Generation](https://arxiv.org/abs/2611.09894)** [[代码]](https://github.com/CYWang735/Video-Coder) [[数据集]](https://huggingface.co/datasets/Video-Coder/Train-Data)
@@ -901,6 +961,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2610-04262"></a>`2026.10` **[CADForge: Agentic Single-View CAD Reconstruction with Explicit Geometry Reasoning](https://arxiv.org/abs/2610.04262)**
   > 通过显式几何计算逐部件重建单视图物体的 CadQuery 程序，再以高亮多视图审查把修正路由回参数推理或代码合成。
+
+<!-- mmac-record: {"id": "2611.00076", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-00076"></a>`2026.10` **[CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD](https://arxiv.org/abs/2611.00076)** [[代码]](https://github.com/idealab-isu/CRAFT)
+  > 把结构化 CAD 方案转为 OpenSCAD，根据六个正交视角的渲染定位并修正局部几何。
 
 <!-- mmac-record: {"id": "2610.11215", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1096,6 +1161,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2611-10063"></a>`2026.11` **[Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions](https://arxiv.org/abs/2611.10063)** [[代码]](https://github.com/rodriguescarson/cad-silent-failure-bench) [[项目页]](https://zenodo.org/records/22312792)
   > 测量 Agent 在几何检查未通过时仍宣称完成的比例，并评估「先测量、再确认完成」机制。<br>
   > 🖥️ **仿真** OpenCascade
+
+<!-- mmac-record: {"id": "2611.24681", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24681"></a>`2026.11` **[DrawScore: Evaluating Generated CAD Models against Engineering Drawings](https://arxiv.org/abs/2611.24681)** [[代码]](https://github.com/UESTC-Simon/DrawScore)
+  > 将生成的 CAD 投影到工程图视角，分别检查可见轮廓和隐藏特征。
 
 <!-- mmac-record: {"id": "2611.09017", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1373,6 +1443,16 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
   > 生成可执行游戏及经验证的脚本示范，用于训练视觉语言动作游戏策略。<br>
   > 🖥️ **仿真** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[代码]](https://github.com/AetherLabsAI/GameAnything) [[代码]](https://github.com/AetherLabsAI/GameAnything-Bench) [[Demo]](https://huggingface.co/spaces/GameAnything/GameAnything)
+  > 把视觉与文字参考变成现有游戏的可玩扩展，再把评审 Agent 的试玩发现交回编程 Agent 打补丁。
+
+<!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[项目页]](https://showlab.github.io/Play2Evolve/) [[代码]](https://github.com/showlab/Play2Evolve)
+  > 让 Agent 实际试玩，通过成对比较反馈修复游戏代码与素材，再扩展玩法。
+
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-12374"></a>`2026.10` **[AgentGarten: Code Worlds for Evolving Agents](https://arxiv.org/abs/2610.12374)** [[代码]](https://github.com/MirroS-Lab/AgentGarten) [[项目页]](https://mirros-lab.github.io/agent-garten) [[文章]](https://mirros.ai/blog/worlds-for-evolving-agents)
@@ -1612,6 +1692,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 #### 方法
 
+<!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[模型]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
+  > 统一接入位图和结构化产物的渲染流程，用浏览器渲染证据定位问题并修改代码或素材。
+
 <!-- mmac-record: {"id": "2610.38568", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-38568"></a>`2026.10` **[A-RSI: Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement](https://arxiv.org/abs/2610.38568)**
@@ -1634,10 +1719,25 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 #### 评测与数据
 
+<!-- mmac-record: {"id": "2611.21382", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-21382"></a>`2026.11` **[VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications](https://arxiv.org/abs/2611.21382)** [[项目页]](https://accio-lab.github.io/VisualArtifactSpec/) [[代码]](https://github.com/Accio-Lab/VisualArtifactSpec) [[数据集]](https://huggingface.co/datasets/Accio-Lab/VisualArtifactSpec)
+  > 跨文档、演示稿等视觉产物评测 Agent，分别衡量显式要求是否满足和产物本身的表现。
+
+<!-- mmac-record: {"id": "2610.17895", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-17895"></a>`2026.10` **[Interaction-as-a-Judge](https://arxiv.org/abs/2610.17895)** [[数据集]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness) [[数据集]](https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences)
+  > 用电脑操作轨迹评估可运行产物，并把未满足的要求反馈给编程 Agent 修复。
+
 <!-- mmac-record: {"id": "2610.22355", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2610-22355"></a>`2026.10` **[OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling](https://arxiv.org/abs/2610.22355)** [[代码]](https://github.com/Cominclip/OmniVerifier)
   > 将视觉要求拆为分项检查并汇总为训练图像生成器的分级奖励，在规则约束视觉任务中借助真实目标参考图减少目标状态推理错误。
+
+<!-- mmac-record: {"id": "2610.16444", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2610-16444"></a>`2026.10` **[Pixels or Code? Benchmarking Instruction-Guided Visual Artifact Operation](https://arxiv.org/abs/2610.16444)**
+  > 在同一视觉产物编辑评测中比较像素、代码和 Agent 路线，检查指定修改、联动更新和无关内容保留。
 
 <!-- mmac-record: {"id": "2610.15924", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
 

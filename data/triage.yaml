@@ -267,6 +267,15 @@ runs:
   trigger: issue
   covered: Checked the S-Agent and S-Agent 2.0 catalog identities after the Stage 2 review. Corrected the catalog
     ID referenced by the deferred decision for 2606.20515.
+- date: '2026-12-01'
+  trigger: report
+  covered: Targeted Stage 1 review across the existing seven sections. Ran 28 discovery queries and eight official-source
+    checks covering screenshot repair, GUI environments and evaluators, scientific plots and vector graphics, native
+    slides, CAD and scene programs, executable games, and cross-artifact judging. Read primary papers, checked linked
+    artifacts and followed relevant June–December 2026 references. This is a manual review without a daily source-cursor
+    advance.
+  note: Added 20 papers to Stage 1. Recorded 11 follow-up citation leads and 11 deferred decisions. Preserved the
+    existing sections and differentiated construction feedback, post-hoc evaluations and rewards.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1173,8 +1182,11 @@ candidates:
   url: https://arxiv.org/abs/2611.22563
   found: '2026-11-19'
   via: cs.AI-recent, cs.CV-recent, cs.AI-new, cs.CV-new; saved listing abstract screened
-  decision: pending
-  note: Check editable CAD reconstruction, local inference, rendering feedback and FreeCAD implementation.
+  decision: deferred
+  note: Possible Stage 1 §1.5.
+  decided: '2026-12-01'
+  reason: The report validates editable CAD reconstructed from meshes. Need to determine where render evidence, as
+    opposed to geometric measures, changes the authored CAD program.
 - id: '2611.23144'
   title: '$π^4$: A Foundation Model for 4D Scene Geometry and Motion'
   url: https://arxiv.org/abs/2611.23144
@@ -1623,8 +1635,14 @@ candidates:
   url: https://arxiv.org/abs/2611.24681
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Stage 1 §1.5, eval, adjacent. §§3–4 compare visible and hidden curves in orthographic projections. §5.4 selects
+    among CAD candidates using vector drawings derived from reference geometry.
+  decided: '2026-12-01'
+  precedent:
+  - '2611.02659'
+  - '2605.07807'
+  - '2608.05539'
 - id: '2611.24590'
   title: 'Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code'
   url: https://arxiv.org/abs/2611.24590
@@ -1654,12 +1672,16 @@ candidates:
   decision: pending
   note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
 - id: '2611.24073'
-  title: '3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games'
+  title: '3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser
+    Games'
   url: https://arxiv.org/abs/2611.24073
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: deferred
+  note: Possible Stage 1 §1.6.
+  decided: '2026-12-01'
+  reason: The benchmark defines functional checks, agent-playtest scores and human preference. Need to confirm which
+    of the development harness observations are returned before code revision, separate from external scoring.
 - id: '2611.23950'
   title: 'VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System'
   url: https://arxiv.org/abs/2611.23950
@@ -1750,8 +1772,11 @@ candidates:
   url: https://arxiv.org/abs/2611.23257
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: deferred
+  note: Possible Stage 1 §1.2.
+  decided: '2026-12-01'
+  reason: The paper synthesizes reset and checkpoint hooks for deeply nested interactive states. Compare the reusable
+    benchmark contract and evaluator-only evidence against the existing app-environment entries.
 - id: '2611.24098'
   title: 'RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models'
   url: https://arxiv.org/abs/2611.24098
@@ -1764,8 +1789,11 @@ candidates:
   url: https://arxiv.org/abs/2605.28579
   found: '2026-11-20'
   via: RoboBuilder reference [14]
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: deferred
+  note: Possible Stage 1 §1.5.
+  decided: '2026-12-01'
+  reason: The work focuses on assembly-level geometry. Need to verify the independently available task and evaluator
+    artifacts and relation to existing assembly benchmarks.
 - id: '2611.26503'
   title: 'JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own'
   url: https://arxiv.org/abs/2611.26503
@@ -2226,10 +2254,11 @@ candidates:
   url: https://arxiv.org/abs/2611.13026
   found: '2026-11-23'
   via: focused visual-feedback/software search; original abstract checked
-  decision: pending
-  note: Full-text review pending; establish primary contribution, observation-to-action path and nearest precedents
-    before any formal admission. General RSI and text-only harness papers may only serve background; no scope upgrade
-    inferred from abstract.
+  decision: deferred
+  note: Possible Stage 1 §1.1.
+  decided: '2026-12-01'
+  reason: Repository-rendered reference images support recognition and source-file localization. Verify a distinct
+    benchmark release and compare with existing screenshot-to-source studies before adding.
 - id: '2609.11873'
   title: 'The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement'
   url: https://arxiv.org/abs/2609.11873
@@ -3107,9 +3136,14 @@ candidates:
   url: https://arxiv.org/abs/2611.29238
   found: '2026-11-25'
   via: AetherLabsAI official project and benchmark READMEs; direction 7 follow-up
-  decision: pending
-  note: Both official repositories identify the same paper. Check the refinement configuration, actual playtest
-    feedback, benchmark grading and media terms.
+  decision: added
+  note: Stage 1 §1.6, method, core. The development-loop description distinguishes code patches, rebuilt games, independent
+    critic playtests, and follow-up edits. GameAnything-Bench evaluates construction and validation separately.
+  decided: '2026-12-01'
+  precedent:
+  - '2605.28258'
+  - '2609.33678'
+  - '2610.02331'
 - id: '2611.32462'
   title: 'MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction'
   url: https://arxiv.org/abs/2611.32462
@@ -3495,8 +3529,14 @@ candidates:
   url: https://arxiv.org/abs/2611.31345
   found: '2026-11-26'
   via: cs.AI November 25 new/cross-list/replacement entries
-  decision: pending
-  note: Plausible title or abstract lead. Verify contribution, conditions and feedback in the original work before routing.
+  decision: added
+  note: Stage 1 §1.3, eval, adjacent. Fig. 2 and §4.2 activate reproducible chart states through programmatic calls
+    and compare the resulting renders. The snapshots are evaluator evidence.
+  decided: '2026-12-01'
+  precedent:
+  - '2609.32413'
+  - '2607.10301'
+  - '2609.38642'
 - id: '2611.31475'
   title: 'SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents'
   url: https://arxiv.org/abs/2611.31475
@@ -3516,9 +3556,15 @@ candidates:
   url: https://arxiv.org/abs/2611.31358
   found: '2026-11-26'
   via: cs.AI November 25 new/cross-list/replacement entries
-  decision: pending
-  note: The report describes raster selection and targeted repair for structured/hybrid output. Verify the separate loop
-    configurations, first-hand release and exact routing.
+  decision: added
+  note: Stage 1 §1.7, method, core. §2.2 audits browser renders against a fixed checklist and routes diagnosed causes
+    to code or asset repair, followed by rerendering. The direct-raster route uses separate candidate selection. Published
+    weights cover the image model.
+  decided: '2026-12-01'
+  precedent:
+  - '2608.13560'
+  - '2609.04034'
+  - '2511.15567'
 - id: '2611.31466'
   title: 'AdProducer: Towards Agentic Advertising Video Generation'
   url: https://arxiv.org/abs/2611.31466
@@ -3819,8 +3865,14 @@ candidates:
   url: https://arxiv.org/abs/2611.33457
   found: '2026-11-27'
   via: cs.CV November 26 new/cross-list/replacement entries
-  decision: pending
-  note: Title/abstract discovery lead. Review the full original contribution and runtime observations before routing.
+  decision: added
+  note: Stage 1 §1.6, method, core. §§3.1–3.3 and Fig. 2 connect executable builds, player observations, diagnosis,
+    code and asset changes, and another round of play or pairwise selection.
+  decided: '2026-12-01'
+  precedent:
+  - '2605.28258'
+  - '2610.08621'
+  - '2609.39045'
 - id: '2611.33467'
   title: 'SplatWAM: Splatting World Action Models for Real-Time 3D Imagination'
   url: https://arxiv.org/abs/2611.33467
@@ -4660,9 +4712,12 @@ candidates:
   url: https://arxiv.org/abs/2611.31974
   found: '2026-11-30'
   via: November 30 official arXiv archive title screening
-  decision: pending
-  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
-    admission.
+  decision: deferred
+  note: Possible Stage 1 §1.6.
+  decided: '2026-12-01'
+  reason: The benchmark develops standalone programs to play existing games. Need to compare where development-time
+    visual evidence changes those controllers and distinguish the contribution from game construction and prior playable-agent
+    examples.
 - id: '2611.14571'
   title: 'MechFoundry: An agentic loop that poses and performs engineering analyses and optimization of real-world objects'
   url: https://arxiv.org/abs/2611.14571
@@ -4740,9 +4795,15 @@ candidates:
   url: https://arxiv.org/abs/2611.25340
   found: '2026-11-30'
   via: November 30 official arXiv archive title screening
-  decision: pending
-  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
-    admission.
+  decision: added
+  note: Stage 1 §1.5, method, core. §§3.4 and 3.6 trace Blender generator code and executable meshes, silhouette checks
+    and matched views, then revision by authors or owner. Independent judges and programmatic checks govern candidate
+    acceptance.
+  decided: '2026-12-01'
+  precedent:
+  - '2610.16577'
+  - '2606.02580'
+  - '2606.08402'
 - id: '2611.16245'
   title: 'Agentic Dashboards: A New Design Paradigm for Visual Analytics'
   url: https://arxiv.org/abs/2611.16245
@@ -5436,3 +5497,316 @@ candidates:
   reason: Need to compare the trained spatial tool-use policy and evaluation against S-Agent 2.0 (2610.28354) before
     assigning a distinct record or linking earlier work.
   note: Likely Stage 2 §2.5.
+- id: '2605.26144'
+  title: 'VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents'
+  url: https://arxiv.org/abs/2605.26144
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.10374'
+  - '2609.15387'
+  - '2604.27419'
+  note: Stage 1 §1.1, eval, adjacent. §§3–4 and Fig. 1 document design references, browser/device execution, component
+    annotations and separate localization and behavior scores. §5 audits whether builders inspected designs and exercised
+    their own apps.
+- id: '2607.01728'
+  title: 'Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing'
+  url: https://arxiv.org/abs/2607.01728
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2608.03474'
+  - '2602.05998'
+  - '2609.32600'
+  note: Stage 1 §1.1, eval, adjacent. §III constructs paired renders from controlled HTML changes, with natural-language
+    edit targets and human checks. Outputs are change captions for regression review.
+- id: '2602.14093'
+  title: 'GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training'
+  url: https://arxiv.org/abs/2602.14093
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.30792'
+  - '2610.12611'
+  - '2605.25624'
+  note: Stage 1 §1.2, method, adjacent. §§4.2–4.5 distinguish screenshots/actions in real-app traces, generated frontend/backend,
+    reward assertions, and replay of a generated Playwright golden path. Reported construction retries follow static
+    and scripted runtime checks.
+- id: '2605.25160'
+  title: 'ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis'
+  url: https://arxiv.org/abs/2605.25160
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.12611'
+  - '2605.25624'
+  - '2610.37786'
+  note: Stage 1 §1.2, method, adjacent. §3.1 and Fig. 3 distinguish iterative environment construction, task injection,
+    validation-agent execution and expert-assisted diagnosis. §4.1 policy observations are screenshots; the verifier
+    reads state.
+- id: '2607.25904'
+  title: 'Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification'
+  url: https://arxiv.org/abs/2607.25904
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2611.08286'
+  - '2610.41432'
+  - '2605.25624'
+  note: Stage 1 §1.2, eval, adjacent. The Interactive Reward Agent and GUI-RewardBench sections separate visible and
+    hidden state, with tool-based evidence collection by an evaluator after task execution.
+- id: '2611.35635'
+  title: 'GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects'
+  url: https://arxiv.org/abs/2611.35635
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2611.08286'
+  - '2609.32600'
+  - '2609.15387'
+  note: Stage 1 §1.2, eval, adjacent. §3 uses running web apps, pixel observations, GUI actions and a written defect
+    report; a held-out inventory scores reports. Agents report problems at runtime.
+- id: '2611.38442'
+  title: 'When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation'
+  url: https://arxiv.org/abs/2611.38442
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2402.11453'
+  - '2611.10840'
+  - '2506.14837'
+  note: Stage 1 §1.3, method, core. §§3.1–3.4 trace plot code execution, render inspection, structured diagnosis and
+    another code edit. §4 checks gains and identifies regressions from over-editing.
+- id: '2604.20730'
+  title: 'Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback'
+  url: https://arxiv.org/abs/2604.20730
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2607.27699'
+  - '2603.09312'
+  - '2607.28073'
+  note: Stage 1 §1.3, method, core. §§2.1–2.3 render cumulative SVG fragments as new model context. A pixel-difference
+    check and a string repetition check reject candidate fragments and trigger resampling.
+- id: '2611.25708'
+  title: 'Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement'
+  url: https://arxiv.org/abs/2611.25708
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2609.03109'
+  - '2609.00194'
+  - '2512.03042'
+  note: Stage 1 §1.4, method, core. §§4.1–4.4 compile a normalized object representation to PPTX. Models get target/current
+    crops and discrepancy boxes; candidate rerenders determine acceptance while unselected native records stay fixed.
+- id: '2611.28010'
+  title: 'Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations'
+  url: https://arxiv.org/abs/2611.28010
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2608.02218'
+  - '2609.04034'
+  - '2608.03298'
+  note: Stage 1 §1.4, method, adjacent. §§3.2–3.4 trace draft images, region grounding, HTML snippets and native deck
+    assembly. The main comparison concerns composition-first versus text-constrained schedules.
+- id: '2611.00076'
+  title: 'CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD'
+  url: https://arxiv.org/abs/2611.00076
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.04262'
+  - '2609.07434'
+  - '2610.09127'
+  note: Stage 1 §1.5, method, core. §III-A–C specify the JSON plan, executable OpenSCAD, multi-view VLM assessment
+    and component-targeted revision, with separate rendering and format recovery.
+- id: '2610.17895'
+  title: Interaction-as-a-Judge
+  url: https://arxiv.org/abs/2610.17895
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2511.15567'
+  - '2606.15693'
+  - '2507.04952'
+  note: Stage 1 §1.7, eval, core. §3 gathers screenshot/action traces from interactive apps. The inference-time repair
+    experiment feeds judgements into another code edit and verifies revised builds.
+- id: '2611.21382'
+  title: 'VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications'
+  url: https://arxiv.org/abs/2611.21382
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2604.18164'
+  - '2511.15567'
+  - '2507.04952'
+  note: Stage 1 §1.7, eval, adjacent. §§3.1–3.4 specify artifact families, tasks, testable acceptance groups and separate
+    performance rubrics. The evaluator reads rendered evidence and applicable interaction records.
+- id: '2610.16444'
+  title: Pixels or Code? Benchmarking Instruction-Guided Visual Artifact Operation
+  url: https://arxiv.org/abs/2610.16444
+  found: '2026-12-01'
+  via: Stage 1 targeted discovery and verified primary paper
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2606.15693'
+  - '2609.38642'
+  - '2609.04034'
+  note: Stage 1 §1.7, eval, adjacent. §3 distinguishes render-based validation in benchmark construction from the
+    unified image-only editing input in §4. Reported workflows differ by editing method.
+- id: '2610.26826'
+  title: 'RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development'
+  url: https://arxiv.org/abs/2610.26826
+  found: '2026-12-01'
+  via: Stage 1 targeted literature and primary-source screening
+  decision: deferred
+  decided: '2026-12-01'
+  reason: The multi-reference web design benchmark measures selective reuse of elements. Need to compare task and
+    release overlap with the existing reference-driven web benchmarks.
+  note: Possible Stage 1 §1.1.
+- id: '2611.35375'
+  title: 'VideoCoS: When Do Executable World States Help Video Reasoning and Generation?'
+  url: https://arxiv.org/abs/2611.35375
+  found: '2026-12-01'
+  via: Stage 1 targeted literature and primary-source screening
+  decision: deferred
+  decided: '2026-12-01'
+  reason: The paper uses executable video scene state for reasoning and generation. Need to separate program construction,
+    scene editing, and model-tool roles before routing.
+  note: Possible Stage 1 §1.5.
+- id: '2609.08155'
+  title: 'SciFigure2Code: An AI-Reconstructed Benchmark for Scientific Figure-to-Code'
+  url: https://arxiv.org/abs/2609.08155
+  found: '2026-12-01'
+  via: Stage 1 targeted literature and primary-source screening
+  decision: deferred
+  decided: '2026-12-01'
+  reason: Reconstructed editable plotting references are distinct from original experiment data. Need to verify what
+    is publicly downloadable and separate feedback in dataset construction from benchmark inference.
+  note: Possible Stage 1 §1.3.
+- id: '2608.12262'
+  title: 'Diagram-MMU: A Multi-Modal Benchmark for Scientific Diagrams'
+  url: https://arxiv.org/abs/2608.12262
+  found: '2026-12-01'
+  via: Stage 1 targeted literature and primary-source screening
+  decision: deferred
+  decided: '2026-12-01'
+  reason: Diagram-to-TikZ and revision tasks are described. Need to verify exactly which harness conditions supply
+    compiled output to the model and which only produce evaluator evidence.
+  note: Possible Stage 1 §1.3.
+- id: '2608.28795'
+  title: 'The reach of a verification tool decides its value: A controlled study of verification surface, artifact
+    quality, and cost in AI coding agents'
+  url: https://arxiv.org/abs/2608.28795
+  found: '2026-12-01'
+  via: Stage 1 targeted literature and primary-source screening
+  decision: deferred
+  decided: '2026-12-01'
+  reason: The primary abstract describes a controlled verification-surface study. The arXiv HTML route returned 404;
+    the full protocol still needs a PDF review.
+  note: Possible Stage 1 §1.7.
+- id: '2607.06306'
+  title: 'UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation'
+  url: https://arxiv.org/abs/2607.06306
+  found: '2026-12-01'
+  via: reference in 2605.26144, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.1. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2609.18844'
+  title: 'ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts'
+  url: https://arxiv.org/abs/2609.18844
+  found: '2026-12-01'
+  via: reference in 2611.25708, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.3. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2609.29718'
+  title: 'PPTBench: Can Coding Agents Reconstruct the Visual World through Structured, Editable Slides'
+  url: https://arxiv.org/abs/2609.29718
+  found: '2026-12-01'
+  via: reference in 2611.25708, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.4. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2606.19256'
+  title: 'X+Slides: Benchmarking Audience-Conditioned Slide Generation'
+  url: https://arxiv.org/abs/2606.19256
+  found: '2026-12-01'
+  via: reference in 2611.28010, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.4. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2609.30294'
+  title: 'SlideLab: Audience-Centered Scientific Slide Generation and Evaluation'
+  url: https://arxiv.org/abs/2609.30294
+  found: '2026-12-01'
+  via: reference in 2611.28010, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.4. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2610.30888'
+  title: Building Presentation Intelligence for High-Quality Slide Generation
+  url: https://arxiv.org/abs/2610.30888
+  found: '2026-12-01'
+  via: reference in 2611.28010, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.4. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2607.08891'
+  title: 'Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models'
+  url: https://arxiv.org/abs/2607.08891
+  found: '2026-12-01'
+  via: reference in 2611.24681, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.5. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2609.21293'
+  title: 'GameASG-Bench: Benchmarking Autonomous Software Generation for Game Development'
+  url: https://arxiv.org/abs/2609.21293
+  found: '2026-12-01'
+  via: reference in 2611.33457, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.6. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2609.01409'
+  title: 'EdiTikZ: Scientific Figure Editing from Revision Trajectories'
+  url: https://arxiv.org/abs/2609.01409
+  found: '2026-12-01'
+  via: reference in 2610.16444, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.3. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2607.15272'
+  title: 'SciDiagramEdit: Learning to Edit Scientific Diagrams from Paper Revisions'
+  url: https://arxiv.org/abs/2607.15272
+  found: '2026-12-01'
+  via: reference in 2610.16444, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.3. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2608.13441'
+  title: 'Edit2TikZ: A Comprehensive and Challenging Benchmark for Scientific Figure Editing with TikZ'
+  url: https://arxiv.org/abs/2608.13441
+  found: '2026-12-01'
+  via: reference in 2610.16444, checked in the arXiv record
+  decision: pending
+  note: Possible Stage 1 §1.3. Review the method or benchmark, evidence flow, and public artifacts.

@@ -17799,3 +17799,399 @@
     en: §§IV–V distinguish co-training from real-home evaluation. The openpi release documents the base and embodiment-specific
       checkpoints.
     zh: §§IV–V 区分联合训练与真实家庭环境评测。openpi 提供基础权重及面向特定机器人配置的检查点。
+- id: '2605.26144'
+  title: 'VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents'
+  url: https://arxiv.org/abs/2605.26144
+  date: '2026.05'
+  section: '1.1'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Pairs visual design handoffs with component-level checks of placement and behavior in runnable web and Android
+      applications.
+    zh: 用设计稿评测可运行的网页和 Android 应用，逐个组件检查位置及交互行为。
+    ja: デザイン資料から実装した Web・Android アプリを、部品ごとの配置と操作時の挙動で評価する。
+  sources:
+  - https://arxiv.org/abs/2605.26144
+  - https://kaboider.github.io/VIS_APP/
+  - https://github.com/kaboider/VISTA_Bench
+  - https://huggingface.co/datasets/JunJiaGuo/VIS-APP-Bench
+  verification:
+    en: §§3–4 and Fig. 1 document design references, browser/device execution, component annotations and separate
+      localization and behavior scores. §5 audits whether builders inspected designs and exercised their own apps.
+    zh: §§3–4 与图 1 说明设计参考、浏览器／设备执行、组件标注及独立的定位和行为评分。§5 审计构建者是否查阅设计并试用自己的应用。
+- id: '2607.01728'
+  title: 'Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing'
+  url: https://arxiv.org/abs/2607.01728
+  date: '2026.07'
+  section: '1.1'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks captions that identify meaningful changes in before-and-after web screenshots and suppress irrelevant
+      visual differences.
+    zh: 用网页改动前后的截图评测差异描述，区分应报告的界面变化和可忽略的视觉噪声。
+    ja: 変更前後の Web 画面から、報告すべき変化と無視できる見た目の差を区別して記述できるかを測る。
+  sources:
+  - https://arxiv.org/abs/2607.01728
+  verification:
+    en: §III constructs paired renders from controlled HTML changes, with natural-language edit targets and human
+      checks. Outputs are change captions for regression review.
+    zh: §III 通过受控 HTML 改动生成成对渲染，配有自然语言改动说明和人工核验。输出是供回归审查使用的差异描述。
+- id: '2602.14093'
+  title: 'GUI-GENESIS: Automated Synthesis of Efficient Environments with Verifiable Rewards for GUI Agent Post-Training'
+  url: https://arxiv.org/abs/2602.14093
+  date: '2026.02'
+  section: '1.2'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Reconstructs task-specific web interfaces from interaction traces and embeds deterministic rewards that read
+      application state.
+    zh: 根据交互轨迹重建任务所需的网页界面，并把读取应用状态的确定性奖励写进环境。
+    ja: 操作履歴からタスクに必要な Web 画面を再構築し、アプリの内部状態を読む決定的な報酬を組み込む。
+  sources:
+  - https://arxiv.org/abs/2602.14093
+  verification:
+    en: §§4.2–4.5 distinguish screenshots/actions in real-app traces, generated frontend/backend, reward assertions,
+      and replay of a generated Playwright golden path. Reported construction retries follow static and scripted runtime
+      checks.
+    zh: §§4.2–4.5 区分真实应用轨迹中的截图与动作、生成的前后端、奖励断言和生成的 Playwright 标准路径回放。构建重试依据静态与脚本运行检查。
+- id: '2605.25160'
+  title: 'ScaleWoB: Guiding GUI Agents with Coding Agents via Large-Scale Environmental Synthesis'
+  url: https://arxiv.org/abs/2605.25160
+  date: '2026.05'
+  section: '1.2'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Synthesizes browser-based replicas of apps, then inserts tasks and executable state-based reward checks.
+    zh: 先合成可在浏览器运行的应用，再加入任务及检查内部状态的可执行奖励函数。
+    ja: ブラウザで動く模擬アプリを作り、タスクと内部状態に基づく実行可能な報酬判定を追加する。
+  sources:
+  - https://arxiv.org/abs/2605.25160
+  - https://github.com/ScaleWoB/ScaleWoB
+  verification:
+    en: §3.1 and Fig. 3 distinguish iterative environment construction, task injection, validation-agent execution
+      and expert-assisted diagnosis. §4.1 policy observations are screenshots; the verifier reads state.
+    zh: §3.1 和图 3 区分环境迭代构建、任务注入、验证 Agent 执行及专家协助诊断。§4.1 中策略观察截图，验证器读取内部状态。
+- id: '2607.25904'
+  title: 'Interactive Reward Agent: GUI Task Evaluation via Environment-State Verification'
+  url: https://arxiv.org/abs/2607.25904
+  date: '2026.07'
+  section: '1.2'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Derives GUI task completion conditions from instructions and queries screenshots, files, and application state
+      to verify them.
+    zh: 从指令提取 GUI 任务的完成条件，再查询截图、文件和应用状态逐项核验。
+    ja: 指示から GUI タスクの完了条件を導き、画面・ファイル・アプリ状態を調べて条件を検証する。
+  sources:
+  - https://arxiv.org/abs/2607.25904
+  verification:
+    en: The Interactive Reward Agent and GUI-RewardBench sections separate visible and hidden state, with tool-based
+      evidence collection by an evaluator after task execution.
+    zh: Interactive Reward Agent 和 GUI-RewardBench 两节区分可见和隐藏状态，由评估 Agent 在任务执行后调用工具收集证据。
+- id: '2611.35635'
+  title: 'GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects'
+  url: https://arxiv.org/abs/2611.35635
+  date: '2026.11'
+  section: '1.2'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Tests whether screenshot-driven GUI agents can explore a running application and report defects without scripted
+      test cases.
+    zh: 评测 GUI Agent 能否只根据屏幕观测探索运行中的应用，并在没有预写用例的情况下报告界面缺陷。
+    ja: 画面だけを手掛かりに、GUI エージェントが既定のテストケースなしで実行中のアプリを巡回し、不具合を報告できるかを測る。
+  sources:
+  - https://arxiv.org/abs/2611.35635
+  verification:
+    en: §3 uses running web apps, pixel observations, GUI actions and a written defect report; a held-out inventory
+      scores reports. Agents report problems at runtime.
+    zh: §3 使用运行中的网页应用、截图观测、GUI 动作和文字缺陷报告；独立缺陷清单用于评分。
+- id: '2611.31345'
+  title: 'Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs'
+  url: https://arxiv.org/abs/2611.31345
+  date: '2026.11'
+  section: '1.3'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks executable ECharts recreation and editing with reproducible snapshots of preset interaction states.
+    zh: 评测可执行 ECharts 的复刻与编辑，用预设交互状态的可复现截图检查图表行为。
+    ja: 実行可能な ECharts の再現・編集を、決められた操作状態の再現可能なスナップショットで評価する。
+  sources:
+  - https://arxiv.org/abs/2611.31345
+  - https://github.com/bianyh/ChartInt
+  verification:
+    en: Fig. 2 and §4.2 activate reproducible chart states through programmatic calls and compare the resulting renders.
+      The snapshots are evaluator evidence.
+    zh: 图 2 与 §4.2 通过程序接口激活可复现的图表状态，再比较渲染结果。截图由评估流程使用。
+- id: '2611.38442'
+  title: 'When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation'
+  url: https://arxiv.org/abs/2611.38442
+  date: '2026.11'
+  section: '1.3'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Tests a scientific plotting loop that describes the rendered figure before translating its diagnosis into
+      code edits.
+    zh: 在科学绘图闭环中先描述渲染结果，再将诊断转成代码修改，并检验哪些图表真正受益。
+    ja: 科学図表の描画結果を記述してから診断をコード修正に変え、どの図表で改善が得られるかを調べる。
+  sources:
+  - https://arxiv.org/abs/2611.38442
+  verification:
+    en: §§3.1–3.4 trace plot code execution, render inspection, structured diagnosis and another code edit. §4 checks
+      gains and identifies regressions from over-editing.
+    zh: §§3.1–3.4 说明绘图代码执行、渲染检查、结构化诊断及下一次源码修订。§4 检查增益和过度编辑带来的退化。
+- id: '2604.20730'
+  title: 'Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback'
+  url: https://arxiv.org/abs/2604.20730
+  date: '2026.04'
+  section: '1.3'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Generates SVG in steps from the current rendered canvas, rejecting ineffective or repetitive additions before
+      continuing.
+    zh: 让模型根据当前画布逐步生成 SVG，在继续绘制前拒绝无可见变化或重复的代码片段。
+    ja: 現在の描画を見ながら SVG を段階的に生成し、見た目が変わらない追加や反復を除いて描き進める。
+  sources:
+  - https://arxiv.org/abs/2604.20730
+  verification:
+    en: §§2.1–2.3 render cumulative SVG fragments as new model context. A pixel-difference check and a string repetition
+      check reject candidate fragments and trigger resampling.
+    zh: §§2.1–2.3 将累计 SVG 片段渲染为模型新上下文。像素差异和字符串重复检查可拒绝候选片段并触发重采样。
+- id: '2611.25708'
+  title: 'Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement'
+  url: https://arxiv.org/abs/2611.25708
+  date: '2026.11'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Reconstructs editable PowerPoint objects from screenshots and uses region-level render discrepancies to propose
+      and accept targeted edits.
+    zh: 从截图重建原生可编辑的 PowerPoint 对象，用区域渲染差异提出并验收局部修改。
+    ja: スクリーンショットから編集可能な PowerPoint オブジェクトを再構築し、領域別の描画差分で局所修正を提案・検証する。
+  sources:
+  - https://arxiv.org/abs/2611.25708
+  verification:
+    en: §§4.1–4.4 compile a normalized object representation to PPTX. Models get target/current crops and discrepancy
+      boxes; candidate rerenders determine acceptance while unselected native records stay fixed.
+    zh: §§4.1–4.4 将结构化对象记录编译为 PPTX。模型读取参考／当前局部截图和差异框，候选重渲染决定是否接受修改，未选记录保持原样。
+- id: '2611.28010'
+  title: 'Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations'
+  url: https://arxiv.org/abs/2611.28010
+  date: '2026.09'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Combines diffusion-based composition planning with native PowerPoint text and geometry through different layout
+      commitment schedules.
+    zh: 用扩散模型探索版式，再按不同的布局确定顺序保留 PowerPoint 原生文字和几何对象。
+    ja: 拡散モデルで構図を探り、レイアウトを確定する順番を変えながら PowerPoint のネイティブな文字と図形を組み立てる。
+  sources:
+  - https://arxiv.org/abs/2611.28010
+  - https://github.com/William030422/WSDM27-SlidesWeaver
+  verification:
+    en: §§3.2–3.4 trace draft images, region grounding, HTML snippets and native deck assembly. The main comparison
+      concerns composition-first versus text-constrained schedules.
+    zh: §§3.2–3.4 说明视觉草稿、区域定位、HTML 片段到原生演示稿的组装。主要对比先定构图与先约束文字两种顺序。
+- id: '2611.00076'
+  title: 'CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD'
+  url: https://arxiv.org/abs/2611.00076
+  date: '2026.10'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Compiles structured CAD plans to OpenSCAD and uses six orthographic renders to guide targeted geometric corrections.
+    zh: 把结构化 CAD 方案转为 OpenSCAD，根据六个正交视角的渲染定位并修正局部几何。
+    ja: 構造化した CAD の設計案を OpenSCAD に変換し、六方向の正投影画像を見て問題箇所の形状を修正する。
+  sources:
+  - https://arxiv.org/abs/2611.00076
+  - https://github.com/idealab-isu/CRAFT
+  verification:
+    en: §III-A–C specify the JSON plan, executable OpenSCAD, multi-view VLM assessment and component-targeted revision,
+      with separate rendering and format recovery.
+    zh: §III-A–C 说明 JSON 方案、可执行 OpenSCAD、多视图 VLM 诊断和面向组件的修订，并区分渲染与格式故障处理。
+- id: '2611.24681'
+  title: 'DrawScore: Evaluating Generated CAD Models against Engineering Drawings'
+  url: https://arxiv.org/abs/2611.24681
+  date: '2026.11'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Scores generated CAD against engineering drawings using projected geometry and distinguishes visible edges
+      from hidden features.
+    zh: 将生成的 CAD 投影到工程图视角，分别检查可见轮廓和隐藏特征。
+    ja: 生成した CAD を製図の視点に投影し、見える輪郭と隠れた形状の両方を採点する。
+  sources:
+  - https://arxiv.org/abs/2611.24681
+  - https://github.com/UESTC-Simon/DrawScore
+  verification:
+    en: §§3–4 compare visible and hidden curves in orthographic projections. §5.4 selects among CAD candidates using
+      vector drawings derived from reference geometry.
+    zh: §§3–4 比较正交投影中的可见与隐藏曲线。§5.4 用参考几何生成的矢量图纸在多个 CAD 候选中选优。
+- id: '2611.25340'
+  title: 'SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video'
+  url: https://arxiv.org/abs/2611.25340
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Reconstructs editable Blender scenes from video with component generators, rejecting candidate revisions that
+      disagree with matched views.
+    zh: 从视频协调多个组件生成器重建可编辑 Blender 场景，用对齐的参考帧与渲染检验候选修订。
+    ja: 動画を基に部品ジェネレーターを組み合わせて編集可能な Blender シーンを再構築し、視点を合わせた映像で修正案を検証する。
+  sources:
+  - https://arxiv.org/abs/2611.25340
+  verification:
+    en: §§3.4 and 3.6 trace Blender generator code and executable meshes, silhouette checks and matched views, then
+      revision by authors or owner. Independent judges and programmatic checks govern candidate acceptance.
+    zh: §§3.4、3.6 追踪 Blender 生成器代码、可执行网格、轮廓与同视角检查，以及作者或主 Agent 的后续修订。独立评审与程序检查共同决定是否采纳。
+- id: '2611.33457'
+  title: Playfulness as Feedback for Agentic Game Development
+  url: https://arxiv.org/abs/2611.33457
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Uses agent playtests and pairwise judgements to repair game code and assets, then evolve the gameplay.
+    zh: 让 Agent 实际试玩，通过成对比较反馈修复游戏代码与素材，再扩展玩法。
+    ja: エージェントによる試遊と候補の比較でゲームのコードや素材を修正し、遊び方を発展させる。
+  sources:
+  - https://arxiv.org/abs/2611.33457
+  - https://showlab.github.io/Play2Evolve/
+  - https://github.com/showlab/Play2Evolve
+  verification:
+    en: §§3.1–3.3 and Fig. 2 connect executable builds, player observations, diagnosis, code and asset changes, and
+      another round of play or pairwise selection.
+    zh: §§3.1–3.3 与图 2 串起可运行游戏、玩家观测、诊断、代码与素材修改，以及下一轮试玩或成对选择。
+- id: '2611.29238'
+  title: 'GameAnything: From Any Inspirations to Playable Game Worlds'
+  url: https://arxiv.org/abs/2611.29238
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Turns visual and textual references into playable extensions of existing games and returns critic playtest
+      findings for further patches.
+    zh: 把视觉与文字参考变成现有游戏的可玩扩展，再把评审 Agent 的试玩发现交回编程 Agent 打补丁。
+    ja: 画像と文章の参考資料から既存ゲームの遊べる拡張を作り、試遊で見つかった問題をコーディングエージェントに戻して修正する。
+  sources:
+  - https://arxiv.org/abs/2611.29238
+  - https://github.com/AetherLabsAI/GameAnything
+  - https://github.com/AetherLabsAI/GameAnything-Bench
+  - https://huggingface.co/spaces/GameAnything/GameAnything
+  verification:
+    en: The development-loop description distinguishes code patches, rebuilt games, independent critic playtests,
+      and follow-up edits. GameAnything-Bench evaluates construction and validation separately.
+    zh: 开发闭环区分代码补丁、重建后的游戏、独立评审试玩和下一轮修订。GameAnything-Bench 分开评估构建与核验。
+- id: '2610.17895'
+  title: Interaction-as-a-Judge
+  url: https://arxiv.org/abs/2610.17895
+  date: '2026.10'
+  section: '1.7'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Uses computer-use traces to judge runnable artifacts and returns failed requirements to a coding agent for
+      repair.
+    zh: 用电脑操作轨迹评估可运行产物，并把未满足的要求反馈给编程 Agent 修复。
+    ja: コンピューター操作の履歴で実行可能な成果物を評価し、満たせなかった要件をコーディングエージェントに戻して修正する。
+  sources:
+  - https://arxiv.org/abs/2610.17895
+  - https://huggingface.co/datasets/lmarena-ai/arena-webdev-correctness
+  - https://huggingface.co/datasets/lmarena-ai/arena-webdev-preferences
+  verification:
+    en: §3 gathers screenshot/action traces from interactive apps. The inference-time repair experiment feeds judgements
+      into another code edit and verifies revised builds.
+    zh: §3 从可交互应用收集截图与动作轨迹。推理期修复实验把判定用于下一轮代码修改，再核验修改后的应用。
+- id: '2611.21382'
+  title: 'VisualArtifactSpec 1.0: Evaluating Visual Artifacts under Task Specifications'
+  url: https://arxiv.org/abs/2611.21382
+  date: '2026.11'
+  section: '1.7'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Evaluates documents, presentations and other visual artifacts with separate judgements of requirement fulfillment
+      and artifact quality.
+    zh: 跨文档、演示稿等视觉产物评测 Agent，分别衡量显式要求是否满足和产物本身的表现。
+    ja: 文書やプレゼンテーションなどの成果物を横断し、明示された要件の達成度と成果物自体の質を分けて評価する。
+  sources:
+  - https://arxiv.org/abs/2611.21382
+  - https://accio-lab.github.io/VisualArtifactSpec/
+  - https://github.com/Accio-Lab/VisualArtifactSpec
+  - https://huggingface.co/datasets/Accio-Lab/VisualArtifactSpec
+  verification:
+    en: §§3.1–3.4 specify artifact families, tasks, testable acceptance groups and separate performance rubrics. The
+      evaluator reads rendered evidence and applicable interaction records.
+    zh: §§3.1–3.4 说明产物类型、任务、可核查的验收组与独立表现量表。评估器读取渲染证据及适用的交互记录。
+- id: '2610.16444'
+  title: Pixels or Code? Benchmarking Instruction-Guided Visual Artifact Operation
+  url: https://arxiv.org/abs/2610.16444
+  date: '2026.10'
+  section: '1.7'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Compares pixel, code, and agent editing of visual artifacts on requested changes, dependent updates, and preservation.
+    zh: 在同一视觉产物编辑评测中比较像素、代码和 Agent 路线，检查指定修改、联动更新和无关内容保留。
+    ja: 視覚成果物の編集をピクセル・コード・エージェント方式で比べ、指定箇所の変更、連動する更新、対象外の保持を測る。
+  sources:
+  - https://arxiv.org/abs/2610.16444
+  verification:
+    en: §3 distinguishes render-based validation in benchmark construction from the unified image-only editing input
+      in §4. Reported workflows differ by editing method.
+    zh: §3 的渲染验证用于构造评测数据，§4 的编辑输入统一为图像。不同编辑路线的执行方式分别报告。
+- id: '2611.31358'
+  title: 'Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation'
+  url: https://arxiv.org/abs/2611.31358
+  date: '2026.11'
+  section: '1.7'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Uses shared renderers for raster and structured artifacts, with localized browser feedback driving code or
+      asset revisions.
+    zh: 统一接入位图和结构化产物的渲染流程，用浏览器渲染证据定位问题并修改代码或素材。
+    ja: ラスター画像と構造化された成果物を共通の描画手順につなぎ、ブラウザの描画結果から問題を特定してコードや素材を修正する。
+  sources:
+  - https://arxiv.org/abs/2611.31358
+  - https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+  verification:
+    en: §2.2 audits browser renders against a fixed checklist and routes diagnosed causes to code or asset repair,
+      followed by rerendering. The direct-raster route uses separate candidate selection. Published weights cover
+      the image model.
+    zh: §2.2 对照固定清单审核浏览器渲染，将诊断送往代码或素材修复，再次渲染。纯位图路线另作候选选优。公开权重对应图像模型。

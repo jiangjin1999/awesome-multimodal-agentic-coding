@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-720-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -50,12 +50,12 @@
   - [1.6 游戏与可执行游戏世界](#s1-6) (44)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (12)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
-  - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (4)
-  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (13)
-  - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (11)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (13)
-  - [2.5 感知模型 × 场景理解与重建](#s2-5) (7)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (15)
+  - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
+  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (18)
+  - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (17)
+  - [2.5 感知模型 × 场景理解与重建](#s2-5) (11)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (20)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (107)
   - [3.2 仿真器构建](#s3-2) (72)
@@ -1351,7 +1351,7 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[文档]](https://zoo.dev/docs/developer-tools/mcp)
   > 将语言驱动的 KCL 工作流连接到几何执行、快照、检查和调试。
 
-*另见:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
+*另见:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462) · [SceneConductor](#paper-2606-08402)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -1702,6 +1702,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-32462"></a>`2026.11` **[MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction](https://arxiv.org/abs/2611.32462)**
   > 用几何与视觉反馈迭代修改可执行的 Blender 代理场景，再据此生成融合多个参考主体的图像。
 
+<!-- mmac-record: {"id": "2610.39664", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-39664"></a>`2026.10` **[EditAgent: Rethinking Agentic Image Editing](https://arxiv.org/abs/2610.39664)**
+  > 将图像编辑分派给专用工具，用局部视觉证据和可测约束比较候选结果。
+
 <!-- mmac-record: {"id": "2610.32120", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-32120"></a>`2026.10` **[ImageRSI: Verification-Driven Recursive Self-Improvement for Agentic Image Generation](https://arxiv.org/abs/2610.32120)**
@@ -1712,7 +1717,32 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-07250"></a>`2026.10` **[Internalizing Agent Experience into Diffusion Model Weights via On-Policy Context Distillation](https://arxiv.org/abs/2610.07250)** [[代码]](https://github.com/Yummytanmo/D-OPCD-CoEvolution)
   > 以图像核验反馈修订扩散模型提示词并演化文本技能，再将部分提示词经验蒸馏进生成器，随后重新适配 Agent 工作流。
 
+<!-- mmac-record: {"id": "2608.04436", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-04436"></a>`2026.08` **[ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation](https://arxiv.org/abs/2608.04436)** [[代码]](https://github.com/bubble65/EMU-Agentic-PostTrain) [[数据集]](https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data)
+  > 在同一个训练后的多模态策略里组合搜索、工具调用与原生图像生成。
+
+<!-- mmac-record: {"id": "2603.29602", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2603-29602"></a>`2026.02` **[IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection](https://arxiv.org/abs/2603.29602)** [[代码]](https://github.com/hackermmzz/IMAGAgent)
+  > 规划多轮图像编辑，调用专用视觉工具，借助专家反馈保留之前的改动。
+
+<!-- mmac-record: {"id": "2303.04671", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-04671"></a>`2023.03` **[Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models](https://arxiv.org/abs/2303.04671)** [[代码]](https://github.com/microsoft/TaskMatrix/blob/main/visual_chatgpt.py)
+  > 由语言模型选择并串联视觉模型，多轮完成绘图、编辑与问答。
+
 #### 可调用模型
+
+<!-- mmac-record: {"id": "res:qwen-image-edit-2511", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-qwen-image-edit-2511"></a>`2025.12` **[Qwen-Image-Edit-2511](https://huggingface.co/Qwen/Qwen-Image-Edit-2511)**
+  > 根据文字指令进行图像编辑，也支持结合多张参考图并保留主体外观。
+
+<!-- mmac-record: {"id": "res:flux-2", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-flux-2"></a>`2025.11` **[FLUX.2](https://bfl.ai/announcements/flux-2)** [[项目页]](https://help.bfl.ai/articles/6546682167-what-is-multi-reference-editing)
+  > 结合文字和多张参考图生成或编辑图像，可分别参考主体、风格和构图。
 
 <!-- mmac-record: {"id": "res:know-then-draw-a-new-learning-paradigm-for-visual-generation", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
 
@@ -1743,10 +1773,20 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-16748"></a>`2026.11` **[PhysLoop: Harnessing LLMs’ Physics Awareness for Self-Improving Video Generation Models](https://arxiv.org/abs/2611.16748)** [[项目页]](https://chenyx24.github.io/PhysLoop-site/) [[代码]](https://github.com/DAGroup-PKU/PhysLoop)
   > 编码 Agent 构建可执行仿真场景，并依据画面和状态反馈修订场景或调整视频模型输入，支持可控视频生成与局部修复。
 
+<!-- mmac-record: {"id": "2611.20535", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20535"></a>`2026.11` **[VAHBench: A Harness Benchmark for Agentic Long-Video Generation](https://arxiv.org/abs/2611.20535)**
+  > 用共享生成工具评测完整视频制作 Agent，分别评价成片与制作轨迹。
+
 <!-- mmac-record: {"id": "2611.04418", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04418"></a>`2026.11` **[VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](https://arxiv.org/abs/2611.04418)** [[代码]](https://github.com/LRuca/VidUEU-Agent) [[数据集]](https://huggingface.co/datasets/Lruca/VidUEU100k)
   > 组织视觉工具与 VLM 检查，从视频构造10万条可追溯的理解、编辑和统一任务指令，再根据下游训练反馈调整采样与路由。
+
+<!-- mmac-record: {"id": "2611.20688", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20688"></a>`2026.11` **[VIVID: A Visual Harness for Agentic Video Editing](https://arxiv.org/abs/2611.20688)** [[代码]](https://github.com/yuwenhan07/VIVID)
+  > 让编程 Agent 检索视听证据、执行时间线编辑，再根据成片检查结果修订。
 
 <!-- mmac-record: {"id": "2611.16217", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -1773,7 +1813,22 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2607-16355"></a>`2026.07` **[PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation](https://arxiv.org/abs/2607.16355)**
   > 闭合可执行物理程序生成、仿真、分阶段视觉验证与定向程序修复之间的循环。
 
+<!-- mmac-record: {"id": "2606.07636", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-07636"></a>`2026.05` **[Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing](https://arxiv.org/abs/2606.07636)** [[代码]](https://github.com/idwts/Crayotter)
+  > 以可检查的中间产物串联素材检索、剪辑分析与时间线执行。
+
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2611.37359", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-37359"></a>`2026.11` **[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359)** [[项目页]](https://dantargaryen.github.io/memorenderer-project-page/)
+  > 将可执行场景的变化渲染成视频，并以世界坐标和物体坐标检索历史外观。
+
+<!-- mmac-record: {"id": "res:ltx-2-3", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-ltx-2-3"></a>`2026.03` **[LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3)** [[代码]](https://github.com/Lightricks/LTX-2/blob/main/packages/ltx-pipelines/src/ltx_pipelines/retake.py)
+  > 生成同步音视频，并支持对已有视频的指定时间段重新生成。
 
 <!-- mmac-record: {"id": "res:bernini", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
 
@@ -1801,7 +1856,27 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 ### 2.3 3D 生成模型 × 3D 资产与场景
 
+<!-- mmac-record: {"id": "2606.08402", "scope": "Core", "primary": "2.3", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-08402"></a>`2026.06` **[SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration](https://arxiv.org/abs/2606.08402)** [[项目页]](https://jhkim0759.github.io/projects/SceneConductor/) [[代码]](https://github.com/jhkim0759/SceneConductor)
+  > 从单张图片调用物体生成工具拼出可编辑 Blender 场景，并对照渲染结果调整布局。
+
 #### 可调用模型
+
+<!-- mmac-record: {"id": "res:trellis-2", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-trellis-2"></a>`2025.12` **[TRELLIS.2: Native and Compact Structured Latents for 3D Generation](https://microsoft.github.io/TRELLIS.2/)** [[代码]](https://github.com/microsoft/TRELLIS.2) [[模型]](https://huggingface.co/microsoft/TRELLIS.2-4B)
+  > 把参考图转为带纹理的网格，可分别导出基于物理的材质通道。
+
+<!-- mmac-record: {"id": "2511.16624", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-16624"></a>`2025.11` **[SAM 3D: 3Dfy Anything in Images](https://arxiv.org/abs/2511.16624)** [[代码]](https://github.com/facebookresearch/sam-3d-objects)
+  > 输入单张图片及物体掩码，重建物体的三维形状、纹理和摆放。
+
+<!-- mmac-record: {"id": "2502.06608", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2502-06608"></a>`2025.02` **[TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models](https://arxiv.org/abs/2502.06608)** [[代码]](https://github.com/VAST-AI-Research/TripoSG)
+  > 通过潜空间整流流模型，根据参考图生成独立物体的三维网格。
 
 <!-- mmac-record: {"id": "res:dynamesh", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
 
@@ -1911,7 +1986,27 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-40339"></a>`2026.10` **[Wizard: Manipulate Any World in Real Time via Agentic Control](https://arxiv.org/abs/2610.40339)** [[项目页]](https://wyzardwu.github.io/wizard/)
   > 围绕显式游戏状态编排几何、骨架、动作与视频生成工具，由 Agent 控制的视觉代理驱动交互世界渲染，游戏机制由独立控制器维护。
 
+<!-- mmac-record: {"id": "2604.21686", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2604-21686"></a>`2026.04` **[WorldMark: A Unified Benchmark Suite for Interactive Video World Models](https://arxiv.org/abs/2604.21686)** [[项目页]](https://alayalab.github.io/WorldMark/) [[代码]](https://github.com/AlayaLab/WorldMark)
+  > 用统一动作接口评测交互式视频世界模型，检查动作可控性及世界一致性。
+
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2607.07534", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-07534"></a>`2026.07` **[Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534)** [[项目页]](https://technology.robbyant.com/lingbot-world-v2) [[代码]](https://github.com/Robbyant/lingbot-world-v2)
+  > LingBot-World 2.0 流式生成动作条件世界视频，并提供角色操控和场景变化的驾驶与导演接口。
+
+<!-- mmac-record: {"id": "2606.17730", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-17730"></a>`2026.06` **[ActWorld: From Explorable to Interactive World Model via Action-Aware Memory](https://arxiv.org/abs/2606.17730)** [[项目页]](https://interactwm.github.io/ActWorld/)
+  > 根据键鼠指令生成导航及物体交互，并用动作感知记忆维持上下文。
+
+<!-- mmac-record: {"id": "2402.15391", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2402-15391"></a>`2024.02` **[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
+  > 从无标注视频学习潜在动作，用这些动作推进由图片初始化的交互环境。
 
 <!-- mmac-record: {"id": "res:cosmos3-nano-sim-auto", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
 
@@ -1933,12 +2028,19 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-res-worldfoundry"></a>**[WorldFoundry](https://arxiv.org/abs/2611.10771)** [[代码]](https://github.com/OpenEnvision/WorldFoundry)
   > 将模型各自的输入、运行要求及输出产物接入统一推理和评测工作流，明确区分准备状态和评测资格。
 
+*另见:* [MemoRenderer](#paper-2611-37359)
+
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
 <a id="section-5-1"></a>
 <a id="s2-5"></a>
 
 ### 2.5 感知模型 × 场景理解与重建
+
+<!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[代码]](https://github.com/allenai/robotrack) [[模型]](https://huggingface.co/allenai/RoboTracker) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
+  > 评测操作视频中的点跟踪，并发布用合成机器人视频训练的跟踪器。
 
 <!-- mmac-record: {"id": "2611.06083", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
@@ -1955,12 +2057,27 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-28354"></a>`2026.10` **[S-Agent 2.0: Spatial Reasoning with a General Coding Agent](https://arxiv.org/abs/2610.28354)** [[代码]](https://github.com/Ropedia/S-Agent-2.0) [[项目页]](https://ropedia.github.io/S-Agent-2.0)
   > 为通用编码 Agent 配备冻结感知工具、可编辑场景记忆和几何依据明确的读数，使其在回答空间问题前检查并修正证据。
 
+<!-- mmac-record: {"id": "2303.08128", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-08128"></a>`2023.03` **[ViperGPT: Visual Inference via Python Execution for Reasoning](https://arxiv.org/abs/2303.08128)** [[项目页]](https://viper.cs.columbia.edu/) [[代码]](https://github.com/cvlab-columbia/viper)
+  > 生成并执行组合视觉模型调用的 Python 程序，用于图像与视频推理。
+
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-10647"></a>`2025.11` **[Depth Anything 3: Recovering the Visual Space from Any Views](https://arxiv.org/abs/2511.10647)** [[项目页]](https://depth-anything-3.github.io/) [[代码]](https://github.com/ByteDance-Seed/Depth-Anything-3)
+  > 从任意视图估计一致的深度和相机几何，也可接收已知相机位姿。
 
 <!-- mmac-record: {"id": "2511.16719", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2511-16719"></a>`2025.11` **[SAM 3: Segment Anything with Concepts](https://arxiv.org/abs/2511.16719)** [[代码]](https://github.com/facebookresearch/sam3) [[模型]](https://huggingface.co/facebook/sam3)
   > 根据文字或图像示例分割指定概念的所有实例，并在视频中跟踪各实例。
+
+<!-- mmac-record: {"id": "2503.11651", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2503-11651"></a>`2025.03` **[VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/abs/2503.11651)** [[代码]](https://github.com/facebookresearch/vggt)
+  > 从一张或多张图像一次前向预测相机参数、深度、点图和点轨迹。
 
 <!-- mmac-record: {"id": "res:gen4p", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -1996,6 +2113,16 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-05275"></a>`2026.11` **[Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems](https://arxiv.org/abs/2611.05275)** [[代码]](https://github.com/InfRec-Cardinal/route-anything) [[数据集]](https://huggingface.co/datasets/Lance1573/route-anything-data)
   > 在一致的质量—成本口径下研究异构模型和机器人策略路由；根据场景选择固定策略可减少策略推理耗时，不修改被选策略。
 
+<!-- mmac-record: {"id": "2611.35981", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35981"></a>`2026.11` **[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)**
+  > 根据实时观测在 VLA 调用和生成的机器人程序间切换，并保持当前子目标。
+
+<!-- mmac-record: {"id": "2611.32245", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-32245"></a>`2026.11` **[VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245)** [[项目页]](https://jiajiezhang7.github.io/skill-envelopes/)
+  > 测出冻结 VLA 技能的扫掠体积，以此检测并修复不兼容的技能交接。
+
 <!-- mmac-record: {"id": "2610.19677", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-19677"></a>`2026.10` **[ACRO: Actor–Critic Rollout Orchestration](https://arxiv.org/abs/2610.19677)**
@@ -2029,6 +2156,21 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 将场景接地、空间查询和视觉可供性工具与既有运动规划技能组合，失败后刷新对象地图并重试工具动作。
 
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[项目页]](https://dreamzero0.github.io/) [[代码]](https://github.com/dreamzero0/dreamzero) [[模型]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
+  > DreamZero 联合预测未来视频和机器人动作块，用于零样本视觉运动控制。
+
+<!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-16163"></a>`2026.01` **[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163)** [[项目页]](https://research.nvidia.com/labs/dir/cosmos-policy/) [[代码]](https://github.com/NVlabs/cosmos-policy)
+  > 将视频扩散模型适配为可调用策略，预测动作、未来观测和价值。
+
+<!-- mmac-record: {"id": "2504.16054", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[文章]](https://www.physicalintelligence.company/blog/pi05) [[代码]](https://github.com/Physical-Intelligence/openpi)
+  > 利用异构训练数据联合训练，将图像、语言与机器人状态映射为连续操作动作。
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2713,7 +2855,7 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > 向Agent开放场景编辑、控制器代码、机器人动作、多视图截图、运动轨迹与接触事件；模拟器真值和反应式控制分别区别于学习式感知与规划。
 
-*另见:* [Meituan-Robotics-0](#paper-2611-08577) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*另见:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

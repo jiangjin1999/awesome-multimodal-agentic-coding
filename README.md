@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-720-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -50,12 +50,12 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.6 Games and executable game worlds](#s1-6) (44)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (12)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
-  - [2.1 Image generation models × image and visual design](#s2-1) (4)
-  - [2.2 Video generation models × video creation and editing](#s2-2) (13)
-  - [2.3 3D generation models × 3D assets and scenes](#s2-3) (11)
-  - [2.4 Generative world models × interactive environments](#s2-4) (13)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (7)
-  - [2.6 Action models × robot manipulation](#s2-6) (15)
+  - [2.1 Image generation models × image and visual design](#s2-1) (10)
+  - [2.2 Video generation models × video creation and editing](#s2-2) (18)
+  - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
+  - [2.4 Generative world models × interactive environments](#s2-4) (17)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (11)
+  - [2.6 Action models × robot manipulation](#s2-6) (20)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (107)
   - [3.2 Simulator construction](#s3-2) (72)
@@ -1351,7 +1351,7 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[Documentation]](https://zoo.dev/docs/developer-tools/mcp)
   > Connects language-driven KCL workflows to geometric execution, snapshots, inspection, and debugging.
 
-*See also:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
+*See also:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462) · [SceneConductor](#paper-2606-08402)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -1702,6 +1702,11 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2611-32462"></a>`2026.11` **[MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction](https://arxiv.org/abs/2611.32462)**
   > Refines executable Blender proxy scenes with geometric and visual feedback, then uses them to compose images from multiple references.
 
+<!-- mmac-record: {"id": "2610.39664", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-39664"></a>`2026.10` **[EditAgent: Rethinking Agentic Image Editing](https://arxiv.org/abs/2610.39664)**
+  > Routes image edits across specialized tools and compares candidates using local visual evidence and measurable constraints.
+
 <!-- mmac-record: {"id": "2610.32120", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-32120"></a>`2026.10` **[ImageRSI: Verification-Driven Recursive Self-Improvement for Agentic Image Generation](https://arxiv.org/abs/2610.32120)**
@@ -1712,7 +1717,32 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2610-07250"></a>`2026.10` **[Internalizing Agent Experience into Diffusion Model Weights via On-Policy Context Distillation](https://arxiv.org/abs/2610.07250)** [[Code]](https://github.com/Yummytanmo/D-OPCD-CoEvolution)
   > Uses image-verification feedback to refine diffusion prompts and evolve textual skills, then distills part of that prompt-mediated experience into the generator before renewing harness adaptation.
 
+<!-- mmac-record: {"id": "2608.04436", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-04436"></a>`2026.08` **[ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation](https://arxiv.org/abs/2608.04436)** [[Code]](https://github.com/bubble65/EMU-Agentic-PostTrain) [[Dataset]](https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data)
+  > Combines search and tool use with native image generation in one trained multimodal policy.
+
+<!-- mmac-record: {"id": "2603.29602", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2603-29602"></a>`2026.02` **[IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection](https://arxiv.org/abs/2603.29602)** [[Code]](https://github.com/hackermmzz/IMAGAgent)
+  > Plans multi-turn edits, selects specialized vision tools, and uses expert feedback to preserve earlier changes.
+
+<!-- mmac-record: {"id": "2303.04671", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-04671"></a>`2023.03` **[Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models](https://arxiv.org/abs/2303.04671)** [[Code]](https://github.com/microsoft/TaskMatrix/blob/main/visual_chatgpt.py)
+  > Uses a language model to select and chain visual models for drawing, editing, and answering questions over multiple turns.
+
 #### Callable models
+
+<!-- mmac-record: {"id": "res:qwen-image-edit-2511", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-qwen-image-edit-2511"></a>`2025.12` **[Qwen-Image-Edit-2511](https://huggingface.co/Qwen/Qwen-Image-Edit-2511)**
+  > Edits an image from text instructions or combines multiple image references while preserving subject appearance.
+
+<!-- mmac-record: {"id": "res:flux-2", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-flux-2"></a>`2025.11` **[FLUX.2](https://bfl.ai/announcements/flux-2)** [[Project page]](https://help.bfl.ai/articles/6546682167-what-is-multi-reference-editing)
+  > Generates or edits images from text and multiple visual references for subject, style, and composition.
 
 <!-- mmac-record: {"id": "res:know-then-draw-a-new-learning-paradigm-for-visual-generation", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
 
@@ -1743,10 +1773,20 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2611-16748"></a>`2026.11` **[PhysLoop: Harnessing LLMs’ Physics Awareness for Self-Improving Video Generation Models](https://arxiv.org/abs/2611.16748)** [[Project page]](https://chenyx24.github.io/PhysLoop-site/) [[Code]](https://github.com/DAGroup-PKU/PhysLoop)
   > A coding agent builds simulator scenes and uses visual and state feedback to revise them or adjust a video refiner, supporting controlled video generation and local repair.
 
+<!-- mmac-record: {"id": "2611.20535", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20535"></a>`2026.11` **[VAHBench: A Harness Benchmark for Agentic Long-Video Generation](https://arxiv.org/abs/2611.20535)**
+  > Benchmarks full video-production agents with shared generators and separately grades deliveries and production traces.
+
 <!-- mmac-record: {"id": "2611.04418", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04418"></a>`2026.11` **[VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](https://arxiv.org/abs/2611.04418)** [[Code]](https://github.com/LRuca/VidUEU-Agent) [[Dataset]](https://huggingface.co/datasets/Lruca/VidUEU100k)
   > Coordinates visual tools and VLM checks to curate 100K traceable understanding/editing/unified instructions from videos, then adjusts sampling and routing from downstream training feedback.
+
+<!-- mmac-record: {"id": "2611.20688", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20688"></a>`2026.11` **[VIVID: A Visual Harness for Agentic Video Editing](https://arxiv.org/abs/2611.20688)** [[Code]](https://github.com/yuwenhan07/VIVID)
+  > Lets coding agents inspect audiovisual evidence, run timeline edits, and revise from checks on the rendered output.
 
 <!-- mmac-record: {"id": "2611.16217", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -1773,7 +1813,22 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2607-16355"></a>`2026.07` **[PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation](https://arxiv.org/abs/2607.16355)**
   > Closes the loop among executable physical-program generation, simulation, stage-specific visual verification, and targeted program repair.
 
+<!-- mmac-record: {"id": "2606.07636", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-07636"></a>`2026.05` **[Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing](https://arxiv.org/abs/2606.07636)** [[Code]](https://github.com/idwts/Crayotter)
+  > Coordinates footage retrieval, editing research, and timeline execution through inspectable intermediate artifacts.
+
 #### Callable models
+
+<!-- mmac-record: {"id": "2611.37359", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-37359"></a>`2026.11` **[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359)** [[Project page]](https://dantargaryen.github.io/memorenderer-project-page/)
+  > Renders executable scene changes as video and retrieves past appearance through world and object coordinates.
+
+<!-- mmac-record: {"id": "res:ltx-2-3", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-ltx-2-3"></a>`2026.03` **[LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3)** [[Code]](https://github.com/Lightricks/LTX-2/blob/main/packages/ltx-pipelines/src/ltx_pipelines/retake.py)
+  > Generates synchronized audio and video, with a retake pipeline that regenerates a selected time range.
 
 <!-- mmac-record: {"id": "res:bernini", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
 
@@ -1801,7 +1856,27 @@ The agent **calls other models through code** — image, video and world generat
 
 ### 2.3 3D generation models × 3D assets and scenes
 
+<!-- mmac-record: {"id": "2606.08402", "scope": "Core", "primary": "2.3", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-08402"></a>`2026.06` **[SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration](https://arxiv.org/abs/2606.08402)** [[Project page]](https://jhkim0759.github.io/projects/SceneConductor/) [[Code]](https://github.com/jhkim0759/SceneConductor)
+  > Builds editable Blender scenes from a single image by composing object-generation tools and refining the rendered layout.
+
 #### Callable models
+
+<!-- mmac-record: {"id": "res:trellis-2", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-trellis-2"></a>`2025.12` **[TRELLIS.2: Native and Compact Structured Latents for 3D Generation](https://microsoft.github.io/TRELLIS.2/)** [[Code]](https://github.com/microsoft/TRELLIS.2) [[Model]](https://huggingface.co/microsoft/TRELLIS.2-4B)
+  > Converts reference images to textured meshes with explicit physically based material channels.
+
+<!-- mmac-record: {"id": "2511.16624", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-16624"></a>`2025.11` **[SAM 3D: 3Dfy Anything in Images](https://arxiv.org/abs/2511.16624)** [[Code]](https://github.com/facebookresearch/sam-3d-objects)
+  > Reconstructs an object’s 3D shape, texture, and placement from a single image and object mask.
+
+<!-- mmac-record: {"id": "2502.06608", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2502-06608"></a>`2025.02` **[TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models](https://arxiv.org/abs/2502.06608)** [[Code]](https://github.com/VAST-AI-Research/TripoSG)
+  > Generates a mesh of an isolated object from a reference image using a latent rectified-flow model.
 
 <!-- mmac-record: {"id": "res:dynamesh", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
 
@@ -1911,7 +1986,27 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2610-40339"></a>`2026.10` **[Wizard: Manipulate Any World in Real Time via Agentic Control](https://arxiv.org/abs/2610.40339)** [[Project page]](https://wyzardwu.github.io/wizard/)
   > Orchestrates geometry, skeleton, motion and video-generation tools around explicit game state, using agent-controlled visual proxies to render interactive worlds while keeping mechanics outside the diffusion model.
 
+<!-- mmac-record: {"id": "2604.21686", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2604-21686"></a>`2026.04` **[WorldMark: A Unified Benchmark Suite for Interactive Video World Models](https://arxiv.org/abs/2604.21686)** [[Project page]](https://alayalab.github.io/WorldMark/) [[Code]](https://github.com/AlayaLab/WorldMark)
+  > Evaluates interactive video world models under a shared action interface, including controllability and world consistency.
+
 #### Callable models
+
+<!-- mmac-record: {"id": "2607.07534", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-07534"></a>`2026.07` **[Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534)** [[Project page]](https://technology.robbyant.com/lingbot-world-v2) [[Code]](https://github.com/Robbyant/lingbot-world-v2)
+  > LingBot-World 2.0 streams action-conditioned world video and offers pilot and director interfaces for character control and scene changes.
+
+<!-- mmac-record: {"id": "2606.17730", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-17730"></a>`2026.06` **[ActWorld: From Explorable to Interactive World Model via Action-Aware Memory](https://arxiv.org/abs/2606.17730)** [[Project page]](https://interactwm.github.io/ActWorld/)
+  > Models navigation and object interactions from keyboard and mouse actions using action-aware memory.
+
+<!-- mmac-record: {"id": "2402.15391", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2402-15391"></a>`2024.02` **[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
+  > Learns latent actions from unlabeled videos and uses them to advance an image-prompted interactive environment.
 
 <!-- mmac-record: {"id": "res:cosmos3-nano-sim-auto", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
 
@@ -1933,12 +2028,19 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-res-worldfoundry"></a>**[WorldFoundry](https://arxiv.org/abs/2611.10771)** [[Code]](https://github.com/OpenEnvision/WorldFoundry)
   > Connects model-specific inputs, runtime requirements and output artifacts to common inference and evaluation workflows, with explicit readiness and eligibility states.
 
+*See also:* [MemoRenderer](#paper-2611-37359)
+
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
 <a id="section-5-1"></a>
 <a id="s2-5"></a>
 
 ### 2.5 Perception models × scene understanding and reconstruction
+
+<!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[Code]](https://github.com/allenai/robotrack) [[Model]](https://huggingface.co/allenai/RoboTracker) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
+  > Benchmarks point tracking for manipulation and releases a tracker trained on synthetic robot videos.
 
 <!-- mmac-record: {"id": "2611.06083", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
@@ -1955,12 +2057,27 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2610-28354"></a>`2026.10` **[S-Agent 2.0: Spatial Reasoning with a General Coding Agent](https://arxiv.org/abs/2610.28354)** [[Code]](https://github.com/Ropedia/S-Agent-2.0) [[Project page]](https://ropedia.github.io/S-Agent-2.0)
   > Equips general coding agents with frozen perception tools, editable scene memory, and geometry-grounded readouts so they can inspect and correct evidence before answering spatial questions.
 
+<!-- mmac-record: {"id": "2303.08128", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-08128"></a>`2023.03` **[ViperGPT: Visual Inference via Python Execution for Reasoning](https://arxiv.org/abs/2303.08128)** [[Project page]](https://viper.cs.columbia.edu/) [[Code]](https://github.com/cvlab-columbia/viper)
+  > Generates Python that composes visual model calls and executes it for image and video reasoning.
+
 #### Callable models
+
+<!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-10647"></a>`2025.11` **[Depth Anything 3: Recovering the Visual Space from Any Views](https://arxiv.org/abs/2511.10647)** [[Project page]](https://depth-anything-3.github.io/) [[Code]](https://github.com/ByteDance-Seed/Depth-Anything-3)
+  > Estimates consistent depth and camera geometry from arbitrary views, with optional known poses.
 
 <!-- mmac-record: {"id": "2511.16719", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2511-16719"></a>`2025.11` **[SAM 3: Segment Anything with Concepts](https://arxiv.org/abs/2511.16719)** [[Code]](https://github.com/facebookresearch/sam3) [[Model]](https://huggingface.co/facebook/sam3)
   > Segments all instances of a concept from text or image examples and tracks them across video frames.
+
+<!-- mmac-record: {"id": "2503.11651", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2503-11651"></a>`2025.03` **[VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/abs/2503.11651)** [[Code]](https://github.com/facebookresearch/vggt)
+  > Predicts camera parameters, depth, point maps, and point tracks from one or more images in one forward pass.
 
 <!-- mmac-record: {"id": "res:gen4p", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -1996,6 +2113,16 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2611-05275"></a>`2026.11` **[Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems](https://arxiv.org/abs/2611.05275)** [[Code]](https://github.com/InfRec-Cardinal/route-anything) [[Dataset]](https://huggingface.co/datasets/Lance1573/route-anything-data)
   > Studies routing among heterogeneous models and robot policies under matched quality–cost comparisons; scene-conditioned selection saves policy time without editing the selected policies.
 
+<!-- mmac-record: {"id": "2611.35981", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35981"></a>`2026.11` **[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)**
+  > Switches between VLA calls and generated robot programs from live observations without losing the current subgoal.
+
+<!-- mmac-record: {"id": "2611.32245", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-32245"></a>`2026.11` **[VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245)** [[Project page]](https://jiajiezhang7.github.io/skill-envelopes/)
+  > Profiles the swept volume of frozen VLA skills, then checks and repairs incompatible handoffs.
+
 <!-- mmac-record: {"id": "2610.19677", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-19677"></a>`2026.10` **[ACRO: Actor–Critic Rollout Orchestration](https://arxiv.org/abs/2610.19677)**
@@ -2029,6 +2156,21 @@ The agent **calls other models through code** — image, video and world generat
   > Composes scene grounding, spatial queries, and vision-based affordance tools with existing motion-planning skills, refreshing object maps and retrying tool actions after failures.
 
 #### Callable models
+
+<!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[Project page]](https://dreamzero0.github.io/) [[Code]](https://github.com/dreamzero0/dreamzero) [[Model]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
+  > DreamZero jointly predicts future video and robot action chunks for zero-shot visuomotor control.
+
+<!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-16163"></a>`2026.01` **[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163)** [[Project page]](https://research.nvidia.com/labs/dir/cosmos-policy/) [[Code]](https://github.com/NVlabs/cosmos-policy)
+  > Adapts video diffusion into a callable policy that predicts actions, future observations, and values.
+
+<!-- mmac-record: {"id": "2504.16054", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[Article]](https://www.physicalintelligence.company/blog/pi05) [[Code]](https://github.com/Physical-Intelligence/openpi)
+  > Maps images, language, and robot state to continuous manipulation actions using heterogeneous co-training.
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2713,7 +2855,7 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > Exposes scene editing, controller code, robot commands, multiview screenshots, motion traces and contact events to agents; ground-truth simulator readouts and reactive controls are distinguished from learned perception and planning.
 
-*See also:* [Meituan-Robotics-0](#paper-2611-08577) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*See also:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

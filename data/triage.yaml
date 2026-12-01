@@ -254,6 +254,15 @@ runs:
     CAD/Blender and physical asset checks.
   note: Added AMP1, ThinkLocoManip and VABAR (3.1) as backfills and Predictive Code Worlds (3.5) from the newly readable
     announcement. Queued 43 follow-up leads. Historical revision and source-detail gaps remain open.
+- date: '2026-12-01'
+  trigger: report
+  covered: Targeted Stage 2 discovery across 2.1–2.6. Ran 24 topical and 16 primary-source queries for image editing
+    and tool routing, audiovisual production, editable 3D and materials, controllable worlds, perception, and action-model
+    composition; checked papers, project documentation and releases. Reviewed citations for selected works against
+    the catalog and triage for June–December 2026. This targeted review used no announcement-cursor advance.
+  note: Added 28 Stage 2 entries, including 15 model resources. Resolved 8 existing candidates and queued 12 citation
+    leads for full-text review. Deferred three additional works pending version, feedback or identity checks.
+    Preserved single canonical rows and routed verified cross-section roles with links.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1440,9 +1449,14 @@ candidates:
   url: https://arxiv.org/abs/2504.16054
   found: '2026-11-19'
   via: cited by 2610.12369v1 [36]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Stage 2 §2.6; Resource. §§IV–V distinguish co-training from real-home evaluation. The openpi release documents
+    the base and embodiment-specific checkpoints.
+  decided: '2026-12-01'
+  precedent:
+  - res:bridgewam
+  - res:gemini-robotics-2-5
+  - res:pi-api-beta
 - id: web:vpp2-preview
   title: VPP2-Preview
   url: https://robodojo-benchmark.com/LeaderBoard
@@ -3238,9 +3252,15 @@ candidates:
   url: https://arxiv.org/abs/2611.32245
   found: '2026-11-26'
   via: cs.RO November 25 new/cross-list/replacement entries
-  decision: pending
-  note: The paper explicitly describes the reported stage as a fixed/simulated control study; autonomous LLM orchestration
-    and real hardware are proposed later. Read the complete protocol before assigning scope.
+  decision: added
+  note: 'Stage 2 §2.6; Adjacent. §§III–V: geometric checks and RGB-D estimates support a division of labor between
+    learned skills and fixed recovery primitives. The online loop is tested in simulation; verified code synthesis
+    and hardware deployment are described as follow-up.'
+  decided: '2026-12-01'
+  precedent:
+  - '2611.05275'
+  - '2610.19677'
+  - '2609.23578'
 - id: '2611.32353'
   title: 'Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations'
   url: https://arxiv.org/abs/2611.32353
@@ -4452,9 +4472,14 @@ candidates:
   url: https://arxiv.org/abs/2606.08402
   found: '2026-11-30'
   via: November 30 citation audit; author arXiv entry checked
-  decision: pending
-  note: Read the original mechanism and published artifacts for executable environments, simulation transport or useful
-    multimodal capabilities.
+  decision: added
+  note: 'Stage 2 §2.3; Core. §§3.1–3.3: segmentation and generated meshes initialize the scene; a specialist observes
+    the rerendered scene and masks and updates sub-scene configurations across iterations.'
+  decided: '2026-12-01'
+  precedent:
+  - '2611.32462'
+  - '2611.16221'
+  - res:dynamesh
 - id: '2606.03994'
   title: 'SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image'
   url: https://arxiv.org/abs/2606.03994
@@ -4573,17 +4598,27 @@ candidates:
   url: https://arxiv.org/abs/2611.20535
   found: '2026-11-30'
   via: November 30 official arXiv archive title screening
-  decision: pending
-  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
-    admission.
+  decision: added
+  note: 'Stage 2 §2.2; Adjacent. §§3–4: the video branch scores completeness and basic quality; process evidence is
+    evaluated from tool traces and verifiable claims. The scorer is separate from the production runtime.'
+  decided: '2026-12-01'
+  precedent:
+  - '2610.38352'
+  - '2610.20571'
+  - '2609.24997'
 - id: '2611.20688'
   title: 'VIVID: A Visual Harness for Agentic Video Editing'
   url: https://arxiv.org/abs/2611.20688
   found: '2026-11-30'
   via: November 30 official arXiv archive title screening
-  decision: pending
-  note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
-    admission.
+  decision: added
+  note: 'Stage 2 §2.2; Core. §3.2: agents retrieve versioned media evidence, execute edits with native code or editing
+    utilities, review the rendered result and iterate. §4 tests removing this output-feedback loop.'
+  decided: '2026-12-01'
+  precedent:
+  - '2610.38352'
+  - '2610.20571'
+  - '2609.24997'
 - id: '2611.27483'
   title: 'From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation'
   url: https://arxiv.org/abs/2611.27483
@@ -4801,8 +4836,15 @@ candidates:
   url: https://arxiv.org/abs/2611.35981
   found: '2026-12-01'
   via: cs.AI-new.raw November 30 observed listing
-  decision: pending
-  note: Inspect full paper and execution evidence before deciding scope.
+  decision: added
+  note: 'Stage 2 §2.6; Core. §§3.2–3.3 and Appendix: execution reviews use fresh images and robot state, then change
+    the next policy call or generated program. Policy history is preserved selectively across handoffs. Evidence comes
+    from simulation.'
+  decided: '2026-12-01'
+  precedent:
+  - '2611.05275'
+  - '2610.19677'
+  - '2609.23578'
 - id: '2611.36220'
   title: 'ARCH3D: Agentic Reconstruction of hierarCHical 3D building models'
   url: https://arxiv.org/abs/2611.36220
@@ -4843,8 +4885,14 @@ candidates:
   url: https://arxiv.org/abs/2611.35306
   found: '2026-12-01'
   via: cs.CV-new.raw November 30 observed listing
-  decision: pending
-  note: Inspect full paper and execution evidence before deciding scope.
+  decision: added
+  note: Stage 2 §2.5; Adjacent. §§3–4 separate annotated real-video evaluation and synthetic training. The released
+    predictor returns point trajectories.
+  decided: '2026-12-01'
+  precedent:
+  - '2610.06955'
+  - '2610.28354'
+  - '2611.06083'
 - id: '2611.35352'
   title: 'GeArt: Global Explanation-Based Articulated Object Reconstruction'
   url: https://arxiv.org/abs/2611.35352
@@ -4878,8 +4926,13 @@ candidates:
   url: https://arxiv.org/abs/2611.37359
   found: '2026-12-01'
   via: cs.CV-new.raw November 30 observed listing
-  decision: pending
-  note: Inspect full paper and execution evidence before deciding scope.
+  decision: added
+  note: 'Stage 2 §2.2; Resource. §3: geometry buffers and coordinate-aligned observations condition the video renderer.
+    The rendering module is separate from the coding agent that changes the world.'
+  decided: '2026-12-01'
+  precedent:
+  - res:moviedit
+  - res:omnishowcase-omnidirectional-subject-consistent-video-generation-from-multi-view-images
 - id: '2611.37579'
   title: Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics
   url: https://arxiv.org/abs/2611.37579
@@ -5034,3 +5087,348 @@ candidates:
   via: cs.RO-new.raw November 30 observed listing
   decision: pending
   note: Inspect full paper and execution evidence before deciding scope.
+- id: '2610.39664'
+  title: 'EditAgent: Rethinking Agentic Image Editing'
+  url: https://arxiv.org/abs/2610.39664
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id001
+  - '2610.32120'
+  - '2610.07250'
+  - '2611.32462'
+  note: 'Stage 2 §2.1; Adjacent. §4: branches from accepted images and compares specialized editors using crops, measurements
+    and deterministic checks. The workflow orchestrates editing tools.'
+- id: '2608.04436'
+  title: 'ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation'
+  url: https://arxiv.org/abs/2608.04436
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id001
+  note: 'Stage 2 §2.1; Adjacent. §§2–3: the training teacher can call an external image generator. The deployed policy
+    retrieves evidence and produces its own images.'
+- id: '2603.29602'
+  title: 'IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection'
+  url: https://arxiv.org/abs/2603.29602
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id001
+  note: 'Stage 2 §2.1; Adjacent. §III: a constraint-aware planner schedules retrieval, segmentation, detection and
+    editing. Expert judgments guide another tool-chain choice.'
+- id: '2303.04671'
+  title: 'Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models'
+  url: https://arxiv.org/abs/2303.04671
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id001
+  note: 'Stage 2 §2.1; Adjacent. §§3–4: a prompt manager exposes model descriptions and passes paths and text outputs
+    between tools during multi-turn interactions.'
+- id: res:qwen-image-edit-2511
+  title: Qwen-Image-Edit-2511
+  url: https://huggingface.co/Qwen/Qwen-Image-Edit-2511
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id002
+  - res:know-then-draw-a-new-learning-paradigm-for-visual-generation
+  - res:moviedit
+  note: Stage 2 §2.1; Resource. Edits an image from text instructions or combines multiple image references while
+    preserving subject appearance.
+- id: res:flux-2
+  title: FLUX.2
+  url: https://bfl.ai/announcements/flux-2
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id002
+  note: Stage 2 §2.1; Resource. Generates or edits images from text and multiple visual references for subject, style,
+    and composition.
+- id: '2606.07636'
+  title: 'Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing'
+  url: https://arxiv.org/abs/2606.07636
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.38352'
+  - '2610.20571'
+  - '2609.24997'
+  note: Stage 2 §2.2; Adjacent. §3 defines contracts for source assets, timeline edits, rendered previews and tool
+    logs in an open-source demo workflow.
+- id: res:ltx-2-3
+  title: LTX-2.3
+  url: https://huggingface.co/Lightricks/LTX-2.3
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - res:moviedit
+  - res:omnishowcase-omnidirectional-subject-consistent-video-generation-from-multi-view-images
+  note: Stage 2 §2.2; Resource. Generates synchronized audio and video, with a retake pipeline that regenerates a
+    selected time range.
+- id: res:trellis-2
+  title: 'TRELLIS.2: Native and Compact Structured Latents for 3D Generation'
+  url: https://microsoft.github.io/TRELLIS.2/
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id003
+  - res:supra-tex
+  - res:texgaussian
+  - res:dynamesh
+  note: Stage 2 §2.3; Resource. Converts reference images to textured meshes with explicit physically based material
+    channels.
+- id: '2511.16624'
+  title: 'SAM 3D: 3Dfy Anything in Images'
+  url: https://arxiv.org/abs/2511.16624
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id003
+  note: Stage 2 §2.3; Resource. Reconstructs an object’s 3D shape, texture, and placement from a single image and
+    object mask.
+- id: '2502.06608'
+  title: 'TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models'
+  url: https://arxiv.org/abs/2502.06608
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id003
+  note: Stage 2 §2.3; Resource. Generates a mesh of an isolated object from a reference image using a latent rectified-flow
+    model.
+- id: '2607.07534'
+  title: Infinite Worlds with Versatile Interactions
+  url: https://arxiv.org/abs/2607.07534
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id004
+  - res:genie-4
+  - res:cosmos3-nano-sim-auto
+  - res:l3g-world-real-time-infinite-world-generation-with-latent-3d-gaussian-memory
+  note: 'Stage 2 §2.4; Resource. §§3–4: causal generation and an interaction harness expose low-level controls and
+    higher-level video world interventions. Video consistency is the reported model behavior.'
+- id: '2606.17730'
+  title: 'ActWorld: From Explorable to Interactive World Model via Action-Aware Memory'
+  url: https://arxiv.org/abs/2606.17730
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id004
+  note: 'Stage 2 §2.4; Resource. §§3–4: high-level interaction memories complement recent frames, with navigation
+    and interaction checked together in I-Bench.'
+- id: '2604.21686'
+  title: 'WorldMark: A Unified Benchmark Suite for Interactive Video World Models'
+  url: https://arxiv.org/abs/2604.21686
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2611.02341'
+  - '2610.21910'
+  - '2610.40339'
+  note: Stage 2 §2.4; Adjacent. §3 separates image, action and evaluation components, and translates comparable tasks
+    to model-specific controls.
+- id: '2402.15391'
+  title: 'Genie: Generative Interactive Environments'
+  url: https://arxiv.org/abs/2402.15391
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id004
+  note: Stage 2 §2.4; Resource. §3 combines a video tokenizer, latent action model and dynamics model. The paper documents
+    the learned interface; this record does not claim a public checkpoint.
+- id: '2303.08128'
+  title: 'ViperGPT: Visual Inference via Python Execution for Reasoning'
+  url: https://arxiv.org/abs/2303.08128
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.06955'
+  - '2610.28354'
+  - '2611.06083'
+  note: 'Stage 2 §2.5; Adjacent. §3: code uses a perception API and executes to answer a query. The reported procedure
+    does not require rewriting the program from an observed failure.'
+- id: '2511.10647'
+  title: 'Depth Anything 3: Recovering the Visual Space from Any Views'
+  url: https://arxiv.org/abs/2511.10647
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id005
+  - '2511.16719'
+  - res:mjev-spatial
+  - res:gen4p
+  note: Stage 2 §2.5; Resource. Estimates consistent depth and camera geometry from arbitrary views, with optional
+    known poses.
+- id: '2503.11651'
+  title: 'VGGT: Visual Geometry Grounded Transformer'
+  url: https://arxiv.org/abs/2503.11651
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id005
+  note: Stage 2 §2.5; Resource. Predicts camera parameters, depth, point maps, and point tracks from one or more images
+    in one forward pass.
+- id: '2601.16163'
+  title: 'Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning'
+  url: https://arxiv.org/abs/2601.16163
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: &id006
+  - res:bridgewam
+  - res:gemini-robotics-2-5
+  - res:pi-api-beta
+  note: Stage 2 §2.6; Resource. §4 trains the three outputs in a shared model; §4.3 uses future predictions and values
+    for action selection.
+- id: '2602.15922'
+  title: World Action Models are Zero-shot Policies
+  url: https://arxiv.org/abs/2602.15922
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and official sources
+  decision: added
+  decided: '2026-12-01'
+  precedent: *id006
+  note: Stage 2 §2.6; Resource. §§3–5 couple video and action predictions and report hardware generalization. The
+    original release provides policy serving code and embodiment-specific checkpoints.
+- id: '2606.07512'
+  title: 'MemDreamer: Decoupling Perception and Reasoning for Long Video Understanding via Hierarchical Graph Memory
+    and Agentic Retrieval Mechanism'
+  url: https://arxiv.org/abs/2606.07512
+  found: '2026-12-01'
+  via: reference in 2607.07534 and arXiv record
+  decision: pending
+  note: Probable §2.4; review the full method, evaluation, and reusable artifacts.
+- id: '2606.07649'
+  title: 'ViMax: Agentic Video Generation'
+  url: https://arxiv.org/abs/2606.07649
+  found: '2026-12-01'
+  via: reference in 2611.20535 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts.
+- id: '2606.08091'
+  title: 'VideoWeaver: Evaluating and Evolving Skills for Agentic Long Video Generation'
+  url: https://arxiv.org/abs/2606.08091
+  found: '2026-12-01'
+  via: reference in 2611.20535 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts.
+- id: '2606.16993'
+  title: 'DreamX-World 1.0: A General-Purpose Interactive World Model'
+  url: https://arxiv.org/abs/2606.16993
+  found: '2026-12-01'
+  via: reference in 2607.07534 and arXiv record
+  decision: pending
+  note: Probable §2.4; review the full method, evaluation, and reusable artifacts.
+- id: '2607.05382'
+  title: 'Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation'
+  url: https://arxiv.org/abs/2607.05382
+  found: '2026-12-01'
+  via: reference in 2608.04436 and arXiv record
+  decision: pending
+  note: Probable §2.1; review the full method, evaluation, and reusable artifacts.
+- id: '2607.06256'
+  title: Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition
+  url: https://arxiv.org/abs/2607.06256
+  found: '2026-12-01'
+  via: reference in 2611.32245 and arXiv record
+  decision: pending
+  note: Probable §2.6; review the full method, evaluation, and reusable artifacts.
+- id: '2608.02694'
+  title: 'Crayotter: Learning Long-Horizon Video Editing Agents via Group-Relative Preference Backpropagation'
+  url: https://arxiv.org/abs/2608.02694
+  found: '2026-12-01'
+  via: reference in 2611.20688 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts. Check relationship to catalog entry
+    2606.07636 before assigning a separate record.
+- id: '2608.05485'
+  title: 'VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing'
+  url: https://arxiv.org/abs/2608.05485
+  found: '2026-12-01'
+  via: reference in 2611.20535 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts.
+- id: '2610.21251'
+  title: Do VLAs Really Follow Instructions? Diagnosing How-Level Instruction Following in Vision-Language-Action
+    Models
+  url: https://arxiv.org/abs/2610.21251
+  found: '2026-12-01'
+  via: reference in 2611.35981 and arXiv record
+  decision: pending
+  note: Probable §2.6; review the full method, evaluation, and reusable artifacts.
+- id: '2610.28346'
+  title: 'Auto-Director: Leveraging Multi-Agent Collaboration for Autonomous Video Editing'
+  url: https://arxiv.org/abs/2610.28346
+  found: '2026-12-01'
+  via: reference in 2611.20688 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts.
+- id: '2610.34108'
+  title: 'RoboDuo: Attempt, Check and Atomic Recovery through Code for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2610.34108
+  found: '2026-12-01'
+  via: reference in 2611.35981 and arXiv record
+  decision: pending
+  note: Probable §2.6; review the full method, evaluation, and reusable artifacts.
+- id: '2610.37690'
+  title: 'Cassette-Editor: Shared Timeline Semantics for Human and Agent Editing'
+  url: https://arxiv.org/abs/2610.37690
+  found: '2026-12-01'
+  via: reference in 2611.20688 and arXiv record
+  decision: pending
+  note: Probable §2.2; review the full method, evaluation, and reusable artifacts.
+- id: '2401.10061'
+  title: 'DiffusionAgent: Navigating Expert Models for Agentic Image Generation'
+  url: https://arxiv.org/abs/2401.10061
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and arXiv full text
+  decision: deferred
+  decided: '2026-12-01'
+  reason: The current version describes prompt-driven diffusion model routing. Compare the v1 and v2 method and confirm
+    the official implementation before deciding how to record this historical work.
+  note: Likely Stage 2 §2.1.
+- id: '2606.23327'
+  title: 'VideoAgent: All-in-One Framework for Video Understanding and Editing'
+  url: https://arxiv.org/abs/2606.23327
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and arXiv full text
+  decision: deferred
+  decided: '2026-12-01'
+  reason: The paper describes cross-modal retrieval and a multi-agent editing workflow. Need to isolate what the editing
+    agent observes from what the separate judge evaluates, and whether rendered results drive timeline revisions.
+  note: Likely Stage 2 §2.2.
+- id: '2606.20515'
+  title: 'S-Agent: Spatial Tool-Use Elicits Reasoning for Spatial Intelligence'
+  url: https://arxiv.org/abs/2606.20515
+  found: '2026-12-01'
+  via: Stage 2 targeted literature review and arXiv full text
+  decision: deferred
+  decided: '2026-12-01'
+  reason: Need to compare the trained spatial tool-use policy and evaluation against S-Agent 2.0 (2610.06955) before
+    assigning a distinct record or linking earlier work.
+  note: Likely Stage 2 §2.5.

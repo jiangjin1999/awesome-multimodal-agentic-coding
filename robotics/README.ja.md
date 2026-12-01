@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-378-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-383-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -44,7 +44,7 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (107)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (42) · [既存ポリシーへの委任](#s3-1-delegation) (12) · [エージェント能力の評価](#s3-1-capability-eval) (37) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (15) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (107)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (42) · [既存ポリシーへの委任](#s3-1-delegation) (12) · [エージェント能力の評価](#s3-1-capability-eval) (37) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (20) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (72)<br>**[3.3 シミュレータ品質評価](#s3-3)** (29) |
 | **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (89)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (26) · [経験・記憶・スキル学習](#s3-5-experience-skill) (52) · [コーディングエージェントの事後学習](#s3-5-post-training) (11) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (51)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (13) · [科学実験（AI4Science）](#s3-6-experiments) (27) · [物理設計・製造・検証](#s3-6-physical-design) (11) |
@@ -73,9 +73,9 @@ gitGraph
   commit id: "3.4 データ"
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 378 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 383 件"
   checkout main
-  commit id: "…" tag: "上流 720 件"
+  commit id: "…" tag: "上流 748 件"
 ```
 
 <a id="stage-3"></a>
@@ -725,7 +725,7 @@ gitGraph
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > 場面編集、制御コード、ロボット動作、多視点画像、運動軌跡、接触イベントを公開する。シミュレータの真値と反応制御は、学習型の知覚・計画と区別する。
 
-*関連:* [Meituan-Robotics-0](#paper-2611-08577) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*関連:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -2400,6 +2400,16 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-05275"></a>`2026.11` **[Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems](https://arxiv.org/abs/2611.05275)** [[コード]](https://github.com/InfRec-Cardinal/route-anything) [[データセット]](https://huggingface.co/datasets/Lance1573/route-anything-data)
   > 統一した品質・費用の基準で異種モデルとロボット方策の選択を研究する。場面に応じた固定方策の選択で推論時間を減らせるが、選んだ方策自体は修正しない。
 
+<!-- mmac-record: {"id": "2611.35981", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35981"></a>`2026.11` **[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)**
+  > 現在のサブゴールを保ったまま、実行時の観測に基づいて VLA と生成したロボットプログラムを切り替える。
+
+<!-- mmac-record: {"id": "2611.32245", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-32245"></a>`2026.11` **[VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245)** [[プロジェクトページ]](https://jiajiezhang7.github.io/skill-envelopes/)
+  > 固定した VLA スキルの掃引体積を測り、互換性のないスキル間の接続を検出して修復する。
+
 <!-- mmac-record: {"id": "2610.19677", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-19677"></a>`2026.10` **[ACRO: Actor–Critic Rollout Orchestration](https://arxiv.org/abs/2610.19677)**
@@ -2435,6 +2445,21 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <a id="s2-6-models"></a>
 
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[プロジェクトページ]](https://dreamzero0.github.io/) [[コード]](https://github.com/dreamzero0/dreamzero) [[モデル]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
+  > DreamZero は将来の映像とロボットの行動チャンクを同時に予測し、ゼロショットの視覚運動制御に使う。
+
+<!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-16163"></a>`2026.01` **[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163)** [[プロジェクトページ]](https://research.nvidia.com/labs/dir/cosmos-policy/) [[コード]](https://github.com/NVlabs/cosmos-policy)
+  > 動画拡散モデルを、行動・将来の観測・価値を予測する呼び出し可能な方策へ適応させる。
+
+<!-- mmac-record: {"id": "2504.16054", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[記事]](https://www.physicalintelligence.company/blog/pi05) [[コード]](https://github.com/Physical-Intelligence/openpi)
+  > 異種データでの共同学習により、画像・言語・ロボット状態を連続的な操作行動に変換する。
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 

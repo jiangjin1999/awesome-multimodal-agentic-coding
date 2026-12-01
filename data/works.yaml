@@ -17277,3 +17277,525 @@
     engines:
     - MuJoCo
     - Isaac Sim
+- id: '2610.39664'
+  title: 'EditAgent: Rethinking Agentic Image Editing'
+  date: '2026.10'
+  url: https://arxiv.org/abs/2610.39664
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Routes image edits across specialized tools and compares candidates using local visual evidence and measurable
+      constraints.
+    zh: 将图像编辑分派给专用工具，用局部视觉证据和可测约束比较候选结果。
+    ja: 画像編集を専門ツールに振り分け、局所的な画像の手掛かりと測定可能な条件で候補を比較する。
+  sources:
+  - https://arxiv.org/abs/2610.39664
+  verification:
+    en: '§4: branches from accepted images and compares specialized editors using crops, measurements and deterministic
+      checks. The workflow orchestrates editing tools.'
+    zh: §4：从已接受的图像建立分支，以局部裁剪、测量和确定性检查比较专用编辑工具生成的结果。
+- id: '2608.04436'
+  title: 'ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation'
+  date: '2026.08'
+  url: https://arxiv.org/abs/2608.04436
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Combines search and tool use with native image generation in one trained multimodal policy.
+    zh: 在同一个训练后的多模态策略里组合搜索、工具调用与原生图像生成。
+    ja: 単一の学習済みマルチモーダル方策で、検索、ツール利用、モデル内の画像生成を組み合わせる。
+  sources:
+  - https://arxiv.org/abs/2608.04436
+  - https://github.com/bubble65/EMU-Agentic-PostTrain
+  - https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data
+  verification:
+    en: '§§2–3: the training teacher can call an external image generator. The deployed policy retrieves evidence
+      and produces its own images.'
+    zh: §§2–3：训练教师可调用外部生成器。部署的策略检索证据，再由模型自身生成图像。
+- id: '2603.29602'
+  title: 'IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection'
+  date: '2026.02'
+  url: https://arxiv.org/abs/2603.29602
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Plans multi-turn edits, selects specialized vision tools, and uses expert feedback to preserve earlier changes.
+    zh: 规划多轮图像编辑，调用专用视觉工具，借助专家反馈保留之前的改动。
+    ja: 複数ターンの画像編集を計画し、専門の視覚ツールと評価モデルを用いて既存の変更を保つ。
+  sources:
+  - https://arxiv.org/abs/2603.29602
+  - https://github.com/hackermmzz/IMAGAgent
+  verification:
+    en: '§III: a constraint-aware planner schedules retrieval, segmentation, detection and editing. Expert judgments
+      guide another tool-chain choice.'
+    zh: §III：约束规划器编排检索、分割、检测与编辑，专家模型的审查用于调整下一轮工具链。
+- id: '2303.04671'
+  title: 'Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models'
+  date: '2023.03'
+  url: https://arxiv.org/abs/2303.04671
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses a language model to select and chain visual models for drawing, editing, and answering questions over
+      multiple turns.
+    zh: 由语言模型选择并串联视觉模型，多轮完成绘图、编辑与问答。
+    ja: 言語モデルで視覚モデルを選択・連結し、対話を重ねながら描画、編集、質問応答を行う。
+  sources:
+  - https://arxiv.org/abs/2303.04671
+  - https://github.com/microsoft/TaskMatrix/blob/main/visual_chatgpt.py
+  verification:
+    en: '§§3–4: a prompt manager exposes model descriptions and passes paths and text outputs between tools during
+      multi-turn interactions.'
+    zh: §§3–4：提示管理器提供各模型说明，并在多轮交互中传递文件路径和工具返回的文本。
+- id: res:qwen-image-edit-2511
+  title: Qwen-Image-Edit-2511
+  date: '2025.12'
+  url: https://huggingface.co/Qwen/Qwen-Image-Edit-2511
+  section: '2.1'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Edits an image from text instructions or combines multiple image references while preserving subject appearance.
+    zh: 根据文字指令进行图像编辑，也支持结合多张参考图并保留主体外观。
+    ja: テキスト指示で画像を編集し、複数の参照画像を使って被写体の外見を保った合成も行う。
+  sources:
+  - https://huggingface.co/Qwen/Qwen-Image-Edit-2511
+- id: res:flux-2
+  title: FLUX.2
+  date: '2025.11'
+  url: https://bfl.ai/announcements/flux-2
+  section: '2.1'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Generates or edits images from text and multiple visual references for subject, style, and composition.
+    zh: 结合文字和多张参考图生成或编辑图像，可分别参考主体、风格和构图。
+    ja: テキストと複数の参照画像から画像を生成・編集し、被写体、スタイル、構図を参照できる。
+  sources:
+  - https://bfl.ai/announcements/flux-2
+  - https://help.bfl.ai/articles/6546682167-what-is-multi-reference-editing
+- id: '2611.20535'
+  title: 'VAHBench: A Harness Benchmark for Agentic Long-Video Generation'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.20535
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks full video-production agents with shared generators and separately grades deliveries and production
+      traces.
+    zh: 用共享生成工具评测完整视频制作 Agent，分别评价成片与制作轨迹。
+    ja: 共通の生成ツールで動画制作エージェントを評価し、納品動画と制作過程を分けて採点する。
+  sources:
+  - https://arxiv.org/abs/2611.20535
+  verification:
+    en: '§§3–4: the video branch scores completeness and basic quality; process evidence is evaluated from tool traces
+      and verifiable claims. The scorer is separate from the production runtime.'
+    zh: §§3–4：视频分支评完整度和基础质量，流程分支看工具轨迹和可验证声明。评分器独立于制作运行。
+- id: '2611.20688'
+  title: 'VIVID: A Visual Harness for Agentic Video Editing'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.20688
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: Lets coding agents inspect audiovisual evidence, run timeline edits, and revise from checks on the rendered
+      output.
+    zh: 让编程 Agent 检索视听证据、执行时间线编辑，再根据成片检查结果修订。
+    ja: コーディングエージェントが映像・音声の手掛かりを調べ、タイムラインを編集し、書き出し結果を確認して修正する。
+  sources:
+  - https://arxiv.org/abs/2611.20688
+  - https://github.com/yuwenhan07/VIVID
+  verification:
+    en: '§3.2: agents retrieve versioned media evidence, execute edits with native code or editing utilities, review
+      the rendered result and iterate. §4 tests removing this output-feedback loop.'
+    zh: §3.2：Agent 调取带版本的媒体证据，用原生代码或编辑工具执行修改，检查渲染后再迭代。§4 包含移除产物反馈的消融。
+- id: '2611.37359'
+  title: 'MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.37359
+  section: '2.2'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Renders executable scene changes as video and retrieves past appearance through world and object coordinates.
+    zh: 将可执行场景的变化渲染成视频，并以世界坐标和物体坐标检索历史外观。
+    ja: 実行可能なシーンの変化を動画に描画し、世界座標と物体座標を使って過去の見え方を取り出す。
+  sources:
+  - https://arxiv.org/abs/2611.37359
+  - https://dantargaryen.github.io/memorenderer-project-page/
+  verification:
+    en: '§3: geometry buffers and coordinate-aligned observations condition the video renderer. The rendering module
+      is separate from the coding agent that changes the world.'
+    zh: §3：几何缓冲和坐标对齐的历史观测作为视频渲染器的条件。修改世界的编程 Agent 与渲染模块分开。
+  see_also:
+  - '2.4'
+- id: '2606.07636'
+  title: 'Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing'
+  date: '2026.05'
+  url: https://arxiv.org/abs/2606.07636
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Coordinates footage retrieval, editing research, and timeline execution through inspectable intermediate artifacts.
+    zh: 以可检查的中间产物串联素材检索、剪辑分析与时间线执行。
+    ja: 検査可能な中間成果物を介して、素材検索、編集方針の検討、タイムラインの実行を連携させる。
+  sources:
+  - https://arxiv.org/abs/2606.07636
+  - https://github.com/idwts/Crayotter
+  verification:
+    en: §3 defines contracts for source assets, timeline edits, rendered previews and tool logs in an open-source
+      demo workflow.
+    zh: §3 给出开源演示的素材、时间线修改、渲染预览及工具日志契约。
+- id: res:ltx-2-3
+  title: LTX-2.3
+  date: '2026.03'
+  url: https://huggingface.co/Lightricks/LTX-2.3
+  section: '2.2'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Generates synchronized audio and video, with a retake pipeline that regenerates a selected time range.
+    zh: 生成同步音视频，并支持对已有视频的指定时间段重新生成。
+    ja: 音声と映像を同期して生成し、既存動画の指定区間だけを作り直せる。
+  sources:
+  - https://huggingface.co/Lightricks/LTX-2.3
+  - https://github.com/Lightricks/LTX-2/blob/main/packages/ltx-pipelines/src/ltx_pipelines/retake.py
+- id: '2606.08402'
+  title: 'SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration'
+  date: '2026.06'
+  url: https://arxiv.org/abs/2606.08402
+  section: '2.3'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: Builds editable Blender scenes from a single image by composing object-generation tools and refining the rendered
+      layout.
+    zh: 从单张图片调用物体生成工具拼出可编辑 Blender 场景，并对照渲染结果调整布局。
+    ja: 単一画像から物体生成ツールで編集可能な Blender シーンを組み立て、描画を確認しながら配置を修正する。
+  sources:
+  - https://arxiv.org/abs/2606.08402
+  - https://jhkim0759.github.io/projects/SceneConductor/
+  - https://github.com/jhkim0759/SceneConductor
+  verification:
+    en: '§§3.1–3.3: segmentation and generated meshes initialize the scene; a specialist observes the rerendered scene
+      and masks and updates sub-scene configurations across iterations.'
+    zh: §§3.1–3.3：分割和生成的网格用于初始化。专用 Agent 查看更新后的渲染和掩码，再迭代修改子场景配置。
+  see_also:
+  - '1.5'
+- id: res:trellis-2
+  title: 'TRELLIS.2: Native and Compact Structured Latents for 3D Generation'
+  date: '2025.12'
+  url: https://microsoft.github.io/TRELLIS.2/
+  section: '2.3'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Converts reference images to textured meshes with explicit physically based material channels.
+    zh: 把参考图转为带纹理的网格，可分别导出基于物理的材质通道。
+    ja: 参照画像からテクスチャ付きメッシュを生成し、物理ベースの材質チャンネルを個別に扱える。
+  sources:
+  - https://microsoft.github.io/TRELLIS.2/
+  - https://github.com/microsoft/TRELLIS.2
+  - https://huggingface.co/microsoft/TRELLIS.2-4B
+- id: '2511.16624'
+  title: 'SAM 3D: 3Dfy Anything in Images'
+  date: '2025.11'
+  url: https://arxiv.org/abs/2511.16624
+  section: '2.3'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Reconstructs an object’s 3D shape, texture, and placement from a single image and object mask.
+    zh: 输入单张图片及物体掩码，重建物体的三维形状、纹理和摆放。
+    ja: 単一画像と物体マスクから、対象の三次元形状、テクスチャ、配置を復元する。
+  sources:
+  - https://arxiv.org/abs/2511.16624
+  - https://github.com/facebookresearch/sam-3d-objects
+- id: '2502.06608'
+  title: 'TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models'
+  date: '2025.02'
+  url: https://arxiv.org/abs/2502.06608
+  section: '2.3'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Generates a mesh of an isolated object from a reference image using a latent rectified-flow model.
+    zh: 通过潜空间整流流模型，根据参考图生成独立物体的三维网格。
+    ja: 潜在空間の整流フローモデルで、参照画像から単体物体の三次元メッシュを生成する。
+  sources:
+  - https://arxiv.org/abs/2502.06608
+  - https://github.com/VAST-AI-Research/TripoSG
+- id: '2607.07534'
+  title: Infinite Worlds with Versatile Interactions
+  date: '2026.07'
+  url: https://arxiv.org/abs/2607.07534
+  section: '2.4'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: LingBot-World 2.0 streams action-conditioned world video and offers pilot and director interfaces for character
+      control and scene changes.
+    zh: LingBot-World 2.0 流式生成动作条件世界视频，并提供角色操控和场景变化的驾驶与导演接口。
+    ja: LingBot-World 2.0 は行動条件付きの世界映像を連続生成し、キャラクター操作と場面変更のための操縦・演出インターフェースを備える。
+  sources:
+  - https://arxiv.org/abs/2607.07534
+  - https://technology.robbyant.com/lingbot-world-v2
+  - https://github.com/Robbyant/lingbot-world-v2
+  verification:
+    en: '§§3–4: causal generation and an interaction harness expose low-level controls and higher-level video world
+      interventions. Video consistency is the reported model behavior.'
+    zh: §§3–4：因果生成与交互框架提供底层操控及更高层的世界视频干预。论文报告的是生成视频行为。
+- id: '2606.17730'
+  title: 'ActWorld: From Explorable to Interactive World Model via Action-Aware Memory'
+  date: '2026.06'
+  url: https://arxiv.org/abs/2606.17730
+  section: '2.4'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Models navigation and object interactions from keyboard and mouse actions using action-aware memory.
+    zh: 根据键鼠指令生成导航及物体交互，并用动作感知记忆维持上下文。
+    ja: キーボードとマウスの操作から移動や物体との相互作用を生成し、行動を考慮した記憶で文脈を保つ。
+  sources:
+  - https://arxiv.org/abs/2606.17730
+  - https://interactwm.github.io/ActWorld/
+  verification:
+    en: '§§3–4: high-level interaction memories complement recent frames, with navigation and interaction checked
+      together in I-Bench.'
+    zh: §§3–4：高层交互记忆补充近期帧，在 I-Bench 共同检查导航和物体交互。
+- id: '2604.21686'
+  title: 'WorldMark: A Unified Benchmark Suite for Interactive Video World Models'
+  date: '2026.04'
+  url: https://arxiv.org/abs/2604.21686
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Evaluates interactive video world models under a shared action interface, including controllability and world
+      consistency.
+    zh: 用统一动作接口评测交互式视频世界模型，检查动作可控性及世界一致性。
+    ja: 共通の行動インターフェースでインタラクティブ動画世界モデルを評価し、操作への追従性と世界の一貫性を測る。
+  sources:
+  - https://arxiv.org/abs/2604.21686
+  - https://alayalab.github.io/WorldMark/
+  - https://github.com/AlayaLab/WorldMark
+  verification:
+    en: §3 separates image, action and evaluation components, and translates comparable tasks to model-specific controls.
+    zh: §3 分开图像、动作与评测组件，将可比较的任务约束转换为各模型支持的控制形式。
+- id: '2402.15391'
+  title: 'Genie: Generative Interactive Environments'
+  date: '2024.02'
+  url: https://arxiv.org/abs/2402.15391
+  section: '2.4'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Learns latent actions from unlabeled videos and uses them to advance an image-prompted interactive environment.
+    zh: 从无标注视频学习潜在动作，用这些动作推进由图片初始化的交互环境。
+    ja: ラベルなし動画から潜在行動を学習し、画像で初期化したインタラクティブ環境をその行動で進める。
+  sources:
+  - https://arxiv.org/abs/2402.15391
+  verification:
+    en: §3 combines a video tokenizer, latent action model and dynamics model. The paper documents the learned interface;
+      this record does not claim a public checkpoint.
+    zh: §3 组合视频 tokenizer、潜在动作模型和动力学模型。论文阐明了交互接口，公开权重未核实。
+- id: '2303.08128'
+  title: 'ViperGPT: Visual Inference via Python Execution for Reasoning'
+  date: '2023.03'
+  url: https://arxiv.org/abs/2303.08128
+  section: '2.5'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Generates Python that composes visual model calls and executes it for image and video reasoning.
+    zh: 生成并执行组合视觉模型调用的 Python 程序，用于图像与视频推理。
+    ja: 視覚モデルの呼び出しを組み合わせた Python を生成・実行し、画像や動画について推論する。
+  sources:
+  - https://arxiv.org/abs/2303.08128
+  - https://viper.cs.columbia.edu/
+  - https://github.com/cvlab-columbia/viper
+  verification:
+    en: '§3: code uses a perception API and executes to answer a query. The reported procedure does not require rewriting
+      the program from an observed failure.'
+    zh: §3：代码调用感知接口，执行以回答问题。论文流程未要求根据观察到的失败回写程序。
+- id: '2611.35306'
+  title: 'RoboTrack: Point Tracking for Real-World Robotic Manipulation'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.35306
+  section: '2.5'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks point tracking for manipulation and releases a tracker trained on synthetic robot videos.
+    zh: 评测操作视频中的点跟踪，并发布用合成机器人视频训练的跟踪器。
+    ja: ロボット操作動画で点追跡を評価し、合成ロボット動画で学習した追跡モデルを公開する。
+  sources:
+  - https://arxiv.org/abs/2611.35306
+  - https://github.com/allenai/robotrack
+  - https://huggingface.co/allenai/RoboTracker
+  - https://huggingface.co/datasets/allenai/RoboTrack-Bench
+  - https://huggingface.co/datasets/allenai/RoboTrack-15M
+  verification:
+    en: §§3–4 separate annotated real-video evaluation and synthetic training. The released predictor returns point
+      trajectories.
+    zh: §§3–4 将实拍视频的标注评测与合成训练数据分开。发布的模型输出点轨迹。
+- id: '2511.10647'
+  title: 'Depth Anything 3: Recovering the Visual Space from Any Views'
+  date: '2025.11'
+  url: https://arxiv.org/abs/2511.10647
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Estimates consistent depth and camera geometry from arbitrary views, with optional known poses.
+    zh: 从任意视图估计一致的深度和相机几何，也可接收已知相机位姿。
+    ja: 任意の視点画像から一貫した奥行きとカメラ幾何を推定し、既知の姿勢も条件として使える。
+  sources:
+  - https://arxiv.org/abs/2511.10647
+  - https://depth-anything-3.github.io/
+  - https://github.com/ByteDance-Seed/Depth-Anything-3
+- id: '2503.11651'
+  title: 'VGGT: Visual Geometry Grounded Transformer'
+  date: '2025.03'
+  url: https://arxiv.org/abs/2503.11651
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Predicts camera parameters, depth, point maps, and point tracks from one or more images in one forward pass.
+    zh: 从一张或多张图像一次前向预测相机参数、深度、点图和点轨迹。
+    ja: 一枚または複数の画像から、一度の順伝播でカメラパラメータ、深度、点マップ、点軌跡を推定する。
+  sources:
+  - https://arxiv.org/abs/2503.11651
+  - https://github.com/facebookresearch/vggt
+- id: '2611.35981'
+  title: 'Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.35981
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: Switches between VLA calls and generated robot programs from live observations without losing the current
+      subgoal.
+    zh: 根据实时观测在 VLA 调用和生成的机器人程序间切换，并保持当前子目标。
+    ja: 現在のサブゴールを保ったまま、実行時の観測に基づいて VLA と生成したロボットプログラムを切り替える。
+  sources:
+  - https://arxiv.org/abs/2611.35981
+  verification:
+    en: '§§3.2–3.3 and Appendix: execution reviews use fresh images and robot state, then change the next policy call
+      or generated program. Policy history is preserved selectively across handoffs. Evidence comes from simulation.'
+    zh: §§3.2–3.3及附录：执行复查读取新图像及机器人状态，再调整下一次策略调用或生成程序。切换时有选择地保留策略历史。证据来自仿真。
+  see_also:
+  - '3.1'
+- id: '2611.32245'
+  title: 'VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation'
+  date: '2026.11'
+  url: https://arxiv.org/abs/2611.32245
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Profiles the swept volume of frozen VLA skills, then checks and repairs incompatible handoffs.
+    zh: 测出冻结 VLA 技能的扫掠体积，以此检测并修复不兼容的技能交接。
+    ja: 固定した VLA スキルの掃引体積を測り、互換性のないスキル間の接続を検出して修復する。
+  sources:
+  - https://arxiv.org/abs/2611.32245
+  - https://jiajiezhang7.github.io/skill-envelopes/
+  verification:
+    en: '§§III–V: geometric checks and RGB-D estimates support a division of labor between learned skills and fixed
+      recovery primitives. The online loop is tested in simulation; verified code synthesis and hardware deployment
+      are described as follow-up.'
+    zh: §§III–V：几何检查和 RGB-D 估计支持学习技能与固定恢复原语分工。在线循环在仿真中测试，核验后代码生成及实机部署属于后续工作。
+- id: '2601.16163'
+  title: 'Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning'
+  date: '2026.01'
+  url: https://arxiv.org/abs/2601.16163
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Adapts video diffusion into a callable policy that predicts actions, future observations, and values.
+    zh: 将视频扩散模型适配为可调用策略，预测动作、未来观测和价值。
+    ja: 動画拡散モデルを、行動・将来の観測・価値を予測する呼び出し可能な方策へ適応させる。
+  sources:
+  - https://arxiv.org/abs/2601.16163
+  - https://research.nvidia.com/labs/dir/cosmos-policy/
+  - https://github.com/NVlabs/cosmos-policy
+  verification:
+    en: §4 trains the three outputs in a shared model; §4.3 uses future predictions and values for action selection.
+    zh: §4 在共享模型内训练三类输出，§4.3 使用未来预测和价值来选取动作。
+- id: '2602.15922'
+  title: World Action Models are Zero-shot Policies
+  date: '2026.02'
+  url: https://arxiv.org/abs/2602.15922
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: DreamZero jointly predicts future video and robot action chunks for zero-shot visuomotor control.
+    zh: DreamZero 联合预测未来视频和机器人动作块，用于零样本视觉运动控制。
+    ja: DreamZero は将来の映像とロボットの行動チャンクを同時に予測し、ゼロショットの視覚運動制御に使う。
+  sources:
+  - https://arxiv.org/abs/2602.15922
+  - https://dreamzero0.github.io/
+  - https://github.com/dreamzero0/dreamzero
+  - https://huggingface.co/GEAR-Dreams/DreamZero-DROID
+  verification:
+    en: §§3–5 couple video and action predictions and report hardware generalization. The original release provides
+      policy serving code and embodiment-specific checkpoints.
+    zh: §§3–5 联合预测视频与动作并报告实机泛化。作者发布策略服务代码及面向特定机器人配置的权重。
+- id: '2504.16054'
+  title: 'π0.5: a Vision-Language-Action Model with Open-World Generalization'
+  date: '2025.04'
+  url: https://arxiv.org/abs/2504.16054
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Maps images, language, and robot state to continuous manipulation actions using heterogeneous co-training.
+    zh: 利用异构训练数据联合训练，将图像、语言与机器人状态映射为连续操作动作。
+    ja: 異種データでの共同学習により、画像・言語・ロボット状態を連続的な操作行動に変換する。
+  sources:
+  - https://arxiv.org/abs/2504.16054
+  - https://www.physicalintelligence.company/blog/pi05
+  - https://github.com/Physical-Intelligence/openpi
+  verification:
+    en: §§IV–V distinguish co-training from real-home evaluation. The openpi release documents the base and embodiment-specific
+      checkpoints.
+    zh: §§IV–V 区分联合训练与真实家庭环境评测。openpi 提供基础权重及面向特定机器人配置的检查点。

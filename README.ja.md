@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-720-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-748-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -53,12 +53,12 @@
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (44)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (12)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
-  - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (4)
-  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (13)
-  - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (11)
-  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (13)
-  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (7)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (15)
+  - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
+  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (18)
+  - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
+  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (17)
+  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (11)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (20)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (107)
   - [3.2 シミュレータ構築](#s3-2) (72)
@@ -1354,7 +1354,7 @@
 - <a id="paper-res-zoo-developer-tools"></a>**[Zoo developer tools](https://docs.zoo.dev/docs)** [[ドキュメント]](https://zoo.dev/docs/developer-tools/mcp)
   > 言語で指示する KCL ワークフローを、幾何実行、スナップショット、検査、デバッグにつなぐ。
 
-*関連:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462)
+*関連:* [BWM-Forge](#paper-2611-16221) · [MAGPIE](#paper-2611-32462) · [SceneConductor](#paper-2606-08402)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -1705,6 +1705,11 @@
 - <a id="paper-2611-32462"></a>`2026.11` **[MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction](https://arxiv.org/abs/2611.32462)**
   > 幾何とレンダリングのフィードバックで実行可能な Blender の簡易シーンを修正し、複数の参照画像から構図を保った画像を生成する。
 
+<!-- mmac-record: {"id": "2610.39664", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-39664"></a>`2026.10` **[EditAgent: Rethinking Agentic Image Editing](https://arxiv.org/abs/2610.39664)**
+  > 画像編集を専門ツールに振り分け、局所的な画像の手掛かりと測定可能な条件で候補を比較する。
+
 <!-- mmac-record: {"id": "2610.32120", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-32120"></a>`2026.10` **[ImageRSI: Verification-Driven Recursive Self-Improvement for Agentic Image Generation](https://arxiv.org/abs/2610.32120)**
@@ -1715,7 +1720,32 @@
 - <a id="paper-2610-07250"></a>`2026.10` **[Internalizing Agent Experience into Diffusion Model Weights via On-Policy Context Distillation](https://arxiv.org/abs/2610.07250)** [[コード]](https://github.com/Yummytanmo/D-OPCD-CoEvolution)
   > 画像検証のフィードバックで拡散モデルのプロンプトを修正し、文章のスキルを進化させる。一部の経験を生成器へ蒸留した後、エージェントの手順を再調整する。
 
+<!-- mmac-record: {"id": "2608.04436", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-04436"></a>`2026.08` **[ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation](https://arxiv.org/abs/2608.04436)** [[コード]](https://github.com/bubble65/EMU-Agentic-PostTrain) [[データセット]](https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data)
+  > 単一の学習済みマルチモーダル方策で、検索、ツール利用、モデル内の画像生成を組み合わせる。
+
+<!-- mmac-record: {"id": "2603.29602", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2603-29602"></a>`2026.02` **[IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection](https://arxiv.org/abs/2603.29602)** [[コード]](https://github.com/hackermmzz/IMAGAgent)
+  > 複数ターンの画像編集を計画し、専門の視覚ツールと評価モデルを用いて既存の変更を保つ。
+
+<!-- mmac-record: {"id": "2303.04671", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-04671"></a>`2023.03` **[Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models](https://arxiv.org/abs/2303.04671)** [[コード]](https://github.com/microsoft/TaskMatrix/blob/main/visual_chatgpt.py)
+  > 言語モデルで視覚モデルを選択・連結し、対話を重ねながら描画、編集、質問応答を行う。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "res:qwen-image-edit-2511", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-qwen-image-edit-2511"></a>`2025.12` **[Qwen-Image-Edit-2511](https://huggingface.co/Qwen/Qwen-Image-Edit-2511)**
+  > テキスト指示で画像を編集し、複数の参照画像を使って被写体の外見を保った合成も行う。
+
+<!-- mmac-record: {"id": "res:flux-2", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-flux-2"></a>`2025.11` **[FLUX.2](https://bfl.ai/announcements/flux-2)** [[プロジェクトページ]](https://help.bfl.ai/articles/6546682167-what-is-multi-reference-editing)
+  > テキストと複数の参照画像から画像を生成・編集し、被写体、スタイル、構図を参照できる。
 
 <!-- mmac-record: {"id": "res:know-then-draw-a-new-learning-paradigm-for-visual-generation", "scope": "Resource", "primary": "2.1", "stage": 2, "type": "resource"} -->
 
@@ -1746,10 +1776,20 @@
 - <a id="paper-2611-16748"></a>`2026.11` **[PhysLoop: Harnessing LLMs’ Physics Awareness for Self-Improving Video Generation Models](https://arxiv.org/abs/2611.16748)** [[プロジェクトページ]](https://chenyx24.github.io/PhysLoop-site/) [[コード]](https://github.com/DAGroup-PKU/PhysLoop)
   > コーディングエージェントが実行可能なシミュレーションシーンを構築し、画像と状態のフィードバックに基づいてシーンや動画モデルの入力を修正し、制御可能な動画生成と局所修復を行う。
 
+<!-- mmac-record: {"id": "2611.20535", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20535"></a>`2026.11` **[VAHBench: A Harness Benchmark for Agentic Long-Video Generation](https://arxiv.org/abs/2611.20535)**
+  > 共通の生成ツールで動画制作エージェントを評価し、納品動画と制作過程を分けて採点する。
+
 <!-- mmac-record: {"id": "2611.04418", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04418"></a>`2026.11` **[VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](https://arxiv.org/abs/2611.04418)** [[コード]](https://github.com/LRuca/VidUEU-Agent) [[データセット]](https://huggingface.co/datasets/Lruca/VidUEU100k)
   > 視覚ツールと VLM の検査を組み合わせ、動画から追跡可能な理解・編集・統合タスクの指示を 10 万件作る。下流の訓練結果から抽出と振り分けを調整する。
+
+<!-- mmac-record: {"id": "2611.20688", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-20688"></a>`2026.11` **[VIVID: A Visual Harness for Agentic Video Editing](https://arxiv.org/abs/2611.20688)** [[コード]](https://github.com/yuwenhan07/VIVID)
+  > コーディングエージェントが映像・音声の手掛かりを調べ、タイムラインを編集し、書き出し結果を確認して修正する。
 
 <!-- mmac-record: {"id": "2611.16217", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
@@ -1776,7 +1816,22 @@
 - <a id="paper-2607-16355"></a>`2026.07` **[PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation](https://arxiv.org/abs/2607.16355)**
   > 実行可能な物理プログラムの生成、シミュレーション、段階的な視覚検証、対象を絞ったプログラム修復を閉ループにする。
 
+<!-- mmac-record: {"id": "2606.07636", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-07636"></a>`2026.05` **[Crayotter: Traceable Multi-Agent Workflows for Long-Form Video Editing](https://arxiv.org/abs/2606.07636)** [[コード]](https://github.com/idwts/Crayotter)
+  > 検査可能な中間成果物を介して、素材検索、編集方針の検討、タイムラインの実行を連携させる。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2611.37359", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-37359"></a>`2026.11` **[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359)** [[プロジェクトページ]](https://dantargaryen.github.io/memorenderer-project-page/)
+  > 実行可能なシーンの変化を動画に描画し、世界座標と物体座標を使って過去の見え方を取り出す。
+
+<!-- mmac-record: {"id": "res:ltx-2-3", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-ltx-2-3"></a>`2026.03` **[LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3)** [[コード]](https://github.com/Lightricks/LTX-2/blob/main/packages/ltx-pipelines/src/ltx_pipelines/retake.py)
+  > 音声と映像を同期して生成し、既存動画の指定区間だけを作り直せる。
 
 <!-- mmac-record: {"id": "res:bernini", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
 
@@ -1804,7 +1859,27 @@
 
 ### 2.3 3D 生成モデル × 3D アセット・シーン
 
+<!-- mmac-record: {"id": "2606.08402", "scope": "Core", "primary": "2.3", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-08402"></a>`2026.06` **[SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration](https://arxiv.org/abs/2606.08402)** [[プロジェクトページ]](https://jhkim0759.github.io/projects/SceneConductor/) [[コード]](https://github.com/jhkim0759/SceneConductor)
+  > 単一画像から物体生成ツールで編集可能な Blender シーンを組み立て、描画を確認しながら配置を修正する。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "res:trellis-2", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-trellis-2"></a>`2025.12` **[TRELLIS.2: Native and Compact Structured Latents for 3D Generation](https://microsoft.github.io/TRELLIS.2/)** [[コード]](https://github.com/microsoft/TRELLIS.2) [[モデル]](https://huggingface.co/microsoft/TRELLIS.2-4B)
+  > 参照画像からテクスチャ付きメッシュを生成し、物理ベースの材質チャンネルを個別に扱える。
+
+<!-- mmac-record: {"id": "2511.16624", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-16624"></a>`2025.11` **[SAM 3D: 3Dfy Anything in Images](https://arxiv.org/abs/2511.16624)** [[コード]](https://github.com/facebookresearch/sam-3d-objects)
+  > 単一画像と物体マスクから、対象の三次元形状、テクスチャ、配置を復元する。
+
+<!-- mmac-record: {"id": "2502.06608", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2502-06608"></a>`2025.02` **[TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models](https://arxiv.org/abs/2502.06608)** [[コード]](https://github.com/VAST-AI-Research/TripoSG)
+  > 潜在空間の整流フローモデルで、参照画像から単体物体の三次元メッシュを生成する。
 
 <!-- mmac-record: {"id": "res:dynamesh", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
 
@@ -1914,7 +1989,27 @@
 - <a id="paper-2610-40339"></a>`2026.10` **[Wizard: Manipulate Any World in Real Time via Agentic Control](https://arxiv.org/abs/2610.40339)** [[プロジェクトページ]](https://wyzardwu.github.io/wizard/)
   > 明示的なゲーム状態の周囲に形状、骨格、動作、動画の生成ツールを編成する。エージェントが制御する視覚代理が描画を動かし、ゲーム機構は独立した制御器が維持する。
 
+<!-- mmac-record: {"id": "2604.21686", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2604-21686"></a>`2026.04` **[WorldMark: A Unified Benchmark Suite for Interactive Video World Models](https://arxiv.org/abs/2604.21686)** [[プロジェクトページ]](https://alayalab.github.io/WorldMark/) [[コード]](https://github.com/AlayaLab/WorldMark)
+  > 共通の行動インターフェースでインタラクティブ動画世界モデルを評価し、操作への追従性と世界の一貫性を測る。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2607.07534", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-07534"></a>`2026.07` **[Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534)** [[プロジェクトページ]](https://technology.robbyant.com/lingbot-world-v2) [[コード]](https://github.com/Robbyant/lingbot-world-v2)
+  > LingBot-World 2.0 は行動条件付きの世界映像を連続生成し、キャラクター操作と場面変更のための操縦・演出インターフェースを備える。
+
+<!-- mmac-record: {"id": "2606.17730", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-17730"></a>`2026.06` **[ActWorld: From Explorable to Interactive World Model via Action-Aware Memory](https://arxiv.org/abs/2606.17730)** [[プロジェクトページ]](https://interactwm.github.io/ActWorld/)
+  > キーボードとマウスの操作から移動や物体との相互作用を生成し、行動を考慮した記憶で文脈を保つ。
+
+<!-- mmac-record: {"id": "2402.15391", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2402-15391"></a>`2024.02` **[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
+  > ラベルなし動画から潜在行動を学習し、画像で初期化したインタラクティブ環境をその行動で進める。
 
 <!-- mmac-record: {"id": "res:cosmos3-nano-sim-auto", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
 
@@ -1936,12 +2031,19 @@
 - <a id="paper-res-worldfoundry"></a>**[WorldFoundry](https://arxiv.org/abs/2611.10771)** [[コード]](https://github.com/OpenEnvision/WorldFoundry)
   > 各モデルの入力、実行条件、出力を統一した推論・評価手順へ接続し、準備が整った状態と評価対象としての適格性を明確に分ける。
 
+*関連:* [MemoRenderer](#paper-2611-37359)
+
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
 <a id="section-5-1"></a>
 <a id="s2-5"></a>
 
 ### 2.5 知覚モデル × シーン理解・再構成
+
+<!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[コード]](https://github.com/allenai/robotrack) [[モデル]](https://huggingface.co/allenai/RoboTracker) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
+  > ロボット操作動画で点追跡を評価し、合成ロボット動画で学習した追跡モデルを公開する。
 
 <!-- mmac-record: {"id": "2611.06083", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
@@ -1958,12 +2060,27 @@
 - <a id="paper-2610-28354"></a>`2026.10` **[S-Agent 2.0: Spatial Reasoning with a General Coding Agent](https://arxiv.org/abs/2610.28354)** [[コード]](https://github.com/Ropedia/S-Agent-2.0) [[プロジェクトページ]](https://ropedia.github.io/S-Agent-2.0)
   > 汎用コーディングエージェントに固定の知覚ツール、編集可能な場面記憶、幾何学的根拠を持つ測定値を与え、空間質問に答える前に証拠を検査・修正させる。
 
+<!-- mmac-record: {"id": "2303.08128", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2303-08128"></a>`2023.03` **[ViperGPT: Visual Inference via Python Execution for Reasoning](https://arxiv.org/abs/2303.08128)** [[プロジェクトページ]](https://viper.cs.columbia.edu/) [[コード]](https://github.com/cvlab-columbia/viper)
+  > 視覚モデルの呼び出しを組み合わせた Python を生成・実行し、画像や動画について推論する。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2511-10647"></a>`2025.11` **[Depth Anything 3: Recovering the Visual Space from Any Views](https://arxiv.org/abs/2511.10647)** [[プロジェクトページ]](https://depth-anything-3.github.io/) [[コード]](https://github.com/ByteDance-Seed/Depth-Anything-3)
+  > 任意の視点画像から一貫した奥行きとカメラ幾何を推定し、既知の姿勢も条件として使える。
 
 <!-- mmac-record: {"id": "2511.16719", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2511-16719"></a>`2025.11` **[SAM 3: Segment Anything with Concepts](https://arxiv.org/abs/2511.16719)** [[コード]](https://github.com/facebookresearch/sam3) [[モデル]](https://huggingface.co/facebook/sam3)
   > テキストや画像の例で指定した概念に該当する全インスタンスを分割し、動画内で追跡する。
+
+<!-- mmac-record: {"id": "2503.11651", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2503-11651"></a>`2025.03` **[VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/abs/2503.11651)** [[コード]](https://github.com/facebookresearch/vggt)
+  > 一枚または複数の画像から、一度の順伝播でカメラパラメータ、深度、点マップ、点軌跡を推定する。
 
 <!-- mmac-record: {"id": "res:gen4p", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -1999,6 +2116,16 @@
 - <a id="paper-2611-05275"></a>`2026.11` **[Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems](https://arxiv.org/abs/2611.05275)** [[コード]](https://github.com/InfRec-Cardinal/route-anything) [[データセット]](https://huggingface.co/datasets/Lance1573/route-anything-data)
   > 統一した品質・費用の基準で異種モデルとロボット方策の選択を研究する。場面に応じた固定方策の選択で推論時間を減らせるが、選んだ方策自体は修正しない。
 
+<!-- mmac-record: {"id": "2611.35981", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-35981"></a>`2026.11` **[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)**
+  > 現在のサブゴールを保ったまま、実行時の観測に基づいて VLA と生成したロボットプログラムを切り替える。
+
+<!-- mmac-record: {"id": "2611.32245", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-32245"></a>`2026.11` **[VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245)** [[プロジェクトページ]](https://jiajiezhang7.github.io/skill-envelopes/)
+  > 固定した VLA スキルの掃引体積を測り、互換性のないスキル間の接続を検出して修復する。
+
 <!-- mmac-record: {"id": "2610.19677", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-19677"></a>`2026.10` **[ACRO: Actor–Critic Rollout Orchestration](https://arxiv.org/abs/2610.19677)**
@@ -2032,6 +2159,21 @@
   > 場面の接地、空間質問、視覚的アフォーダンスのツールを既存の運動計画スキルと組み合わせ、失敗後に物体地図を更新してツール操作を再試行する。
 
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[プロジェクトページ]](https://dreamzero0.github.io/) [[コード]](https://github.com/dreamzero0/dreamzero) [[モデル]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
+  > DreamZero は将来の映像とロボットの行動チャンクを同時に予測し、ゼロショットの視覚運動制御に使う。
+
+<!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-16163"></a>`2026.01` **[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163)** [[プロジェクトページ]](https://research.nvidia.com/labs/dir/cosmos-policy/) [[コード]](https://github.com/NVlabs/cosmos-policy)
+  > 動画拡散モデルを、行動・将来の観測・価値を予測する呼び出し可能な方策へ適応させる。
+
+<!-- mmac-record: {"id": "2504.16054", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[記事]](https://www.physicalintelligence.company/blog/pi05) [[コード]](https://github.com/Physical-Intelligence/openpi)
+  > 異種データでの共同学習により、画像・言語・ロボット状態を連続的な操作行動に変換する。
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2716,7 +2858,7 @@
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > 場面編集、制御コード、ロボット動作、多視点画像、運動軌跡、接触イベントを公開する。シミュレータの真値と反応制御は、学習型の知覚・計画と区別する。
 
-*関連:* [Meituan-Robotics-0](#paper-2611-08577) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*関連:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

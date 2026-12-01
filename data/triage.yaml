@@ -246,6 +246,14 @@ runs:
   note: Added SceneRig (3.2), Script2Play (1.6), Interactive Visual Gym (1.2), and queued 38 leads. Fixed the RoboDojo
     pilot data link label. Archive title coverage is separate from missing revision feeds. SceneRig is a lead for the
     curated simulator guide.
+- date: '2026-12-01'
+  trigger: sweep
+  covered: Read the three oldest pending papers and one November 30 discovery. Checked 18 arXiv listing pages across nine
+    categories, all 246 titles in the November 30 cs.RO listing, November 17–December 1 revision metadata, HF Daily Papers,
+    author and official project sources, benchmark releases, suggestions, watchlists, and 28 short queries with focused
+    CAD/Blender and physical asset checks.
+  note: Added AMP1, ThinkLocoManip and VABAR (3.1) as backfills and Predictive Code Worlds (3.5) from the newly readable
+    announcement. Queued 43 follow-up leads. Historical revision and source-detail gaps remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -641,23 +649,40 @@ candidates:
   url: https://arxiv.org/abs/2610.34370
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible 3.1 embodied harness. Check interleaving of observations, planning and whole-body control.
+  decision: added
+  note: Grounded whole-body skill and tool selection with camera feedback; no agent-authored executable policy is established
+    in the tested configuration.
+  decided: '2026-12-01'
+  precedent:
+  - '2610.21453'
+  - '2611.34778'
+  - '2611.18562'
 - id: '2611.09892'
   title: On Agentic Manipulation Policies
   url: https://arxiv.org/abs/2611.09892
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.AI, cs.CV, cs.RO)
-  decision: pending
-  note: Possible 3.1 capability evaluation. Compare tool interface with code-generating variants and check experimental
-    setups.
+  decision: added
+  note: Model-written Python executes in the harness and its observations influence subsequent executable robot actions.
+    The cross-reference points to gradient-free experience and code retention.
+  decided: '2026-12-01'
+  precedent:
+  - '2611.34778'
+  - '2610.02788'
+  - '2610.02717'
 - id: '2611.06881'
   title: 'VABAR: A Variational Automation Benchmark for Agentic Robotics'
   url: https://arxiv.org/abs/2611.06881
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible 3.1 capability evaluation. Review the tasks, baseline and which agents run generated programs.
+  decision: added
+  note: A benchmark for procedural task variation and failure diagnostics. Benchmark scores and the companion revision
+    study are distinct; public traces do not fully specify each revision input.
+  decided: '2026-12-01'
+  precedent:
+  - '2607.04434'
+  - '2611.31002'
+  - '2604.09860'
 - id: '2611.09847'
   title: Computer-Use Agents Are Embodied Generalists
   url: https://arxiv.org/abs/2611.09847
@@ -4695,3 +4720,317 @@ candidates:
   decision: pending
   note: Candidate from the monthly fallback; verify dates, project links, actual observations and runtime actions before
     admission.
+- id: '2611.36808'
+  title: 'Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents'
+  url: https://arxiv.org/abs/2611.36808
+  found: '2026-12-01'
+  via: November 30 cs.RO announcement
+  decision: added
+  decided: '2026-12-01'
+  precedent:
+  - '2610.02788'
+  - '2610.02717'
+  - '2611.18562'
+  note: Robot skill code is revised against executed development rollouts with vision-derived measurements. Fault-calibrated
+    world predictions gate runtime rollback.
+- id: '2609.37810'
+  title: 'Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents'
+  url: https://arxiv.org/abs/2609.37810
+  found: '2026-12-01'
+  via: December 1 citation audit; official abstract checked
+  decision: pending
+  note: Verify original experimental evidence for executable world models, transferable skills or agent learning.
+- id: '2609.35047'
+  title: 'EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning'
+  url: https://arxiv.org/abs/2609.35047
+  found: '2026-12-01'
+  via: December 1 citation audit; official abstract checked
+  decision: pending
+  note: Verify original experimental evidence for executable world models, transferable skills or agent learning.
+- id: '2610.00834'
+  title: 'Kepler: Auditable World Models for ARC-AGI-3'
+  url: https://arxiv.org/abs/2610.00834
+  found: '2026-12-01'
+  via: December 1 citation audit; official abstract checked
+  decision: pending
+  note: Verify original experimental evidence for executable world models, transferable skills or agent learning.
+- id: '2606.05395'
+  title: 'VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents'
+  url: https://arxiv.org/abs/2606.05395
+  found: '2026-12-01'
+  via: December 1 citation audit; official abstract checked
+  decision: pending
+  note: Verify original experimental evidence for executable world models, transferable skills or agent learning.
+- id: '2610.11794'
+  title: 'Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks'
+  url: https://arxiv.org/abs/2610.11794
+  found: '2026-12-01'
+  via: December 1 citation audit; official abstract checked
+  decision: pending
+  note: Verify original experimental evidence for executable world models, transferable skills or agent learning.
+- id: '2611.35702'
+  title: 'From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model'
+  url: https://arxiv.org/abs/2611.35702
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36353'
+  title: 'BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction'
+  url: https://arxiv.org/abs/2611.36353
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37053'
+  title: 'EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?'
+  url: https://arxiv.org/abs/2611.37053
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37955'
+  title: 'Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments'
+  url: https://arxiv.org/abs/2611.37955
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35981'
+  title: 'Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2611.35981
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36220'
+  title: 'ARCH3D: Agentic Reconstruction of hierarCHical 3D building models'
+  url: https://arxiv.org/abs/2611.36220
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36784'
+  title: 'SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence'
+  url: https://arxiv.org/abs/2611.36784
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37676'
+  title: Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+  url: https://arxiv.org/abs/2611.37676
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37941'
+  title: 'COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields'
+  url: https://arxiv.org/abs/2611.37941
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.30516'
+  title: 'JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.30516
+  found: '2026-12-01'
+  via: cs.AI-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35306'
+  title: 'RoboTrack: Point Tracking for Real-World Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.35306
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35352'
+  title: 'GeArt: Global Explanation-Based Articulated Object Reconstruction'
+  url: https://arxiv.org/abs/2611.35352
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36394'
+  title: 'ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure'
+  url: https://arxiv.org/abs/2611.36394
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37026'
+  title: 'Revisit with Evidence: Agentic Video Generation with Spatial Memory'
+  url: https://arxiv.org/abs/2611.37026
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37282'
+  title: 'ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos'
+  url: https://arxiv.org/abs/2611.37282
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37359'
+  title: 'MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory'
+  url: https://arxiv.org/abs/2611.37359
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37579'
+  title: Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics
+  url: https://arxiv.org/abs/2611.37579
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35690'
+  title: Endogenous and Exogenous Memory for World Action Models
+  url: https://arxiv.org/abs/2611.35690
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35934'
+  title: 'EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data'
+  url: https://arxiv.org/abs/2611.35934
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36418'
+  title: 'RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation'
+  url: https://arxiv.org/abs/2611.36418
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36564'
+  title: 'LEAP: Lean as Policy for Verifiable Robot Control'
+  url: https://arxiv.org/abs/2611.36564
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36834'
+  title: 'HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation'
+  url: https://arxiv.org/abs/2611.36834
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37041'
+  title: 'RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies'
+  url: https://arxiv.org/abs/2611.37041
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37700'
+  title: 'RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation'
+  url: https://arxiv.org/abs/2611.37700
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2610.27690'
+  title: 'NeoWorld-3: From Pixels to Code-Defined Physical Worlds'
+  url: https://arxiv.org/abs/2610.27690
+  found: '2026-12-01'
+  via: cs.CV-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2608.04842'
+  title: 'RORA: Realistic Object Reconstruction with Articulation'
+  url: https://arxiv.org/abs/2608.04842
+  found: '2026-12-01'
+  via: cs.GR-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36868'
+  title: 'Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation'
+  url: https://arxiv.org/abs/2611.36868
+  found: '2026-12-01'
+  via: cs.LG-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.35798'
+  title: 'RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware'
+  url: https://arxiv.org/abs/2611.35798
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36101'
+  title: 'MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory'
+  url: https://arxiv.org/abs/2611.36101
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36161'
+  title: 'RoboField: Unstructured Scene Generation and Task-Adaptive Simulation'
+  url: https://arxiv.org/abs/2611.36161
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36256'
+  title: 'PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies'
+  url: https://arxiv.org/abs/2611.36256
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36260'
+  title: 'HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA'
+  url: https://arxiv.org/abs/2611.36260
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36361'
+  title: 'SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models'
+  url: https://arxiv.org/abs/2611.36361
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36563'
+  title: 'The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation'
+  url: https://arxiv.org/abs/2611.36563
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.36670'
+  title: 'LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?'
+  url: https://arxiv.org/abs/2611.36670
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.37509'
+  title: How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents
+  url: https://arxiv.org/abs/2611.37509
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.10510'
+  title: 'ReSkill: Selective Self-Improvement for Robot Manipulation'
+  url: https://arxiv.org/abs/2611.10510
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.
+- id: '2611.32683'
+  title: 'DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation'
+  url: https://arxiv.org/abs/2611.32683
+  found: '2026-12-01'
+  via: cs.RO-new.raw November 30 observed listing
+  decision: pending
+  note: Inspect full paper and execution evidence before deciding scope.

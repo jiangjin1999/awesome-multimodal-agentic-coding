@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-716-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-720-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -57,11 +57,11 @@
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (7)
   - [2.6 动作模型 × 机器人操作](#s2-6) (15)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (104)
+  - [3.1 具身框架（Harness）](#s3-1) (107)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (88)
+  - [3.5 训练与能力提升](#s3-5) (89)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -2100,6 +2100,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 让 Qwen3.8-Flash-Next 和 GPT-6 Astra 通过统一接口调用感知与运动工具，运行几何检查，观察动作结果并调整下一步操作。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** ARX AC One
 
+<!-- mmac-record: {"id": "2611.09892", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09892"></a>`2026.11` **[On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892)** [[项目页]](https://apple-aiml-research.github.io/ml-amp/) [[代码]](https://github.com/apple-aiml-research/ml-amp)
+  > 把实时感知与可执行机器人代码结合进通用操作框架。<br>
+  > 🖥️ **仿真** Isaac Sim + MuJoCo · 🦾 **真机** Franka Research 3
+
 <!-- mmac-record: {"id": "2611.27182", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-27182"></a>`2026.11` **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)**
@@ -2370,6 +2376,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 将快速机器人执行与异步模型判断、路径选择分离，在策略返回边界通过视觉结果检查协调固定代码策略和动作模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
+<!-- mmac-record: {"id": "2610.34370", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-34370"></a>`2026.10` **[ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation](https://arxiv.org/abs/2610.34370)**
+  > 协调移动与操作工具，并回看相机关键帧以恢复失败的子任务。<br>
+  > 🦾 **真机** Lenovo BOT MX
+
 <!-- mmac-record: {"id": "2609.29166", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-29166"></a>`2026.09` **[HarnessPAI: An Evolving Harness for Physical AI](https://arxiv.org/abs/2609.29166)** [[项目页]](https://darwin-agent.github.io/HarnessPAI) [[代码]](https://github.com/Darwin-Agent/HarnessPAI)
@@ -2431,6 +2443,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-02497"></a>`2026.11` **[RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497)** [[仓库]](https://github.com/RoboColosseum) [[项目页]](https://robocolosseum.ai/)
   > 通过跨站点、条件匹配的盲测实机试验比较冻结 Agent 与 VLA，并另设适配赛道分析不同机器人上的排名变化。<br>
   > 🦾 **真机** SO-101、I2RT YAM、Franka Panda、Unitree G1
+
+<!-- mmac-record: {"id": "2611.06881", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-06881"></a>`2026.11` **[VABAR: A Variational Automation Benchmark for Agentic Robotics](https://arxiv.org/abs/2611.06881)** [[项目页]](https://berkeleyautomation.github.io/vabar-website/) [[代码]](https://github.com/BerkeleyAutomation/VABAR)
+  > 用可重复的工业任务变体评测可编程机器人策略，并诊断执行失败。<br>
+  > 🖥️ **仿真** Newton + Isaac Lab
 
 <!-- mmac-record: {"id": "2610.00854", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3665,6 +3683,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 将家庭任务 VLA 与任务专属的 Coding Agent 练习会话结合，并在评测前冻结会话。<br>
   > 🖥️ **仿真** Isaac Sim（Galaxea R1 Pro）
 
+<!-- mmac-record: {"id": "2611.36808", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-36808"></a>`2026.11` **[Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808)**
+  > 在可执行任务模型上学习机器人技能，用校准后的预测决定是否回退恢复。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.06768", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-06768"></a>`2026.11` **[PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768)** [[项目页]](https://dagroup-pku.github.io/PyRUA-Lean/real/) [[代码]](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/REAL)
@@ -4015,7 +4039,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 训练多模态模型生成机器人行为程序。<br>
   > 🖥️ **仿真** Gazebo（Franka Panda、UR5） · 🦾 **真机** Franka Panda、UR5
 
-*另见:* [BlenderFORGE](#paper-2611-10768) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
+*另见:* [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

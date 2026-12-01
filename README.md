@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-716-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--11--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-720-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -57,11 +57,11 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (7)
   - [2.6 Action models × robot manipulation](#s2-6) (15)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (104)
+  - [3.1 Embodied harnesses](#s3-1) (107)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (88)
+  - [3.5 Training and capability improvement](#s3-5) (89)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [Simulation engines at a glance](#s3-engines)
@@ -2100,6 +2100,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Connects Qwen3.8-Flash-Next and GPT-6 Astra to shared perception and motion tools so agents can run geometric checks, inspect action outcomes, and adjust their next move.<br>
   > 🖥️ **Sim** Isaac Sim (ARX X5) · 🦾 **Real** ARX AC One
 
+<!-- mmac-record: {"id": "2611.09892", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09892"></a>`2026.11` **[On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892)** [[Project page]](https://apple-aiml-research.github.io/ml-amp/) [[Code]](https://github.com/apple-aiml-research/ml-amp)
+  > Combines live perception and executable robot code in a generalist manipulation harness.<br>
+  > 🖥️ **Sim** Isaac Sim + MuJoCo · 🦾 **Real** Franka Research 3
+
 <!-- mmac-record: {"id": "2611.27182", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-27182"></a>`2026.11` **[Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance](https://arxiv.org/abs/2611.27182)**
@@ -2370,6 +2376,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Separates fast robot execution from asynchronous model judging and route selection, coordinating fixed code policies and action models with visual outcome checks at policy-return boundaries.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
+<!-- mmac-record: {"id": "2610.34370", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-34370"></a>`2026.10` **[ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation](https://arxiv.org/abs/2610.34370)**
+  > Coordinates locomotion and manipulation tools, revisiting camera keyframes to recover from failed subtasks.<br>
+  > 🦾 **Real** Lenovo BOT MX
+
 <!-- mmac-record: {"id": "2609.29166", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2609-29166"></a>`2026.09` **[HarnessPAI: An Evolving Harness for Physical AI](https://arxiv.org/abs/2609.29166)** [[Project page]](https://darwin-agent.github.io/HarnessPAI) [[Code]](https://github.com/Darwin-Agent/HarnessPAI)
@@ -2431,6 +2443,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2611-02497"></a>`2026.11` **[RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497)** [[Repository]](https://github.com/RoboColosseum) [[Project page]](https://robocolosseum.ai/)
   > Compares frozen agents and VLA policies through matched, blinded real-robot trials across sites, with a separate adaptation track and explicit embodiment-dependent ranking analysis.<br>
   > 🦾 **Real** SO-101, I2RT YAM, Franka Panda, Unitree G1
+
+<!-- mmac-record: {"id": "2611.06881", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-06881"></a>`2026.11` **[VABAR: A Variational Automation Benchmark for Agentic Robotics](https://arxiv.org/abs/2611.06881)** [[Project page]](https://berkeleyautomation.github.io/vabar-website/) [[Code]](https://github.com/BerkeleyAutomation/VABAR)
+  > Benchmarks programmable robot policies on repeatable industrial task variations and diagnoses execution failures.<br>
+  > 🖥️ **Sim** Newton + Isaac Lab
 
 <!-- mmac-record: {"id": "2610.00854", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3665,6 +3683,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Combines a learned household VLA with task-specific coding-agent practice sessions that are frozen before evaluation.<br>
   > 🖥️ **Sim** Isaac Sim (Galaxea R1 Pro)
 
+<!-- mmac-record: {"id": "2611.36808", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-36808"></a>`2026.11` **[Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808)**
+  > Learns robot skills on executable task models and gates recovery with calibrated predictions.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.06768", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-06768"></a>`2026.11` **[PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768)** [[Project page]](https://dagroup-pku.github.io/PyRUA-Lean/real/) [[Code]](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/REAL)
@@ -4015,7 +4039,7 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Trains a multimodal model to write robot behaviors.<br>
   > 🖥️ **Sim** Gazebo (Franka Panda, UR5) · 🦾 **Real** Franka Panda, UR5
 
-*See also:* [BlenderFORGE](#paper-2611-10768) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
+*See also:* [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

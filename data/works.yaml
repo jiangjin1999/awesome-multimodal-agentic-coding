@@ -17175,3 +17175,105 @@
       the simulated user’s action queue (§3). The study evaluates 315 scenarios in three environments with goal checks
       on engine state and a separate latency analysis (§4).
     zh: 用户动作更新场景图并渲染为助理的观测，助理的回复可改变模拟用户的动作队列（§3）。三类环境共评测 315 个场景，依据引擎状态判断任务目标，另行分析响应延迟（§4）。
+- id: '2610.34370'
+  title: 'ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation'
+  url: https://arxiv.org/abs/2610.34370
+  date: '2026.10'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Coordinates locomotion and manipulation tools, revisiting camera keyframes to recover from failed subtasks.
+    zh: 协调移动与操作工具，并回看相机关键帧以恢复失败的子任务。
+    ja: 移動と操作のツールを協調させ、カメラのキーフレームを見直して失敗したサブタスクから復旧する。
+  sources:
+  - https://arxiv.org/abs/2610.34370
+  verification:
+    en: The agent selects camera and motion tools and receives post-subtask state and keyframe context for recovery (§III-B–D).
+      Five real indoor task types are evaluated on a Lenovo BOT MX (§IV-A/B, Table II).
+    zh: Agent 选择相机和运动工具，接收子任务执行后的状态与关键帧上下文以恢复（§III-B–D）。在 Lenovo BOT MX 实机上评估五类室内任务（§IV-A/B、表 II）。
+  setup:
+    real_robots:
+    - Lenovo BOT MX
+- id: '2611.09892'
+  title: On Agentic Manipulation Policies
+  url: https://arxiv.org/abs/2611.09892
+  date: '2026.11'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Combines live perception and executable robot code in a generalist manipulation harness.
+    zh: 把实时感知与可执行机器人代码结合进通用操作框架。
+    ja: リアルタイムの知覚と実行可能なロボットコードを、汎用の操作ハーネスで組み合わせる。
+  sources:
+  - https://arxiv.org/abs/2611.09892
+  - https://apple-aiml-research.github.io/ml-amp/
+  - https://github.com/apple-aiml-research/ml-amp
+  verification:
+    en: AMP1 executes model-written Python, returns camera and tool observations, and lets the model revise later motion;
+      on hardware, the agent can compare seen and commanded gripper poses to adjust calibration (§§1, 2B, 4A). Gemini
+      4 Argon scores 85.6% on simulated RoboLab-120; the separate Opus 5.5 hardware comparison succeeds in 104 of 108
+      trials (§2A, Table 1).
+    zh: AMP1 执行模型编写的 Python，将相机与工具观测回传给模型以调整后续运动；实机上，Agent 可对比夹爪的视觉位置与指令位姿并修正标定（§§1、2B、4A）。Gemini 4 Argon 在 RoboLab-120
+      仿真中成功率为 85.6%；独立的 Opus 5.5 实机对照为 104/108（§2A、表 1）。
+  see_also:
+  - '3.5'
+  setup:
+    engines:
+    - Isaac Sim
+    - MuJoCo
+    real_robots:
+    - Franka Research 3
+- id: '2611.06881'
+  title: 'VABAR: A Variational Automation Benchmark for Agentic Robotics'
+  url: https://arxiv.org/abs/2611.06881
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks programmable robot policies on repeatable industrial task variations and diagnoses execution failures.
+    zh: 用可重复的工业任务变体评测可编程机器人策略，并诊断执行失败。
+    ja: 再現可能な産業タスクのバリエーションでプログラム可能なロボット方策を評価し、実行失敗を分析する。
+  sources:
+  - https://arxiv.org/abs/2611.06881
+  - https://berkeleyautomation.github.io/vabar-website/
+  - https://github.com/BerkeleyAutomation/VABAR
+  verification:
+    en: The paper defines six task classes and two variation levels, and compares human, GaP and general coding-agent
+      programs in simulation (§§IV–VII). The companion project evaluates code revisions from execution feedback on five
+      tasks (website Fig. 3); the exact multimodal input used by each revision is not specified there.
+    zh: 论文定义六类任务、两个变化难度，在仿真中比较人工、GaP 和通用编程 Agent 的程序（§§IV–VII）。项目页另在五项任务上评估根据执行反馈修订代码（项目页图 3），未具体披露每次修改接收的多模态输入。
+  setup:
+    engines:
+    - Newton
+    - Isaac Lab
+- id: '2611.36808'
+  title: 'Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents'
+  url: https://arxiv.org/abs/2611.36808
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Learns robot skills on executable task models and gates recovery with calibrated predictions.
+    zh: 在可执行任务模型上学习机器人技能，用校准后的预测决定是否回退恢复。
+    ja: 実行可能なタスクモデル上でロボット技能を学習し、較正した予測で復旧のための巻き戻しを判断する。
+  sources:
+  - https://arxiv.org/abs/2611.36808
+  verification:
+    en: The agent executes a task-model program and robot skill, revising on development trials from perception-tool measurements
+      and execution records. Fault injection certifies subgoal predictions before they may trigger rollback (§3). With
+      Qwen3.8-Flash and self-improvement, the system averages 89.4% on the 80 shared LIBERO-PRO tasks, evaluated on held-out
+      seeds (§4.2, Table 1).
+    zh: Agent 运行任务模型程序与机器人技能，依据开发试验中的感知测量和执行记录修订。子目标预测必须通过注入故障的核验才可触发回退（§3）。采用 Qwen3.8-Flash 和自我改进时，共同的 80 项 LIBERO-PRO
+      任务在留出种子上的平均成功率为 89.4%（§4.2、表 1）。
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim

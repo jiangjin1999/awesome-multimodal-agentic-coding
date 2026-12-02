@@ -16832,18 +16832,24 @@
   type: resource
   scope: resource
   tldr:
-    en: Connects coding agents to robot services, visual observations and policy tools through shared Python interfaces, skills and persistent experiment sessions.
+    en: Connects coding agents to robot services, visual observations and policy tools through shared Python interfaces,
+      skills and persistent experiment sessions.
     zh: 通过统一 Python 接口、Skills 和持久会话，将 Coding Agent 接入机器人服务、视觉观测与策略工具。
     ja: 共通の Python インターフェース、スキル、永続セッションを通じ、コーディングエージェントをロボットサービス、視覚観測、方策ツールへ接続する。
   verification:
-    en: The embodied package implements robot adapters, action and Python execution modes, and workflow skills. Service results return images, state and outcomes to the agent. The framework paper is forthcoming. The released datasets contain agent-interaction logs with variable media and outcome completeness.
-    zh: embodied 包含机器人适配器、动作与 Python 执行模式和工作流 Skills，服务向 Agent 返回图像、状态与执行结果。框架论文仍标为待发布；已发布数据为 Agent 交互日志，媒体和结果字段的完整性因记录而异。
+    en: The embodied package runs action or Python calls and returns images, state and outcomes. The formal report
+      (arXiv:2611.39431, §6) connects this interface to acting, building and evolving workflows. Released datasets
+      are interaction logs; media and result field completeness varies.
+    zh: embodied 支持动作或 Python 执行，返回图像、状态和结果。正式论文（arXiv:2611.39431，§6）说明这一接口如何贯通执行、构建和演化。已发布数据为交互日志，媒体和结果字段的完整性因记录而异。
   sources:
   - https://roboagentlab.github.io/
   - https://github.com/RoboAgentLab/RoboAgentLab
   - https://roboagentlab.github.io/docs/quickstart.html
   - https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions
   - https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions
+  - https://arxiv.org/abs/2611.39431
+  aliases:
+  - '2611.39431'
 - id: '2611.34778'
   title: 'Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents'
   date: '2026.11'
@@ -18195,3 +18201,129 @@
       followed by rerendering. The direct-raster route uses separate candidate selection. Published weights cover
       the image model.
     zh: §2.2 对照固定清单审核浏览器渲染，将诊断送往代码或素材修复，再次渲染。纯位图路线另作候选选优。公开权重对应图像模型。
+- id: '2611.09847'
+  title: Computer-Use Agents Are Embodied Generalists
+  url: https://arxiv.org/abs/2611.09847
+  date: '2026.11'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Reuses one computer-use agent across embodied benchmark tasks by exposing each through a visual software interface.
+    zh: 把不同具身基准接入图形界面，让同一个 Computer-use Agent 用截图和键鼠操作执行任务。
+    ja: 具身タスクをそれぞれ視覚的なソフトウェア画面に載せ、同じコンピューター操作エージェントで実行する。
+  sources:
+  - https://arxiv.org/abs/2611.09847
+  - https://pranjal2041.github.io/cua-embodied
+  verification:
+    en: '§§2–3: task-specific software exposes screenshots and operation results to a fixed Gemini-based agent, which
+      chooses subsequent mouse or keyboard actions. Results are workshop challenge evaluations.'
+    zh: §§2–3：任务软件呈现截图和操作结果，由固定的 Gemini Agent 决定后续键鼠操作。证据来自研讨会挑战评测。
+- id: '2610.39446'
+  title: 'Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent
+    Memory'
+  url: https://arxiv.org/abs/2610.39446
+  date: '2026.10'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Revises navigation memories using observations and interactive guidance.
+    zh: 通过现场观察和主动问询更新导航记忆，并在重访时复用。
+    ja: 現場の観測と対話でナビゲーションの記憶を更新し、再訪時に活用する。
+  sources:
+  - https://arxiv.org/abs/2610.39446
+  - https://kai-sheng-caesar.github.io/EvoLife-Web/
+  verification:
+    en: '§3: updated views, help responses and tool outcomes change navigation choices and place records. §4.8 demonstrates
+      cross-day reuse on hardware, including human assistance with a closed door.'
+    zh: §3：新视图、问询回答及工具结果会改变导航选择与地点记录。§4.8 演示实机跨天复用，其中开门环节有人协助。
+- id: '2610.28259'
+  title: 'Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning'
+  url: https://arxiv.org/abs/2610.28259
+  date: '2026.10'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Evaluates direct manipulation via observation and motion tools, isolating depth, demonstration context and
+      tactile inputs.
+    zh: 通过观测与运动工具评测通用模型直接操作机器人，分别考察深度、示范上下文和触觉。
+    ja: 観測・運動ツールによる直接操作を評価し、奥行き、実演の文脈、触覚入力の影響を個別に調べる。
+  sources:
+  - https://arxiv.org/abs/2610.28259
+  - https://6uooon9.github.io/GPT-GEAR
+  - https://github.com/6UOOON9/GPT-GEAR
+  verification:
+    en: '§3: GPT-GEAR returns camera and state evidence after motion calls. LIBERO-GeoMotion probes geometry in simulation
+      (§6); §7 tests a ROKAE Helios-series robot separately.'
+    zh: §3：GPT-GEAR 在运动调用后返回相机与状态证据。§6 的 LIBERO-GeoMotion 在仿真中考察几何动作，§7 单独测试 ROKAE Helios 系列机器人。
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    - SAPIEN
+    real_robots:
+    - ROKAE Helios
+- id: '2610.27613'
+  title: Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning
+  url: https://arxiv.org/abs/2610.27613
+  date: '2026.10'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Conditions manipulation tools on tactile demonstrations and live observations.
+    zh: 用示范里的触觉变化及实时观测引导操作工具选择。
+    ja: 実演中の触覚変化と実行時の観測を使って操作ツールを選ぶ。
+  sources:
+  - https://arxiv.org/abs/2610.27613
+  - https://no-518.github.io/tactile-eta/
+  verification:
+    en: '§§3–4: demonstration context includes images, robot movement and bilateral touch; the fixed model chooses
+      its next tool using fresh feedback. §4.5 and Appendix E report small hardware trials on reBot Arm B601-RS.'
+    zh: §§3–4：示范上下文包含画面、机器人运动与双侧触觉；固定模型根据新反馈选下一次工具。§4.5 和附录 E 报告 reBot Arm B601-RS 上的小规模实机实验。
+  setup:
+    real_robots:
+    - reBot Arm B601-RS
+- id: '2611.09030'
+  title: A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics
+  url: https://arxiv.org/abs/2611.09030
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Perturbs skills, feedback and curricula in robot policy code revision.
+    zh: 控制技能库、反馈形式和课程设置，比较机器人策略代码如何迭代。
+    ja: スキル、フィードバック、カリキュラムを変え、ロボット方策のコード修正を比較する。
+  sources:
+  - https://arxiv.org/abs/2611.09030
+  verification:
+    en: §§3–5 compare code revisions from execution on VABAR and MimicGen, with held-out layouts. Appendix J describes
+      the improvement sessions and MimicGen failure images. Evidence is simulation.
+    zh: §§3–5 比较 VABAR、MimicGen 中基于执行结果的代码修订，并在留出布局评测。附录 J 说明改进会话及 MimicGen 中的失败图片。证据来自仿真。
+- id: '2611.40692'
+  title: 'SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes'
+  url: https://arxiv.org/abs/2611.40692
+  date: '2026.11'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Benchmarks editable outdoor Blender reconstruction from calibrated views, testing a render-guided revision
+      skill and scoring geometry in the original frame.
+    zh: 用已标定的视图评测可编辑 Blender 室外场景重建，测试渲染驱动的修订 Skill，并在原始坐标系计算几何分数。
+    ja: カメラが較正された画像で屋外の Blender シーンを復元し、描画を用いた修正スキルと元の座標系での幾何精度を評価する。
+  sources:
+  - https://arxiv.org/abs/2611.40692
+  verification:
+    en: '§§3–5 and Figs. 5 and 9: agents write Blender Python and render the provisional scene. Skill B compares reference
+      views, remeasures discrepant items and revises the scene; held-out views and native geometry are scored independently.'
+    zh: §§3–5、图 5 和图 9：Agent 写 Blender Python 并渲染草稿。Skill B 对照参考视图，重新测量差异对象并修订；留出视角和原生几何由独立流程评分。

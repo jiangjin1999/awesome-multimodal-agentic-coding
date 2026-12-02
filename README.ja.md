@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -49,7 +49,7 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (48)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (36)
-  - [1.5 3D と CAD](#s1-5) (96)
+  - [1.5 3D と CAD](#s1-5) (97)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (46)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (16)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -60,11 +60,11 @@
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (11)
   - [2.6 行動モデル × ロボット操作](#s2-6) (20)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (107)
+  - [3.1 身体性ハーネス](#s3-1) (109)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (89)
+  - [3.5 学習と能力向上](#s3-5) (92)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [シミュレーションエンジン一覧](#s3-engines)
@@ -1174,6 +1174,11 @@
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[コード]](https://github.com/Einsia/Frontier3D) [[プロジェクトページ]](https://lab.einsia.ai/frontier3dbench/)
   > Blender と Unreal Engine でコード生成した物体、場面、対話世界を評価し、視覚成果物と実行可能なタスク要件を結び付ける。
+
+<!-- mmac-record: {"id": "2611.40692", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40692"></a>`2026.11` **[SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://arxiv.org/abs/2611.40692)**
+  > カメラが較正された画像で屋外の Blender シーンを復元し、描画を用いた修正スキルと元の座標系での幾何精度を評価する。
 
 <!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2333,6 +2338,11 @@
 
 #### ツールと制御インターフェース
 
+<!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[プロジェクトページ]](https://pranjal2041.github.io/cua-embodied)
+  > 具身タスクをそれぞれ視覚的なソフトウェア画面に載せ、同じコンピューター操作エージェントで実行する。
+
 <!-- mmac-record: {"id": "2611.29377", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-29377"></a>`2026.11` **[Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377)** [[プロジェクトページ]](https://ntumars.github.io/ContactHarness/) [[コード]](https://github.com/NTUMARS/Contact-Harness) [[データセット]](https://huggingface.co/datasets/ntumars/Contact-4)
@@ -2736,6 +2746,12 @@
   > 十二の具身ベンチマークで実演を使う直接制御と VLA 行動レビューを研究する。操作予算を増やす効果と、八つの実機構成でのゼロショット試験を別々に評価する。<br>
   > 🖥️ **シミュレーション** Isaac Sim + MuJoCo + Habitat（ARX X5、Franka Panda） · 🦾 **実機** Franka FR3、Franka Panda、AgileX PiPER、Tianji M6S、Galaxea R1 Pro、xArm7、Unitree G1
 
+<!-- mmac-record: {"id": "2610.28259", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28259"></a>`2026.10` **[Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning](https://arxiv.org/abs/2610.28259)** [[プロジェクトページ]](https://6uooon9.github.io/GPT-GEAR) [[コード]](https://github.com/6UOOON9/GPT-GEAR)
+  > 観測・運動ツールによる直接操作を評価し、奥行き、実演の文脈、触覚入力の影響を個別に調べる。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim + SAPIEN · 🦾 **実機** ROKAE Helios
+
 <!-- mmac-record: {"id": "2610.34527", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-34527"></a>`2026.10` **[LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527)** [[コード]](https://github.com/LLM4Robot/LLM4Robot-Bench) [[プロジェクトページ]](https://llm4robot.github.io/bench/)
@@ -2930,7 +2946,7 @@
 
 <!-- mmac-record: {"id": "resource:roboagentlab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
-- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[コード]](https://github.com/RoboAgentLab/RoboAgentLab) [[ドキュメント]](https://roboagentlab.github.io/docs/quickstart.html) [[データセット]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[データセット]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions)
+- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[コード]](https://github.com/RoboAgentLab/RoboAgentLab) [[ドキュメント]](https://roboagentlab.github.io/docs/quickstart.html) [[データセット]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[データセット]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions) [[論文]](https://arxiv.org/abs/2611.39431)
   > 共通の Python インターフェース、スキル、永続セッションを通じ、コーディングエージェントをロボットサービス、視覚観測、方策ツールへ接続する。
 
 <!-- mmac-record: {"id": "robotics-agent-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
@@ -3911,6 +3927,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### 経験・記憶・スキル学習
 
+<!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09030"></a>`2026.11` **[A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](https://arxiv.org/abs/2611.09030)**
+  > スキル、フィードバック、カリキュラムを変え、ロボット方策のコード修正を比較する。
+
 <!-- mmac-record: {"id": "2611.16872", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[プロジェクトページ]](https://acerobotics2025.github.io/ACE-CaP/)
@@ -3952,6 +3973,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > まずロボットの Harness を改善し、失敗が続く実行工程に絞って専用方策を適応させる。<br>
   > 🖥️ **シミュレーション** MuJoCo · 🦾 **実機** AGIBOT A3U、SO-ARM101
 
+<!-- mmac-record: {"id": "2610.39446", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-39446"></a>`2026.10` **[Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446)** [[プロジェクトページ]](https://kai-sheng-caesar.github.io/EvoLife-Web/)
+  > 現場の観測と対話でナビゲーションの記憶を更新し、再訪時に活用する。
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -3969,6 +3995,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[コード]](https://github.com/Orillusion/embodied-skill-rsi)
   > オフラインでスキルを構築し、固定して再利用する。<br>
   > 🖥️ **シミュレーション** SAPIEN（AgileX ALOHA）
+
+<!-- mmac-record: {"id": "2610.27613", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-27613"></a>`2026.10` **[Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613)** [[プロジェクトページ]](https://no-518.github.io/tactile-eta/)
+  > 実演中の触覚変化と実行時の観測を使って操作ツールを選ぶ。<br>
+  > 🦾 **実機** reBot Arm B601-RS
 
 <!-- mmac-record: {"id": "2610.18867", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

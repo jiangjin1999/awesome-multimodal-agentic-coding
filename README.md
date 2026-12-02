@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -46,7 +46,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (36)
-  - [1.5 3D and CAD](#s1-5) (96)
+  - [1.5 3D and CAD](#s1-5) (97)
   - [1.6 Games and executable game worlds](#s1-6) (46)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
@@ -57,11 +57,11 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (11)
   - [2.6 Action models × robot manipulation](#s2-6) (20)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (107)
+  - [3.1 Embodied harnesses](#s3-1) (109)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (89)
+  - [3.5 Training and capability improvement](#s3-5) (92)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [Simulation engines at a glance](#s3-engines)
@@ -1171,6 +1171,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[Code]](https://github.com/Einsia/Frontier3D) [[Project page]](https://lab.einsia.ai/frontier3dbench/)
   > Evaluates code-authored objects, scenes and interactive worlds across Blender and Unreal Engine.
+
+<!-- mmac-record: {"id": "2611.40692", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40692"></a>`2026.11` **[SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://arxiv.org/abs/2611.40692)**
+  > Benchmarks editable outdoor Blender reconstruction from calibrated views, testing a render-guided revision skill and scoring geometry in the original frame.
 
 <!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2330,6 +2335,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Tools and control interfaces
 
+<!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[Project page]](https://pranjal2041.github.io/cua-embodied)
+  > Reuses one computer-use agent across embodied benchmark tasks by exposing each through a visual software interface.
+
 <!-- mmac-record: {"id": "2611.29377", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-29377"></a>`2026.11` **[Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377)** [[Project page]](https://ntumars.github.io/ContactHarness/) [[Code]](https://github.com/NTUMARS/Contact-Harness) [[Dataset]](https://huggingface.co/datasets/ntumars/Contact-4)
@@ -2733,6 +2743,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Studies demonstration-informed direct control and VLA-action review across twelve embodied benchmarks, separating gains from extended interaction budgets from zero-shot trials on eight real robot configurations.<br>
   > 🖥️ **Sim** Isaac Sim + MuJoCo + Habitat (ARX X5, Franka Panda) · 🦾 **Real** Franka FR3, Franka Panda, AgileX PiPER, Tianji M6S, Galaxea R1 Pro, xArm7, Unitree G1
 
+<!-- mmac-record: {"id": "2610.28259", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28259"></a>`2026.10` **[Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning](https://arxiv.org/abs/2610.28259)** [[Project page]](https://6uooon9.github.io/GPT-GEAR) [[Code]](https://github.com/6UOOON9/GPT-GEAR)
+  > Evaluates direct manipulation via observation and motion tools, isolating depth, demonstration context and tactile inputs.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Sim + SAPIEN · 🦾 **Real** ROKAE Helios
+
 <!-- mmac-record: {"id": "2610.34527", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-34527"></a>`2026.10` **[LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527)** [[Code]](https://github.com/LLM4Robot/LLM4Robot-Bench) [[Project page]](https://llm4robot.github.io/bench/)
@@ -2927,7 +2943,7 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 <!-- mmac-record: {"id": "resource:roboagentlab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
-- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[Code]](https://github.com/RoboAgentLab/RoboAgentLab) [[Documentation]](https://roboagentlab.github.io/docs/quickstart.html) [[Dataset]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[Dataset]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions)
+- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[Code]](https://github.com/RoboAgentLab/RoboAgentLab) [[Documentation]](https://roboagentlab.github.io/docs/quickstart.html) [[Dataset]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[Dataset]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions) [[Paper]](https://arxiv.org/abs/2611.39431)
   > Connects coding agents to robot services, visual observations and policy tools through shared Python interfaces, skills and persistent experiment sessions.
 
 <!-- mmac-record: {"id": "robotics-agent-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
@@ -3908,6 +3924,11 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 #### Experience, memory and skill learning
 
+<!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09030"></a>`2026.11` **[A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](https://arxiv.org/abs/2611.09030)**
+  > Perturbs skills, feedback and curricula in robot policy code revision.
+
 <!-- mmac-record: {"id": "2611.16872", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[Project page]](https://acerobotics2025.github.io/ACE-CaP/)
@@ -3949,6 +3970,11 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Refines robot harnesses before selectively adapting persistent execution bottlenecks.<br>
   > 🖥️ **Sim** MuJoCo · 🦾 **Real** AGIBOT A3U, SO-ARM101
 
+<!-- mmac-record: {"id": "2610.39446", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-39446"></a>`2026.10` **[Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446)** [[Project page]](https://kai-sheng-caesar.github.io/EvoLife-Web/)
+  > Revises navigation memories using observations and interactive guidance.
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -3966,6 +3992,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[Code]](https://github.com/Orillusion/embodied-skill-rsi)
   > Builds skills offline for inexpensive frozen reuse.<br>
   > 🖥️ **Sim** SAPIEN (AgileX ALOHA)
+
+<!-- mmac-record: {"id": "2610.27613", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-27613"></a>`2026.10` **[Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613)** [[Project page]](https://no-518.github.io/tactile-eta/)
+  > Conditions manipulation tools on tactile demonstrations and live observations.<br>
+  > 🦾 **Real** reBot Arm B601-RS
 
 <!-- mmac-record: {"id": "2610.18867", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

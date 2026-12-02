@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-768-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -46,7 +46,7 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (36)
-  - [1.5 3D 与 CAD](#s1-5) (96)
+  - [1.5 3D 与 CAD](#s1-5) (97)
   - [1.6 游戏与可执行游戏世界](#s1-6) (46)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -57,11 +57,11 @@
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (11)
   - [2.6 动作模型 × 机器人操作](#s2-6) (20)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (107)
+  - [3.1 具身框架（Harness）](#s3-1) (109)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (89)
+  - [3.5 训练与能力提升](#s3-5) (92)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -1171,6 +1171,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-09017"></a>`2026.11` **[Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017)** [[代码]](https://github.com/Einsia/Frontier3D) [[项目页]](https://lab.einsia.ai/frontier3dbench/)
   > 跨 Blender 与 Unreal Engine 评测代码生成的物体、场景和交互世界，连接可视化产物与可执行任务要求。
+
+<!-- mmac-record: {"id": "2611.40692", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40692"></a>`2026.11` **[SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://arxiv.org/abs/2611.40692)**
+  > 用已标定的视图评测可编辑 Blender 室外场景重建，测试渲染驱动的修订 Skill，并在原始坐标系计算几何分数。
 
 <!-- mmac-record: {"id": "2611.15789", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2330,6 +2335,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### 工具与控制接口
 
+<!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[项目页]](https://pranjal2041.github.io/cua-embodied)
+  > 把不同具身基准接入图形界面，让同一个 Computer-use Agent 用截图和键鼠操作执行任务。
+
 <!-- mmac-record: {"id": "2611.29377", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-29377"></a>`2026.11` **[Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation](https://arxiv.org/abs/2611.29377)** [[项目页]](https://ntumars.github.io/ContactHarness/) [[代码]](https://github.com/NTUMARS/Contact-Harness) [[数据集]](https://huggingface.co/datasets/ntumars/Contact-4)
@@ -2733,6 +2743,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 在十二项具身基准上研究示范辅助的直接控制与 VLA 动作审查，将扩大交互预算的收益与八种真实机器人配置上的零样本试验分别评估。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo + Habitat（ARX X5、Franka Panda） · 🦾 **真机** Franka FR3、Franka Panda、AgileX PiPER、Tianji M6S、Galaxea R1 Pro、xArm7、Unitree G1
 
+<!-- mmac-record: {"id": "2610.28259", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-28259"></a>`2026.10` **[Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning](https://arxiv.org/abs/2610.28259)** [[项目页]](https://6uooon9.github.io/GPT-GEAR) [[代码]](https://github.com/6UOOON9/GPT-GEAR)
+  > 通过观测与运动工具评测通用模型直接操作机器人，分别考察深度、示范上下文和触觉。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim + SAPIEN · 🦾 **真机** ROKAE Helios
+
 <!-- mmac-record: {"id": "2610.34527", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-34527"></a>`2026.10` **[LLM4Robot-Bench: How Far Can GPT-6 Astra Go in Robotic Manipulation? A Hierarchical, Paired Sim-Real Benchmark](https://arxiv.org/abs/2610.34527)** [[代码]](https://github.com/LLM4Robot/LLM4Robot-Bench) [[项目页]](https://llm4robot.github.io/bench/)
@@ -2927,7 +2943,7 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 <!-- mmac-record: {"id": "resource:roboagentlab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
-- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[代码]](https://github.com/RoboAgentLab/RoboAgentLab) [[文档]](https://roboagentlab.github.io/docs/quickstart.html) [[数据集]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[数据集]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions)
+- <a id="paper-resource-roboagentlab"></a>**[RoboAgentLab](https://roboagentlab.github.io/)** [[代码]](https://github.com/RoboAgentLab/RoboAgentLab) [[文档]](https://roboagentlab.github.io/docs/quickstart.html) [[数据集]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions) [[数据集]](https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions) [[论文]](https://arxiv.org/abs/2611.39431)
   > 通过统一 Python 接口、Skills 和持久会话，将 Coding Agent 接入机器人服务、视觉观测与策略工具。
 
 <!-- mmac-record: {"id": "robotics-agent-skills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
@@ -3908,6 +3924,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 经验、记忆与技能学习
 
+<!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-09030"></a>`2026.11` **[A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics](https://arxiv.org/abs/2611.09030)**
+  > 控制技能库、反馈形式和课程设置，比较机器人策略代码如何迭代。
+
 <!-- mmac-record: {"id": "2611.16872", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[项目页]](https://acerobotics2025.github.io/ACE-CaP/)
@@ -3949,6 +3970,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 先改进机器人 Harness，再针对持续失败的执行环节按需训练专用策略。<br>
   > 🖥️ **仿真** MuJoCo · 🦾 **真机** AGIBOT A3U、SO-ARM101
 
+<!-- mmac-record: {"id": "2610.39446", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-39446"></a>`2026.10` **[Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446)** [[项目页]](https://kai-sheng-caesar.github.io/EvoLife-Web/)
+  > 通过现场观察和主动问询更新导航记忆，并在重访时复用。
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -3966,6 +3992,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[代码]](https://github.com/Orillusion/embodied-skill-rsi)
   > 离线构造技能并冻结复用。<br>
   > 🖥️ **仿真** SAPIEN（AgileX ALOHA）
+
+<!-- mmac-record: {"id": "2610.27613", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-27613"></a>`2026.10` **[Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613)** [[项目页]](https://no-518.github.io/tactile-eta/)
+  > 用示范里的触觉变化及实时观测引导操作工具选择。<br>
+  > 🦾 **真机** reBot Arm B601-RS
 
 <!-- mmac-record: {"id": "2610.18867", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

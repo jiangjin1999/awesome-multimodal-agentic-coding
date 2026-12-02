@@ -276,6 +276,15 @@ runs:
     advance.
   note: Added 20 papers to Stage 1. Recorded 11 follow-up citation leads and 11 deferred decisions. Preserved the
     existing sections and differentiated construction feedback, post-hoc evaluations and rewards.
+- date: '2026-12-02'
+  trigger: sweep
+  covered: Reviewed the five oldest queued papers, nine arXiv categories over 18 listing pages, all 359 December 1
+    cs.RO titles, HF Daily Papers, four themes, independent model queries, focused game and executable-world methods,
+    evaluation and data, official sources, benchmark submissions, issues and the community list. The November 18–December
+    2 revision API returned access errors; existing verified overlap and unfinished cursors are retained.
+  note: Added 6 papers, five backfills and one new listings discovery; attached the RoboAgentLab formal paper to the
+    existing resource. Queued 37 follow-up items from announcement and citations. See the existing simulator guides
+    for scope boundaries; no guide edits.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -710,36 +719,69 @@ candidates:
   url: https://arxiv.org/abs/2611.09847
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible 3.1 embodied tool interface. Check the rendering and action control path.
+  decision: added
+  note: '§3.1, tools-interfaces; Adjacent. §§2–3: task-specific software exposes screenshots and operation results
+    to a fixed Gemini-based agent, which chooses subsequent mouse or keyboard actions. Results are workshop challenge
+    evaluations.'
+  decided: '2026-12-02'
+  precedent:
+  - '2610.14018'
+  - '2609.10522'
+  - '2610.12457'
 - id: '2610.39446'
-  title: 'Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory'
+  title: 'Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent
+    Memory'
   url: https://arxiv.org/abs/2610.39446
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible embodied harness or experience work. Verify active queries, memory changes and the execution setting.
+  decision: added
+  note: '§3.5, experience-skill; Adjacent. §3: updated views, help responses and tool outcomes change navigation choices
+    and place records. §4.8 demonstrates cross-day reuse on hardware, including human assistance with a closed door.'
+  decided: '2026-12-02'
+  precedent:
+  - '2609.39207'
+  - '2610.03476'
+  - '2609.40306'
 - id: '2610.28259'
   title: 'Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning'
   url: https://arxiv.org/abs/2610.28259
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible direct manipulation capability evaluation. Check identity and links against existing Astra evaluations.
+  decision: added
+  note: '§3.1, capability-eval; Adjacent. §3: GPT-GEAR returns camera and state evidence after motion calls. LIBERO-GeoMotion
+    probes geometry in simulation (§6); §7 tests a ROKAE Helios-series robot separately.'
+  decided: '2026-12-02'
+  precedent:
+  - '2610.34527'
+  - '2611.16009'
+  - '2610.22471'
 - id: '2610.27613'
   title: Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning
   url: https://arxiv.org/abs/2610.27613
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible 3.5 experience work. Check sensor context, action interface and adaptation protocol.
+  decision: added
+  note: '§3.5, experience-skill; Adjacent. §§3–4: demonstration context includes images, robot movement and bilateral
+    touch; the fixed model chooses its next tool using fresh feedback. §4.5 and Appendix E report small hardware trials
+    on reBot Arm B601-RS.'
+  decided: '2026-12-02'
+  precedent:
+  - '2610.03476'
+  - '2609.37583'
+  - '2609.40306'
 - id: '2611.09030'
   title: A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics
   url: https://arxiv.org/abs/2611.09030
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.AI, cs.RO)
-  decision: pending
-  note: Possible 3.5 study of self-improving coding agents. Separate feedback ablations from final outcome metrics.
+  decision: added
+  note: §3.5, experience-skill; Core. §§3–5 compare code revisions from execution on VABAR and MimicGen, with held-out
+    layouts. Appendix J describes the improvement sessions and MimicGen failure images. Evidence is simulation.
+  decided: '2026-12-02'
+  precedent:
+  - '2609.39304'
+  - '2609.31760'
+  - '2611.36808'
 - id: '2611.06442'
   title: 'TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory
     Robotics'
@@ -5810,3 +5852,294 @@ candidates:
   via: reference in 2610.16444, checked in the arXiv record
   decision: pending
   note: Possible Stage 1 §1.3. Review the method or benchmark, evidence flow, and public artifacts.
+- id: '2611.40692'
+  title: 'SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes'
+  url: https://arxiv.org/abs/2611.40692
+  found: '2026-12-02'
+  via: December 1 arXiv listing and author paper
+  decision: added
+  decided: '2026-12-02'
+  precedent:
+  - '2610.16577'
+  - system:blenderworld
+  - '2610.03715'
+  note: '§1.5, eval; Core. §§3–5 and Figs. 5 and 9: agents write Blender Python and render the provisional scene.
+    Skill B compares reference views, remeasures discrepant items and revises the scene; held-out views and native
+    geometry are scored independently.'
+- id: '2611.39431'
+  title: 'RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving'
+  url: https://arxiv.org/abs/2611.39431
+  found: '2026-12-02'
+  via: December 1 cs.RO listing and formal paper PDF §6
+  decision: updated
+  decided: '2026-12-02'
+  entry: resource:roboagentlab
+  precedent:
+  - resource:roboagentlab
+  - web:inspect-robots
+  note: The paper links the existing platform, quickstart, and code from its front page and describes the same platform
+    in §6; update the existing resource with the arXiv alias.
+- id: '2609.40284'
+  title: 'cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents'
+  url: https://arxiv.org/abs/2609.40284
+  found: '2026-12-02'
+  via: Reference in 2611.09847; arXiv record checked
+  decision: pending
+  note: Possible §3.1; verify the benchmark, method and feedback evidence in the full paper.
+- id: '2609.21504'
+  title: 'DPed-VLN: A Benchmark for Socially Compliant Vision-and-Language Navigation in Dynamic Pedestrian Environments'
+  url: https://arxiv.org/abs/2609.21504
+  found: '2026-12-02'
+  via: Reference in 2610.39446; arXiv record checked
+  decision: pending
+  note: Possible §3.5; verify the benchmark, method and feedback evidence in the full paper.
+- id: '2610.12126'
+  title: 'SuperNav: An Agentic Navigation System for Any Task in Any Scene'
+  url: https://arxiv.org/abs/2610.12126
+  found: '2026-12-02'
+  via: Reference in 2610.39446; arXiv record checked
+  decision: pending
+  note: Possible §3.5; verify the benchmark, method and feedback evidence in the full paper.
+- id: '2606.11152'
+  title: 'P3D-Bench: Benchmarking MLLMs for Parametric 3D Generation and Structural Reasoning'
+  url: https://arxiv.org/abs/2606.11152
+  found: '2026-12-02'
+  via: Reference in 2611.40692; arXiv record checked
+  decision: pending
+  note: Possible §1.5; verify the benchmark, method and feedback evidence in the full paper.
+- id: '2607.22393'
+  title: 'SceneActBench: Can Agents Act on the 3D Scenes They See?'
+  url: https://arxiv.org/abs/2607.22393
+  found: '2026-12-02'
+  via: Reference in 2611.40692; arXiv record checked
+  decision: pending
+  note: Possible §1.5; verify the benchmark, method and feedback evidence in the full paper.
+- id: '2611.38632'
+  title: 'Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision'
+  url: https://arxiv.org/abs/2611.38632
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Tactile-supervised control and program role. Verify the primary artifact and subsequent actions.
+- id: '2611.38676'
+  title: 'Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation'
+  url: https://arxiv.org/abs/2611.38676
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Controlled VLA diagnostic procedures. Verify the primary artifact and subsequent actions.
+- id: '2611.39194'
+  title: 'ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video'
+  url: https://arxiv.org/abs/2611.39194
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Human-video agentic harness. Verify the primary artifact and subsequent actions.
+- id: '2611.39251'
+  title: 'STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World'
+  url: https://arxiv.org/abs/2611.39251
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Schema-based learning from a physics program. Verify the primary artifact and subsequent actions.
+- id: '2611.39595'
+  title: How Far Can a Robot Agent Recursively Improve Its Own Harness?
+  url: https://arxiv.org/abs/2611.39595
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Recursive harness revisions. Verify the primary artifact and subsequent actions.
+- id: '2611.39809'
+  title: 'Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds'
+  url: https://arxiv.org/abs/2611.39809
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Simulation-to-hardware self-improvement. Verify the primary artifact and subsequent actions.
+- id: '2611.39816'
+  title: Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware
+  url: https://arxiv.org/abs/2611.39816
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Hardware design improvement evidence. Verify the primary artifact and subsequent actions.
+- id: '2611.40428'
+  title: 'RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in
+    Generalist Robot Manipulation'
+  url: https://arxiv.org/abs/2611.40428
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Monitoring and recovery interface. Verify the primary artifact and subsequent actions.
+- id: '2611.40931'
+  title: 'RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success'
+  url: https://arxiv.org/abs/2611.40931
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Robot execution quality metric. Verify the primary artifact and subsequent actions.
+- id: '2611.41314'
+  title: 'RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?'
+  url: https://arxiv.org/abs/2611.41314
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Interactive reconstruction fidelity. Verify the primary artifact and subsequent actions.
+- id: '2611.41507'
+  title: 'RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation'
+  url: https://arxiv.org/abs/2611.41507
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Humanoid skill composition. Verify the primary artifact and subsequent actions.
+- id: '2611.41729'
+  title: 'Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering'
+  url: https://arxiv.org/abs/2611.41729
+  found: '2026-12-02'
+  via: December 1 cs.AI-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Executable navigation world state. Verify the primary artifact and subsequent actions.
+- id: '2611.41803'
+  title: 'Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video
+    Priors'
+  url: https://arxiv.org/abs/2611.41803
+  found: '2026-12-02'
+  via: December 1 cs.CV-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Video to interaction in articulated-object simulation. Verify the primary artifact and subsequent actions.
+- id: '2611.41903'
+  title: 'LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control'
+  url: https://arxiv.org/abs/2611.41903
+  found: '2026-12-02'
+  via: December 1 cs.CV-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: 4D camera-action world model. Verify the primary artifact and subsequent actions.
+- id: '2611.39655'
+  title: 'EmbodiedBrain: 3D Visual Harness for Embodied Agents'
+  url: https://arxiv.org/abs/2611.39655
+  found: '2026-12-02'
+  via: December 1 cs.CV-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: 3D visual robot harness. Verify the primary artifact and subsequent actions.
+- id: '2611.40331'
+  title: 'Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations'
+  url: https://arxiv.org/abs/2611.40331
+  found: '2026-12-02'
+  via: December 1 cs.CV-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Visuomotor policy programs from demonstrations. Verify the primary artifact and subsequent actions.
+- id: '2611.38420'
+  title: Pre-trained Image Generators for Adaptive Robot Simulation
+  url: https://arxiv.org/abs/2611.38420
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Pretrained image tools for adaptive simulation. Verify the primary artifact and subsequent actions.
+- id: '2611.38523'
+  title: 'MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design'
+  url: https://arxiv.org/abs/2611.38523
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Robot design DSL and verification. Verify the primary artifact and subsequent actions.
+- id: '2611.38697'
+  title: 'PaletteSim: Fast Multi-Engine Neural Simulation'
+  url: https://arxiv.org/abs/2611.38697
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Multi-engine neural simulation. Verify the primary artifact and subsequent actions.
+- id: '2611.38930'
+  title: 'BioAgent-World: Interactive Digital Twins for Scalable Robot Skill Learning'
+  url: https://arxiv.org/abs/2611.38930
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Interactive twins and skill learning. Verify the primary artifact and subsequent actions.
+- id: '2611.39453'
+  title: 'Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation'
+  url: https://arxiv.org/abs/2611.39453
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Demonstration-to-skill pipeline. Verify the primary artifact and subsequent actions.
+- id: '2611.39553'
+  title: 'AWAM-0: Agentic World Action Model for Embodied Intelligence'
+  url: https://arxiv.org/abs/2611.39553
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: World-action model and agent division. Verify the primary artifact and subsequent actions.
+- id: '2611.40563'
+  title: 'CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation'
+  url: https://arxiv.org/abs/2611.40563
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Cold-start adaptive robot programs. Verify the primary artifact and subsequent actions.
+- id: '2611.40769'
+  title: 'RoboVerify: A Self-Verification Framework for Agentic Robotics'
+  url: https://arxiv.org/abs/2611.40769
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Observation-grounded verification of recovery choices. Verify the primary artifact and subsequent actions.
+- id: '2611.41005'
+  title: 'TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification,
+    and Simulation'
+  url: https://arxiv.org/abs/2611.41005
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Scaling demonstrations with identified twins. Verify the primary artifact and subsequent actions.
+- id: '2611.41012'
+  title: 'UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly'
+  url: https://arxiv.org/abs/2611.41012
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Structured disassembly planning and execution feedback. Verify the primary artifact and subsequent actions.
+- id: '2611.41502'
+  title: 'SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning'
+  url: https://arxiv.org/abs/2611.41502
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Simulation data scaling and transfer. Verify the primary artifact and subsequent actions.
+- id: '2611.41697'
+  title: 'WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and
+    Active Perception'
+  url: https://arxiv.org/abs/2611.41697
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Whole-body adaptation and active perception. Verify the primary artifact and subsequent actions.
+- id: '2611.41757'
+  title: 'WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action
+    Evaluation'
+  url: https://arxiv.org/abs/2611.41757
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: World-model and adaptive harness evaluation. Verify the primary artifact and subsequent actions.
+- id: '2611.41846'
+  title: 'Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation'
+  url: https://arxiv.org/abs/2611.41846
+  found: '2026-12-02'
+  via: December 1 cs.RO-new.raw announcement/cross-list/replacement
+  decision: pending
+  note: Harness generation and fine manipulation. Verify the primary artifact and subsequent actions.
+- id: '2611.36327'
+  title: 'EnRealWorld: 4D World Creation as Agentic Engineering'
+  url: https://arxiv.org/abs/2611.36327
+  found: '2026-12-02'
+  via: Focused task search; primary record checked
+  decision: pending
+  note: Executable 4D world construction. Verify the primary artifact and subsequent actions.
+- id: '2611.31570'
+  title: Off-the-Shelf Autonomous Agents for Game Playtesting
+  url: https://arxiv.org/abs/2611.31570
+  found: '2026-12-02'
+  via: Focused task search; primary record checked
+  decision: pending
+  note: Agent game playtest protocol. Verify the primary artifact and subsequent actions.

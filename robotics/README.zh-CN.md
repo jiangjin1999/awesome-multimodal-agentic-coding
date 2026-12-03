@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-392-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-402-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -41,7 +41,7 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (110)<br>[工具与控制接口](#s3-1-tools-interfaces) (43) · [委派已有策略](#s3-1-delegation) (13) · [Agent 能力评测](#s3-1-capability-eval) (38) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (20) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (120)<br>[工具与控制接口](#s3-1-tools-interfaces) (46) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (39) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (20) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
 | **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (95)<br>[程序与策略研发](#s3-5-program-policy) (27) · [经验、记忆与技能学习](#s3-5-experience-skill) (57) · [Coding Agent 后训练](#s3-5-post-training) (11) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 数据"
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 392 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 402 项"
   checkout main
-  commit id: "…" tag: "上游 782 项"
+  commit id: "…" tag: "上游 792 项"
 ```
 
 <a id="stage-3"></a>
@@ -91,6 +91,12 @@ gitGraph
 
 #### 工具与控制接口
 
+<!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
+  > 用短 Python 程序控制双臂，从主动获取的 RGB 视角估计几何，并在留出评测前提炼可复用的检查步骤。<br>
+  > 🖥️ **仿真** Isaac Sim + SAPIEN（ARX X5、AgileX） · 🦾 **真机** AgileX PiPER
+
 <!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[项目页]](https://pranjal2041.github.io/cua-embodied)
@@ -108,11 +114,23 @@ gitGraph
   > 让 Qwen3.8-Flash-Next 和 GPT-6 Astra 通过统一接口调用感知与运动工具，运行几何检查，观察动作结果并调整下一步操作。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** ARX AC One
 
+<!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[项目页]](https://zihaolu001.github.io/oap-project/) [[代码]](https://github.com/ZihaoLu001/OaP)
+  > 为共享的模型预测控制器编写可编辑目标程序，部署前依据数字孪生中的执行轨迹修订代价项和完成条件。<br>
+  > 🖥️ **仿真** MuJoCo · 🦾 **真机** Flexiv Rizon 4s
+
 <!-- mmac-record: {"id": "2611.09892", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09892"></a>`2026.11` **[On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892)** [[项目页]](https://apple-aiml-research.github.io/ml-amp/) [[代码]](https://github.com/apple-aiml-research/ml-amp)
   > 把实时感知与可执行机器人代码结合进通用操作框架。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo · 🦾 **真机** Franka Research 3
+
+<!-- mmac-record: {"id": "2611.34750", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-34750"></a>`2026.11` **[SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750)** [[项目页]](https://serenos.github.io/solve-website/)
+  > 通过少量三维点查询为动作定位，并用短关键位姿序列直接控制机器人。<br>
+  > 🖥️ **仿真** Isaac Sim + Isaac Lab + SAPIEN（ARX X5、Franka、Aloha-AgileX） · 🦾 **真机** UR12e
 
 <!-- mmac-record: {"id": "2611.27182", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -206,9 +224,9 @@ gitGraph
 
 <!-- mmac-record: {"id": "2610.14018", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
-- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: A Simple Harness Outperforms VLA and World Action Models](https://arxiv.org/abs/2610.14018)** [[代码]](https://github.com/BinceQu/RoboHarness)
-  > 给 LLM Agent 提供视觉几何控制面板，研究简单工具接口能否支持零样本机器人操作。<br>
-  > 🖥️ **仿真** MuJoCo + Isaac Sim（Franka Panda、Galaxea R1 Pro、ARX X5）
+- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[代码]](https://github.com/BinceQu/RoboHarness) [[项目页]](https://roboharness-lab.github.io/) [[模型]](https://huggingface.co/BinceQu/robocoder-27b)
+  > 为编程 Agent 提供可编辑的机器人工作区，正式论文研究极简接口以及 Harness 与模型联合训练。<br>
+  > 🖥️ **仿真** Isaac Sim + MuJoCo（ARX X5、Franka Panda、Galaxea R1 Pro）
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -350,6 +368,24 @@ gitGraph
 
 #### 委派已有策略
 
+<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[项目页]](https://projects.zxhezexin.com/acap/)
+  > 为机器人不同控制组分配可并行运行的编程 Agent，由主 Agent 根据现场反馈调整任务依赖和控制权。<br>
+  > 🦾 **真机** Galaxea R1 Pro 2025、AgileX PiPER、AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[项目页]](https://odessey159.github.io/roboharness-zero/) [[代码]](https://github.com/polyadic-research/roboharness0)
+  > 监测冻结策略的执行进展，停滞时先重写指令，必要时短暂接管，再把控制权交回策略。<br>
+  > 🖥️ **仿真** MuJoCo
+
+<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
+  > 在机器人运动期间并行规划技能，经状态检查后才发出指令，并训练适应实际延迟的本地规划器。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN · 🦾 **真机** Franka、RealMan、ReBot
+
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-03585"></a>`2026.11` **[Seeing Through the Illusion: Test-Time Scaling for World Action Models](https://arxiv.org/abs/2611.03585)**
@@ -415,6 +451,24 @@ gitGraph
   > 让 Coding Agent 编排冻结 VLA 与解析动作原语<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN（Franka Panda、AgileX ALOHA） · 🦾 **真机** Franka
 
+<!-- mmac-record: {"id": "2607.18060", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2607-18060"></a>`2026.07` **[RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](https://arxiv.org/abs/2607.18060)**
+  > 利用执行记忆衔接不同机器人策略，并根据运行失败修订编排代码。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim · 🦾 **真机** UR5e
+
+<!-- mmac-record: {"id": "2606.07723", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-07723"></a>`2026.06` **[VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation](https://arxiv.org/abs/2606.07723)** [[项目页]](https://chicychen.github.io/VoLo/) [[代码]](https://github.com/NVlabs/VoLoAgent) [[代码]](https://github.com/NVlabs/RoboVoLo)
+  > 在执行时持续监测现场，在可中断的动作模型、感知工具和运动原语之间动态调度。<br>
+  > 🖥️ **仿真** Isaac Lab · 🦾 **真机** Franka FR3
+
+<!-- mmac-record: {"id": "2606.10267", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-10267"></a>`2026.06` **[What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents](https://arxiv.org/abs/2606.10267)** [[项目页]](https://jiahenghu.github.io/hi-vla/)
+  > 用统一的分层接口，对比规划器、执行策略、控制权交回条件、观测表达和记忆。<br>
+  > 🖥️ **仿真** MuJoCo（ALOHA） · 🦾 **真机** ALOHA
+
 <!-- mmac-record: {"id": "2207.05608", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2207-05608"></a>`2022.07` **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** [[项目页]](https://innermonologue.github.io/)
@@ -436,6 +490,12 @@ gitGraph
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
   > 前沿模型为仿真人形机器人编写 Python 控制代码，在指令之间查看头部相机画面，并把练习阶段写下的笔记和代码带到新场景中使用。<br>
   > 🖥️ **仿真** Isaac Sim + Isaac Lab（Unitree G1）
+
+<!-- mmac-record: {"id": "2611.31201", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31201"></a>`2026.11` **[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201)** [[项目页]](https://dravenalg.github.io/projects/Embo-Harness/) [[代码]](https://github.com/DravenALG/Embo-Harness)
+  > 对照不同动作表示、视觉输入和短动作序列，研究前沿模型直接充当机器人策略时的表现。<br>
+  > 🖥️ **仿真** Isaac Lab（Franka Panda） · 🦾 **真机** Franka FR3
 
 <!-- mmac-record: {"id": "2611.12177", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 

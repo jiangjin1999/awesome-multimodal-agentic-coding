@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-392-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-402-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -41,7 +41,7 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (110)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (43) · [Delegation to existing policies](#s3-1-delegation) (13) · [Agent capability evaluation](#s3-1-capability-eval) (38) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[2.6 Action models × robot manipulation](#s2-6)** (20) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (120)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (46) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (39) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[2.6 Action models × robot manipulation](#s2-6)** (20) <sub>⤴ cherry-picked from Stage 2</sub> |
 | **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (72)<br>**[3.3 Simulator quality evaluation](#s3-3)** (29) |
 | **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 Training and capability improvement](#s3-5)** (95)<br>[Program and policy development](#s3-5-program-policy) (27) · [Experience, memory and skill learning](#s3-5-experience-skill) (57) · [Post-training the coding agent](#s3-5-post-training) (11) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (51)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (13) · [Scientific experiments (AI4Science)](#s3-6-experiments) (27) · [Physical design, fabrication and validation](#s3-6-physical-design) (11) |
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 Data"
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "392 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "402 works here"
   checkout main
-  commit id: "…" tag: "782 works upstream"
+  commit id: "…" tag: "792 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -91,6 +91,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Tools and control interfaces
 
+<!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
+  > Drives both arms with short Python programs, actively measures geometry from RGB and distills reusable checks before held-out evaluation.<br>
+  > 🖥️ **Sim** Isaac Sim + SAPIEN (ARX X5, AgileX) · 🦾 **Real** AgileX PiPER
+
 <!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[Project page]](https://pranjal2041.github.io/cua-embodied)
@@ -108,11 +114,23 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Connects Qwen3.8-Flash-Next and GPT-6 Astra to shared perception and motion tools so agents can run geometric checks, inspect action outcomes, and adjust their next move.<br>
   > 🖥️ **Sim** Isaac Sim (ARX X5) · 🦾 **Real** ARX AC One
 
+<!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[Project page]](https://zihaolu001.github.io/oap-project/) [[Code]](https://github.com/ZihaoLu001/OaP)
+  > Writes editable objective programs for a shared MPC controller, refining costs and completion conditions from digital-twin rollouts before deployment.<br>
+  > 🖥️ **Sim** MuJoCo · 🦾 **Real** Flexiv Rizon 4s
+
 <!-- mmac-record: {"id": "2611.09892", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09892"></a>`2026.11` **[On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892)** [[Project page]](https://apple-aiml-research.github.io/ml-amp/) [[Code]](https://github.com/apple-aiml-research/ml-amp)
   > Combines live perception and executable robot code in a generalist manipulation harness.<br>
   > 🖥️ **Sim** Isaac Sim + MuJoCo · 🦾 **Real** Franka Research 3
+
+<!-- mmac-record: {"id": "2611.34750", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-34750"></a>`2026.11` **[SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750)** [[Project page]](https://serenos.github.io/solve-website/)
+  > Uses sparse 3D point queries and short ordered keypose sequences to ground direct robot actions.<br>
+  > 🖥️ **Sim** Isaac Sim + Isaac Lab + SAPIEN (ARX X5, Franka, Aloha-AgileX) · 🦾 **Real** UR12e
 
 <!-- mmac-record: {"id": "2611.27182", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -206,9 +224,9 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 <!-- mmac-record: {"id": "2610.14018", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
-- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: A Simple Harness Outperforms VLA and World Action Models](https://arxiv.org/abs/2610.14018)** [[Code]](https://github.com/BinceQu/RoboHarness)
-  > Gives an LLM a visual-geometric control panel for zero-shot manipulation using existing robot tools.<br>
-  > 🖥️ **Sim** MuJoCo + Isaac Sim (Franka Panda, Galaxea R1 Pro, ARX X5)
+- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[Code]](https://github.com/BinceQu/RoboHarness) [[Project page]](https://roboharness-lab.github.io/) [[Model]](https://huggingface.co/BinceQu/robocoder-27b)
+  > Gives coding agents editable robot workspaces; the full paper studies minimal interfaces and joint harness–model training.<br>
+  > 🖥️ **Sim** Isaac Sim + MuJoCo (ARX X5, Franka Panda, Galaxea R1 Pro)
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -350,6 +368,24 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Delegation to existing policies
 
+<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[Project page]](https://projects.zxhezexin.com/acap/)
+  > Runs persistent coding agents concurrently over robot control groups, with a lead agent adapting task dependencies and control ownership.<br>
+  > 🦾 **Real** Galaxea R1 Pro 2025, AgileX PiPER, AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[Project page]](https://odessey159.github.io/roboharness-zero/) [[Code]](https://github.com/polyadic-research/roboharness0)
+  > Supervises frozen robot policies by monitoring progress, rephrasing stalled instructions and briefly taking over before handing control back.<br>
+  > 🖥️ **Sim** MuJoCo
+
+<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
+  > Overlaps skill planning with motion and dispatches only after state checks, pairing the scheduler with a latency-trained local planner.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN · 🦾 **Real** Franka, RealMan, ReBot
+
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-03585"></a>`2026.11` **[Seeing Through the Illusion: Test-Time Scaling for World Action Models](https://arxiv.org/abs/2611.03585)**
@@ -415,6 +451,24 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Lets a coding agent combine analytic motion primitives with calls to a frozen VLA, assigning language subgoals, budgets and stopping conditions.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN (Franka Panda, AgileX ALOHA) · 🦾 **Real** Franka
 
+<!-- mmac-record: {"id": "2607.18060", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2607-18060"></a>`2026.07` **[RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](https://arxiv.org/abs/2607.18060)**
+  > Uses execution memory to bridge handoffs between heterogeneous robot policies and revises orchestration code from runtime failures.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Sim · 🦾 **Real** UR5e
+
+<!-- mmac-record: {"id": "2606.07723", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-07723"></a>`2026.06` **[VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation](https://arxiv.org/abs/2606.07723)** [[Project page]](https://chicychen.github.io/VoLo/) [[Code]](https://github.com/NVlabs/VoLoAgent) [[Code]](https://github.com/NVlabs/RoboVoLo)
+  > Monitors physical execution while routing among interruptible action models, perception tools and motion primitives.<br>
+  > 🖥️ **Sim** Isaac Lab · 🦾 **Real** Franka FR3
+
+<!-- mmac-record: {"id": "2606.10267", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-10267"></a>`2026.06` **[What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents](https://arxiv.org/abs/2606.10267)** [[Project page]](https://jiahenghu.github.io/hi-vla/)
+  > Compares planners, policies, hand-back conditions, observations and memory under a shared hierarchy for vision-language-action agents.<br>
+  > 🖥️ **Sim** MuJoCo (ALOHA) · 🦾 **Real** ALOHA
+
 <!-- mmac-record: {"id": "2207.05608", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2207-05608"></a>`2022.07` **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** [[Project page]](https://innermonologue.github.io/)
@@ -436,6 +490,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
   > Frontier models write Python for a simulated humanoid, check head-camera frames between commands, and reuse practice-written notes and code in fresh scenes.<br>
   > 🖥️ **Sim** Isaac Sim + Isaac Lab (Unitree G1)
+
+<!-- mmac-record: {"id": "2611.31201", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31201"></a>`2026.11` **[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201)** [[Project page]](https://dravenalg.github.io/projects/Embo-Harness/) [[Code]](https://github.com/DravenALG/Embo-Harness)
+  > Tests action representations, image inputs and short action batches for frontier models acting as robot policies.<br>
+  > 🖥️ **Sim** Isaac Lab (Franka Panda) · 🦾 **Real** Franka FR3
 
 <!-- mmac-record: {"id": "2611.12177", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 

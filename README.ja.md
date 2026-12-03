@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-782-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-792-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -60,7 +60,7 @@
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (11)
   - [2.6 行動モデル × ロボット操作](#s2-6) (20)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (110)
+  - [3.1 身体性ハーネス](#s3-1) (120)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
@@ -2358,6 +2358,12 @@
 
 #### ツールと制御インターフェース
 
+<!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
+  > 短い Python プログラムで双腕を動かし、能動的に取得した RGB 画像から形状を測り、未使用の配置で評価する前に再利用できる確認手順を抽出する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + SAPIEN（ARX X5、AgileX） · 🦾 **実機** AgileX PiPER
+
 <!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09847"></a>`2026.11` **[Computer-Use Agents Are Embodied Generalists](https://arxiv.org/abs/2611.09847)** [[プロジェクトページ]](https://pranjal2041.github.io/cua-embodied)
@@ -2375,11 +2381,23 @@
   > Qwen3.8-Flash-Next と GPT-6 Astra が統一インターフェースで知覚・運動ツールを呼び、幾何チェックと動作結果の観察から次の操作を調整する。<br>
   > 🖥️ **シミュレーション** Isaac Sim（ARX X5） · 🦾 **実機** ARX AC One
 
+<!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[プロジェクトページ]](https://zihaolu001.github.io/oap-project/) [[コード]](https://github.com/ZihaoLu001/OaP)
+  > 共通のモデル予測制御器に渡す編集可能な目標プログラムを生成し、デジタルツインでの試行を基にコスト項と完了条件を修正してから実機に展開する。<br>
+  > 🖥️ **シミュレーション** MuJoCo · 🦾 **実機** Flexiv Rizon 4s
+
 <!-- mmac-record: {"id": "2611.09892", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-09892"></a>`2026.11` **[On Agentic Manipulation Policies](https://arxiv.org/abs/2611.09892)** [[プロジェクトページ]](https://apple-aiml-research.github.io/ml-amp/) [[コード]](https://github.com/apple-aiml-research/ml-amp)
   > リアルタイムの知覚と実行可能なロボットコードを、汎用の操作ハーネスで組み合わせる。<br>
   > 🖥️ **シミュレーション** Isaac Sim + MuJoCo · 🦾 **実機** Franka Research 3
+
+<!-- mmac-record: {"id": "2611.34750", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-34750"></a>`2026.11` **[SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750)** [[プロジェクトページ]](https://serenos.github.io/solve-website/)
+  > 少数の三次元点を問い合わせて動作位置を定め、短いキーポーズ列でロボットを直接制御する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + Isaac Lab + SAPIEN（ARX X5、Franka、Aloha-AgileX） · 🦾 **実機** UR12e
 
 <!-- mmac-record: {"id": "2611.27182", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2473,9 +2491,9 @@
 
 <!-- mmac-record: {"id": "2610.14018", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
-- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: A Simple Harness Outperforms VLA and World Action Models](https://arxiv.org/abs/2610.14018)** [[コード]](https://github.com/BinceQu/RoboHarness)
-  > LLM Agent に視覚幾何の操作パネルを与え、単純なツールインターフェースがゼロショットのロボット操作を支えられるか調べる。<br>
-  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim（Franka Panda、Galaxea R1 Pro、ARX X5）
+- <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[コード]](https://github.com/BinceQu/RoboHarness) [[プロジェクトページ]](https://roboharness-lab.github.io/) [[モデル]](https://huggingface.co/BinceQu/robocoder-27b)
+  > コーディングエージェントに編集可能なロボット作業環境を与え、最小限のインターフェースとハーネス・モデルの共同学習を検討する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + MuJoCo（ARX X5、Franka Panda、Galaxea R1 Pro）
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2615,6 +2633,24 @@
 
 #### 既存ポリシーへの委任
 
+<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[プロジェクトページ]](https://projects.zxhezexin.com/acap/)
+  > ロボットの制御グループごとにコーディングエージェントが並行動作し、現場の観測に応じて統括役がタスクの依存関係と制御権を調整する。<br>
+  > 🦾 **実機** Galaxea R1 Pro 2025、AgileX PiPER、AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[プロジェクトページ]](https://odessey159.github.io/roboharness-zero/) [[コード]](https://github.com/polyadic-research/roboharness0)
+  > 固定したロボット方策の進捗を監視し、停滞時は指示を言い換え、必要な間だけ制御を引き取ってから方策に戻す。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
+<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
+  > ロボットの動作中に次のスキルを計画し、状態を確認してから実行する。実際の遅延に合わせたローカル計画器も学習する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN · 🦾 **実機** Franka、RealMan、ReBot
+
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-03585"></a>`2026.11` **[Seeing Through the Illusion: Test-Time Scaling for World Action Models](https://arxiv.org/abs/2611.03585)**
@@ -2680,6 +2716,24 @@
   > コーディングエージェントに、固定 VLA と解析的な行動プリミティブを組み合わせさせる。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN（Franka Panda、AgileX ALOHA） · 🦾 **実機** Franka
 
+<!-- mmac-record: {"id": "2607.18060", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2607-18060"></a>`2026.07` **[RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](https://arxiv.org/abs/2607.18060)**
+  > 実行時の記憶を使って異種のロボット方策を受け渡し、実行中の失敗を基に編成コードを修正する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** UR5e
+
+<!-- mmac-record: {"id": "2606.07723", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-07723"></a>`2026.06` **[VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation](https://arxiv.org/abs/2606.07723)** [[プロジェクトページ]](https://chicychen.github.io/VoLo/) [[コード]](https://github.com/NVlabs/VoLoAgent) [[コード]](https://github.com/NVlabs/RoboVoLo)
+  > 実行中の状態を監視しながら、中断可能なアクションモデル、知覚ツール、動作プリミティブを切り替える。<br>
+  > 🖥️ **シミュレーション** Isaac Lab · 🦾 **実機** Franka FR3
+
+<!-- mmac-record: {"id": "2606.10267", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-10267"></a>`2026.06` **[What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents](https://arxiv.org/abs/2606.10267)** [[プロジェクトページ]](https://jiahenghu.github.io/hi-vla/)
+  > VLA エージェントを共通の階層インターフェースで評価し、計画器、実行方策、制御を戻す条件、観測表現、記憶を比較する。<br>
+  > 🖥️ **シミュレーション** MuJoCo（ALOHA） · 🦾 **実機** ALOHA
+
 <!-- mmac-record: {"id": "2207.05608", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2207-05608"></a>`2022.07` **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** [[プロジェクトページ]](https://innermonologue.github.io/)
@@ -2699,6 +2753,12 @@
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
   > 最先端モデルが模擬人型ロボットの Python 制御コードを書き、指令の合間に頭部カメラ画像を確かめ、練習中に書いたメモとコードを新しいシーンで使い回す。<br>
   > 🖥️ **シミュレーション** Isaac Sim + Isaac Lab（Unitree G1）
+
+<!-- mmac-record: {"id": "2611.31201", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31201"></a>`2026.11` **[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201)** [[プロジェクトページ]](https://dravenalg.github.io/projects/Embo-Harness/) [[コード]](https://github.com/DravenALG/Embo-Harness)
+  > フロンティアモデルをロボット方策として使い、動作表現、視覚入力、短い動作列の選択が性能にどう影響するかを比較する。<br>
+  > 🖥️ **シミュレーション** Isaac Lab（Franka Panda） · 🦾 **実機** Franka FR3
 
 <!-- mmac-record: {"id": "2611.12177", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 

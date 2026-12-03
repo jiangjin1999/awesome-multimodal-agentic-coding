@@ -294,6 +294,15 @@ runs:
   note: Added 8 papers including 4 Stage 1 works; resolved two old queue entries as deferred and excluded one text-only
     feedback study. Queued 24 announcement and citation leads. TwinBridge and TouchTwin remain leads for the simulator/data
     guides pending evidence above.
+- date: '2026-12-03'
+  trigger: report
+  covered: Maintainer-requested §3.1 Harness comparison. Checked 15 arXiv candidates and the RoboHarness revision against
+    the current catalog and queue, followed references, verified author projects and implementation trees, and compared
+    the official RoboDojo protocol. Queries covered action interfaces, hybrid/VLA delegation, asynchronous control and
+    recovery, and Harness design comparisons. Targeted supplement to the morning sweep; historical pagination is unchanged.
+  note: Added ten works in §3.1 and updated the existing RoboHarness ID for v3. Harness² and Embodied-Harness remain
+    in the existing queue for a §3.5 build/learning review. Standings in distinct simulation modes and author-run hardware
+    trials were not pooled.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -889,8 +898,15 @@ candidates:
   url: https://arxiv.org/abs/2606.07723
   found: '2026-11-17'
   via: cited by 2607.11119v2, §2.1
-  decision: pending
-  note: Check the interruptible VLA/world-action model interface and the reported real-world validation. Compare 3.1 delegation.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2610.42053'
+  - '2607.08448'
+  - '2610.21453'
+  note: '§3.1 · delegation · adjacent. §§4.1–4.2: a VLM uses current observations and tool feedback to continue, interrupt,
+    switch or recover, with motion running asynchronously · §§5.1 and 5.5 distinguish RoboVoLo simulation from a separate
+    FR3 evaluation.'
 - id: '2611.17394'
   title: 'Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training'
   url: https://arxiv.org/abs/2611.17394
@@ -910,8 +926,15 @@ candidates:
   url: https://arxiv.org/abs/2611.18298
   found: '2026-11-17'
   via: arXiv cs.RO listing, 2026-11-16 batch
-  decision: pending
-  note: Check how the cost programs are constructed and whether execution feedback changes them; compare Stage 3.1.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2609.12541'
+  - '2611.01112'
+  - '2512.05955'
+  note: '§3.1 · tools-interfaces · core. §III, Fig. 2: a VLM writes staged JSON objectives; the MPC executes them in
+    MuJoCo; measured poses, contacts and stage residuals drive the next program revision · §IV-D tests frozen, simulation-successful
+    programs separately on hardware.'
 - id: '2611.18562'
   title: Training Reasoning Models in Simulation to Natively Use Real Robots
   url: https://arxiv.org/abs/2611.18562
@@ -1095,8 +1118,15 @@ candidates:
   url: https://arxiv.org/abs/2606.10267
   found: '2026-11-18'
   via: cited by 2610.09228v1
-  decision: pending
-  note: Check hierarchical VLA orchestration and the evaluation role in 3.1.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2611.34778'
+  - '2608.11246'
+  - '2607.08448'
+  note: '§3.1 · delegation · adjacent. §§3–4: the high-level model uses observations and memory to issue language subgoals;
+    the low-level policy acts until hand-back · privileged simulator state is used by some ablations · §4.8 checks transfer
+    to a separate LIBERO stack. §4.8 also reports a separate ALOHA hardware check.'
 - id: '2606.16491'
   title: 'HATS: A Human-Agent Teleoperation System for Multi-Arm Data Collection'
   url: https://arxiv.org/abs/2606.16491
@@ -1137,8 +1167,15 @@ candidates:
   url: https://arxiv.org/abs/2607.18060
   found: '2026-11-18'
   via: cited by 2610.09228v1
-  decision: pending
-  note: Check memory-guided selection and coordination of heterogeneous policies.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2609.29166'
+  - '2611.34778'
+  - '2607.08448'
+  note: '§3.1 · delegation · core. §§4.2–4.4 and Appendix C: the coding agent uses visual and robot-state evidence to
+    select handoff states and repairs interfaces or routing code from traces; retained changes are validated by subsequent
+    execution · §7 separately reports UR5e trials.'
 - id: '2607.21725'
   title: Addressing the Orchestration Gap in Generalist Robots via Physical Agency
   url: https://arxiv.org/abs/2607.21725
@@ -2963,9 +3000,15 @@ candidates:
   url: https://arxiv.org/abs/2611.30550
   found: '2026-11-25'
   via: cs.RO November 24 announcement
-  decision: pending
-  note: Discovery title or abstract retained. Read the original work and verify the contribution, execution feedback
-    and public release before placing it.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2607.08448'
+  - '2610.30587'
+  - '2610.21453'
+  note: '§3.1 · delegation · adjacent. §§3.3–3.7: images, robot state and feedback inform progress; bounded takeover
+    issues recovery actions, then returns control · §4 reports paired RoboCasa365 simulation and explicitly checks retained
+    successes and rescued failures.'
 - id: '2611.30555'
   title: 'RoboInF: A Benchmark for Instruction Fidelity in Robotic Manipulation'
   url: https://arxiv.org/abs/2611.30555
@@ -3040,17 +3083,29 @@ candidates:
   url: https://arxiv.org/abs/2611.31201
   found: '2026-11-25'
   via: cs.RO November 24 announcement
-  decision: pending
-  note: Discovery title or abstract retained. Read the original work and verify the contribution, execution feedback
-    and public release before placing it.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2611.16009'
+  - '2610.28259'
+  - '2610.00854'
+  note: '§3.1 · capability-eval · adjacent. §§3–4: controlled studies compare observation and action interfaces, short
+    sequences and VLA assistance; the recommended configuration primarily emits action commands · §3.6 separates RoboLab-120
+    simulation from physical FR3 trials.'
 - id: '2611.31205'
   title: 'ACAP: Asynchronous Coding Agents for Efficient Robot Control'
   url: https://arxiv.org/abs/2611.31205
   found: '2026-11-25'
   via: cs.RO November 24 announcement
-  decision: pending
-  note: Discovery title or abstract retained. Read the original work and verify the contribution, execution feedback
-    and public release before placing it.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2610.42053'
+  - '2609.29166'
+  - '2611.34778'
+  note: '§3.1 · delegation · core. §3, §6 and Appendix E: members execute generated programs, examine RGB-D or measured
+    motion and revise actions; the lead can reassign coupled groups · §5.1: 28.2% lower task-balanced time cost versus
+    Direct in 72 hardware rollouts across 25 settings.'
 - id: '2611.28197'
   title: 'From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment'
   url: https://arxiv.org/abs/2611.28197
@@ -4347,8 +4402,15 @@ candidates:
   url: https://arxiv.org/abs/2611.34750
   found: '2026-11-27'
   via: cs.RO November 26 new/cross-list/replacement entries
-  decision: pending
-  note: Title/abstract discovery lead. Review the full original contribution and runtime observations before routing.
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2610.12457'
+  - '2611.29377'
+  - '2609.29389'
+  note: '§3.1 · tools-interfaces · adjacent. §§3.1–3.4: the frozen model emits pose sequences as tool arguments; the
+    executor returns images and motion outcomes before the next call · §4 and Appendix E separate simulation with optional
+    experience from zero-shot UR12e trials.'
 - id: '2611.34783'
   title: 'SceneDesigner3D: Agentic Evolutionary Search for Principled Rearrangement of 3D Indoor Scenes'
   url: https://arxiv.org/abs/2611.34783
@@ -6394,8 +6456,15 @@ candidates:
   url: https://arxiv.org/abs/2612.01893
   found: '2026-12-03'
   via: December 2 arXiv cs.RO announcement or cross-list
-  decision: pending
-  note: RoboDojo agent report; verify learning and executor roles
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2611.01112'
+  - '2610.23479'
+  - '2609.12541'
+  note: '§3.1 · tools-interfaces · core. §§2–4: the fixed VLM writes Python, reads camera, state and immediate execution
+    feedback, and revises programs or helpers · RoboDojo local evaluation covers 270 episodes; §6 reports separate hardware
+    demonstrations.'
 - id: '2606.08242'
   title: 'Light-WAM: Efficient World Action Models with State-Fusion Action Decoding'
   url: https://arxiv.org/abs/2606.08242
@@ -6418,3 +6487,28 @@ candidates:
   decision: pending
   note: Possible §1.6. Networked game-engine evaluation with hidden post-submission runtime checks; verify overlap
     and routing.
+- id: '2611.40946'
+  title: 'RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling'
+  url: https://arxiv.org/abs/2611.40946
+  found: '2026-12-03'
+  via: Maintainer-requested Stage 3.1 Harness comparison; primary arXiv full text
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2610.42053'
+  - '2610.30587'
+  - '2610.21453'
+  note: '§3.1 · delegation · adjacent. §3.1: mid-skill events and post-motion observations govern dispatch or cancellation
+    of fixed skills · §§3.2–3.4 train a latency-aware planner; §4.5 separates 60 hardware trials from real-time simulation.'
+- id: '2610.14018'
+  title: 'RoboHarness: Minimal Coding Harness, General Robot Agents'
+  url: https://arxiv.org/abs/2610.14018
+  found: '2026-12-03'
+  via: Same arXiv record and author repository; 29 November full-paper revision
+  decision: updated
+  decided: '2026-12-03'
+  precedent:
+  - '2611.01112'
+  - '2610.23479'
+  note: 'Same canonical ID as RoboHarness: A Simple Harness Outperforms VLA and World Action Models. Updated the title,
+    v1/v3 links and checkpoint after checking the full paper. Distinct from 2607.18060 and 2611.30550.'

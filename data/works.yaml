@@ -7966,7 +7966,7 @@
     en: Annotated images and calibrated geometry support the agent's next measurement or motion decision.
     zh: 测量返回标注图像、三维位置和候选抓取姿态；动作后返回新图像、实际位姿及目标误差，模型据此补测、微调或检查抓取是否成功。
 - id: '2610.14018'
-  title: 'RoboHarness: A Simple Harness Outperforms VLA and World Action Models'
+  title: 'RoboHarness: Minimal Coding Harness, General Robot Agents'
   url: https://arxiv.org/abs/2610.14018
   date: '2026.09'
   section: '3.1'
@@ -7974,23 +7974,30 @@
   type: paper
   scope: adjacent
   tldr:
-    en: Gives an LLM a visual-geometric control panel for zero-shot manipulation using existing robot tools.
-    zh: 给 LLM Agent 提供视觉几何控制面板，研究简单工具接口能否支持零样本机器人操作。
-    ja: LLM Agent に視覚幾何の操作パネルを与え、単純なツールインターフェースがゼロショットのロボット操作を支えられるか調べる。
+    en: Gives coding agents editable robot workspaces; the full paper studies minimal interfaces and joint harness–model
+      training.
+    zh: 为编程 Agent 提供可编辑的机器人工作区，正式论文研究极简接口以及 Harness 与模型联合训练。
+    ja: コーディングエージェントに編集可能なロボット作業環境を与え、最小限のインターフェースとハーネス・モデルの共同学習を検討する。
   setup:
     engines:
-    - MuJoCo
     - Isaac Sim
+    - MuJoCo
     sim_robots:
+    - ARX X5
     - Franka Panda
     - Galaxea R1 Pro
-    - ARX X5
   sources:
   - https://arxiv.org/abs/2610.14018
   - https://github.com/BinceQu/RoboHarness
+  - https://arxiv.org/html/2610.14018v1
+  - https://arxiv.org/html/2610.14018v3
+  - https://roboharness-lab.github.io/
+  - https://huggingface.co/BinceQu/robocoder-27b
   verification:
-    en: Results concern the complete harness-and-model configuration, not a standalone action model.
-    zh: 结果对应完整的 Harness 与模型配置，而非独立动作模型的能力。
+    en: 'v3 §§3–5: a workspace exposes sensor streams and editable tools; coding agents write, run and inspect code,
+      and a meta-agent revises unsuccessful harnesses during co-training. §6 distinguishes remaining deployment latency
+      limits.'
+    zh: v3 §§3–5：工作区提供传感数据流和可编辑工具，编程 Agent 编写、执行并检查代码，元 Agent 在联合训练中修订失败的 Harness。§6 说明实际部署的延迟限制。
 - id: '2609.10522'
   title: 'Show-Harness: Just a VLM Agent Can Play Robots'
   url: https://arxiv.org/abs/2609.10522
@@ -18503,3 +18510,275 @@
     en: '§§3.1–3.5: 60 tasks across four engines. In refinement, agents integrate assets, run the game and revise
       from validation results. The external evaluator separately scores engine-captured runtime evidence.'
     zh: §§3.1–3.5：覆盖四种引擎的 60 项任务。修订阶段由 Agent 集成资产、运行游戏，并依据验证结果修复；独立评估器另行评分引擎采集的运行证据。
+- id: '2611.31205'
+  title: 'ACAP: Asynchronous Coding Agents for Efficient Robot Control'
+  url: https://arxiv.org/abs/2611.31205
+  date: '2026.11'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: core
+  tldr:
+    en: Runs persistent coding agents concurrently over robot control groups, with a lead agent adapting task dependencies
+      and control ownership.
+    zh: 为机器人不同控制组分配可并行运行的编程 Agent，由主 Agent 根据现场反馈调整任务依赖和控制权。
+    ja: ロボットの制御グループごとにコーディングエージェントが並行動作し、現場の観測に応じて統括役がタスクの依存関係と制御権を調整する。
+  sources:
+  - https://arxiv.org/abs/2611.31205
+  - https://projects.zxhezexin.com/acap/
+  verification:
+    en: '§3, §6 and Appendix E: members execute generated programs, examine RGB-D or measured motion and revise actions;
+      the lead can reassign coupled groups · §5.1: 28.2% lower task-balanced time cost versus Direct in 72 hardware rollouts
+      across 25 settings.'
+    zh: §3、§6 与附录 E：成员执行生成的程序，查看 RGB-D 或运动测量结果后修订动作，主 Agent 可收回有关联的控制组 · §5.1：25 种任务／平台组合的 72 次实机运行中，任务均衡时间成本比 Direct
+      低 28.2%。
+  setup:
+    real_robots:
+    - Galaxea R1 Pro 2025
+    - AgileX PiPER
+    - AgileX PiPER-X
+- id: '2612.01893'
+  title: KnowinAgent-for-RoboDojo Technical Report
+  url: https://arxiv.org/abs/2612.01893
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Drives both arms with short Python programs, actively measures geometry from RGB and distills reusable checks
+      before held-out evaluation.
+    zh: 用短 Python 程序控制双臂，从主动获取的 RGB 视角估计几何，并在留出评测前提炼可复用的检查步骤。
+    ja: 短い Python プログラムで双腕を動かし、能動的に取得した RGB 画像から形状を測り、未使用の配置で評価する前に再利用できる確認手順を抽出する。
+  sources:
+  - https://arxiv.org/abs/2612.01893
+  verification:
+    en: '§§2–4: the fixed VLM writes Python, reads camera, state and immediate execution feedback, and revises programs
+      or helpers · RoboDojo local evaluation covers 270 episodes; §6 reports separate hardware demonstrations.'
+    zh: §§2–4：固定权重的 VLM 写 Python，读取相机、状态与即时执行反馈，再修订程序或辅助函数 · RoboDojo 本地评测覆盖 270 回合，§6 单独报告实机演示。
+  setup:
+    engines:
+    - Isaac Sim
+    - SAPIEN
+    sim_robots:
+    - ARX X5
+    - AgileX
+    real_robots:
+    - AgileX PiPER
+- id: '2611.18298'
+  title: 'Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation'
+  url: https://arxiv.org/abs/2611.18298
+  date: '2026.11'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Writes editable objective programs for a shared MPC controller, refining costs and completion conditions from
+      digital-twin rollouts before deployment.
+    zh: 为共享的模型预测控制器编写可编辑目标程序，部署前依据数字孪生中的执行轨迹修订代价项和完成条件。
+    ja: 共通のモデル予測制御器に渡す編集可能な目標プログラムを生成し、デジタルツインでの試行を基にコスト項と完了条件を修正してから実機に展開する。
+  sources:
+  - https://arxiv.org/abs/2611.18298
+  - https://zihaolu001.github.io/oap-project/
+  - https://github.com/ZihaoLu001/OaP
+  verification:
+    en: '§III, Fig. 2: a VLM writes staged JSON objectives; the MPC executes them in MuJoCo; measured poses, contacts
+      and stage residuals drive the next program revision · §IV-D tests frozen, simulation-successful programs separately
+      on hardware.'
+    zh: §III、图 2：VLM 写分阶段 JSON 目标程序，MPC 在 MuJoCo 中执行，返回位姿、接触和各阶段残差，供 VLM 改写程序 · §IV-D 单独在实机测试已在仿真成功且冻结的程序。
+  setup:
+    engines:
+    - MuJoCo
+    real_robots:
+    - Flexiv Rizon 4s
+- id: '2611.34750'
+  title: 'SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator'
+  url: https://arxiv.org/abs/2611.34750
+  date: '2026.11'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses sparse 3D point queries and short ordered keypose sequences to ground direct robot actions.
+    zh: 通过少量三维点查询为动作定位，并用短关键位姿序列直接控制机器人。
+    ja: 少数の三次元点を問い合わせて動作位置を定め、短いキーポーズ列でロボットを直接制御する。
+  sources:
+  - https://arxiv.org/abs/2611.34750
+  - https://serenos.github.io/solve-website/
+  verification:
+    en: '§§3.1–3.4: the frozen model emits pose sequences as tool arguments; the executor returns images and motion outcomes
+      before the next call · §4 and Appendix E separate simulation with optional experience from zero-shot UR12e trials.'
+    zh: §§3.1–3.4：固定权重模型以工具参数发出位姿序列，执行器返回图像和运动结果供下一轮调用 · §4 与附录 E 分开报告可用经验的仿真配置与 UR12e 零样本实机试验。
+  setup:
+    engines:
+    - Isaac Sim
+    - Isaac Lab
+    - SAPIEN
+    sim_robots:
+    - ARX X5
+    - Franka
+    - Aloha-AgileX
+    real_robots:
+    - UR12e
+- id: '2611.30550'
+  title: 'Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero'
+  url: https://arxiv.org/abs/2611.30550
+  date: '2026.11'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Supervises frozen robot policies by monitoring progress, rephrasing stalled instructions and briefly taking over
+      before handing control back.
+    zh: 监测冻结策略的执行进展，停滞时先重写指令，必要时短暂接管，再把控制权交回策略。
+    ja: 固定したロボット方策の進捗を監視し、停滞時は指示を言い換え、必要な間だけ制御を引き取ってから方策に戻す。
+  sources:
+  - https://arxiv.org/abs/2611.30550
+  - https://odessey159.github.io/roboharness-zero/
+  - https://github.com/polyadic-research/roboharness0
+  verification:
+    en: '§§3.3–3.7: images, robot state and feedback inform progress; bounded takeover issues recovery actions, then
+      returns control · §4 reports paired RoboCasa365 simulation and explicitly checks retained successes and rescued
+      failures.'
+    zh: §§3.3–3.7：根据图像、机器人状态及执行反馈判断进展，接管期间执行限步恢复动作，随后交回控制 · §4 在 RoboCasa365 仿真中成对比较，分别衡量保留的原有成功与挽救的失败。
+  setup:
+    engines:
+    - MuJoCo
+- id: '2611.31201'
+  title: 'Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness'
+  url: https://arxiv.org/abs/2611.31201
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Tests action representations, image inputs and short action batches for frontier models acting as robot policies.
+    zh: 对照不同动作表示、视觉输入和短动作序列，研究前沿模型直接充当机器人策略时的表现。
+    ja: フロンティアモデルをロボット方策として使い、動作表現、視覚入力、短い動作列の選択が性能にどう影響するかを比較する。
+  sources:
+  - https://arxiv.org/abs/2611.31201
+  - https://dravenalg.github.io/projects/Embo-Harness/
+  - https://github.com/DravenALG/Embo-Harness
+  verification:
+    en: '§§3–4: controlled studies compare observation and action interfaces, short sequences and VLA assistance; the
+      recommended configuration primarily emits action commands · §3.6 separates RoboLab-120 simulation from physical
+      FR3 trials.'
+    zh: §§3–4：通过对照实验比较观测与动作接口、短动作序列及 VLA 辅助，推荐配置主要输出动作命令 · §3.6 分别报告 RoboLab-120 仿真与 FR3 实机试验。
+  setup:
+    engines:
+    - Isaac Lab
+    sim_robots:
+    - Franka Panda
+    real_robots:
+    - Franka FR3
+- id: '2606.07723'
+  title: 'VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2606.07723
+  date: '2026.06'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Monitors physical execution while routing among interruptible action models, perception tools and motion primitives.
+    zh: 在执行时持续监测现场，在可中断的动作模型、感知工具和运动原语之间动态调度。
+    ja: 実行中の状態を監視しながら、中断可能なアクションモデル、知覚ツール、動作プリミティブを切り替える。
+  sources:
+  - https://arxiv.org/abs/2606.07723
+  - https://chicychen.github.io/VoLo/
+  - https://github.com/NVlabs/VoLoAgent
+  - https://github.com/NVlabs/RoboVoLo
+  verification:
+    en: '§§4.1–4.2: a VLM uses current observations and tool feedback to continue, interrupt, switch or recover, with
+      motion running asynchronously · §§5.1 and 5.5 distinguish RoboVoLo simulation from a separate FR3 evaluation.'
+    zh: §§4.1–4.2：VLM 根据当前观测和工具反馈决定继续、中断、切换或恢复，运动可异步执行 · §§5.1、5.5 分别报告 RoboVoLo 仿真与独立的 FR3 实机评测。
+  setup:
+    engines:
+    - Isaac Lab
+    real_robots:
+    - Franka FR3
+- id: '2606.10267'
+  title: 'What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents'
+  url: https://arxiv.org/abs/2606.10267
+  date: '2026.06'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Compares planners, policies, hand-back conditions, observations and memory under a shared hierarchy for vision-language-action
+      agents.
+    zh: 用统一的分层接口，对比规划器、执行策略、控制权交回条件、观测表达和记忆。
+    ja: VLA エージェントを共通の階層インターフェースで評価し、計画器、実行方策、制御を戻す条件、観測表現、記憶を比較する。
+  sources:
+  - https://arxiv.org/abs/2606.10267
+  - https://jiahenghu.github.io/hi-vla/
+  verification:
+    en: '§§3–4: the high-level model uses observations and memory to issue language subgoals; the low-level policy acts
+      until hand-back · privileged simulator state is used by some ablations · §4.8 checks transfer to a separate LIBERO
+      stack. §4.8 also reports a separate ALOHA hardware check.'
+    zh: §§3–4：高层模型根据观测和记忆发出语言子目标，底层策略执行至交回控制 · 部分消融使用仿真特权状态 · §4.8 在另一套 LIBERO 系统验证结果。 §4.8 另报告 ALOHA 实机验证。
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - ALOHA
+    real_robots:
+    - ALOHA
+- id: '2607.18060'
+  title: 'RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning'
+  url: https://arxiv.org/abs/2607.18060
+  date: '2026.07'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: core
+  tldr:
+    en: Uses execution memory to bridge handoffs between heterogeneous robot policies and revises orchestration code
+      from runtime failures.
+    zh: 利用执行记忆衔接不同机器人策略，并根据运行失败修订编排代码。
+    ja: 実行時の記憶を使って異種のロボット方策を受け渡し、実行中の失敗を基に編成コードを修正する。
+  sources:
+  - https://arxiv.org/abs/2607.18060
+  verification:
+    en: '§§4.2–4.4 and Appendix C: the coding agent uses visual and robot-state evidence to select handoff states and
+      repairs interfaces or routing code from traces; retained changes are validated by subsequent execution · §7 separately
+      reports UR5e trials.'
+    zh: §§4.2–4.4 与附录 C：编程 Agent 用视觉和机器人状态选择交接状态，根据运行轨迹修复接口或路由代码，后续执行验证后保留修改 · §7 单独报告 UR5e 实机试验。
+  setup:
+    real_robots:
+    - UR5e
+    engines:
+    - MuJoCo
+    - Isaac Sim
+- id: '2611.40946'
+  title: 'RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling'
+  url: https://arxiv.org/abs/2611.40946
+  date: '2026.11'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Overlaps skill planning with motion and dispatches only after state checks, pairing the scheduler with a latency-trained
+      local planner.
+    zh: 在机器人运动期间并行规划技能，经状态检查后才发出指令，并训练适应实际延迟的本地规划器。
+    ja: ロボットの動作中に次のスキルを計画し、状態を確認してから実行する。実際の遅延に合わせたローカル計画器も学習する。
+  sources:
+  - https://arxiv.org/abs/2611.40946
+  verification:
+    en: '§3.1: mid-skill events and post-motion observations govern dispatch or cancellation of fixed skills · §§3.2–3.4
+      train a latency-aware planner; §4.5 separates 60 hardware trials from real-time simulation.'
+    zh: §3.1：执行中的事件和动作结束后的观测决定派发或取消预先定义的技能 · §§3.2–3.4 训练适应延迟的规划器，§4.5 单独报告 60 次实机试验。
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+    real_robots:
+    - Franka
+    - RealMan
+    - ReBot

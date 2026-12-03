@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-388-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-392-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -44,9 +44,9 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (109)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (43) · [既存ポリシーへの委任](#s3-1-delegation) (12) · [エージェント能力の評価](#s3-1-capability-eval) (38) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (20) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (110)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (43) · [既存ポリシーへの委任](#s3-1-delegation) (13) · [エージェント能力の評価](#s3-1-capability-eval) (38) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (20) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (72)<br>**[3.3 シミュレータ品質評価](#s3-3)** (29) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (92)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (26) · [経験・記憶・スキル学習](#s3-5-experience-skill) (55) · [コーディングエージェントの事後学習](#s3-5-post-training) (11) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (95)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (27) · [経験・記憶・スキル学習](#s3-5-experience-skill) (57) · [コーディングエージェントの事後学習](#s3-5-post-training) (11) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (51)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (13) · [科学実験（AI4Science）](#s3-6-experiments) (27) · [物理設計・製造・検証](#s3-6-physical-design) (11) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
@@ -73,9 +73,9 @@ gitGraph
   commit id: "3.4 データ"
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 388 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 392 件"
   checkout main
-  commit id: "…" tag: "上流 774 件"
+  commit id: "…" tag: "上流 782 件"
 ```
 
 <a id="stage-3"></a>
@@ -382,6 +382,11 @@ gitGraph
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[プロジェクトページ]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > 移動マニピュレーションの失敗診断に基づき、固定 VLA に視覚記憶と幾何ツールを組み合わせる。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** Astribot S1
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > タスクの進み具合を評価モデルで監視し、ローカル実行が不安定なときにクラウドモデルへ判断を引き継ぐ。
 
 <!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1520,6 +1525,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### プログラムとポリシーの開発
 
+<!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[プロジェクトページ]](https://berkeleyautomation.github.io/flipanything/)
+  > シミュレーションでの失敗を手掛かりに、実行可能な双腕の反転方策を改良する。<br>
+  > 🖥️ **シミュレーション** Newton（YAM）
+
 <!-- mmac-record: {"id": "2610.09588", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09588"></a>`2026.10` **[Adaptive Code Generation for Controlling Robots](https://arxiv.org/abs/2610.09588)**
@@ -1676,6 +1687,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <a id="s3-5-experience-skill"></a>
 
 #### 経験・記憶・スキル学習
+
+<!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[プロジェクトページ]](https://flyingc2004.github.io/TouchMem/)
+  > 記憶から呼び出したスキルと実行時の触覚を照合し、必要に応じてロボットのプログラムを直す。<br>
+  > 🖥️ **シミュレーション** Isaac Lab（Franka Panda） · 🦾 **実機** Franka
 
 <!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -1838,6 +1855,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2610-22736"></a>`2026.10` **[Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)** [[プロジェクトページ]](https://ba-fa-3344.github.io/)
   > 別の Agent が利用する空間記憶を記述する。
+
+<!-- mmac-record: {"id": "2610.35051", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-35051"></a>`2026.10` **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](https://arxiv.org/abs/2610.35051)** [[プロジェクトページ]](https://agenticei.github.io/VISTA-page/) [[コード]](https://github.com/AgenticEI/VISTA)
+  > 失敗の原因を能動的に調べ、版管理したロボット用ハーネスを改訂・検証する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2609.39207", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2561,4 +2584,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-02</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-03</sub></p>

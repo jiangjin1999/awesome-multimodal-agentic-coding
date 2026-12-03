@@ -285,6 +285,15 @@ runs:
   note: Added 6 papers, five backfills and one new listings discovery; attached the RoboAgentLab formal paper to the
     existing resource. Queued 37 follow-up items from announcement and citations. See the existing simulator guides
     for scope boundaries; no guide edits.
+- date: '2026-12-03'
+  trigger: sweep
+  covered: Read the five oldest queued papers. Scanned nine arXiv categories over 18 listing pages and all 223 December
+    2 cs.RO titles. Checked HF, four themes, independent model capability channels, official sources, benchmark submissions,
+    community demos, and a targeted Stage 1 supplement for web/UI, graphics, documents, CAD and games. The November
+    19–December 3 revision API was rate-limited or timed out; missing overlap and earlier cursors remain open.
+  note: Added 8 papers including 4 Stage 1 works; resolved two old queue entries as deferred and excluded one text-only
+    feedback study. Queued 24 announcement and citation leads. TwinBridge and TouchTwin remain leads for the simulator/data
+    guides pending evidence above.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -788,36 +797,64 @@ candidates:
   url: https://arxiv.org/abs/2611.06442
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
+  decision: deferred
   note: Possible digital-physical transfer. Verify which policy and rewards transfer and how live evidence is used.
+  decided: '2026-12-03'
+  reason: The transfer study validates simulator-trained policies and reward signals. Need to distinguish its reusable
+    simulator construction contribution from the policy/reward experiment and verify standalone construction artifacts
+    before routing.
 - id: '2610.35051'
   title: 'VISTA: Active Exploration for Self-Improvement in Embodied Agents'
   url: https://arxiv.org/abs/2610.35051
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible 3.5 harness improvement. Check what changes between rollouts and what evidence triggers a change.
+  decision: added
+  note: '§3.5, experience-skill, core. §§3.2–3.5: synchronized images, states and tool traces guide a meta-agent that
+    probes simulator outcomes, revises executable skills or hooks and tests frozen candidates. §4 evaluates in simulation.'
+  decided: '2026-12-03'
+  precedent:
+  - '2610.29560'
+  - '2609.39304'
+  - '2611.36808'
 - id: '2610.30587'
   title: 'Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents'
   url: https://arxiv.org/abs/2610.30587
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible model orchestration or embodied harness. Verify escalation observations and closed-loop adaptation.
+  decision: added
+  note: '§3.1, delegation, adjacent. §III: the critic monitors observations and action outcomes; both executors emit
+    grounded action commands and retain shared execution memory across handoffs. §§IV–V report benchmark rather than
+    hardware latency.'
+  decided: '2026-12-03'
+  precedent:
+  - '2611.35981'
+  - '2610.21453'
+  - '2610.34370'
 - id: '2611.17619'
   title: 'TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real'
   url: https://arxiv.org/abs/2611.17619
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible real-to-sim-to-real data work. Verify measured tactile labels, simulation assumptions and hardware validation.
+  decision: deferred
+  note: Possible real-to-sim-to-real data work. Verify measured tactile labels, simulation assumptions and hardware
+    validation.
+  decided: '2026-12-03'
+  reason: Human touch demonstrations are reconstructed as interactive simulation inputs. Need to verify standalone
+    released scene or trajectory files and distinguish construction from a data release for the simulator/data guide.
 - id: '2611.11941'
   title: Flip Anything with Agentic Robotics Self-Learning
   url: https://arxiv.org/abs/2611.11941
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.RO)
-  decision: pending
-  note: Possible program-based robot skill learning. Verify actual execution, feedback and code changes.
+  decision: added
+  note: '§3.5, program-policy, core. §2 and Figs. 2–3: a coding agent revises executable graphs from spatial execution
+    traces and task outcomes; RGB-D and proprioception feed the policy. §3 reports a small separate transfer test
+    on unseen objects.'
+  decided: '2026-12-03'
+  precedent:
+  - '2610.12369'
+  - '2606.19980'
+  - '2607.05369'
 - id: '2611.11509'
   title: 'Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents'
   url: https://arxiv.org/abs/2611.11509
@@ -1719,11 +1756,14 @@ candidates:
   url: https://arxiv.org/abs/2611.24073
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: deferred
-  note: Possible Stage 1 §1.6.
-  decided: '2026-12-01'
-  reason: The benchmark defines functional checks, agent-playtest scores and human preference. Need to confirm which
-    of the development harness observations are returned before code revision, separate from external scoring.
+  decision: added
+  note: '§1.6, eval, adjacent. §§3–4: 108 from-scratch tasks. The builder uses live browser checks; non-visual functional
+    tests, recorded agent playtesting and blind preference comparisons separately assess delivered games.'
+  decided: '2026-12-03'
+  precedent:
+  - '2610.26098'
+  - '2608.21833'
+  - '2610.02563'
 - id: '2611.23950'
   title: 'VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System'
   url: https://arxiv.org/abs/2611.23950
@@ -6143,3 +6183,238 @@ candidates:
   via: Focused task search; primary record checked
   decision: pending
   note: Agent game playtest protocol. Verify the primary artifact and subsequent actions.
+- id: '2612.01109'
+  title: 'TouchMem: Improving Embodied Coding Agents with Tactile Memory'
+  url: https://arxiv.org/abs/2612.01109
+  found: '2026-12-03'
+  via: December 2 cs.RO listing; author full text
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2603.22435'
+  - '2610.27613'
+  - '2611.36808'
+  note: '§3.5, experience-skill, core. Fig. 2 and §§3.1–3.4: a frozen VLM writes Python, reads physical contact features
+    returned by execution, and revises code when current touch contradicts retrieved experience. §4 and Appendix C
+    separate simulation and hardware.'
+- id: '2611.36351'
+  title: 'GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development'
+  url: https://arxiv.org/abs/2611.36351
+  found: '2026-12-03'
+  via: Maintainer-requested Stage 1 review; GameAtlas arXiv, implementation and dataset
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2602.11103'
+  - '2610.35980'
+  - '2609.23142'
+  note: '§1.6, eval, core. §§3–4: 91 tasks with executable checks and budgeted submissions. §§6.1–6.2 trace images
+    returned to the builder and corrections to camera alignment, mesh surfaces and motion timing.'
+- id: '2609.29621'
+  title: 'AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing'
+  url: https://arxiv.org/abs/2609.29621
+  found: '2026-12-03'
+  via: Maintainer-requested Stage 1 review; AgenticCADedit arXiv
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2609.22688'
+  - '2608.24020'
+  - '2611.00076'
+  note: '§1.5, method, core. §3 and Table 1: the agent executes CadQuery edits on persistent geometry, receives highlighted
+    face or edge renders and inspection results, and can undo or revise individual edits. §§4–6 compare with full-script
+    refinement on neuralCAD-Edit.'
+- id: '2612.01413'
+  title: '3AGameFactory-GameBench: A Benchmark for Evaluating LLMs'' Real-World Game Development Capabilities'
+  url: https://arxiv.org/abs/2612.01413
+  found: '2026-12-03'
+  via: December 2 cs.AI listing; Stage 1 review; independent benchmark implementation and dataset
+  decision: added
+  decided: '2026-12-03'
+  precedent:
+  - '2610.26098'
+  - '2602.11103'
+  - system:3agamefactory
+  note: '§1.6, eval, adjacent. §§3.1–3.5: 60 tasks across four engines. In refinement, agents integrate assets, run
+    the game and revise from validation results. The external evaluator separately scores engine-captured runtime
+    evidence.'
+- id: '2612.02313'
+  title: When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents
+  url: https://arxiv.org/abs/2612.02313
+  found: '2026-12-03'
+  via: December 2 cs.AI announcement; Stage 1 feedback comparison
+  decision: excluded
+  decided: '2026-12-03'
+  reason: '§§1 and 3: the testbed uses Codeforces problem inputs and code-test signals, scores, reviews or hints.
+    It does not evaluate a rendered artifact or multimodal observation channel.'
+- id: '2612.01144'
+  title: 'FastCWM: Streaming Code World Models That Learn from Their Own Renders'
+  url: https://arxiv.org/abs/2612.01144
+  found: '2026-12-03'
+  via: December 2 arXiv cs.AI announcement or cross-list
+  decision: pending
+  note: Possible §2.4. §3.4 uses render-derived scores to train a streaming DSL patch policy offline. Check next-stage
+    routing and public release.
+- id: '2612.01602'
+  title: 'SteerSlider: Continuous Appearance Editing of 3D Assets'
+  url: https://arxiv.org/abs/2612.01602
+  found: '2026-12-03'
+  via: December 2 arXiv cs.AI announcement or cross-list
+  decision: pending
+  note: Continuous 3D appearance editing capability
+- id: '2612.02012'
+  title: 'RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.02012
+  found: '2026-12-03'
+  via: December 2 arXiv cs.AI announcement or cross-list
+  decision: pending
+  note: Executable simulation and test generation for robot tasks
+- id: '2612.02290'
+  title: 'GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real
+    Robots'
+  url: https://arxiv.org/abs/2612.02290
+  found: '2026-12-03'
+  via: December 2 arXiv cs.AI announcement or cross-list
+  decision: pending
+  note: Failure rollouts and reusable skills; distinguish real from simulated evidence
+- id: '2612.02446'
+  title: 'WASD: Writing Agents Steer Dreams'
+  url: https://arxiv.org/abs/2612.02446
+  found: '2026-12-03'
+  via: December 2 arXiv cs.AI announcement or cross-list
+  decision: pending
+  note: Code and generative world model coupling
+- id: '2612.01249'
+  title: 'Code World Models: Architectures, Capabilities, and Evaluation'
+  url: https://arxiv.org/abs/2612.01249
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Check survey and independent evaluation roles
+- id: '2612.01495'
+  title: 'PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes'
+  url: https://arxiv.org/abs/2612.01495
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Online physical-parameter estimation for interactive scenes
+- id: '2612.01532'
+  title: 'Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance'
+  url: https://arxiv.org/abs/2612.01532
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Part-aware PBR appearance estimation
+- id: '2612.02234'
+  title: 'ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration'
+  url: https://arxiv.org/abs/2612.02234
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Foundation-model composition for human motion in 3D scenes
+- id: '2612.00969'
+  title: 'WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image'
+  url: https://arxiv.org/abs/2612.00969
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Single-image scene capability; verify simulator artifacts
+- id: '2612.01086'
+  title: 'Contact-WAM: Unifying Geometry and Touch in World Action Models'
+  url: https://arxiv.org/abs/2612.01086
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Geometry and touch inputs for world-action prediction
+- id: '2612.01237'
+  title: 'ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts'
+  url: https://arxiv.org/abs/2612.01237
+  found: '2026-12-03'
+  via: December 2 arXiv cs.CV announcement or cross-list
+  decision: pending
+  note: Planning with a frozen world model and hidden dynamics shifts
+- id: '2612.00289'
+  title: 'Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene'
+  url: https://arxiv.org/abs/2612.00289
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Proxy scene for real-to-sim policy transfer
+- id: '2612.00846'
+  title: 'ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis'
+  url: https://arxiv.org/abs/2612.00846
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Planning program synthesis and executable demonstration generation
+- id: '2612.00957'
+  title: 'RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?'
+  url: https://arxiv.org/abs/2612.00957
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Real observation to executable robot simulator benchmark
+- id: '2612.01281'
+  title: 'HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation'
+  url: https://arxiv.org/abs/2612.01281
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Navigation harness responsibilities and observations
+- id: '2612.01407'
+  title: 'DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification'
+  url: https://arxiv.org/abs/2612.01407
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Dexterous replay and optical verification
+- id: '2612.01475'
+  title: 'PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution'
+  url: https://arxiv.org/abs/2612.01475
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Robot preference inference and physical validation
+- id: '2612.01632'
+  title: 'Re-enact, Don''t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data'
+  url: https://arxiv.org/abs/2612.01632
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Human video to humanoid motion data; verify simulation and data availability
+- id: '2612.01730'
+  title: 'Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence'
+  url: https://arxiv.org/abs/2612.01730
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: Multi-view data or model capability and role in embodied toolchains
+- id: '2612.01893'
+  title: KnowinAgent-for-RoboDojo Technical Report
+  url: https://arxiv.org/abs/2612.01893
+  found: '2026-12-03'
+  via: December 2 arXiv cs.RO announcement or cross-list
+  decision: pending
+  note: RoboDojo agent report; verify learning and executor roles
+- id: '2606.08242'
+  title: 'Light-WAM: Efficient World Action Models with State-Fusion Action Decoding'
+  url: https://arxiv.org/abs/2606.08242
+  found: '2026-12-03'
+  via: Reference in 2610.35051; arXiv record checked
+  decision: pending
+  note: Possible §2.6 standalone action model; verify inputs, outputs and actual published artifacts.
+- id: '2610.10384'
+  title: 'OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework'
+  url: https://arxiv.org/abs/2610.10384
+  found: '2026-12-03'
+  via: Reference in 2612.01109; arXiv record checked
+  decision: pending
+  note: Possible §3.4 or §2.6; verify released assets versus a unified tactile training and evaluation framework.
+- id: '2607.03525'
+  title: 'GameEngineBench: Full-Session Verification of Coding Agents in a Networked Game Engine'
+  url: https://arxiv.org/abs/2607.03525
+  found: '2026-12-03'
+  via: Reference in 2611.24073; arXiv record checked
+  decision: pending
+  note: Possible §1.6. Networked game-engine evaluation with hidden post-submission runtime checks; verify overlap
+    and routing.

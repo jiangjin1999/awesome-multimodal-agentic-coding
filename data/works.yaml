@@ -18327,3 +18327,179 @@
     en: '§§3–5 and Figs. 5 and 9: agents write Blender Python and render the provisional scene. Skill B compares reference
       views, remeasures discrepant items and revises the scene; held-out views and native geometry are scored independently.'
     zh: §§3–5、图 5 和图 9：Agent 写 Blender Python 并渲染草稿。Skill B 对照参考视图，重新测量差异对象并修订；留出视角和原生几何由独立流程评分。
+- id: '2610.35051'
+  title: 'VISTA: Active Exploration for Self-Improvement in Embodied Agents'
+  url: https://arxiv.org/abs/2610.35051
+  date: '2026.10'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Probes failures and revises versioned robot harnesses.
+    zh: 主动探查失败，迭代修订并检验版本化的机器人 Harness。
+    ja: 失敗の原因を能動的に調べ、版管理したロボット用ハーネスを改訂・検証する。
+  sources:
+  - https://arxiv.org/abs/2610.35051
+  - https://agenticei.github.io/VISTA-page/
+  - https://github.com/AgenticEI/VISTA
+  verification:
+    en: '§§3.2–3.5: synchronized images, states and tool traces guide a meta-agent that probes simulator outcomes,
+      revises executable skills or hooks and tests frozen candidates. §4 evaluates in simulation.'
+    zh: §§3.2–3.5：同步图像、状态和工具轨迹供元 Agent 主动探查仿真执行结果、修改可执行技能或钩子、测试冻结候选。§4 为仿真评测。
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+- id: '2610.30587'
+  title: 'Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents'
+  url: https://arxiv.org/abs/2610.30587
+  date: '2026.10'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Escalates embodied decisions from a local model to a cloud executor when a critic detects unreliable progress.
+    zh: 由评估模型监测具身任务进展，在本地执行不可靠时把决策交给云端模型。
+    ja: タスクの進み具合を評価モデルで監視し、ローカル実行が不安定なときにクラウドモデルへ判断を引き継ぐ。
+  sources:
+  - https://arxiv.org/abs/2610.30587
+  verification:
+    en: '§III: the critic monitors observations and action outcomes; both executors emit grounded action commands
+      and retain shared execution memory across handoffs. §§IV–V report benchmark rather than hardware latency.'
+    zh: §III：评估模型监测观测和动作结果，两个执行器都输出动作命令，交接时共享执行记忆。§§IV–V 的响应延迟来自基准环境。
+- id: '2611.11941'
+  title: Flip Anything with Agentic Robotics Self-Learning
+  url: https://arxiv.org/abs/2611.11941
+  date: '2026.11'
+  section: '3.5'
+  sub: program-policy
+  type: paper
+  scope: core
+  tldr:
+    en: Learns executable bimanual flipping strategies from simulation failures.
+    zh: 根据仿真失败迭代学习可执行的双臂翻转策略。
+    ja: シミュレーションでの失敗を手掛かりに、実行可能な双腕の反転方策を改良する。
+  sources:
+  - https://arxiv.org/abs/2611.11941
+  - https://berkeleyautomation.github.io/flipanything/
+  verification:
+    en: '§2 and Figs. 2–3: a coding agent revises executable graphs from spatial execution traces and task outcomes;
+      RGB-D and proprioception feed the policy. §3 reports a small separate transfer test on unseen objects.'
+    zh: §2 与图 2–3：编程 Agent 根据空间执行轨迹和任务结果修订可执行图，策略运行用 RGB-D 与本体状态。§3 单独报告未见物体的小规模迁移测试。
+  setup:
+    engines:
+    - Newton
+    sim_robots:
+    - YAM
+- id: '2612.01109'
+  title: 'TouchMem: Improving Embodied Coding Agents with Tactile Memory'
+  url: https://arxiv.org/abs/2612.01109
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Revises robot programs using recalled skills and live touch.
+    zh: 把记忆中的技能与实时触觉对照，按需要修订机器人程序。
+    ja: 記憶から呼び出したスキルと実行時の触覚を照合し、必要に応じてロボットのプログラムを直す。
+  sources:
+  - https://arxiv.org/abs/2612.01109
+  - https://flyingc2004.github.io/TouchMem/
+  verification:
+    en: 'Fig. 2 and §§3.1–3.4: a frozen VLM writes Python, reads physical contact features returned by execution,
+      and revises code when current touch contradicts retrieved experience. §4 and Appendix C separate simulation
+      and hardware.'
+    zh: 图 2、§§3.1–3.4：固定权重的 VLM 写 Python，读取执行返回的接触特征，当实时触觉与检索经验不符时修订代码。§4 与附录 C 区分仿真和实机。
+  setup:
+    engines:
+    - Isaac Lab
+    sim_robots:
+    - Franka Panda
+    real_robots:
+    - Franka
+- id: '2611.36351'
+  title: 'GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development'
+  url: https://arxiv.org/abs/2611.36351
+  date: '2026.11'
+  section: '1.6'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Evaluates how coding agents diagnose and revise game assets, camera setups, animation and renders against
+      executable visual and spatial criteria.
+    zh: 用可执行的视觉与空间判据，评估编程 Agent 如何诊断并修订游戏资产、相机设置、动画与渲染。
+    ja: 実行可能な視覚・空間基準で、コーディングエージェントによるゲーム素材、カメラ設定、アニメーション、レンダリングの診断と修正を評価する。
+  sources:
+  - https://arxiv.org/abs/2611.36351
+  - https://allspark-research.github.io/GameAtlas/
+  - https://github.com/AllSpark-Research/GameAtlas
+  - https://huggingface.co/datasets/AllSpark-Research/GameAtlas
+  verification:
+    en: '§§3–4: 91 tasks with executable checks and budgeted submissions. §§6.1–6.2 trace images returned to the builder
+      and corrections to camera alignment, mesh surfaces and motion timing.'
+    zh: §§3–4：91 项任务采用可执行检查及限次提交。§§6.1–6.2 记录构建 Agent 收到的图像，以及用于校正相机对齐、网格表面和动作时序的反馈。
+- id: '2609.29621'
+  title: 'AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing'
+  url: https://arxiv.org/abs/2609.29621
+  date: '2026.08'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Edits CAD incrementally with CadQuery code, highlighted renders and per-step rollback in a persistent modeling
+      session.
+    zh: 在持续保留状态的建模会话中，用 CadQuery 代码逐步编辑 CAD，通过高亮渲染核查修改，必要时单步回退。
+    ja: 状態を保持するモデリングセッションで CadQuery コードを段階的に実行し、強調表示したレンダリングを確認しながら、必要な変更だけを取り消す。
+  sources:
+  - https://arxiv.org/abs/2609.29621
+  verification:
+    en: '§3 and Table 1: the agent executes CadQuery edits on persistent geometry, receives highlighted face or edge
+      renders and inspection results, and can undo or revise individual edits. §§4–6 compare with full-script refinement
+      on neuralCAD-Edit.'
+    zh: §3 与表 1：Agent 在持续会话中执行 CadQuery 编辑，收到面或边的高亮渲染和几何检查结果，可单步撤销或修正。§§4–6 在 neuralCAD-Edit 上对照整段脚本重写。
+- id: '2611.24073'
+  title: '3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser
+    Games'
+  url: https://arxiv.org/abs/2611.24073
+  date: '2026.11'
+  section: '1.6'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks long-horizon browser game development with functional tests, runtime playtesting and blind human
+      preference.
+    zh: 从功能测试、运行时试玩和人类盲评三个维度评估长时程浏览器游戏开发。
+    ja: 長時間にわたるブラウザゲーム開発を、機能テスト、実行時のプレイテスト、人間によるブラインド比較で評価する。
+  sources:
+  - https://arxiv.org/abs/2611.24073
+  verification:
+    en: '§§3–4: 108 from-scratch tasks. The builder uses live browser checks; non-visual functional tests, recorded
+      agent playtesting and blind preference comparisons separately assess delivered games.'
+    zh: §§3–4：108 个从零构建的任务。开发期间使用浏览器运行检查，交付后分别进行非视觉功能测试、带录像的 Agent 试玩评估和人类盲评。
+- id: '2612.01413'
+  title: '3AGameFactory-GameBench: A Benchmark for Evaluating LLMs'' Real-World Game Development Capabilities'
+  url: https://arxiv.org/abs/2612.01413
+  date: '2026.12'
+  section: '1.6'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Separately evaluates playable prototypes, standalone assets and engine-based integration and repair in shared
+      game projects.
+    zh: 在共享游戏项目上分别评测可玩原型、独立生成的资产，以及引擎内的集成与修复。
+    ja: 共通のゲームプロジェクトを使い、プレイ可能な試作、単体の生成素材、エンジン上での統合と修正を個別に評価する。
+  sources:
+  - https://arxiv.org/abs/2612.01413
+  - https://github.com/YF0224/GameFactory-3A-game-bench
+  - https://huggingface.co/datasets/YY222/bench
+  verification:
+    en: '§§3.1–3.5: 60 tasks across four engines. In refinement, agents integrate assets, run the game and revise
+      from validation results. The external evaluator separately scores engine-captured runtime evidence.'
+    zh: §§3.1–3.5：覆盖四种引擎的 60 项任务。修订阶段由 Agent 集成资产、运行游戏，并依据验证结果修复；独立评估器另行评分引擎采集的运行证据。

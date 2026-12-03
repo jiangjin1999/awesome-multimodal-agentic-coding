@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-782-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -46,8 +46,8 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (36)
-  - [1.5 3D 与 CAD](#s1-5) (97)
-  - [1.6 游戏与可执行游戏世界](#s1-6) (46)
+  - [1.5 3D 与 CAD](#s1-5) (98)
+  - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
@@ -57,11 +57,11 @@
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (11)
   - [2.6 动作模型 × 机器人操作](#s2-6) (20)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (109)
+  - [3.1 具身框架（Harness）](#s3-1) (110)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (92)
+  - [3.5 训练与能力提升](#s3-5) (95)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -1037,6 +1037,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2608-17975"></a>`2026.08` **[aDSL: Agentic 3D Creation via Joint Agent-Program Design](https://arxiv.org/abs/2608.17975)** [[代码]](https://github.com/sig-pku/aDSL)
   > 联合设计 Agent 工作流与领域专用程序表示，以支持迭代式 3D 创建。
 
+<!-- mmac-record: {"id": "2609.29621", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2609-29621"></a>`2026.08` **[AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing](https://arxiv.org/abs/2609.29621)**
+  > 在持续保留状态的建模会话中，用 CadQuery 代码逐步编辑 CAD，通过高亮渲染核查修改，必要时单步回退。
+
 <!-- mmac-record: {"id": "2608.24020", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2608-24020"></a>`2026.08` **[IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views](https://arxiv.org/abs/2608.24020)**
@@ -1536,6 +1541,21 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
   > 使用 AI 原生 Phaser 引擎构建可编辑的 2D 游戏；帧同步试玩与对抗式运行时验证会将观测到的失败反馈到代码、资源和配置修改中。
 
 #### 评测与数据
+
+<!-- mmac-record: {"id": "2612.01413", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-01413"></a>`2026.12` **[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413)** [[代码]](https://github.com/YF0224/GameFactory-3A-game-bench) [[数据集]](https://huggingface.co/datasets/YY222/bench)
+  > 在共享游戏项目上分别评测可玩原型、独立生成的资产，以及引擎内的集成与修复。
+
+<!-- mmac-record: {"id": "2611.24073", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24073"></a>`2026.11` **[3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073)**
+  > 从功能测试、运行时试玩和人类盲评三个维度评估长时程浏览器游戏开发。
+
+<!-- mmac-record: {"id": "2611.36351", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-36351"></a>`2026.11` **[GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development](https://arxiv.org/abs/2611.36351)** [[项目页]](https://allspark-research.github.io/GameAtlas/) [[代码]](https://github.com/AllSpark-Research/GameAtlas) [[数据集]](https://huggingface.co/datasets/AllSpark-Research/GameAtlas)
+  > 用可执行的视觉与空间判据，评估编程 Agent 如何诊断并修订游戏资产、相机设置、动画与渲染。
 
 <!-- mmac-record: {"id": "2611.03626", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2621,6 +2641,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[项目页]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > 围绕冻结的移动操作 VLA，以失败诊断指导视觉记忆和几何工具的编排。<br>
   > 🖥️ **仿真** MuJoCo + Isaac Sim · 🦾 **真机** Astribot S1
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > 由评估模型监测具身任务进展，在本地执行不可靠时把决策交给云端模型。
 
 <!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3769,6 +3794,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 程序与策略研发
 
+<!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[项目页]](https://berkeleyautomation.github.io/flipanything/)
+  > 根据仿真失败迭代学习可执行的双臂翻转策略。<br>
+  > 🖥️ **仿真** Newton（YAM）
+
 <!-- mmac-record: {"id": "2610.09588", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09588"></a>`2026.10` **[Adaptive Code Generation for Controlling Robots](https://arxiv.org/abs/2610.09588)**
@@ -3923,6 +3954,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 提供社区机器人 RL 研发实例。
 
 #### 经验、记忆与技能学习
+
+<!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[项目页]](https://flyingc2004.github.io/TouchMem/)
+  > 把记忆中的技能与实时触觉对照，按需要修订机器人程序。<br>
+  > 🖥️ **仿真** Isaac Lab（Franka Panda） · 🦾 **真机** Franka
 
 <!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4085,6 +4122,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2610-22736"></a>`2026.10` **[Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)** [[项目页]](https://ba-fa-3344.github.io/)
   > 编写供另一 Agent 使用的空间记忆。
+
+<!-- mmac-record: {"id": "2610.35051", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-35051"></a>`2026.10` **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](https://arxiv.org/abs/2610.35051)** [[项目页]](https://agenticei.github.io/VISTA-page/) [[代码]](https://github.com/AgenticEI/VISTA)
+  > 主动探查失败，迭代修订并检验版本化的机器人 Harness。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2609.39207", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

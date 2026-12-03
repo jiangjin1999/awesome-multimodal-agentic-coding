@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-388-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-392-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -41,9 +41,9 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (109)<br>[工具与控制接口](#s3-1-tools-interfaces) (43) · [委派已有策略](#s3-1-delegation) (12) · [Agent 能力评测](#s3-1-capability-eval) (38) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (20) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (110)<br>[工具与控制接口](#s3-1-tools-interfaces) (43) · [委派已有策略](#s3-1-delegation) (13) · [Agent 能力评测](#s3-1-capability-eval) (38) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (20) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (92)<br>[程序与策略研发](#s3-5-program-policy) (26) · [经验、记忆与技能学习](#s3-5-experience-skill) (55) · [Coding Agent 后训练](#s3-5-post-training) (11) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (95)<br>[程序与策略研发](#s3-5-program-policy) (27) · [经验、记忆与技能学习](#s3-5-experience-skill) (57) · [Coding Agent 后训练](#s3-5-post-training) (11) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
 
 🧭 [仿真引擎一览](#s3-engines)
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 数据"
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 388 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 392 项"
   checkout main
-  commit id: "…" tag: "上游 774 项"
+  commit id: "…" tag: "上游 782 项"
 ```
 
 <a id="stage-3"></a>
@@ -379,6 +379,11 @@ gitGraph
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[项目页]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > 围绕冻结的移动操作 VLA，以失败诊断指导视觉记忆和几何工具的编排。<br>
   > 🖥️ **仿真** MuJoCo + Isaac Sim · 🦾 **真机** Astribot S1
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > 由评估模型监测具身任务进展，在本地执行不可靠时把决策交给云端模型。
 
 <!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1517,6 +1522,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 程序与策略研发
 
+<!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[项目页]](https://berkeleyautomation.github.io/flipanything/)
+  > 根据仿真失败迭代学习可执行的双臂翻转策略。<br>
+  > 🖥️ **仿真** Newton（YAM）
+
 <!-- mmac-record: {"id": "2610.09588", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09588"></a>`2026.10` **[Adaptive Code Generation for Controlling Robots](https://arxiv.org/abs/2610.09588)**
@@ -1673,6 +1684,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 <a id="s3-5-experience-skill"></a>
 
 #### 经验、记忆与技能学习
+
+<!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[项目页]](https://flyingc2004.github.io/TouchMem/)
+  > 把记忆中的技能与实时触觉对照，按需要修订机器人程序。<br>
+  > 🖥️ **仿真** Isaac Lab（Franka Panda） · 🦾 **真机** Franka
 
 <!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -1835,6 +1852,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2610-22736"></a>`2026.10` **[Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)** [[项目页]](https://ba-fa-3344.github.io/)
   > 编写供另一 Agent 使用的空间记忆。
+
+<!-- mmac-record: {"id": "2610.35051", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-35051"></a>`2026.10` **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](https://arxiv.org/abs/2610.35051)** [[项目页]](https://agenticei.github.io/VISTA-page/) [[代码]](https://github.com/AgenticEI/VISTA)
+  > 主动探查失败，迭代修订并检验版本化的机器人 Harness。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2609.39207", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2558,4 +2581,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-02</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-03</sub></p>

@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-782-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -49,8 +49,8 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (48)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (36)
-  - [1.5 3D と CAD](#s1-5) (97)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (46)
+  - [1.5 3D と CAD](#s1-5) (98)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (16)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
@@ -60,11 +60,11 @@
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (11)
   - [2.6 行動モデル × ロボット操作](#s2-6) (20)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (109)
+  - [3.1 身体性ハーネス](#s3-1) (110)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (92)
+  - [3.5 学習と能力向上](#s3-5) (95)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [シミュレーションエンジン一覧](#s3-engines)
@@ -1040,6 +1040,11 @@
 - <a id="paper-2608-17975"></a>`2026.08` **[aDSL: Agentic 3D Creation via Joint Agent-Program Design](https://arxiv.org/abs/2608.17975)** [[コード]](https://github.com/sig-pku/aDSL)
   > エージェントのワークフローと領域専用のプログラム表現を共同設計し、反復的な 3D 制作を支援する。
 
+<!-- mmac-record: {"id": "2609.29621", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2609-29621"></a>`2026.08` **[AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing](https://arxiv.org/abs/2609.29621)**
+  > 状態を保持するモデリングセッションで CadQuery コードを段階的に実行し、強調表示したレンダリングを確認しながら、必要な変更だけを取り消す。
+
 <!-- mmac-record: {"id": "2608.24020", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2608-24020"></a>`2026.08` **[IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views](https://arxiv.org/abs/2608.24020)**
@@ -1539,6 +1544,21 @@
   > AI ネイティブの Phaser エンジンで編集可能な 2D ゲームを作る。フレーム同期の試遊と対抗的な実行時検証で見つけた失敗を、コード・素材・設定の修正へ返す。
 
 #### 評価とデータ
+
+<!-- mmac-record: {"id": "2612.01413", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-01413"></a>`2026.12` **[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413)** [[コード]](https://github.com/YF0224/GameFactory-3A-game-bench) [[データセット]](https://huggingface.co/datasets/YY222/bench)
+  > 共通のゲームプロジェクトを使い、プレイ可能な試作、単体の生成素材、エンジン上での統合と修正を個別に評価する。
+
+<!-- mmac-record: {"id": "2611.24073", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24073"></a>`2026.11` **[3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073)**
+  > 長時間にわたるブラウザゲーム開発を、機能テスト、実行時のプレイテスト、人間によるブラインド比較で評価する。
+
+<!-- mmac-record: {"id": "2611.36351", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-36351"></a>`2026.11` **[GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development](https://arxiv.org/abs/2611.36351)** [[プロジェクトページ]](https://allspark-research.github.io/GameAtlas/) [[コード]](https://github.com/AllSpark-Research/GameAtlas) [[データセット]](https://huggingface.co/datasets/AllSpark-Research/GameAtlas)
+  > 実行可能な視覚・空間基準で、コーディングエージェントによるゲーム素材、カメラ設定、アニメーション、レンダリングの診断と修正を評価する。
 
 <!-- mmac-record: {"id": "2611.03626", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2624,6 +2644,11 @@
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[プロジェクトページ]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > 移動マニピュレーションの失敗診断に基づき、固定 VLA に視覚記憶と幾何ツールを組み合わせる。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** Astribot S1
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > タスクの進み具合を評価モデルで監視し、ローカル実行が不安定なときにクラウドモデルへ判断を引き継ぐ。
 
 <!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3772,6 +3797,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### プログラムとポリシーの開発
 
+<!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[プロジェクトページ]](https://berkeleyautomation.github.io/flipanything/)
+  > シミュレーションでの失敗を手掛かりに、実行可能な双腕の反転方策を改良する。<br>
+  > 🖥️ **シミュレーション** Newton（YAM）
+
 <!-- mmac-record: {"id": "2610.09588", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09588"></a>`2026.10` **[Adaptive Code Generation for Controlling Robots](https://arxiv.org/abs/2610.09588)**
@@ -3926,6 +3957,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > コミュニティによるロボット強化学習の研究開発例を提供する。
 
 #### 経験・記憶・スキル学習
+
+<!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[プロジェクトページ]](https://flyingc2004.github.io/TouchMem/)
+  > 記憶から呼び出したスキルと実行時の触覚を照合し、必要に応じてロボットのプログラムを直す。<br>
+  > 🖥️ **シミュレーション** Isaac Lab（Franka Panda） · 🦾 **実機** Franka
 
 <!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4088,6 +4125,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2610-22736"></a>`2026.10` **[Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)** [[プロジェクトページ]](https://ba-fa-3344.github.io/)
   > 別の Agent が利用する空間記憶を記述する。
+
+<!-- mmac-record: {"id": "2610.35051", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-35051"></a>`2026.10` **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](https://arxiv.org/abs/2610.35051)** [[プロジェクトページ]](https://agenticei.github.io/VISTA-page/) [[コード]](https://github.com/AgenticEI/VISTA)
+  > 失敗の原因を能動的に調べ、版管理したロボット用ハーネスを改訂・検証する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2609.39207", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

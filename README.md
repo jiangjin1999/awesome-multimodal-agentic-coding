@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-774-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-782-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -46,8 +46,8 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (36)
-  - [1.5 3D and CAD](#s1-5) (97)
-  - [1.6 Games and executable game worlds](#s1-6) (46)
+  - [1.5 3D and CAD](#s1-5) (98)
+  - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (10)
@@ -57,11 +57,11 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (11)
   - [2.6 Action models × robot manipulation](#s2-6) (20)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (109)
+  - [3.1 Embodied harnesses](#s3-1) (110)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (92)
+  - [3.5 Training and capability improvement](#s3-5) (95)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [Simulation engines at a glance](#s3-engines)
@@ -1037,6 +1037,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2608-17975"></a>`2026.08` **[aDSL: Agentic 3D Creation via Joint Agent-Program Design](https://arxiv.org/abs/2608.17975)** [[Code]](https://github.com/sig-pku/aDSL)
   > Jointly designs the agent workflow and a domain-specific program representation for iterative 3D creation.
 
+<!-- mmac-record: {"id": "2609.29621", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2609-29621"></a>`2026.08` **[AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing](https://arxiv.org/abs/2609.29621)**
+  > Edits CAD incrementally with CadQuery code, highlighted renders and per-step rollback in a persistent modeling session.
+
 <!-- mmac-record: {"id": "2608.24020", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2608-24020"></a>`2026.08` **[IterCAD: Iterative Program Repair for CAD Code Generation from Orthographic Views](https://arxiv.org/abs/2608.24020)**
@@ -1536,6 +1541,21 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
   > Builds editable 2D games with an AI-native Phaser engine whose frame-synchronous play-testing and adversarial runtime verification route observed failures back into code, asset, and configuration revisions.
 
 #### Evaluation & data
+
+<!-- mmac-record: {"id": "2612.01413", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-01413"></a>`2026.12` **[3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413)** [[Code]](https://github.com/YF0224/GameFactory-3A-game-bench) [[Dataset]](https://huggingface.co/datasets/YY222/bench)
+  > Separately evaluates playable prototypes, standalone assets and engine-based integration and repair in shared game projects.
+
+<!-- mmac-record: {"id": "2611.24073", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24073"></a>`2026.11` **[3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073)**
+  > Benchmarks long-horizon browser game development with functional tests, runtime playtesting and blind human preference.
+
+<!-- mmac-record: {"id": "2611.36351", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-36351"></a>`2026.11` **[GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development](https://arxiv.org/abs/2611.36351)** [[Project page]](https://allspark-research.github.io/GameAtlas/) [[Code]](https://github.com/AllSpark-Research/GameAtlas) [[Dataset]](https://huggingface.co/datasets/AllSpark-Research/GameAtlas)
+  > Evaluates how coding agents diagnose and revise game assets, camera setups, animation and renders against executable visual and spatial criteria.
 
 <!-- mmac-record: {"id": "2611.03626", "scope": "Adjacent", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2621,6 +2641,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[Project page]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > Failure-guided visual memory and geometric tools improve a fixed mobile-manipulation VLA.<br>
   > 🖥️ **Sim** MuJoCo + Isaac Sim · 🦾 **Real** Astribot S1
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > Escalates embodied decisions from a local model to a cloud executor when a critic detects unreliable progress.
 
 <!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3769,6 +3794,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 #### Program and policy development
 
+<!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[Project page]](https://berkeleyautomation.github.io/flipanything/)
+  > Learns executable bimanual flipping strategies from simulation failures.<br>
+  > 🖥️ **Sim** Newton (YAM)
+
 <!-- mmac-record: {"id": "2610.09588", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09588"></a>`2026.10` **[Adaptive Code Generation for Controlling Robots](https://arxiv.org/abs/2610.09588)**
@@ -3923,6 +3954,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Provides a community robot-RL development example.
 
 #### Experience, memory and skill learning
+
+<!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[Project page]](https://flyingc2004.github.io/TouchMem/)
+  > Revises robot programs using recalled skills and live touch.<br>
+  > 🖥️ **Sim** Isaac Lab (Franka Panda) · 🦾 **Real** Franka
 
 <!-- mmac-record: {"id": "2611.09030", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4085,6 +4122,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 - <a id="paper-2610-22736"></a>`2026.10` **[Spatial Memory by Agents, for Agents](https://arxiv.org/abs/2610.22736)** [[Project page]](https://ba-fa-3344.github.io/)
   > Programs the spatial memory used by another agent.
+
+<!-- mmac-record: {"id": "2610.35051", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-35051"></a>`2026.10` **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](https://arxiv.org/abs/2610.35051)** [[Project page]](https://agenticei.github.io/VISTA-page/) [[Code]](https://github.com/AgenticEI/VISTA)
+  > Probes failures and revises versioned robot harnesses.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2609.39207", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -18782,3 +18782,187 @@
     - Franka
     - RealMan
     - ReBot
+- id: '2611.11509'
+  title: 'Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents'
+  url: https://arxiv.org/abs/2611.11509
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Rewrites textual working memory from training episodes before freezing it for deployment.
+    zh: 复盘训练回合并改写文字工作记忆，部署前冻结。
+    ja: 訓練時の試行を振り返ってテキストの作業記憶を書き直し、運用時には固定する。
+  sources:
+  - https://arxiv.org/abs/2611.11509
+  verification:
+    en: '§§3–4: GPT-6 Astra reviews trajectories and outcomes, updates textual memory and emits waypoint calls. Evaluation
+      uses frozen memory on held-out layouts.'
+    zh: §§3–4：GPT-6 Astra 复盘轨迹和结果，更新文字记忆，执行时输出航点调用。留出布局评测使用冻结记忆。
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - ARX Lift 2
+    - ARX X5
+- id: '2606.26025'
+  title: In-Context World Modeling for Robotic Control
+  url: https://arxiv.org/abs/2606.26025
+  date: '2026.06'
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Conditions a robot policy on task-agnostic interaction history to adapt to unfamiliar camera or robot configurations.
+    zh: 让机器人策略读取与任务无关的交互历史，以适应陌生的相机或机器人配置。
+    ja: タスクに依存しない事前の相互作用を方策に与え、未知のカメラやロボットの構成に適応する。
+  sources:
+  - https://arxiv.org/abs/2606.26025
+  verification:
+    en: 'PDF §§3–5: exploratory RGB observations and actions form an in-context calibration prefix; the policy then
+      predicts control actions. Simulation and UR5e hardware results are evaluated separately.'
+    zh: PDF §§3–5：探索期间的 RGB 观测和动作作为上下文校准前缀，随后由策略预测控制动作。仿真与 UR5e 实机分别评估。
+- id: '2608.09892'
+  title: 'XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment'
+  url: https://arxiv.org/abs/2608.09892
+  date: '2026.08'
+  section: '3.1'
+  sub: skills-runtime
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides a shared deployment and evaluation interface with reusable robot policy adapters.
+    zh: 提供统一的部署和评测接口，以及可复用的机器人策略适配器。
+    ja: ロボット方策を再利用できるアダプターと、展開・評価用の共通インターフェースを提供する。
+  sources:
+  - https://arxiv.org/abs/2608.09892
+  - https://xpolicylab.github.io/
+  - https://github.com/XPolicyLab/XPolicyLab
+  verification:
+    en: 'Paper and implementation: policy adapters map common observation, instruction and action interfaces to individual
+      backends; the repository contains client/server and policy modules.'
+    zh: 论文与实现：策略适配器把共同的观测、指令与动作接口映射到具体后端，仓库包含客户端、服务端与策略实现。
+- id: '2607.15275'
+  title: 'RoboTTT: Context Scaling for Robot Policies'
+  url: https://arxiv.org/abs/2607.15275
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Uses a long visuomotor interaction history to condition a robot action policy at inference time.
+    zh: 在推理时以长程视觉运动交互历史为条件，生成机器人动作。
+    ja: 長い視覚運動の履歴を条件として、推論時にロボットの動作を生成する。
+  sources:
+  - https://arxiv.org/abs/2607.15275
+  - https://research.nvidia.com/labs/gear/robottt/
+  verification:
+    en: §3 documents the sequence input and action output of the policy; §4 separates demonstration conditioning and
+      adaptation from internal model training. The author page provides examples.
+    zh: §3 说明策略的序列输入与动作输出，§4 区分示范条件、适应过程与模型自身训练。作者项目页提供示例。
+- id: '2611.17394'
+  title: 'Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training'
+  url: https://arxiv.org/abs/2611.17394
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: core
+  tldr:
+    en: Repairs failed rollouts with code and distills successful continuations into VLAs.
+    zh: 编程修复失败轨迹，并用成功续段后训练 VLA。
+    ja: 失敗した試行をコードで修復し、成功した後続の軌跡を VLA の追加学習に使う。
+  sources:
+  - https://arxiv.org/abs/2611.17394
+  verification:
+    en: '§§3.1–3.3: the agent restores diagnosed failure states, executes repair programs, reads returned video and
+      action traces, and revises failures; accepted paths train the VLA · §4 uses held-out simulator seeds.'
+    zh: §§3.1–3.3：Agent 恢复已定位的失败状态，执行修复程序，读取返回的视频和动作轨迹，再修改仍失败的代码；成功轨迹用于训练 VLA · §4 使用独立仿真种子。
+  setup:
+    engines:
+    - MuJoCo
+- id: '2611.18176'
+  title: 'ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents'
+  url: https://arxiv.org/abs/2611.18176
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Learns shared skill definitions, guidance and VLA behavior from teacher–student interactions.
+    zh: 从教师与学生的交互中改进共享技能定义、决策指导和 VLA 行为。
+    ja: 教師と生徒の相互作用を使って、共通のスキル定義、判断の指針、VLA の動作を改良する。
+  sources:
+  - https://arxiv.org/abs/2611.18176
+  verification:
+    en: '§§3–5: a multimodal teacher selects and reviews subtasks and actions; reviewed rollouts revise guidance, skill
+      descriptions and VLA parameters · §6 reports selected RoboDojo simulator tasks.'
+    zh: §§3–5：多模态教师选择并检查子任务和动作，依据回顾后的轨迹改进指导、技能描述与 VLA 参数 · §6 报告选定的 RoboDojo 仿真任务。
+  setup:
+    engines:
+    - Isaac Sim
+- id: '2612.03471'
+  title: 'Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics'
+  url: https://arxiv.org/abs/2612.03471
+  date: '2026.12'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Measures motion in generated videos against simulation, revising the scene program or regenerating the render
+      according to the source of error.
+    zh: 将生成视频中的运动测量与仿真对照，按误差来源改写场景程序或重新生成视频。
+    ja: 生成映像で測った動きをシミュレーションと照合し、誤差の原因に応じてシーンプログラムを直すか、映像を生成し直す。
+  sources:
+  - https://arxiv.org/abs/2612.03471
+  - https://lixin.ai/PhysVideo
+  - https://github.com/LiXin97/PhysVideo
+  verification:
+    en: '§§3.2–3.5: the agent executes a scene program and receives simulated and video-measured quantities; mismatches
+      trigger program repair or a new render · §5 uses rigid-body events.'
+    zh: §§3.2–3.5：Agent 执行场景程序，收到仿真量与视频测量值；根据不一致位置修程序或重渲染 · §5 验证刚体事件。
+- id: '2611.22563'
+  title: 'CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference'
+  url: https://arxiv.org/abs/2611.22563
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Reconstructs editable CAD locally by composing parametric features and correcting them from rendered residuals.
+    zh: 在本地组合参数化特征，并根据渲染出的几何差异反复修订可编辑 CAD。
+    ja: ローカルでパラメトリックな形状要素を組み立て、可視化された形状の差分を見ながら編集可能な CAD を再構築する。
+  sources:
+  - https://arxiv.org/abs/2611.22563
+  - https://github.com/kulibinai/cadmageddon
+  verification:
+    en: '§§3.3–3.5: feature commands compile to executable CadQuery code. The driver returns rendered evidence of mismatched
+      geometry; the model can add or remove geometry, or revert the current program.'
+    zh: §§3.3–3.5：特征命令编译成可执行 CadQuery 代码。驱动器把不匹配几何的渲染证据返回给模型，使其能添减几何或回退当前程序。
+- id: '2612.02930'
+  title: What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment
+  url: https://arxiv.org/abs/2612.02930
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Audits code-as-policy benchmark failures, repair effort and sensitivity to simulator-only information.
+    zh: 审计代码策略评测中的失败类型、修复成本及对仿真特权信息的依赖。
+    ja: コードを方策とする評価について、失敗の種類、修正の手間、シミュレーター固有情報への依存を監査する。
+  sources:
+  - https://arxiv.org/abs/2612.02930
+  - https://forall-labs.github.io/OpenCaP/
+  - https://github.com/forall-labs/OpenCaP
+  - https://huggingface.co/datasets/savoji/OpenCaP
+  verification:
+    en: §§3–7 compare open-weight models across CaP-X APIs, distinguish silent failures from errors, and analyze verified
+      repairs separately from the evaluated generation path.
+    zh: §§3–7 在不同 CaP-X 接口上比较开放权重模型，区分静默失败和运行异常，另行分析已验证的程序修复。

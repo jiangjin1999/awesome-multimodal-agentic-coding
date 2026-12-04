@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-402-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-409-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -44,9 +44,9 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (120)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (46) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (39) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (20) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (122)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (46) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (40) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (22) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (72)<br>**[3.3 シミュレータ品質評価](#s3-3)** (29) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (95)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (27) · [経験・記憶・スキル学習](#s3-5-experience-skill) (57) · [コーディングエージェントの事後学習](#s3-5-post-training) (11) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (98)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (27) · [経験・記憶・スキル学習](#s3-5-experience-skill) (58) · [コーディングエージェントの事後学習](#s3-5-post-training) (13) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (51)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (13) · [科学実験（AI4Science）](#s3-6-experiments) (27) · [物理設計・製造・検証](#s3-6-physical-design) (11) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
@@ -73,9 +73,9 @@ gitGraph
   commit id: "3.4 データ"
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 402 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 409 件"
   checkout main
-  commit id: "…" tag: "上流 792 件"
+  commit id: "…" tag: "上流 801 件"
 ```
 
 <a id="stage-3"></a>
@@ -488,6 +488,11 @@ gitGraph
 
 #### エージェント能力の評価
 
+<!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[プロジェクトページ]](https://forall-labs.github.io/OpenCaP/) [[コード]](https://github.com/forall-labs/OpenCaP) [[データセット]](https://huggingface.co/datasets/savoji/OpenCaP)
+  > コードを方策とする評価について、失敗の種類、修正の手間、シミュレーター固有情報への依存を監査する。
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -735,6 +740,11 @@ gitGraph
 
 - <a id="paper-qwen-mhs"></a>`2026.09` **[Qwen-MM-Plugins — MHS](https://github.com/QwenLM/Qwen-MM-Plugins)** [[プロジェクトページ]](https://qwenlm.github.io/qwen-mm-plugins-hub/plugins/mhs/cookbook/)
   > 物理ハードウェアの操作をマルチモーダルエージェントのプラグインとしてまとめ、Qwen などのモデルに現実の機器を接続する能力を提供する。
+
+<!-- mmac-record: {"id": "2608.09892", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-2608-09892"></a>`2026.08` **[XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](https://arxiv.org/abs/2608.09892)** [[プロジェクトページ]](https://xpolicylab.github.io/) [[コード]](https://github.com/XPolicyLab/XPolicyLab)
+  > ロボット方策を再利用できるアダプターと、展開・評価用の共通インターフェースを提供する。
 
 <!-- mmac-record: {"id": "safe-lab-agents", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -1788,6 +1798,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実機ロボットの探索から再利用可能なコードを学ぶ。<br>
   > 🖥️ **シミュレーション** Isaac Sim（ARX X5） · 🦾 **実機** Franka
 
+<!-- mmac-record: {"id": "2611.11509", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11509"></a>`2026.11` **[Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)**
+  > 訓練時の試行を振り返ってテキストの作業記憶を書き直し、運用時には固定する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim（ARX Lift 2、ARX X5）
+
 <!-- mmac-record: {"id": "2611.12885", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-12885"></a>`2026.11` **[World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885)** [[プロジェクトページ]](https://ArcheOne-AI.github.io/RoboScript) [[プロジェクトページ]](https://archeone-ai.github.io/RoboScript/) [[コード]](https://github.com/ArcheOne-AI/RoboScript)
@@ -2084,6 +2100,18 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <a id="s3-5-post-training"></a>
 
 #### コーディングエージェントの事後学習
+
+<!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
+  > 失敗した試行をコードで修復し、成功した後続の軌跡を VLA の追加学習に使う。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
+<!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
+  > 教師と生徒の相互作用を使って、共通のスキル定義、判断の指針、VLA の動作を改良する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2547,6 +2575,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 対象のバウンディングボックスとスキルトークンで世界行動モデルを呼び出し、エージェントが実行結果に応じて失敗から立て直す。<br>
   > 🖥️ **シミュレーション** SAPIEN · 🦾 **実機** Astribot S1
 
+<!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
+  > タスクに依存しない事前の相互作用を方策に与え、未知のカメラやロボットの構成に適応する。
+
 <!-- mmac-record: {"id": "2509.19571", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[コード]](https://github.com/montrealrobotics/agentic-scene-policies) [[プロジェクトページ]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
@@ -2555,6 +2588,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <a id="s2-6-models"></a>
 
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[プロジェクトページ]](https://research.nvidia.com/labs/gear/robottt/)
+  > 長い視覚運動の履歴を条件として、推論時にロボットの動作を生成する。
 
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2644,4 +2682,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-03</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-04</sub></p>

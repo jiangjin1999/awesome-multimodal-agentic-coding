@@ -303,6 +303,16 @@ runs:
   note: Added ten works in §3.1 and updated the existing RoboHarness ID for v3. Harness² and Embodied-Harness remain
     in the existing queue for a §3.5 build/learning review. Standings in distinct simulation modes and author-run hardware
     trials were not pooled.
+- date: '2026-12-04'
+  trigger: sweep
+  covered: Read the six oldest queued papers and rechecked selected deferred candidates. Scanned 18 arXiv new/recent
+    pages across nine categories, including all 171 December 3 cs.RO titles, HF Daily Papers, 24 task/theme/capability
+    and focused media/experience queries, three related collections, community, official projects, issues and benchmark
+    sources. The November 20–December 4 revision API returned 500 of 1,084 cs.CL records before rate limiting; other
+    categories remain incomplete. Older gaps remain open.
+  note: Added seven papers and two resources. Reopened the CADMAGEDDON decision with render and revision evidence. Queued
+    46 announcement and citation leads. USDCraft v2, SimSure and StageCraft may belong to the simulator construction
+    or fidelity guides and are retained for follow-up.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -869,30 +879,52 @@ candidates:
   url: https://arxiv.org/abs/2611.11509
   found: '2026-11-16'
   via: Monday arXiv backfill (cs.AI, cs.RO)
-  decision: pending
-  note: Possible 3.5 experience and memory. Check what is updated and whether evaluation adapts within or across tasks.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2610.39446'
+  - '2610.27613'
+  - '2611.12885'
+  note: '§3.5 experience-skill; adjacent. §§3–4: GPT-6 Astra reviews trajectories and outcomes, updates textual memory
+    and emits waypoint calls. Evaluation uses frozen memory on held-out layouts.'
 - id: '2606.26025'
   title: In-Context World Modeling for Robotic Control
   url: https://arxiv.org/abs/2606.26025
   found: '2026-11-16'
   via: cited by 2609.24170
-  decision: pending
-  note: Check the model input/output and how it is used during robot control.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2609.23578'
+  - '2610.12832'
+  - '2610.23334'
+  note: '§2.6 main; adjacent. PDF §§3–5: exploratory RGB observations and actions form an in-context calibration prefix;
+    the policy then predicts control actions. Simulation and UR5e hardware results are evaluated separately.'
 - id: '2608.09892'
   title: 'XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment'
   url: https://arxiv.org/abs/2608.09892
   found: '2026-11-16'
   via: cited by 2609.24170
-  decision: pending
-  note: Check reusable evaluation and deployment interfaces and distinguish project code from the study that cites it.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - web:inspect-robots
+  - resource:roboagentlab
+  note: '§3.1 skills-runtime; resource. Paper and implementation: policy adapters map common observation, instruction
+    and action interfaces to individual backends; the repository contains client/server and policy modules.'
 - id: '2607.15275'
   title: 'RoboTTT: Context Scaling for Robot Policies'
   url: https://arxiv.org/abs/2607.15275
   found: '2026-11-16'
   via: cited by 2609.24170
-  decision: pending
-  note: Check how demonstration and interaction context enter the policy, and whether the contribution fits the reusable
-    model scope.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2601.16163'
+  - '2504.16054'
+  - res:bridgewam
+  note: §2.6 models; resource. §3 documents the sequence input and action output of the policy; §4 separates demonstration
+    conditioning and adaptation from internal model training. The author page provides examples.
 - id: '2606.07723'
   title: 'VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation'
   url: https://arxiv.org/abs/2606.07723
@@ -912,15 +944,28 @@ candidates:
   url: https://arxiv.org/abs/2611.17394
   found: '2026-11-17'
   via: arXiv cs.RO listing, 2026-11-16 batch
-  decision: pending
-  note: Check how the agent diagnoses failures and changes VLA training data; compare Stage 3.5.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2610.40799'
+  - '2610.28589'
+  - '2610.30136'
+  note: '§3.5 post-training; core. §§3.1–3.3: the agent restores diagnosed failure states, executes repair programs,
+    reads returned video and action traces, and revises failures; accepted paths train the VLA · §4 uses held-out simulator
+    seeds.'
 - id: '2611.18176'
   title: 'ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents'
   url: https://arxiv.org/abs/2611.18176
   found: '2026-11-17'
   via: arXiv cs.RO listing, 2026-11-16 batch
-  decision: pending
-  note: Check what the LLM updates after VLA execution and whether improvements transfer to hardware; compare Stage 3.5.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2610.30136'
+  - '2610.41216'
+  - '2611.18562'
+  note: '§3.5 post-training; adjacent. §§3–5: a multimodal teacher selects and reviews subtasks and actions; reviewed
+    rollouts revise guidance, skill descriptions and VLA parameters · §6 reports selected RoboDojo simulator tasks.'
 - id: '2611.18298'
   title: 'Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation'
   url: https://arxiv.org/abs/2611.18298
@@ -1298,11 +1343,14 @@ candidates:
   url: https://arxiv.org/abs/2611.22563
   found: '2026-11-19'
   via: cs.AI-recent, cs.CV-recent, cs.AI-new, cs.CV-new; saved listing abstract screened
-  decision: deferred
-  note: Possible Stage 1 §1.5.
-  decided: '2026-12-01'
-  reason: The report validates editable CAD reconstructed from meshes. Need to determine where render evidence, as
-    opposed to geometric measures, changes the authored CAD program.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2610.09127'
+  - '2610.03799'
+  - '2609.29621'
+  note: '§1.5 method; core. §§3.3–3.5: feature commands compile to executable CadQuery code. The driver returns rendered
+    evidence of mismatched geometry; the model can add or remove geometry, or revert the current program.'
 - id: '2611.23144'
   title: '$π^4$: A Foundation Model for 4D Scene Geometry and Motion'
   url: https://arxiv.org/abs/2611.23144
@@ -6512,3 +6560,390 @@ candidates:
   - '2610.23479'
   note: 'Same canonical ID as RoboHarness: A Simple Harness Outperforms VLA and World Action Models. Updated the title,
     v1/v3 links and checkpoint after checking the full paper. Distinct from 2607.18060 and 2611.30550.'
+- id: '2612.03471'
+  title: 'Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics'
+  url: https://arxiv.org/abs/2612.03471
+  found: '2026-12-04'
+  via: December 3 arXiv announcement and primary full text
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2611.08294'
+  - '2609.00194'
+  - '2608.13560'
+  note: '§1.4 method; core. §§3.2–3.5: the agent executes a scene program and receives simulated and video-measured
+    quantities; mismatches trigger program repair or a new render · §5 uses rigid-body events.'
+- id: '2612.02930'
+  title: What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment
+  url: https://arxiv.org/abs/2612.02930
+  found: '2026-12-04'
+  via: December 3 arXiv announcement and primary full text
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2603.22435'
+  - '2609.33807'
+  - '2611.16009'
+  note: §3.1 capability-eval; adjacent. §§3–7 compare open-weight models across CaP-X APIs, distinguish silent failures
+    from errors, and analyze verified repairs separately from the evaluated generation path.
+- id: '2612.02952'
+  title: 'ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems'
+  url: https://arxiv.org/abs/2612.02952
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Runtime design and self-organization of robot agents.
+- id: '2612.03019'
+  title: 'RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos'
+  url: https://arxiv.org/abs/2612.03019
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Action-contact world modeling from human video.
+- id: '2612.03165'
+  title: 'DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation'
+  url: https://arxiv.org/abs/2612.03165
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Dexterous manipulation evaluation and independent data-engine evidence.
+- id: '2612.03276'
+  title: 'EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents'
+  url: https://arxiv.org/abs/2612.03276
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Distinguish the memory-evolution work from EmbodiedEvo (2610.18867) and confirm what is updated.
+- id: '2612.03290'
+  title: 'MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation'
+  url: https://arxiv.org/abs/2612.03290
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Metric state tool for multi-embodiment control.
+- id: '2612.03336'
+  title: 'ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents'
+  url: https://arxiv.org/abs/2612.03336
+  found: '2026-12-04'
+  via: December 3 cs.AI announcement/cross-list
+  decision: pending
+  note: Environment construction role and concrete executable benchmark.
+- id: '2612.03204'
+  title: Measuring Agentic Physical Reasoning
+  url: https://arxiv.org/abs/2612.03204
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Assess online physical reasoning and observation contracts.
+- id: '2612.03578'
+  title: 'Complete3D: Unified 3D Scene Reconstruction and Completion'
+  url: https://arxiv.org/abs/2612.03578
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Reusable 3D scene completion capability.
+- id: '2612.03782'
+  title: 'DiRev: Learning Diagnosis for Iterative Prompt Refinement in Video Generation'
+  url: https://arxiv.org/abs/2612.03782
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Check whether visible video diagnosis changes a later prompt or tool action, and assess primary placement.
+- id: '2612.04156'
+  title: 'SimSure: Towards Behavior Guarantees for Interactive 3D Assets'
+  url: https://arxiv.org/abs/2612.04156
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Physical behavior annotations, asset verification and data release; possible guide relevance.
+- id: '2612.04244'
+  title: 'Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation'
+  url: https://arxiv.org/abs/2612.04244
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Evidence-grounded video-to-script method; verify media role and outputs.
+- id: '2612.02556'
+  title: 'SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation'
+  url: https://arxiv.org/abs/2612.02556
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Dual-system dexterous manipulation and the division between planning and actuation.
+- id: '2612.02846'
+  title: 'Judging the Robot Arena: Cheap Video-Language Models versus Human A/B Votes'
+  url: https://arxiv.org/abs/2612.02846
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: Video judges and human pairwise ratings for executed robot policies.
+- id: '2612.03411'
+  title: 'USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation'
+  url: https://arxiv.org/abs/2612.03411
+  found: '2026-12-04'
+  via: December 3 cs.CV announcement/cross-list
+  decision: pending
+  note: USDCraft v2 shares the original framework repository; check distinct method, versions and release rather than
+    creating a second bibliography blindly.
+- id: '2612.02664'
+  title: 'Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies'
+  url: https://arxiv.org/abs/2612.02664
+  found: '2026-12-04'
+  via: December 3 cs.LG announcement/cross-list
+  decision: pending
+  note: Learned failure alarms for runtime policy hand-back.
+- id: '2612.04162'
+  title: 'DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale'
+  url: https://arxiv.org/abs/2612.04162
+  found: '2026-12-04'
+  via: December 3 cs.LG announcement/cross-list
+  decision: pending
+  note: Continual robotic learning infrastructure and live updates.
+- id: '2612.02474'
+  title: 'LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation
+    Policies'
+  url: https://arxiv.org/abs/2612.02474
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Real-world evaluation apparatus with automated resets and success checks.
+- id: '2612.02557'
+  title: 'Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning'
+  url: https://arxiv.org/abs/2612.02557
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Post-training direct robot-use models through reinforcement learning.
+- id: '2612.02981'
+  title: 'ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation'
+  url: https://arxiv.org/abs/2612.02981
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Typed primitives and independent verify-before-commit executive.
+- id: '2612.03077'
+  title: On-Policy Distillation for Compact VLM Planners in Physical Harnesses
+  url: https://arxiv.org/abs/2612.03077
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Distillation of compact VLM planners in a physical harness.
+- id: '2612.03153'
+  title: 'BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured
+    Environments'
+  url: https://arxiv.org/abs/2612.03153
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Behavior-mode reuse and heterogeneous controllers.
+- id: '2612.03729'
+  title: 'ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation'
+  url: https://arxiv.org/abs/2612.03729
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Verified recovery for agentic mobile manipulation.
+- id: '2612.03777'
+  title: Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection
+  url: https://arxiv.org/abs/2612.03777
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Capability regions for VLA hand-back.
+- id: '2612.04008'
+  title: 'Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision'
+  url: https://arxiv.org/abs/2612.04008
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Predictive model with explicit memory for long-horizon mobile manipulation.
+- id: '2612.04141'
+  title: 'Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action'
+  url: https://arxiv.org/abs/2612.04141
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: World prediction and robot-action interface.
+- id: '2612.04318'
+  title: A Pilot of Robots' Last Exam
+  url: https://arxiv.org/abs/2612.04318
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Real-world benchmark protocol and scope.
+- id: '2612.04330'
+  title: 'Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation'
+  url: https://arxiv.org/abs/2612.04330
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Closed-loop scene reconstruction; verify author implementation and simulator construction guide relation.
+- id: '2612.04362'
+  title: 'EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments'
+  url: https://arxiv.org/abs/2612.04362
+  found: '2026-12-04'
+  via: December 3 cs.RO announcement/cross-list
+  decision: pending
+  note: Open-world physical intelligence evaluation.
+- id: '2606.09811'
+  title: 'AHA-WAM: Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing'
+  url: https://arxiv.org/abs/2606.09811
+  found: '2026-12-04'
+  via: Reference in 2608.09892; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §3.1 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [30] J. Cai, L. Ling, S. Chu, Z. Liu, J. Kang, Z. Liang, W. Xu, Y. Mao, W. Zhang, X. Yang et al. , “Aha-wam:
+    Asynchronous horizon-adaptive world-action modeling with observation-guided context routing,” arXiv preprint ar'
+- id: '2610.11954'
+  title: 'Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion'
+  url: https://arxiv.org/abs/2610.11954
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [1] Kartik Bali, Mahish Guru, Yiderigun Borjigin, Alexandra Starostina, Christian J. Cyron, and Roland Aydin.
+    Look where you can: Active view selection for CAD reconstruction under occlusion. arXiv preprint arXiv:2610.11'
+- id: '2606.05058'
+  title: 'UniCAD: A Unified Benchmark and Universal Model for Multi-Modal Multi-Task CAD'
+  url: https://arxiv.org/abs/2606.05058
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [7] Jingyuan Chen, Sheng Jin, Haopeng Sun, Wentao Liu, and Chen Qian. UniCAD: A unified benchmark and universal
+    model for Multi-Modal Multi-Task CAD. arXiv preprint arXiv:2606.05058 , 2026a.'
+- id: '2608.03062'
+  title: 'TraceCAD: Trace-Guided Repair for Agentic CAD Generation'
+  url: https://arxiv.org/abs/2608.03062
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [15] Fengxiao Fan, Jingzhe Ni, Fan Sang, Xiaolong Yin, Yu Liu, Ruofeng Tong, Min Tang, and Peng Du. TraceCAD:
+    Trace-guided repair for agentic CAD generation. arXiv preprint arXiv:2608.03062 , 2026.'
+- id: '2610.08698'
+  title: 'PrimitiveCAD: An LLM-Based Point-to-CAD Reconstruction with Primitive-Aware Tokenization and Operation Alignment'
+  url: https://arxiv.org/abs/2610.08698
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [17] Jian Gao, Kailin Bi, Jiamin Xu, Jinlan Xu, and Gang Xu. PrimitiveCAD: An LLM-Based Point-to-CAD reconstruction
+    with Primitive-Aware tokenization and operation alignment. arXiv preprint arXiv:2610.08698 , 2026.'
+- id: '2608.09706'
+  title: Test-Time Scaling for CAD Generation via Verifier-Free Consensus Selection
+  url: https://arxiv.org/abs/2608.09706
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [21] Aaron Haag, Altay Kacan, Bertram Fuchs, and Oliver Lohse. Test-Time scaling for CAD generation via Verifier-Free
+    consensus selection. arXiv preprint arXiv:2608.09706 , 2026.'
+- id: '2608.00799'
+  title: 'CADENA: Stepwise CAD Reverse Engineering'
+  url: https://arxiv.org/abs/2608.00799
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [25] Soslan Kabisov, Gennadiy Savrasov, Maksim Elistratov, Antonio Rodriguez, Daniil Ignatiev, Nikita Gavrilov,
+    Rustam Uzdenov, Alexey I. Boyko, Igor Pasechnik, Anton Konushin, Andrey Kuznetsov, and Dmitrii Zhemchuzhniko'
+- id: '2610.33575'
+  title: 'CADonatello: Towards Real-World Multi-Part 3D CAD Reconstruction'
+  url: https://arxiv.org/abs/2610.33575
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [27] Ahmet Serdar Karadeniz, Dimitrios Mallis, Parsa Akbari Chianeh, Kseniya Cherenkova, Anis Kacem, and Djamila
+    Aouada. CADonatello: Towards Real-World Multi-Part 3d CAD reconstruction. arXiv preprint arXiv:2610.33575 ,'
+- id: '2609.03773'
+  title: 'RealCADBench: Benchmarking Parametric CAD Modeling from Industrial Design Intents'
+  url: https://arxiv.org/abs/2609.03773
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [30] Guanlin Li, Zhichao Huang, Huimu Yu, Yichen Long, Hongsen Liu, Linxin Cai, Qiuhe Hong, Zongzhen Li, Wei
+    Wang, Xianwen Zhong, and Yuchen Wang. RealCADBench: Benchmarking parametric CAD modeling from industrial design'
+- id: '2610.39306'
+  title: 'CAD-WAM: Anticipating Geometry for Text-to-CAD Generation'
+  url: https://arxiv.org/abs/2610.39306
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [33] Zhengyang Li, Weijie Zheng, Yuxin Cui, Sijie Wang, Wenjie Feng, and Qiyu Kang. CAD-WAM: Anticipating
+    geometry for Text-to-CAD generation. arXiv preprint arXiv:2610.39306 , 2026c.'
+- id: '2608.00891'
+  title: 'CADIR: A Cross-Backend Editable Intermediate Representation for Agentic CAD Generation'
+  url: https://arxiv.org/abs/2608.00891
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [35] Yu Liu, Jingzhe Ni, Yiming Chen, Junqi Huang, Ruofeng Tong, Min Tang, and Peng Du. CADIR: A cross-backend
+    editable intermediate representation for agentic CAD generation. arXiv preprint arXiv:2608.00891 , 2026b.'
+- id: '2611.11470'
+  title: 'GOPR-CAD: Graph-of-Operations Progressive Reasoning for CAD Generation'
+  url: https://arxiv.org/abs/2611.11470
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [41] Yitian Pang, Yifan Li, Xiaowei Yue, and Li Zheng. GOPR-CAD: Graph-of-Operations progressive reasoning
+    for CAD generation. arXiv preprint arXiv:2611.11470 , 2026.'
+- id: '2610.21755'
+  title: 'DeciCAD: Harness-Grounded Learning of Action Policies for CAD Agents'
+  url: https://arxiv.org/abs/2610.21755
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [43] Yufeng Peng, Yixin Zhang, Ziyi Liu, Zhikun Xu, Jiarong Yang, Sijie Wang, Wenjie Feng, and Qiyu Kang.
+    DeciCAD: Harness-Grounded learning of action policies for CAD agents. arXiv preprint arXiv:2610.21755 , 2026.'
+- id: '2606.29301'
+  title: 'Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision'
+  url: https://arxiv.org/abs/2606.29301
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [45] Dacheng Qi, Chenyu Wang, Jingwei Xu, Yi Ma, and Shenghua Gao. Pointer-CAD v2: Plan-then-construct CAD
+    generation with dimension-aware parametric precision. arXiv preprint arXiv:2606.29301 , 2026b.'
+- id: '2607.05750'
+  title: 'ArtisanCAD: An Industrial-Level CAD Agent with Expert-Grounded Knowledge Distillation'
+  url: https://arxiv.org/abs/2607.05750
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [65] Yunhan Xu, Qifeng Wu, Xunjin Li, Yuanwei Bin, Qingsong Yao, Jianghang Gu, Guan Wang, Weihao Lv, Huiyu
+    Yang, Wenfa Luo, Jiao Xiang, Yuntian Chen, and Shiyi Chen. ArtisanCAD: An industrial-level CAD agent with expert-'
+- id: '2611.03449'
+  title: 'Intent2CAD: How Semantic-Parametric Supervision Shapes Text-to-CAD Generation'
+  url: https://arxiv.org/abs/2611.03449
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [68] Jinbo Yang, Mingyue Yuan, and Shikai Jing. Intent2CAD: How Semantic-Parametric supervision shapes Text-to-CAD
+    generation. arXiv preprint arXiv:2611.03449 , 2026. Accepted to NeurIPS 2026.'
+- id: '2609.21225'
+  title: 'VGGT-CAD: Reconstructing Parametric CAD 3D Model with Geometric Grounding'
+  url: https://arxiv.org/abs/2609.21225
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [69] Chunan Yu, Tianrun Chen, Fu Shen, Cheng Chen, Lanyun Zhu, and Yang Yang. VGGT-CAD: Reconstructing parametric
+    CAD 3d model with geometric grounding. arXiv preprint arXiv:2609.21225 , 2026.'
+- id: '2608.28669'
+  title: 'MIRAGE-CAD: Construction-Mediated Multimodal Generation of Executable CAD Programs'
+  url: https://arxiv.org/abs/2608.28669
+  found: '2026-12-04'
+  via: Reference in 2611.22563; arXiv ID present in bibliography
+  decision: pending
+  note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
+    lead: [72] Jizong Zhan. MIRAGE-CAD: Construction-Mediated multimodal generation of executable CAD programs. arXiv
+    preprint arXiv:2608.28669 , 2026.'

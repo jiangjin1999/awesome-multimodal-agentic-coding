@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-792-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-801-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,8 +45,8 @@
   - [1.1 网页、UI 与应用](#s1-1) (53)
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
-  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (36)
-  - [1.5 3D 与 CAD](#s1-5) (98)
+  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (37)
+  - [1.5 3D 与 CAD](#s1-5) (99)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -55,13 +55,13 @@
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (17)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (11)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (20)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (22)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (120)
+  - [3.1 具身框架（Harness）](#s3-1) (122)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (95)
+  - [3.5 训练与能力提升](#s3-5) (98)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -730,6 +730,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 #### 方法
 
+<!-- mmac-record: {"id": "2612.03471", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-03471"></a>`2026.12` **[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471)** [[项目页]](https://lixin.ai/PhysVideo) [[代码]](https://github.com/LiXin97/PhysVideo)
+  > 将生成视频中的运动测量与仿真对照，按误差来源改写场景程序或重新生成视频。
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[项目页]](https://liang-zhengyang.github.io/manimcode/)
@@ -936,6 +941,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[项目页]](https://sensetime-fvg.github.io/BlenderFORGE/)
   > 通过可执行编辑与渲染反馈，训练开放权重 Coding Agent 修订显式 Blender 场景。
+
+<!-- mmac-record: {"id": "2611.22563", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[代码]](https://github.com/kulibinai/cadmageddon)
+  > 在本地组合参数化特征，并根据渲染出的几何差异反复修订可编辑 CAD。
 
 <!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2275,12 +2285,22 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 让可替换的智能体通过目标框和技能标记调用世界动作模型，并根据执行反馈处理失败。<br>
   > 🖥️ **仿真** SAPIEN · 🦾 **真机** Astribot S1
 
+<!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
+  > 让机器人策略读取与任务无关的交互历史，以适应陌生的相机或机器人配置。
+
 <!-- mmac-record: {"id": "2509.19571", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[代码]](https://github.com/montrealrobotics/agentic-scene-policies) [[项目页]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
   > 将场景接地、空间查询和视觉可供性工具与既有运动规划技能组合，失败后刷新对象地图并重试工具动作。
 
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[项目页]](https://research.nvidia.com/labs/gear/robottt/)
+  > 在推理时以长程视觉运动交互历史为条件，生成机器人动作。
 
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2745,6 +2765,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### Agent 能力评测
 
+<!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[项目页]](https://forall-labs.github.io/OpenCaP/) [[代码]](https://github.com/forall-labs/OpenCaP) [[数据集]](https://huggingface.co/datasets/savoji/OpenCaP)
+  > 审计代码策略评测中的失败类型、修复成本及对仿真特权信息的依赖。
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -2990,6 +3015,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 - <a id="paper-qwen-mhs"></a>`2026.09` **[Qwen-MM-Plugins — MHS](https://github.com/QwenLM/Qwen-MM-Plugins)** [[项目页]](https://qwenlm.github.io/qwen-mm-plugins-hub/plugins/mhs/cookbook/)
   > 将物理硬件操作封装为多模态 Agent 插件，为 Qwen 等模型提供连接现实设备的能力入口。
+
+<!-- mmac-record: {"id": "2608.09892", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-2608-09892"></a>`2026.08` **[XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](https://arxiv.org/abs/2608.09892)** [[项目页]](https://xpolicylab.github.io/) [[代码]](https://github.com/XPolicyLab/XPolicyLab)
+  > 提供统一的部署和评测接口，以及可复用的机器人策略适配器。
 
 <!-- mmac-record: {"id": "safe-lab-agents", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4055,6 +4085,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 从真实机器人探索学习可复用代码。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** Franka
 
+<!-- mmac-record: {"id": "2611.11509", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11509"></a>`2026.11` **[Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)**
+  > 复盘训练回合并改写文字工作记忆，部署前冻结。<br>
+  > 🖥️ **仿真** Isaac Sim（ARX Lift 2、ARX X5）
+
 <!-- mmac-record: {"id": "2611.12885", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-12885"></a>`2026.11` **[World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885)** [[项目页]](https://ArcheOne-AI.github.io/RoboScript) [[项目页]](https://archeone-ai.github.io/RoboScript/) [[代码]](https://github.com/ArcheOne-AI/RoboScript)
@@ -4349,6 +4385,18 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 提供可组合技能和环境适配器，通过评测筛选与继承新的 Harness 配置。
 
 #### Coding Agent 后训练
+
+<!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
+  > 编程修复失败轨迹，并用成功续段后训练 VLA。<br>
+  > 🖥️ **仿真** MuJoCo
+
+<!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
+  > 从教师与学生的交互中改进共享技能定义、决策指导和 VLA 行为。<br>
+  > 🖥️ **仿真** Isaac Sim
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

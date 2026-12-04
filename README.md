@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-792-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-801-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,8 +45,8 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.1 Web, UI and applications](#s1-1) (53)
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
-  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (36)
-  - [1.5 3D and CAD](#s1-5) (98)
+  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (37)
+  - [1.5 3D and CAD](#s1-5) (99)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
@@ -55,13 +55,13 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
   - [2.4 Generative world models × interactive environments](#s2-4) (17)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (11)
-  - [2.6 Action models × robot manipulation](#s2-6) (20)
+  - [2.6 Action models × robot manipulation](#s2-6) (22)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (120)
+  - [3.1 Embodied harnesses](#s3-1) (122)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (95)
+  - [3.5 Training and capability improvement](#s3-5) (98)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [Simulation engines at a glance](#s3-engines)
@@ -730,6 +730,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Methods
 
+<!-- mmac-record: {"id": "2612.03471", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-03471"></a>`2026.12` **[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471)** [[Project page]](https://lixin.ai/PhysVideo) [[Code]](https://github.com/LiXin97/PhysVideo)
+  > Measures motion in generated videos against simulation, revising the scene program or regenerating the render according to the source of error.
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[Project page]](https://liang-zhengyang.github.io/manimcode/)
@@ -936,6 +941,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[Project page]](https://sensetime-fvg.github.io/BlenderFORGE/)
   > Trains an open-weight coding agent to revise explicit Blender scenes using executable edits and rendered feedback.
+
+<!-- mmac-record: {"id": "2611.22563", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[Code]](https://github.com/kulibinai/cadmageddon)
+  > Reconstructs editable CAD locally by composing parametric features and correcting them from rendered residuals.
 
 <!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2275,12 +2285,22 @@ The agent **calls other models through code** — image, video and world generat
   > Uses target boxes and skill tokens to let an interchangeable agent direct a world action model and recover from failures.<br>
   > 🖥️ **Sim** SAPIEN · 🦾 **Real** Astribot S1
 
+<!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
+  > Conditions a robot policy on task-agnostic interaction history to adapt to unfamiliar camera or robot configurations.
+
 <!-- mmac-record: {"id": "2509.19571", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[Code]](https://github.com/montrealrobotics/agentic-scene-policies) [[Project page]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
   > Composes scene grounding, spatial queries, and vision-based affordance tools with existing motion-planning skills, refreshing object maps and retrying tool actions after failures.
 
 #### Callable models
+
+<!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[Project page]](https://research.nvidia.com/labs/gear/robottt/)
+  > Uses a long visuomotor interaction history to condition a robot action policy at inference time.
 
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2745,6 +2765,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Agent capability evaluation
 
+<!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[Project page]](https://forall-labs.github.io/OpenCaP/) [[Code]](https://github.com/forall-labs/OpenCaP) [[Dataset]](https://huggingface.co/datasets/savoji/OpenCaP)
+  > Audits code-as-policy benchmark failures, repair effort and sensitivity to simulator-only information.
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -2990,6 +3015,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 - <a id="paper-qwen-mhs"></a>`2026.09` **[Qwen-MM-Plugins — MHS](https://github.com/QwenLM/Qwen-MM-Plugins)** [[Project page]](https://qwenlm.github.io/qwen-mm-plugins-hub/plugins/mhs/cookbook/)
   > Packages physical-device operations as multimodal-agent plugins with documented hardware workflows.
+
+<!-- mmac-record: {"id": "2608.09892", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-2608-09892"></a>`2026.08` **[XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](https://arxiv.org/abs/2608.09892)** [[Project page]](https://xpolicylab.github.io/) [[Code]](https://github.com/XPolicyLab/XPolicyLab)
+  > Provides a shared deployment and evaluation interface with reusable robot policy adapters.
 
 <!-- mmac-record: {"id": "safe-lab-agents", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4055,6 +4085,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Learns reusable robot code from physical exploration.<br>
   > 🖥️ **Sim** Isaac Sim (ARX X5) · 🦾 **Real** Franka
 
+<!-- mmac-record: {"id": "2611.11509", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-11509"></a>`2026.11` **[Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)**
+  > Rewrites textual working memory from training episodes before freezing it for deployment.<br>
+  > 🖥️ **Sim** Isaac Sim (ARX Lift 2, ARX X5)
+
 <!-- mmac-record: {"id": "2611.12885", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-12885"></a>`2026.11` **[World In-Context Learning for Agentic Robot Manipulation](https://arxiv.org/abs/2611.12885)** [[Project page]](https://ArcheOne-AI.github.io/RoboScript) [[Project page]](https://archeone-ai.github.io/RoboScript/) [[Code]](https://github.com/ArcheOne-AI/RoboScript)
@@ -4349,6 +4385,18 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Provides composable skills and evaluation-gated harness evolution across environment adapters.
 
 #### Post-training the coding agent
+
+<!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
+  > Repairs failed rollouts with code and distills successful continuations into VLAs.<br>
+  > 🖥️ **Sim** MuJoCo
+
+<!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
+  > Learns shared skill definitions, guidance and VLA behavior from teacher–student interactions.<br>
+  > 🖥️ **Sim** Isaac Sim
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

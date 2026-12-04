@@ -18966,3 +18966,112 @@
     en: §§3–7 compare open-weight models across CaP-X APIs, distinguish silent failures from errors, and analyze verified
       repairs separately from the evaluated generation path.
     zh: §§3–7 在不同 CaP-X 接口上比较开放权重模型，区分静默失败和运行异常，另行分析已验证的程序修复。
+- id: '2611.26595'
+  title: 'Coda-DaVinci: Reimagining Video Generation with Code2Video'
+  url: https://arxiv.org/abs/2611.26595
+  date: '2026.11'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Builds and renders Blender scenes to guide video synthesis, then uses visual comparisons to revise the scene
+      code or synthesis inputs.
+    zh: 编写并渲染 Blender 场景来引导视频生成，再对照画面修改场景代码或视频生成条件。
+    ja: Blender シーンをコードで構築・描画して映像生成を誘導し、画面の比較からシーンコードや生成条件を修正する。
+  sources:
+  - https://arxiv.org/abs/2611.26595
+  - https://coda-davinci.github.io/
+  - https://github.com/FrankYang-17/Coda
+  verification:
+    en: '§§4.1–4.3, Fig. 5: a lead agent executes and inspects Blender proxies, then compares proxy views with Seedance
+      2.5 frames · proxy errors trigger scene edits; synthesis drift changes prompts or references · independent acceptance
+      returns unmet criteria for repair · tasks routed to direct generation skip the proxy.'
+    zh: §§4.1–4.3、图 5：主 Agent 运行并检查 Blender 代理场景，对照代理画面与 Seedance 2.5 生成帧 · 代理有误时修改场景，合成有偏差时调整提示词或参考素材 · 独立验收 Agent
+      将未满足的要求回传给生成 Agent · 直接生成路径跳过代理场景。
+- id: '2605.18984'
+  title: 'Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos'
+  url: https://arxiv.org/abs/2605.18984
+  date: '2026.05'
+  section: '1.4'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Benchmarks whether models distinguish real from generated videos, compare the realism of two generations,
+      and identify specific visual artifacts.
+    zh: 评测模型能否区分真实与生成视频、比较两段生成视频的真实感，并识别具体画面缺陷。
+    ja: 実写と生成動画の識別、二つの生成動画のリアリティ比較、具体的な映像破綻の特定を評価する。
+  sources:
+  - https://arxiv.org/abs/2605.18984
+  - https://github.com/FrankYang-17/Artifact-Bench
+  - https://huggingface.co/datasets/DogNeverSleep/Artifact-Bench
+  verification:
+    en: '§§3.1–3.4, 4: 30 fine-grained artifact types · real-versus-generated classification, pairwise realism and
+      multi-label artifact identification · the benchmark scores judgments on existing clips.'
+    zh: §§3.1–3.4、4：30 种细粒度缺陷 · 真假分类、成对真实感判断和多标签缺陷识别 · 评测对象是模型对既有视频的判断。
+- id: '2607.28595'
+  title: 'Beacon: Knowing When and How to Perform Agentic Visual Reasoning'
+  url: https://arxiv.org/abs/2607.28595
+  date: '2026.07'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Decides when a visual question warrants Python, then uses image operations or numerical calculations to gather
+      evidence before answering.
+    zh: 判断视觉问题何时需要调用 Python，再通过图像操作或数值计算收集证据并作答。
+    ja: 画像に関する質問で Python が必要かを判断し、画像処理や数値計算で根拠を集めて回答する。
+  sources:
+  - https://arxiv.org/abs/2607.28595
+  - https://github.com/NOVAglow646/Beacon
+  - https://huggingface.co/NOVAglow646/Beacon
+  verification:
+    en: '§§3.1, 4.1–4.3: Qwen3-VL-8B-Instruct backbone · executed Python results return as observations and can trigger
+      another call · evaluated on visual question answering and adaptive tool use.'
+    zh: §§3.1、4.1–4.3：以 Qwen3-VL-8B-Instruct 为底座 · Python 执行结果回传为观测，可触发再次调用 · 评测视觉问答与按需使用工具的能力。
+- id: '2610.30866'
+  title: 'Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos'
+  url: https://arxiv.org/abs/2610.30866
+  date: '2026.10'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Plans what to examine in a video, verifies visible artifacts, and combines the evidence to judge whether it
+      was generated.
+    zh: 先规划视频中的检查目标，再核实可见缺陷，并综合证据判断视频是否由 AI 生成。
+    ja: 動画のどこを調べるか決め、目に見える破綻を確かめ、その証拠をもとに生成動画かどうかを判定する。
+  sources:
+  - https://arxiv.org/abs/2610.30866
+  - https://verus-team.github.io/Verus-Insight-Preview/
+  - https://github.com/zhangzhuoran997997/Verus-Insight
+  - https://huggingface.co/Verus-Team/Verus-Insight-8B
+  - https://huggingface.co/datasets/Verus-Team/Verus-Bench
+  verification:
+    en: '§§3–5: Qwen3-VL-8B-Instruct backbone · Verus-Bench compares inspection plans and verified findings with human-labeled
+      artifacts, alongside video-level source classification.'
+    zh: §§3–5：以 Qwen3-VL-8B-Instruct 为底座 · Verus-Bench 对照人工缺陷标注评估检查计划和核实结果，并评测视频来源分类。
+- id: '2611.03602'
+  title: 'Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning'
+  url: https://arxiv.org/abs/2611.03602
+  date: '2026.11'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Previews video at low frame rate, revisits key moments with targeted visual tools, and updates its inspection
+      plan before writing a caption.
+    zh: 先低帧率浏览视频，再用视觉工具回看关键片段，根据新增证据调整观察计划并生成描述。
+    ja: 動画を低フレームレートで概観し、視覚ツールで重要な場面を見直して、観察計画を更新しながら動画の説明文を作る。
+  sources:
+  - https://arxiv.org/abs/2611.03602
+  - https://github.com/pkucs-Ltf/Reviso
+  - https://huggingface.co/TengfeiLiuCoder/Reviso
+  verification:
+    en: '§§3.1, 4.3–4.4: Qwen3.5-9B backbone · denser frame sampling, cropping and OCR return targeted evidence that
+      updates the observation plan · evaluations test caption factuality and observation strategies.'
+    zh: §§3.1、4.3–4.4：以 Qwen3.5-9B 为底座 · 加密采帧、局部裁剪和 OCR 提供目标证据，驱动观察计划更新 · 评测描述的事实性与观察策略。

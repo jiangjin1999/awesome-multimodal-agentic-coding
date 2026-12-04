@@ -72,7 +72,7 @@ gitGraph
   commit id: "3.6 物理应用与实验"
   commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 409 项"
   checkout main
-  commit id: "…" tag: "上游 801 项"
+  commit id: "…" tag: "上游 806 项"
 ```
 
 <a id="stage-3"></a>

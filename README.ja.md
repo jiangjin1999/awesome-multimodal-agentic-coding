@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-801-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -48,7 +48,7 @@
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (48)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (37)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (39)
   - [1.5 3D と CAD](#s1-5) (99)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (16)
@@ -57,7 +57,7 @@
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (18)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (17)
-  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (11)
+  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (14)
   - [2.6 行動モデル × ロボット操作](#s2-6) (22)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (122)
@@ -738,6 +738,11 @@
 - <a id="paper-2612-03471"></a>`2026.12` **[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471)** [[プロジェクトページ]](https://lixin.ai/PhysVideo) [[コード]](https://github.com/LiXin97/PhysVideo)
   > 生成映像で測った動きをシミュレーションと照合し、誤差の原因に応じてシーンプログラムを直すか、映像を生成し直す。
 
+<!-- mmac-record: {"id": "2611.26595", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[プロジェクトページ]](https://coda-davinci.github.io/) [[コード]](https://github.com/FrankYang-17/Coda)
+  > Blender シーンをコードで構築・描画して映像生成を誘導し、画面の比較からシーンコードや生成条件を修正する。
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[プロジェクトページ]](https://liang-zhengyang.github.io/manimcode/)
@@ -889,6 +894,11 @@
 
 - <a id="paper-2606-28593"></a>`2026.06` **[Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation](https://arxiv.org/abs/2606.28593)** [[プロジェクトページ]](https://anya-ji.github.io/animation2code-website/) [[コード]](https://github.com/anya-ji/animation2code) [[データセット]](https://huggingface.co/datasets/anim2code/dataset)
   > 動画から実行可能なアニメーションを再構築する際の時間的理解と反復改善を評価する。
+
+<!-- mmac-record: {"id": "2605.18984", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-18984"></a>`2026.05` **[Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos](https://arxiv.org/abs/2605.18984)** [[コード]](https://github.com/FrankYang-17/Artifact-Bench) [[データセット]](https://huggingface.co/datasets/DogNeverSleep/Artifact-Bench)
+  > 実写と生成動画の識別、二つの生成動画のリアリティ比較、具体的な映像破綻の特定を評価する。
 
 #### ツールとリソース
 
@@ -2201,6 +2211,21 @@
   > 視覚モデルの呼び出しを組み合わせた Python を生成・実行し、画像や動画について推論する。
 
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "2611.03602", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[コード]](https://github.com/pkucs-Ltf/Reviso) [[モデル]](https://huggingface.co/TengfeiLiuCoder/Reviso)
+  > 動画を低フレームレートで概観し、視覚ツールで重要な場面を見直して、観察計画を更新しながら動画の説明文を作る。
+
+<!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2610-30866"></a>`2026.10` **[Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](https://arxiv.org/abs/2610.30866)** [[プロジェクトページ]](https://verus-team.github.io/Verus-Insight-Preview/) [[コード]](https://github.com/zhangzhuoran997997/Verus-Insight) [[モデル]](https://huggingface.co/Verus-Team/Verus-Insight-8B) [[データセット]](https://huggingface.co/datasets/Verus-Team/Verus-Bench)
+  > 動画のどこを調べるか決め、目に見える破綻を確かめ、その証拠をもとに生成動画かどうかを判定する。
+
+<!-- mmac-record: {"id": "2607.28595", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-28595"></a>`2026.07` **[Beacon: Knowing When and How to Perform Agentic Visual Reasoning](https://arxiv.org/abs/2607.28595)** [[コード]](https://github.com/NOVAglow646/Beacon) [[モデル]](https://huggingface.co/NOVAglow646/Beacon)
+  > 画像に関する質問で Python が必要かを判断し、画像処理や数値計算で根拠を集めて回答する。
 
 <!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 

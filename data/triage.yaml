@@ -313,6 +313,13 @@ runs:
   note: Added seven papers and two resources. Reopened the CADMAGEDDON decision with render and revision evidence. Queued
     46 announcement and citation leads. USDCraft v2, SimSure and StageCraft may belong to the simulator construction
     or fidelity guides and are retained for follow-up.
+- date: '2026-12-04'
+  trigger: report
+  covered: Maintainer-prioritized author-catalog review of Coda-DaVinci, Artifact-Bench, Beacon, Verus-Insight and
+    Reviso. Read the latest full texts, checked first-submission dates and official releases, and compared their reference
+    lists with the catalog and pending queue, focusing on works from the trailing six months.
+  note: Added one method and one evaluation in 1.4 and three perception or verification model resources in 2.5. Screened
+    224 bibliography entries across the five works and queued 15 distinct leads for a separate scope review.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2134,9 +2141,13 @@ candidates:
   url: https://arxiv.org/abs/2611.26595
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2612.03471'
+  - '2611.08294'
+  note: Section 1.4 methods. The code-guided route executes Blender scenes, compares proxy renders with generated
+    frames, and revises code or synthesis inputs based on the discrepancy. The direct route does not use the proxy.
 - id: '2611.26248'
   title: 'TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs'
   url: https://arxiv.org/abs/2611.26248
@@ -6947,3 +6958,159 @@ candidates:
   note: 'Possible §1.5 contribution. Verify official title, role, and feedback mechanism in original source. Bibliographic
     lead: [72] Jizong Zhan. MIRAGE-CAD: Construction-Mediated multimodal generation of executable CAD programs. arXiv
     preprint arXiv:2608.28669 , 2026.'
+- id: '2605.18984'
+  title: 'Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos'
+  url: https://arxiv.org/abs/2605.18984
+  found: '2026-12-04'
+  via: Maintainer-requested review of Qixun Wang's publication list
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2610.35864'
+  - '2611.10592'
+  note: 'Section 1.4 evaluation. The benchmark measures judgments on existing clips: real versus generated, pairwise
+    realism, and specific artifacts.'
+- id: '2607.28595'
+  title: 'Beacon: Knowing When and How to Perform Agentic Visual Reasoning'
+  url: https://arxiv.org/abs/2607.28595
+  found: '2026-12-04'
+  via: Maintainer-requested review of Qixun Wang's publication list
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - '2303.08128'
+  - '2610.28354'
+  note: Section 2.5 models. It uses Python execution adaptively to inspect visual questions, with released weights
+    and inference code.
+- id: '2610.30866'
+  title: 'Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos'
+  url: https://arxiv.org/abs/2610.30866
+  found: '2026-12-04'
+  via: Maintainer-requested review of Qixun Wang's publication list
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - res:mjev-spatial
+  - '2511.16719'
+  note: Section 2.5 models. The released model plans and verifies video artifact checks; Verus-Bench evaluates the
+    diagnostic findings.
+- id: '2611.03602'
+  title: 'Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning'
+  url: https://arxiv.org/abs/2611.03602
+  found: '2026-12-04'
+  via: Maintainer-requested review of Qixun Wang's publication list
+  decision: added
+  decided: '2026-12-04'
+  precedent:
+  - res:gen4p
+  - '2511.16719'
+  note: Section 2.5 models. The released captioner uses targeted frame sampling, crop and OCR observations to revise
+    its inspection plan.
+- id: '2607.27380'
+  title: 'VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System'
+  url: https://arxiv.org/abs/2607.27380
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §2
+  decision: pending
+  note: Executable Blender scenes condition video generation; verify when feedback changes the scene program.
+- id: '2610.08791'
+  title: World Models' Last Exam in Physics
+  url: https://arxiv.org/abs/2610.08791
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §§3.2, 5.1
+  decision: pending
+  note: Tests measurable physical consistency in generated video; check simulation and measurement protocols.
+- id: '2608.27328'
+  title: 'R2M-Bench: Evaluating Revisit Memory via Relative Consistency in Interactive Video World Models'
+  url: https://arxiv.org/abs/2608.27328
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §5.1
+  decision: pending
+  note: Tests scene memory using revisits in an interactive video world model.
+- id: '2610.01499'
+  title: 'VTR-Bench: A Systematic Benchmark for Evaluating Visual Text Rendering in Video Generation'
+  url: https://arxiv.org/abs/2610.01499
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §5.1
+  decision: pending
+  note: Benchmarks whether generated videos faithfully render requested text.
+- id: '2607.14202'
+  title: 'KeyFrame-Compass: Towards Comprehensive Evaluation of Keyframe-Conditioned Video Generation'
+  url: https://arxiv.org/abs/2607.14202
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §2
+  decision: pending
+  note: Evaluates keyframe adherence under visual conditioning.
+- id: '2607.14189'
+  title: 'MultiRef-Compass: Towards Comprehensive Evaluation of Multi-Reference-to-Audio-Video Generation'
+  url: https://arxiv.org/abs/2607.14189
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §2
+  decision: pending
+  note: Evaluates binding and preservation when generation is conditioned on multiple visual and audio references.
+- id: '2611.04916'
+  title: 'Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling'
+  url: https://arxiv.org/abs/2611.04916
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §2
+  decision: pending
+  note: Describes Kling-MLLM and its roles in the audiovisual generation stack; confirm reusable model interfaces.
+- id: '2606.28016'
+  title: 'TempAct: Advancing Temporal Plausibility in Autoregressive Video Generation via Planner-Executor RL'
+  url: https://arxiv.org/abs/2606.28016
+  found: '2026-12-04'
+  via: Citation chase from 2611.26595 §2
+  decision: pending
+  note: Planner and executor coordinate temporal video generation; verify how rollout observations enter later decisions.
+- id: '2608.30704'
+  title: 'TUE-Detector: A Tool-Using Expert MLLM-Based Detector for AI-Generated Videos'
+  url: https://arxiv.org/abs/2608.30704
+  found: '2026-12-04'
+  via: Citation chase from 2610.30866 §2.2
+  decision: pending
+  note: Calls specialist perception tools to verify evidence for video artifacts.
+- id: '2609.37372'
+  title: 'Think Before You Score: Thinking Reward Model for Visual Generation'
+  url: https://arxiv.org/abs/2609.37372
+  found: '2026-12-04'
+  via: Citation chase from 2610.30866 §3.1.2
+  decision: pending
+  note: Builds task-specific rubrics to judge generated visual outputs.
+- id: '2610.16066'
+  title: 'PIGEONS: Incremental Long-Video Captioning with Persistent Identity Gallery and Evolving Overarching Narrative
+    Summary'
+  url: https://arxiv.org/abs/2610.16066
+  found: '2026-12-04'
+  via: Citation chase from 2611.03602 §2
+  decision: pending
+  note: Updates an identity gallery and narrative during long-video captioning.
+- id: '2608.23329'
+  title: 'Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents'
+  url: https://arxiv.org/abs/2608.23329
+  found: '2026-12-04'
+  via: Citation chase from 2611.03602 §2
+  decision: pending
+  note: Uses cropped video evidence and retrieval results to choose subsequent observations.
+- id: '2607.20389'
+  title: 'PercepCap: Video Captioner with Structured Spatio-Temporal Perception'
+  url: https://arxiv.org/abs/2607.20389
+  found: '2026-12-04'
+  via: Citation chase from 2611.03602 references
+  decision: pending
+  note: Produces explicit spatial and temporal evidence alongside video captions.
+- id: '2607.28509'
+  title: 'RefCaptioner: Multi-Reference Image-Grounded Video Captioning'
+  url: https://arxiv.org/abs/2607.28509
+  found: '2026-12-04'
+  via: Citation chase from 2611.03602 references
+  decision: pending
+  note: Links caption phrases to specific visual reference images.
+- id: '2609.31714'
+  title: 'OmniFysics-Captioner Technical Report: Grounding Omni-Modal Understanding in the Physical World for Better
+    Captioning'
+  url: https://arxiv.org/abs/2609.31714
+  found: '2026-12-04'
+  via: Citation chase from 2611.03602 references
+  decision: pending
+  note: Extracts physical evidence from video with coordinated perception tools; distinguish captioning from the data-building
+    agent.

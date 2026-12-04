@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-801-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,7 +45,7 @@
   - [1.1 网页、UI 与应用](#s1-1) (53)
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
-  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (37)
+  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (39)
   - [1.5 3D 与 CAD](#s1-5) (99)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
@@ -54,7 +54,7 @@
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (18)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (17)
-  - [2.5 感知模型 × 场景理解与重建](#s2-5) (11)
+  - [2.5 感知模型 × 场景理解与重建](#s2-5) (14)
   - [2.6 动作模型 × 机器人操作](#s2-6) (22)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (122)
@@ -735,6 +735,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2612-03471"></a>`2026.12` **[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471)** [[项目页]](https://lixin.ai/PhysVideo) [[代码]](https://github.com/LiXin97/PhysVideo)
   > 将生成视频中的运动测量与仿真对照，按误差来源改写场景程序或重新生成视频。
 
+<!-- mmac-record: {"id": "2611.26595", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[项目页]](https://coda-davinci.github.io/) [[代码]](https://github.com/FrankYang-17/Coda)
+  > 编写并渲染 Blender 场景来引导视频生成，再对照画面修改场景代码或视频生成条件。
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[项目页]](https://liang-zhengyang.github.io/manimcode/)
@@ -886,6 +891,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2606-28593"></a>`2026.06` **[Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation](https://arxiv.org/abs/2606.28593)** [[项目页]](https://anya-ji.github.io/animation2code-website/) [[代码]](https://github.com/anya-ji/animation2code) [[数据集]](https://huggingface.co/datasets/anim2code/dataset)
   > 评测从视频重建可执行动画时的时间理解与迭代细化。
+
+<!-- mmac-record: {"id": "2605.18984", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-18984"></a>`2026.05` **[Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos](https://arxiv.org/abs/2605.18984)** [[代码]](https://github.com/FrankYang-17/Artifact-Bench) [[数据集]](https://huggingface.co/datasets/DogNeverSleep/Artifact-Bench)
+  > 评测模型能否区分真实与生成视频、比较两段生成视频的真实感，并识别具体画面缺陷。
 
 #### 工具与资源
 
@@ -2198,6 +2208,21 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 生成并执行组合视觉模型调用的 Python 程序，用于图像与视频推理。
 
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2611.03602", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[代码]](https://github.com/pkucs-Ltf/Reviso) [[模型]](https://huggingface.co/TengfeiLiuCoder/Reviso)
+  > 先低帧率浏览视频，再用视觉工具回看关键片段，根据新增证据调整观察计划并生成描述。
+
+<!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2610-30866"></a>`2026.10` **[Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](https://arxiv.org/abs/2610.30866)** [[项目页]](https://verus-team.github.io/Verus-Insight-Preview/) [[代码]](https://github.com/zhangzhuoran997997/Verus-Insight) [[模型]](https://huggingface.co/Verus-Team/Verus-Insight-8B) [[数据集]](https://huggingface.co/datasets/Verus-Team/Verus-Bench)
+  > 先规划视频中的检查目标，再核实可见缺陷，并综合证据判断视频是否由 AI 生成。
+
+<!-- mmac-record: {"id": "2607.28595", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-28595"></a>`2026.07` **[Beacon: Knowing When and How to Perform Agentic Visual Reasoning](https://arxiv.org/abs/2607.28595)** [[代码]](https://github.com/NOVAglow646/Beacon) [[模型]](https://huggingface.co/NOVAglow646/Beacon)
+  > 判断视觉问题何时需要调用 Python，再通过图像操作或数值计算收集证据并作答。
 
 <!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 

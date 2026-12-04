@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-801-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,7 +45,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.1 Web, UI and applications](#s1-1) (53)
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
-  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (37)
+  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (39)
   - [1.5 3D and CAD](#s1-5) (99)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
@@ -54,7 +54,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.2 Video generation models × video creation and editing](#s2-2) (18)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
   - [2.4 Generative world models × interactive environments](#s2-4) (17)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (11)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (14)
   - [2.6 Action models × robot manipulation](#s2-6) (22)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (122)
@@ -735,6 +735,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2612-03471"></a>`2026.12` **[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471)** [[Project page]](https://lixin.ai/PhysVideo) [[Code]](https://github.com/LiXin97/PhysVideo)
   > Measures motion in generated videos against simulation, revising the scene program or regenerating the render according to the source of error.
 
+<!-- mmac-record: {"id": "2611.26595", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[Project page]](https://coda-davinci.github.io/) [[Code]](https://github.com/FrankYang-17/Coda)
+  > Builds and renders Blender scenes to guide video synthesis, then uses visual comparisons to revise the scene code or synthesis inputs.
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[Project page]](https://liang-zhengyang.github.io/manimcode/)
@@ -886,6 +891,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2606-28593"></a>`2026.06` **[Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation](https://arxiv.org/abs/2606.28593)** [[Project page]](https://anya-ji.github.io/animation2code-website/) [[Code]](https://github.com/anya-ji/animation2code) [[Dataset]](https://huggingface.co/datasets/anim2code/dataset)
   > Evaluates temporal understanding and iterative refinement when reconstructing executable animations from video.
+
+<!-- mmac-record: {"id": "2605.18984", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2605-18984"></a>`2026.05` **[Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos](https://arxiv.org/abs/2605.18984)** [[Code]](https://github.com/FrankYang-17/Artifact-Bench) [[Dataset]](https://huggingface.co/datasets/DogNeverSleep/Artifact-Bench)
+  > Benchmarks whether models distinguish real from generated videos, compare the realism of two generations, and identify specific visual artifacts.
 
 #### Tools & resources
 
@@ -2198,6 +2208,21 @@ The agent **calls other models through code** — image, video and world generat
   > Generates Python that composes visual model calls and executes it for image and video reasoning.
 
 #### Callable models
+
+<!-- mmac-record: {"id": "2611.03602", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[Code]](https://github.com/pkucs-Ltf/Reviso) [[Model]](https://huggingface.co/TengfeiLiuCoder/Reviso)
+  > Previews video at low frame rate, revisits key moments with targeted visual tools, and updates its inspection plan before writing a caption.
+
+<!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2610-30866"></a>`2026.10` **[Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](https://arxiv.org/abs/2610.30866)** [[Project page]](https://verus-team.github.io/Verus-Insight-Preview/) [[Code]](https://github.com/zhangzhuoran997997/Verus-Insight) [[Model]](https://huggingface.co/Verus-Team/Verus-Insight-8B) [[Dataset]](https://huggingface.co/datasets/Verus-Team/Verus-Bench)
+  > Plans what to examine in a video, verifies visible artifacts, and combines the evidence to judge whether it was generated.
+
+<!-- mmac-record: {"id": "2607.28595", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-28595"></a>`2026.07` **[Beacon: Knowing When and How to Perform Agentic Visual Reasoning](https://arxiv.org/abs/2607.28595)** [[Code]](https://github.com/NOVAglow646/Beacon) [[Model]](https://huggingface.co/NOVAglow646/Beacon)
+  > Decides when a visual question warrants Python, then uses image operations or numerical calculations to gather evidence before answering.
 
 <!-- mmac-record: {"id": "2511.10647", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 

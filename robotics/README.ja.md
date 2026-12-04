@@ -75,7 +75,7 @@ gitGraph
   commit id: "3.6 物理応用と実験"
   commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 409 件"
   checkout main
-  commit id: "…" tag: "上流 801 件"
+  commit id: "…" tag: "上流 806 件"
 ```
 
 <a id="stage-3"></a>

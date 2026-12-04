@@ -72,7 +72,7 @@ gitGraph
   commit id: "3.6 Physical applications and experiments"
   commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "409 works here"
   checkout main
-  commit id: "…" tag: "801 works upstream"
+  commit id: "…" tag: "806 works upstream"
 ```
 
 <a id="stage-3"></a>

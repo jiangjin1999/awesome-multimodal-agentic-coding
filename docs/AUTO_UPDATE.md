@@ -56,6 +56,8 @@ If you cannot finish the queue, leave the rest as `pending`. A run with no new e
 
 **Other sources, every run.**
 
+- **[Hugging Face Daily Papers](https://huggingface.co/papers).** Check the current list date and any dates left open by earlier runs. Read every title and use the abstract where relevance is unclear. For date-specific scans, use the [official date and pagination options](https://huggingface.co/docs/huggingface_hub/package_reference/hf_api#huggingface_hub.HfApi.list_daily_papers), and continue through all pages, including entries with few or no votes. Review visual feedback, models as tools, and digital–physical interaction. Deduplicate leads using §3, then read the original paper and apply §4. Record plausible leads in triage and publish qualifying works under §§5–7.
+  Record the actual list dates and any gaps in the run's coverage. Hugging Face listing dates and paper publication dates serve different purposes. If the requested batch is unavailable, fails to load, or the page still shows an earlier batch, recheck before closing the run and carry unresolved dates forward.
 - Open issues created from the [suggestion form](../.github/ISSUE_TEMPLATE/suggest-work.yml).
 - **Citation chasing.** For each work added in this run, read its references and check every work from the last six months against the catalog. A missing work becomes a candidate only if its title or abstract could fit a scope identity. Cited VLA models, VLA evaluations and general RL methods usually do not.
 - **Leaderboards and benchmarks.** Check the submissions to benchmarks that are already in the catalog, such as RoboLab-120 and RoboDojo.

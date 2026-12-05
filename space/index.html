@@ -19,11 +19,17 @@
       <div class="stats"><strong id="total"></strong><span id="totalLabel"></span><div id="distribution" aria-hidden="true"></div><small id="updated"></small></div>
     </section>
     <section aria-labelledby="catalog-title" class="catalog">
-      <h2 id="catalog-title"></h2>
-      <div class="tools"><input id="query" type="search" autocomplete="off">
-        <select id="section"></select><select id="kind"></select></div>
-      <div class="stages" id="stages"></div>
+      <div class="directory-head"><h2 id="catalog-title" tabindex="-1"></h2><div id="all-entries"></div></div>
+      <nav id="directory" aria-labelledby="catalog-title">
+        <div id="chapters"></div>
+        <div id="directory-footer"></div>
+      </nav>
+      <div class="listing-head" id="listing">
+        <h2 id="selection" tabindex="-1"></h2><a id="back" href="#catalog-title"></a>
+      </div>
+      <div class="tools"><input id="query" type="search" autocomplete="off"><select id="kind"></select></div>
       <div class="status"><span role="status" id="count"></span><button id="clear" hidden></button></div>
+      <div id="related"></div>
       <div id="results"></div><button id="more" hidden></button>
     </section>
     <noscript>Please enable JavaScript or browse the <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding">GitHub catalog</a>.</noscript>

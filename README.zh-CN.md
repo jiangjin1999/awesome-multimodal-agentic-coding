@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-810-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-811-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -61,7 +61,7 @@
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (99)
+  - [3.5 训练与能力提升](#s3-5) (100)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -4432,6 +4432,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
   > 让编程 Agent 根据失败的执行轨迹改写示范生成代码，以改进机器人策略训练。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN
+
+<!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[项目页]](https://xiyuanyang45.github.io/FlashRobo/) [[代码]](https://github.com/xiyuanyang45/FlashRobo) [[模型]](https://huggingface.co/DCTR/FlashRobo-27B) [[合集]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
+  > 通过后训练缩短视觉语言模型机器人策略的推理，并加快其解码。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-409-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-411-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -41,9 +41,9 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (122)<br>[工具与控制接口](#s3-1-tools-interfaces) (46) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (40) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (22) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (123)<br>[工具与控制接口](#s3-1-tools-interfaces) (47) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (40) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (22) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (29) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (98)<br>[程序与策略研发](#s3-5-program-policy) (27) · [经验、记忆与技能学习](#s3-5-experience-skill) (58) · [Coding Agent 后训练](#s3-5-post-training) (13) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (99)<br>[程序与策略研发](#s3-5-program-policy) (27) · [经验、记忆与技能学习](#s3-5-experience-skill) (58) · [Coding Agent 后训练](#s3-5-post-training) (14) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
 
 🧭 [仿真引擎一览](#s3-engines)
@@ -70,9 +70,9 @@ gitGraph
   commit id: "3.4 数据"
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 409 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 411 项"
   checkout main
-  commit id: "…" tag: "上游 806 项"
+  commit id: "…" tag: "上游 810 项"
 ```
 
 <a id="stage-3"></a>
@@ -227,6 +227,12 @@ gitGraph
 - <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[代码]](https://github.com/BinceQu/RoboHarness) [[项目页]](https://roboharness-lab.github.io/) [[模型]](https://huggingface.co/BinceQu/robocoder-27b)
   > 为编程 Agent 提供可编辑的机器人工作区，正式论文研究极简接口以及 Harness 与模型联合训练。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo（ARX X5、Franka Panda、Galaxea R1 Pro）
+
+<!-- mmac-record: {"id": "2609.34261", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-34261"></a>`2026.09` **[RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261)** [[代码]](https://github.com/Mosi-AI/RoboICL)
+  > 用示范、相机画面和先前动作的执行回执，引导模型生成下一段机器人动作。<br>
+  > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Franka FR3
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2098,6 +2104,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### Coding Agent 后训练
 
+<!-- mmac-record: {"id": "2612.06252", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
+  > 让编程 Agent 根据失败的执行轨迹改写示范生成代码，以改进机器人策略训练。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN
+
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
@@ -2679,4 +2691,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-04</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-05</sub></p>

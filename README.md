@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-810-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -48,20 +48,20 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (39)
   - [1.5 3D and CAD](#s1-5) (99)
   - [1.6 Games and executable game worlds](#s1-6) (49)
-  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (16)
+  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (10)
   - [2.2 Video generation models × video creation and editing](#s2-2) (18)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
   - [2.4 Generative world models × interactive environments](#s2-4) (17)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (14)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
   - [2.6 Action models × robot manipulation](#s2-6) (22)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (122)
+  - [3.1 Embodied harnesses](#s3-1) (123)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (98)
+  - [3.5 Training and capability improvement](#s3-5) (99)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [Simulation engines at a glance](#s3-engines)
@@ -1737,6 +1737,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Methods
 
+<!-- mmac-record: {"id": "2611.40817", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40817"></a>`2026.11` **[CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817)** [[Project page]](https://skywalker-yqz.github.io/CodingDINO/) [[Code]](https://github.com/Skywalker-yqz/CodingDINO) [[Model]](https://huggingface.co/Skywalker0410/CodingDINO)
+  > Trains one agent to reconstruct images and videos as editable programs by inspecting renders and revising code across multiple engines.
+
 <!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[Model]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
@@ -2182,6 +2187,11 @@ The agent **calls other models through code** — image, video and world generat
 
 ### 2.5 Perception models × scene understanding and reconstruction
 
+<!-- mmac-record: {"id": "2612.06322", "scope": "Core", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
+  > Composes perception tools into executable programs and checks rendered hypotheses or geometric consistency before revising estimates of pose, motion, or structure.
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[Code]](https://github.com/allenai/robotrack) [[Model]](https://huggingface.co/allenai/RoboTracker) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2536,6 +2546,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[Code]](https://github.com/BinceQu/RoboHarness) [[Project page]](https://roboharness-lab.github.io/) [[Model]](https://huggingface.co/BinceQu/robocoder-27b)
   > Gives coding agents editable robot workspaces; the full paper studies minimal interfaces and joint harness–model training.<br>
   > 🖥️ **Sim** Isaac Sim + MuJoCo (ARX X5, Franka Panda, Galaxea R1 Pro)
+
+<!-- mmac-record: {"id": "2609.34261", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-34261"></a>`2026.09` **[RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261)** [[Code]](https://github.com/Mosi-AI/RoboICL)
+  > Conditions robot action chunks on demonstrations, camera views and receipts from previous actions.<br>
+  > 🖥️ **Sim** Isaac Sim · 🦾 **Real** Franka FR3
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4410,6 +4426,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Provides composable skills and evaluation-gated harness evolution across environment adapters.
 
 #### Post-training the coding agent
+
+<!-- mmac-record: {"id": "2612.06252", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
+  > Revises demonstration code from failed rollouts to train better policies.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

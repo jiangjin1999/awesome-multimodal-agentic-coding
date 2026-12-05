@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-810-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -48,20 +48,20 @@
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (39)
   - [1.5 3D 与 CAD](#s1-5) (99)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
-  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (16)
+  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (18)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (17)
-  - [2.5 感知模型 × 场景理解与重建](#s2-5) (14)
+  - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
   - [2.6 动作模型 × 机器人操作](#s2-6) (22)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (122)
+  - [3.1 具身框架（Harness）](#s3-1) (123)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (98)
+  - [3.5 训练与能力提升](#s3-5) (99)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [仿真引擎一览](#s3-engines)
@@ -1737,6 +1737,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 #### 方法
 
+<!-- mmac-record: {"id": "2611.40817", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40817"></a>`2026.11` **[CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817)** [[项目页]](https://skywalker-yqz.github.io/CodingDINO/) [[代码]](https://github.com/Skywalker-yqz/CodingDINO) [[模型]](https://huggingface.co/Skywalker0410/CodingDINO)
+  > 在多种渲染引擎上训练同一个 Agent，让它检查渲染结果并迭代修改代码，把图像和视频重建成可编辑程序。
+
 <!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[模型]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
@@ -2182,6 +2187,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 ### 2.5 感知模型 × 场景理解与重建
 
+<!-- mmac-record: {"id": "2612.06322", "scope": "Core", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
+  > 将感知工具组合成可执行程序，通过渲染对照或几何一致性检查，修订对位姿、运动与结构的估计。
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[代码]](https://github.com/allenai/robotrack) [[模型]](https://huggingface.co/allenai/RoboTracker) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2536,6 +2546,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[代码]](https://github.com/BinceQu/RoboHarness) [[项目页]](https://roboharness-lab.github.io/) [[模型]](https://huggingface.co/BinceQu/robocoder-27b)
   > 为编程 Agent 提供可编辑的机器人工作区，正式论文研究极简接口以及 Harness 与模型联合训练。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo（ARX X5、Franka Panda、Galaxea R1 Pro）
+
+<!-- mmac-record: {"id": "2609.34261", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-34261"></a>`2026.09` **[RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261)** [[代码]](https://github.com/Mosi-AI/RoboICL)
+  > 用示范、相机画面和先前动作的执行回执，引导模型生成下一段机器人动作。<br>
+  > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Franka FR3
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4410,6 +4426,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 提供可组合技能和环境适配器，通过评测筛选与继承新的 Harness 配置。
 
 #### Coding Agent 后训练
+
+<!-- mmac-record: {"id": "2612.06252", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
+  > 让编程 Agent 根据失败的执行轨迹改写示范生成代码，以改进机器人策略训练。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

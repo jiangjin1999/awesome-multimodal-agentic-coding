@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-806-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-810-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -51,20 +51,20 @@
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (39)
   - [1.5 3D と CAD](#s1-5) (99)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
-  - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (16)
+  - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (18)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (17)
-  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (14)
+  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
   - [2.6 行動モデル × ロボット操作](#s2-6) (22)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (122)
+  - [3.1 身体性ハーネス](#s3-1) (123)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (98)
+  - [3.5 学習と能力向上](#s3-5) (99)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [シミュレーションエンジン一覧](#s3-engines)
@@ -1740,6 +1740,11 @@
 
 #### 手法
 
+<!-- mmac-record: {"id": "2611.40817", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-40817"></a>`2026.11` **[CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817)** [[プロジェクトページ]](https://skywalker-yqz.github.io/CodingDINO/) [[コード]](https://github.com/Skywalker-yqz/CodingDINO) [[モデル]](https://huggingface.co/Skywalker0410/CodingDINO)
+  > 複数の描画エンジンで出力を確認してコードを修正するエージェントを学習し、画像や動画を編集可能なプログラムとして再構成する。
+
 <!-- mmac-record: {"id": "2611.31358", "scope": "Core", "primary": "1.7", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-31358"></a>`2026.11` **[Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation](https://arxiv.org/abs/2611.31358)** [[モデル]](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B)
@@ -2185,6 +2190,11 @@
 
 ### 2.5 知覚モデル × シーン理解・再構成
 
+<!-- mmac-record: {"id": "2612.06322", "scope": "Core", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
+  > 知覚ツールを実行可能なプログラムとして組み合わせ、仮説の描画結果や幾何学的な整合性を確認し、姿勢・動き・構造の推定を更新する。
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[コード]](https://github.com/allenai/robotrack) [[モデル]](https://huggingface.co/allenai/RoboTracker) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2539,6 +2549,12 @@
 - <a id="paper-2610-14018"></a>`2026.09` **[RoboHarness: Minimal Coding Harness, General Robot Agents](https://arxiv.org/abs/2610.14018)** [[コード]](https://github.com/BinceQu/RoboHarness) [[プロジェクトページ]](https://roboharness-lab.github.io/) [[モデル]](https://huggingface.co/BinceQu/robocoder-27b)
   > コーディングエージェントに編集可能なロボット作業環境を与え、最小限のインターフェースとハーネス・モデルの共同学習を検討する。<br>
   > 🖥️ **シミュレーション** Isaac Sim + MuJoCo（ARX X5、Franka Panda、Galaxea R1 Pro）
+
+<!-- mmac-record: {"id": "2609.34261", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-34261"></a>`2026.09` **[RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261)** [[コード]](https://github.com/Mosi-AI/RoboICL)
+  > 実演、カメラ画像、直前の動作の実行結果を文脈として、ロボットの次の動作列を生成する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim · 🦾 **実機** Franka FR3
 
 <!-- mmac-record: {"id": "2609.10522", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4413,6 +4429,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 組み合わせ可能なスキルと環境アダプターを提供し、評価によって新しいハーネス構成を選択・継承する。
 
 #### コーディングエージェントの事後学習
+
+<!-- mmac-record: {"id": "2612.06252", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
+  > 失敗したロールアウトを手がかりに実演生成コードを書き直し、ロボット方策の学習を改善する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

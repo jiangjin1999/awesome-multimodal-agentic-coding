@@ -19075,3 +19075,92 @@
     en: '§§3.1, 4.3–4.4: Qwen3.5-9B backbone · denser frame sampling, cropping and OCR return targeted evidence that
       updates the observation plan · evaluations test caption factuality and observation strategies.'
     zh: §§3.1、4.3–4.4：以 Qwen3.5-9B 为底座 · 加密采帧、局部裁剪和 OCR 提供目标证据，驱动观察计划更新 · 评测描述的事实性与观察策略。
+- id: '2609.34261'
+  title: 'RoboICL: Embodied In-Context Learning with GPT-6 Astra'
+  url: https://arxiv.org/abs/2609.34261
+  date: '2026.09'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Conditions robot action chunks on demonstrations, camera views and receipts from previous actions.
+    zh: 用示范、相机画面和先前动作的执行回执，引导模型生成下一段机器人动作。
+    ja: 実演、カメラ画像、直前の動作の実行結果を文脈として、ロボットの次の動作列を生成する。
+  sources:
+  - https://arxiv.org/abs/2609.34261
+  - https://github.com/Mosi-AI/RoboICL
+  setup:
+    engines:
+    - Isaac Sim
+    real_robots:
+    - Franka FR3
+  verification:
+    en: '§§3.1–3.3, 4.1–4.3: a frozen VLM receives RGB, proprioception, and execution receipts and emits Cartesian
+      increments through a function call · 30 RoboDojo simulation tasks · three physical FR3 tasks; progress credit
+      and complete success are separate.'
+    zh: §§3.1–3.3、4.1–4.3：冻结 VLM 接收 RGB、本体状态和执行回执，通过函数调用输出笛卡尔增量 · RoboDojo 仿真 30 个任务 · FR3 实机 3 个任务，进展分与完整成功分别统计。
+- id: '2611.40817'
+  title: 'CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning'
+  url: https://arxiv.org/abs/2611.40817
+  date: '2026.11'
+  section: '1.7'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Trains one agent to reconstruct images and videos as editable programs by inspecting renders and revising code
+      across multiple engines.
+    zh: 在多种渲染引擎上训练同一个 Agent，让它检查渲染结果并迭代修改代码，把图像和视频重建成可编辑程序。
+    ja: 複数の描画エンジンで出力を確認してコードを修正するエージェントを学習し、画像や動画を編集可能なプログラムとして再構成する。
+  sources:
+  - https://arxiv.org/abs/2611.40817
+  - https://skywalker-yqz.github.io/CodingDINO/
+  - https://github.com/Skywalker-yqz/CodingDINO
+  - https://huggingface.co/Skywalker0410/CodingDINO
+  verification:
+    en: '§§3.1–3.3, 4: renders executed SVG, HTML, Three.js, Blender and animation programs · the agent can inspect
+      target/render crops before patching and rendering again · supervised trajectories followed by multi-turn visual-reward
+      training · six benchmarks.'
+    zh: §§3.1–3.3、4：执行并渲染 SVG、HTML、Three.js、Blender 和动画程序 · Agent 可对照目标与结果的局部画面，再改代码并重渲染 · 监督轨迹后进行多轮视觉奖励训练 · 六个基准。
+- id: '2612.06322'
+  title: Agentic Geometric Perception
+  url: https://arxiv.org/abs/2612.06322
+  date: '2026.12'
+  section: '2.5'
+  type: paper
+  scope: core
+  tldr:
+    en: Composes perception tools into executable programs and checks rendered hypotheses or geometric consistency
+      before revising estimates of pose, motion, or structure.
+    zh: 将感知工具组合成可执行程序，通过渲染对照或几何一致性检查，修订对位姿、运动与结构的估计。
+    ja: 知覚ツールを実行可能なプログラムとして組み合わせ、仮説の描画結果や幾何学的な整合性を確認し、姿勢・動き・構造の推定を更新する。
+  sources:
+  - https://arxiv.org/abs/2612.06322
+  verification:
+    en: '§§3–4, Appendix D: a coding agent executes per-sample Python and tool calls, inspects intermediate images
+      and rendered hypotheses, and uses them to select or revise later estimates · 12 geometric tasks across 13 benchmarks.'
+    zh: §§3–4、附录 D：编程 Agent 按样本执行 Python 和工具调用，读取中间图像与假设渲染，并据此选择或改写后续估计 · 13 个基准覆盖 12 项几何任务。
+- id: '2612.06252'
+  title: 'Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates'
+  url: https://arxiv.org/abs/2612.06252
+  date: '2026.12'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: core
+  tldr:
+    en: Revises demonstration code from failed rollouts to train better policies.
+    zh: 让编程 Agent 根据失败的执行轨迹改写示范生成代码，以改进机器人策略训练。
+    ja: 失敗したロールアウトを手がかりに実演生成コードを書き直し、ロボット方策の学習を改善する。
+  sources:
+  - https://arxiv.org/abs/2612.06252
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+  verification:
+    en: '§§3.1–3.4, 4.2 and Fig. 4: the agent executes Python demonstration graphs, watches development rollouts, uses
+      node-aligned failure analysis to edit code or collection settings, and retrains · separate physical transfer
+      on two tasks.'
+    zh: §§3.1–3.4、4.2 和图 4：Agent 执行 Python 示范程序，观看开发集执行轨迹，通过节点对齐诊断修改代码或采集设置并重新训练 · 两项任务另有实机迁移验证。

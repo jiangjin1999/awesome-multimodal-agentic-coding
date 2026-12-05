@@ -320,6 +320,17 @@ runs:
     lists with the catalog and pending queue, focusing on works from the trailing six months.
   note: Added one method and one evaluation in 1.4 and three perception or verification model resources in 2.5. Screened
     224 bibliography entries across the five works and queued 15 distinct leads for a separate scope review.
+- date: '2026-12-05'
+  trigger: sweep
+  covered: November 21–December 5 overlap. Inspected new/recent arXiv lists in cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL,
+    cs.SE, cs.HC and cs.MM; read all 175 titles of the December 4 cs.RO announcement including cross-lists and replacements.
+    Ran 20 topical searches for visual feedback, models as tools, 3D and visual capabilities, physical reasoning, robotics
+    and real-to-sim-to-real, covering methods, evaluation and data. Checked recommendation lists, open suggestions,
+    official sources and RoboDojo/RoboLab. Paginated Hugging Face Daily Papers dates and read all 77 titles in the
+    recovered December 4 list. Read the oldest queued work and reviewed the added works against recent references.
+  note: 'Added four works, including two identified via the December 4 HF list, and queued 48 leads. Partial coverage:
+    no December 5 HF batch at final check, older empty HF dates remain unconfirmed, arXiv revision and historical Monday
+    passes have gaps, and some official/X sources remain incomplete.'
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1005,8 +1016,13 @@ candidates:
   url: https://arxiv.org/abs/2609.34261
   found: '2026-11-17'
   via: cited by 2611.18562v1 (§2, Liu et al. 2026a)
-  decision: pending
-  note: Check demonstration context and interaction memory in the execution loop; compare Stage 3.5 experience/skill learning.
+  decision: added
+  decided: '2026-12-05'
+  precedent:
+  - '2609.29389'
+  - '2612.01893'
+  note: The frozen model emits bounded Cartesian action chunks through one function. Visual results and controller
+    receipts shape its later actions. Section 3.1 places it with execution interfaces.
 - id: '2606.02800'
   title: 'Cosmos 3: Omnimodal World Models for Physical AI'
   url: https://arxiv.org/abs/2606.02800
@@ -7114,3 +7130,376 @@ candidates:
   decision: pending
   note: Extracts physical evidence from video with coordinated perception tools; distinguish captioning from the data-building
     agent.
+- id: '2611.40817'
+  title: 'CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning'
+  url: https://arxiv.org/abs/2611.40817
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: added
+  decided: '2026-12-05'
+  precedent:
+  - '2611.31358'
+  - '2610.38568'
+  note: Cross-task method since a shared harness and training loop cover several media engines. The agent inspects
+    actual renders before the next code edit.
+- id: '2612.06322'
+  title: Agentic Geometric Perception
+  url: https://arxiv.org/abs/2612.06322
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: added
+  decided: '2026-12-05'
+  precedent:
+  - '2610.28354'
+  - '2303.08128'
+  note: Perception orchestration across geometry tasks. The coding agent executes selected tools and checks rendered
+    hypotheses or other intermediate signals before changing estimates.
+- id: '2612.06252'
+  title: 'Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates'
+  url: https://arxiv.org/abs/2612.06252
+  found: '2026-12-05'
+  via: arXiv December 4 current listings
+  decision: added
+  decided: '2026-12-05'
+  precedent:
+  - '2611.17394'
+  - '2609.39018'
+  note: Learning-system contribution in 3.5. Rollout video and node-level diagnostics drive later edits to executable
+    demonstration programs before retraining.
+- id: '2611.41659'
+  title: 'Time to Ground: Can GUI Grounding Match Human Efficiency?'
+  url: https://arxiv.org/abs/2611.41659
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'GUI grounding benchmark: verify task contract and timing baseline.'
+- id: '2612.00725'
+  title: 'PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act'
+  url: https://arxiv.org/abs/2612.00725
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Interactive puzzle environment: inspect agent actions and state observations.'
+- id: '2612.05086'
+  title: 'Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky'
+  url: https://arxiv.org/abs/2612.05086
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'City-scale interactive world simulation: verify runtime and agent controls.'
+- id: '2612.04357'
+  title: Grounded Policy Learning for Computer Use Agents
+  url: https://arxiv.org/abs/2612.04357
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'GUI policy learning: inspect observation-to-action supervision and artifact feedback.'
+- id: '2612.05396'
+  title: 'WBench-Long: Benchmarking Interactive World Models from Minute to Hour'
+  url: https://arxiv.org/abs/2612.05396
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Interactive world model benchmark: verify inverse navigation/revisit protocol.'
+- id: '2612.05986'
+  title: 'ABot-World-0.5: Reliable Physical Intelligence via Scaling'
+  url: https://arxiv.org/abs/2612.05986
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Physical intelligence release: verify methods, actual checkpoints and evaluation.'
+- id: '2611.41408'
+  title: 'Programmatic Multimodal Memory: Learning to Read Long Videos with Code'
+  url: https://arxiv.org/abs/2611.41408
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: Video memory queried through executable code and optional raw-frame inspection.
+- id: '2612.02332'
+  title: 'Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games'
+  url: https://arxiv.org/abs/2612.02332
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Long-horizon game agent: verify its runtime observations and action interface.'
+- id: '2611.41695'
+  title: 'Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World'
+  url: https://arxiv.org/abs/2611.41695
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Streaming video harness: verify the evidence used in subsequent actions.'
+- id: '2612.04946'
+  title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding Agents'
+  url: https://arxiv.org/abs/2612.04946
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Product-state forecasting for coding agents: separate predicted render behavior from real render feedback.'
+- id: '2612.06161'
+  title: 'NetHack+: A Configurable Environment for Long-Horizon Agent Research'
+  url: https://arxiv.org/abs/2612.06161
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Configurable game environment: check task, reset and reward contract.'
+- id: '2612.05164'
+  title: 'GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games'
+  url: https://arxiv.org/abs/2612.05164
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Modern game benchmark: inspect actions, observations and success checks.'
+- id: '2612.06280'
+  title: 'IPE: Inverse Physics Engine for Video'
+  url: https://arxiv.org/abs/2612.06280
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Inverse physics from video: assess reusable interface and validation setting.'
+- id: '2612.02599'
+  title: 'ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments'
+  url: https://arxiv.org/abs/2612.02599
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Agentic 3D reconstruction: verify decomposition, output format and feedback.'
+- id: '2612.04759'
+  title: 'Nostos: Towards Place Permanence in Interactive World Generation'
+  url: https://arxiv.org/abs/2612.04759
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: 'Interactive world generation: verify persistence and revisit evaluation.'
+- id: '2612.04415'
+  title: 'InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning'
+  url: https://arxiv.org/abs/2612.04415
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: Robot orchestration between high-level reasoning and low-level control.
+- id: '2612.04581'
+  title: 'OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements'
+  url: https://arxiv.org/abs/2612.04581
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.AI, cs.RO'
+  decision: pending
+  note: 'Image-guided physical arrangement: verify planning and embodied feedback.'
+- id: '2612.04728'
+  title: 'EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos'
+  url: https://arxiv.org/abs/2612.04728
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CV, cs.RO'
+  decision: pending
+  note: Egocentric video to part articulation affordances for robot use.
+- id: '2612.04896'
+  title: 'PAT: A Local Physical Agent That Teaches Its Own VLA'
+  url: https://arxiv.org/abs/2612.04896
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CL, cs.RO'
+  decision: pending
+  note: Local agent bootstraps its VLA executor using successful trajectories.
+- id: '2612.04911'
+  title: 'SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation'
+  url: https://arxiv.org/abs/2612.04911
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: RGB-D scene reconstruction enables simulation trials before action selection.
+- id: '2612.05002'
+  title: 'Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents'
+  url: https://arxiv.org/abs/2612.05002
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: 'Robot-use instruction interface: verify implementation, action granularity and evaluation.'
+- id: '2612.05107'
+  title: 'HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation'
+  url: https://arxiv.org/abs/2612.05107
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.AI, cs.RO'
+  decision: pending
+  note: Skill retrieval followed by world-model selection for robot execution.
+- id: '2612.05133'
+  title: 'RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution'
+  url: https://arxiv.org/abs/2612.05133
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: 'Intervention and recovery data: verify release and sensors/action labels.'
+- id: '2612.05148'
+  title: 'CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning'
+  url: https://arxiv.org/abs/2612.05148
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: Execution-experience retrieval for VLA planning.
+- id: '2612.05163'
+  title: 'From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training'
+  url: https://arxiv.org/abs/2612.05163
+  found: '2026-12-05'
+  via: Hugging Face Daily Papers 2026-12-04
+  decision: pending
+  note: Post-training transfers visual evidence grounding to embodied execution.
+- id: '2612.05268'
+  title: 'CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation'
+  url: https://arxiv.org/abs/2612.05268
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: World-action refinement across robot embodiments.
+- id: '2612.05284'
+  title: Robots Should Not Start Over
+  url: https://arxiv.org/abs/2612.05284
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: Assess how execution state drives recovery without restarting.
+- id: '2612.05553'
+  title: 'World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds'
+  url: https://arxiv.org/abs/2612.05553
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: Interactive 3D world interface for embodied navigation agents.
+- id: '2612.05648'
+  title: Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement
+  url: https://arxiv.org/abs/2612.05648
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.AI, cs.RO'
+  decision: pending
+  note: Trajectory evidence informs robot harness diagnosis and repair.
+- id: '2612.05803'
+  title: Cosmos as a Few-Shot Robot Learner
+  url: https://arxiv.org/abs/2612.05803
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CV, cs.RO'
+  decision: pending
+  note: World model as a few-shot control component.
+- id: '2612.05836'
+  title: 'Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures'
+  url: https://arxiv.org/abs/2612.05836
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.AI, cs.RO'
+  decision: pending
+  note: 'Wet-lab operations benchmark: verify environment and procedural evaluation at a high level.'
+- id: '2612.06021'
+  title: 'Fast-RUA: Post-Training a Real-Time Robot-Use Agent'
+  url: https://arxiv.org/abs/2612.06021
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: Robot-use agent post-training with real-time constraints.
+- id: '2612.06147'
+  title: 'LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts'
+  url: https://arxiv.org/abs/2612.06147
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.RO'
+  decision: pending
+  note: Robot policy improvement from deployment rollouts.
+- id: '2612.06259'
+  title: 'Language to Co-Design (L2D): Towards Self Evolving Robots'
+  url: https://arxiv.org/abs/2612.06259
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.AI, cs.RO'
+  decision: pending
+  note: Physical design and robot co-design loop.
+- id: '2607.25236'
+  title: 'VisualPatchWorld: Code LLMs as Hypothesis Generators for Executable World Models'
+  url: https://arxiv.org/abs/2607.25236
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CL, cs.RO'
+  decision: pending
+  note: Executable world models proposed as code; check revised full text and feedback.
+- id: '2612.04855'
+  title: 'BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation'
+  url: https://arxiv.org/abs/2612.04855
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CV'
+  decision: pending
+  note: 3D generation model release and training-data claims.
+- id: '2612.04970'
+  title: Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation
+  url: https://arxiv.org/abs/2612.04970
+  found: '2026-12-05'
+  via: 'arXiv December 4 listings: cs.CV'
+  decision: pending
+  note: Model for amodal video segmentation with temporal self-guidance.
+- id: '2608.30880'
+  title: 'Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation'
+  url: https://arxiv.org/abs/2608.30880
+  found: '2026-12-05'
+  via: Citation chase from 2609.34261
+  decision: pending
+  note: Inspect in-context action/observation adaptation and model release.
+- id: '2606.25215'
+  title: 'Reflective VLA: In-Context Action Consequences Make VLAs Generalize'
+  url: https://arxiv.org/abs/2606.25215
+  found: '2026-12-05'
+  via: Citation chase from 2609.34261
+  decision: pending
+  note: Check actual action consequences provided to the VLA at run time.
+- id: '2610.28416'
+  title: 'Code2Video-Compass: A Comprehensive Benchmark for General-Purpose Code-Based Video Generation across T2V,
+    I2V, and V2V'
+  url: https://arxiv.org/abs/2610.28416
+  found: '2026-12-05'
+  via: Citation chase from 2611.40817
+  decision: pending
+  note: 'Code-to-video benchmark: verify target and score contract.'
+- id: '2609.06535'
+  title: '3DHarnessBench: Probing Agentic 3D-to-Code Capabilities of Frontier Vision-Language Models'
+  url: https://arxiv.org/abs/2609.06535
+  found: '2026-12-05'
+  via: Citation chase from 2611.40817
+  decision: pending
+  note: '3D-to-code benchmark: verify artifact representation and evaluation visibility.'
+- id: '2609.39601'
+  title: 'GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives'
+  url: https://arxiv.org/abs/2609.39601
+  found: '2026-12-05'
+  via: Citation chase from 2611.40817
+  decision: pending
+  note: Check reusable visual grounding interfaces and weights.
+- id: '2609.39600'
+  title: 'GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed'
+  url: https://arxiv.org/abs/2609.39600
+  found: '2026-12-05'
+  via: Citation chase from 2611.40817
+  decision: pending
+  note: Check geometric and visual grounding output interface.
+- id: '2610.03716'
+  title: 'MoSE3: Learning World-Space SE(3) at Every Pixel'
+  url: https://arxiv.org/abs/2610.03716
+  found: '2026-12-05'
+  via: Citation chase from 2612.06322
+  decision: pending
+  note: Check callable dense spatial motion estimation.
+- id: '2610.01314'
+  title: 'ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild'
+  url: https://arxiv.org/abs/2610.01314
+  found: '2026-12-05'
+  via: Citation chase from 2612.06322
+  decision: pending
+  note: Check reconstruction and dynamic tracking interfaces for geometry agents.
+- id: '2609.38755'
+  title: Agentic Relative Camera Pose Estimation via Learned Ranking and Verification
+  url: https://arxiv.org/abs/2609.38755
+  found: '2026-12-05'
+  via: Citation chase from 2612.06322
+  decision: pending
+  note: Check how ranking and verification outcomes steer camera pose estimation.
+- id: '2609.09145'
+  title: 'Point4D: Long-range 4D Motion Reconstruction'
+  url: https://arxiv.org/abs/2609.09145
+  found: '2026-12-05'
+  via: Citation chase from 2612.06322
+  decision: pending
+  note: Check reusable long-range 4D motion reconstruction.
+- id: '2609.24487'
+  title: 'AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos'
+  url: https://arxiv.org/abs/2609.24487
+  found: '2026-12-05'
+  via: Citation chase from 2612.06322
+  decision: pending
+  note: Check agentic reconstruction and shape-tracking feedback.

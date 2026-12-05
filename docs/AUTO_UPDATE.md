@@ -52,7 +52,7 @@ If you cannot finish the queue, leave the rest as `pending`. A run with no new e
 |---|---|
 | 1 Visual feedback | code + render / screenshot / visual feedback / self-correction; webpage, UI, GUI, SVG, TikZ, chart-to-code, slides, poster, document, CAD, Blender, 3D program, shader, game generation; visual critic or judge for generated code |
 | 2 Models as tools | agent or code calling image, video, 3D or world generation models; perception or segmentation models as tools; VLA or action model as a callable tool |
-| 3 Digital–physical | agent, harness, tool calling or code-as-policy with a robot; a frontier model name together with robot or manipulation; post-training, SFT, RL or GRPO of robot agents; simulation, scene or asset generation for robots; real-to-sim, digital twin and simulator fidelity; robot agent benchmarks; lab automation and fabrication agents |
+| 3 Digital–physical | agent, harness, tool calling or code-as-policy with a robot; a frontier model name together with robot or manipulation; post-training, SFT, RL or GRPO of robot agents; simulation, scene or asset generation for robots; real-to-sim, digital twin and simulator fidelity; robot agent benchmarks; lab automation and fabrication agents; latency, real-time, asynchronous execution, model-call or token cost, cloud–local routing, compact or onboard planners and decoding speed for robot agents |
 
 **Other sources, every run.**
 
@@ -83,6 +83,7 @@ If the work is already in the catalog, update the existing entry: add new source
 
   If both are yes, the work is Core. If it is related work with a different feedback setup, it is Adjacent. A reusable model, tool, skill or engine is a Resource.
 - **Follow precedent.** Find the two or three closest existing entries in the same subgroup, and match their section, `sub` and scope unless the paper gives a reason not to. Record those entries as `precedent`. In 3.1 and 3.5, the catalog marks agents that write programs or Python cells as Core, and agents that only issue tool calls, such as poses, motion commands or skill calls, as Adjacent. Examples are Agent as Policy (Core) and Robo-Harness K1, Guava, TinyAstral and ZAP (Adjacent).
+- **Section 3.7** holds works whose main contribution is a lower runtime cost for a robot agent (waiting time, model calls, tokens, compute or money), measured together with task success. When efficiency is a secondary result, place the work by its main contribution and add `see_also: ['3.7']`, with the efficiency evidence in `verification`. Examples: RA-RT and ChunkAct are in 3.7; SOLVE (3.1) and ZAP (3.5) link to it.
 - **Exclude** a work only when no scope identity fits, and record the reason. Two examples: code generation evaluated only on text output with no visual or physical observation, and robot learning with no agent, code, tool use or reusable model contribution.
 - **Defer** a work when the evidence cannot be read yet (no full text, broken links). Defer it rather than guessing, record what is missing, and re-check it in the next run.
 

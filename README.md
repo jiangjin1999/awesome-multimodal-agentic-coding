@@ -57,13 +57,14 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
   - [2.6 Action models × robot manipulation](#s2-6) (22)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (123)
+  - [3.1 Embodied harnesses](#s3-1) (118)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (100)
+  - [3.5 Training and capability improvement](#s3-5) (97)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
+  - [3.7 Efficiency and real-time execution](#s3-7) (8)
   - [Simulation engines at a glance](#s3-engines)
 - [Surveys and related collections](#related)
 - [Contact and contributing](#contact) · [Citation](#citation)
@@ -2475,12 +2476,6 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Grounds RGB observations in object-level causal mechanisms and retrieves action preconditions and effects to guide a frozen planner’s skill selection, with simulation, recorded-skill replay, and qualitative robot demonstrations.<br>
   > 🖥️ **Sim** Unity + MuJoCo (Franka Panda)
 
-<!-- mmac-record: {"id": "2610.01939", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-01939"></a>`2026.10` **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)**
-  > Batches robot primitives, computation, conditions and local retries inside Python cells, returning selected outputs to the model.<br>
-  > 🖥️ **Sim** MuJoCo + SAPIEN (Franka Panda, AgileX ALOHA)
-
 <!-- mmac-record: {"id": "2610.23479", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-23479"></a>`2026.10` **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479)** [[Code]](https://github.com/HexaFuture/HexaShell)
@@ -2691,23 +2686,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Delegation to existing policies
 
-<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[Project page]](https://projects.zxhezexin.com/acap/)
-  > Runs persistent coding agents concurrently over robot control groups, with a lead agent adapting task dependencies and control ownership.<br>
-  > 🦾 **Real** Galaxea R1 Pro 2025, AgileX PiPER, AgileX PiPER-X
-
 <!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[Project page]](https://odessey159.github.io/roboharness-zero/) [[Code]](https://github.com/polyadic-research/roboharness0)
   > Supervises frozen robot policies by monitoring progress, rephrasing stalled instructions and briefly taking over before handing control back.<br>
   > 🖥️ **Sim** MuJoCo
-
-<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
-  > Overlaps skill planning with motion and dispatches only after state checks, pairing the scheduler with a latency-trained local planner.<br>
-  > 🖥️ **Sim** MuJoCo + SAPIEN · 🦾 **Real** Franka, RealMan, ReBot
 
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2738,17 +2721,6 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[Project page]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > Failure-guided visual memory and geometric tools improve a fixed mobile-manipulation VLA.<br>
   > 🖥️ **Sim** MuJoCo + Isaac Sim · 🦾 **Real** Astribot S1
-
-<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
-  > Escalates embodied decisions from a local model to a cloud executor when a critic detects unreliable progress.
-
-<!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-42053"></a>`2026.10` **[REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053)** [[Project page]](https://mikeeeeeeeeeeeeee.github.io/REA/)
-  > Separates fast robot execution from asynchronous model judging and route selection, coordinating fixed code policies and action models with visual outcome checks at policy-return boundaries.<br>
-  > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
 <!-- mmac-record: {"id": "2610.34370", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3127,7 +3099,7 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > Exposes scene editing, controller code, robot commands, multiview screenshots, motion traces and contact events to agents; ground-truth simulator readouts and reactive controls are distinguished from learned perception and planning.
 
-*See also:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*See also:* [ACAP](#paper-2611-31205) · [Meituan-Robotics-0](#paper-2611-08577) · [RA-RT](#paper-2611-40946) · [Stage by Stage](#paper-2611-35981) · [Fewer Tokens, Better Action](#paper-2610-01939) · [Know When to Escalate](#paper-2610-30587) · [REA](#paper-2610-42053) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -4149,23 +4121,11 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2610-39446"></a>`2026.10` **[Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446)** [[Project page]](https://kai-sheng-caesar.github.io/EvoLife-Web/)
   > Revises navigation memories using observations and interactive guidance.
 
-<!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
-  > Compiles memory into autonomous action chunks.<br>
-  > 🖥️ **Sim** MuJoCo (Franka Panda)
-
 <!-- mmac-record: {"id": "2610.09228", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09228"></a>`2026.10` **[Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228)** [[Project page]](https://robo-cop.pages.dev/)
   > Robo-COP revises robot programs and learns VLA policies from deployment.<br>
   > 🖥️ **Sim** Isaac Lab
-
-<!-- mmac-record: {"id": "2610.25114", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[Code]](https://github.com/Orillusion/embodied-skill-rsi)
-  > Builds skills offline for inexpensive frozen reuse.<br>
-  > 🖥️ **Sim** SAPIEN (AgileX ALOHA)
 
 <!-- mmac-record: {"id": "2610.27613", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4433,12 +4393,6 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Revises demonstration code from failed rollouts to train better policies.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN
 
-<!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[Project page]](https://xiyuanyang45.github.io/FlashRobo/) [[Code]](https://github.com/xiyuanyang45/FlashRobo) [[Model]](https://huggingface.co/DCTR/FlashRobo-27B) [[Collection]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
-  > Post-trains a VLM robot policy for shorter reasoning and speeds up its decoding.<br>
-  > 🖥️ **Sim** MuJoCo + Isaac Sim + Isaac Lab (Franka, ARX X5)
-
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
@@ -4517,7 +4471,7 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Trains a multimodal model to write robot behaviors.<br>
   > 🖥️ **Sim** Gazebo (Franka Panda, UR5) · 🦾 **Real** Franka Panda, UR5
 
-*See also:* [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
+*See also:* [FlashRobo](#paper-system-flashrobo) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -4825,6 +4779,63 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 
 - <a id="paper-ai-cad"></a>**[ai-cad](https://github.com/BorjaLL/ai-cad)** [[Results]](https://github.com/BorjaLL/ai-cad/blob/1ef2bf72de799006d069498d3ee146dae2e4f075/data/fits-measured.json)
   > Connects parametric CAD to manual print-fit feedback.
+
+<p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
+
+<a id="s3-7"></a>
+
+### 3.7 Efficiency and real-time execution
+
+Works whose main contribution is a lower runtime cost for a robot agent (waiting time, model calls, tokens, compute or money), measured together with task success. Works that report efficiency as a secondary result keep their main section and are listed under *See also* at the end of this section.
+
+<!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[Project page]](https://xiyuanyang45.github.io/FlashRobo/) [[Code]](https://github.com/xiyuanyang45/FlashRobo) [[Model]](https://huggingface.co/DCTR/FlashRobo-27B) [[Collection]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
+  > Post-trains a VLM robot policy for shorter reasoning and speeds up its decoding.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Sim + Isaac Lab (Franka, ARX X5)
+
+<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[Project page]](https://projects.zxhezexin.com/acap/)
+  > Gives each robot control group its own coding agent so independent work runs concurrently, with a lead agent taking over coupled steps.<br>
+  > 🦾 **Real** Galaxea R1 Pro 2025, AgileX PiPER, AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
+  > Plans the next skills while the robot is still moving, with a compact local planner trained to decide within motion windows.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN · 🦾 **Real** Franka, RealMan, ReBot
+
+<!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
+  > Compiles agent memory into chunks of chained primitives, so the planner is called per decision rather than per primitive.<br>
+  > 🖥️ **Sim** MuJoCo (Franka Panda)
+
+<!-- mmac-record: {"id": "2610.25114", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[Code]](https://github.com/Orillusion/embodied-skill-rsi)
+  > Has a frontier coding agent write and qualify skills offline, so deployment runs them as plain code or through a cheap model.<br>
+  > 🖥️ **Sim** SAPIEN (AgileX ALOHA)
+
+<!-- mmac-record: {"id": "2610.01939", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-01939"></a>`2026.10` **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)**
+  > Runs robot primitives, checks and retries inside Python cells and returns only requested outputs, cutting model calls and tokens.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, ARX X5)
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > Runs embodied decisions on a fast local model and escalates to a cloud model only when a critic detects unreliable progress.
+
+<!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-42053"></a>`2026.10` **[REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053)** [[Project page]](https://mikeeeeeeeeeeeeee.github.io/REA/)
+  > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
+
+*See also:* [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

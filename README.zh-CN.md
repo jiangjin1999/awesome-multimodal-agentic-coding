@@ -57,13 +57,14 @@
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
   - [2.6 动作模型 × 机器人操作](#s2-6) (22)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (123)
+  - [3.1 具身框架（Harness）](#s3-1) (118)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (100)
+  - [3.5 训练与能力提升](#s3-5) (97)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
+  - [3.7 效率与实时执行](#s3-7) (8)
   - [仿真引擎一览](#s3-engines)
 - [综述与相关合集](#related)
 - [联系与贡献](#contact) · [引用](#citation)
@@ -2475,12 +2476,6 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 将 RGB 观测落地为对象级因果机制，检索动作前提和效果以引导冻结规划器选择技能，并通过仿真、录制技能回放与定性机器人演示验证。<br>
   > 🖥️ **仿真** Unity + MuJoCo（Franka Panda）
 
-<!-- mmac-record: {"id": "2610.01939", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-01939"></a>`2026.10` **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)**
-  > 让 Agent 在 Python 单元中组合机器人原语、局部检查和重试，减少回传上下文，并探索小型编程模型的强化学习。<br>
-  > 🖥️ **仿真** MuJoCo + SAPIEN（Franka Panda、AgileX ALOHA）
-
 <!-- mmac-record: {"id": "2610.23479", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-23479"></a>`2026.10` **[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479)** [[代码]](https://github.com/HexaFuture/HexaShell)
@@ -2691,23 +2686,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### 委派已有策略
 
-<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[项目页]](https://projects.zxhezexin.com/acap/)
-  > 为机器人不同控制组分配可并行运行的编程 Agent，由主 Agent 根据现场反馈调整任务依赖和控制权。<br>
-  > 🦾 **真机** Galaxea R1 Pro 2025、AgileX PiPER、AgileX PiPER-X
-
 <!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[项目页]](https://odessey159.github.io/roboharness-zero/) [[代码]](https://github.com/polyadic-research/roboharness0)
   > 监测冻结策略的执行进展，停滞时先重写指令，必要时短暂接管，再把控制权交回策略。<br>
   > 🖥️ **仿真** MuJoCo
-
-<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
-  > 在机器人运动期间并行规划技能，经状态检查后才发出指令，并训练适应实际延迟的本地规划器。<br>
-  > 🖥️ **仿真** MuJoCo + SAPIEN · 🦾 **真机** Franka、RealMan、ReBot
 
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2738,17 +2721,6 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-19600"></a>`2026.10` **[Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600)** [[项目页]](https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation)
   > 围绕冻结的移动操作 VLA，以失败诊断指导视觉记忆和几何工具的编排。<br>
   > 🖥️ **仿真** MuJoCo + Isaac Sim · 🦾 **真机** Astribot S1
-
-<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
-  > 由评估模型监测具身任务进展，在本地执行不可靠时把决策交给云端模型。
-
-<!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-42053"></a>`2026.10` **[REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053)** [[项目页]](https://mikeeeeeeeeeeeeee.github.io/REA/)
-  > 将快速机器人执行与异步模型判断、路径选择分离，在策略返回边界通过视觉结果检查协调固定代码策略和动作模型。<br>
-  > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
 <!-- mmac-record: {"id": "2610.34370", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3127,7 +3099,7 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-res-webots-mcp"></a>**[Webots MCP](https://github.com/MHasaan/webotMCP)**
   > 向Agent开放场景编辑、控制器代码、机器人动作、多视图截图、运动轨迹与接触事件；模拟器真值和反应式控制分别区别于学习式感知与规划。
 
-*另见:* [Meituan-Robotics-0](#paper-2611-08577) · [Stage by Stage](#paper-2611-35981) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
+*另见:* [ACAP](#paper-2611-31205) · [Meituan-Robotics-0](#paper-2611-08577) · [RA-RT](#paper-2611-40946) · [Stage by Stage](#paper-2611-35981) · [Fewer Tokens, Better Action](#paper-2610-01939) · [Know When to Escalate](#paper-2610-30587) · [REA](#paper-2610-42053) · [AR-WAM](#paper-2609-23578) · [RoboLab](#paper-2604-09860)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -4149,23 +4121,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2610-39446"></a>`2026.10` **[Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446)** [[项目页]](https://kai-sheng-caesar.github.io/EvoLife-Web/)
   > 通过现场观察和主动问询更新导航记忆，并在重访时复用。
 
-<!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
-  > 把外部记忆编译成自主执行的动作块。<br>
-  > 🖥️ **仿真** MuJoCo（Franka Panda）
-
 <!-- mmac-record: {"id": "2610.09228", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-09228"></a>`2026.10` **[Co-Evolving Robot Orchestrators and Policies through Deployment](https://arxiv.org/abs/2610.09228)** [[项目页]](https://robo-cop.pages.dev/)
   > Robo-COP 修订机器人程序，并利用部署经验更新 VLA 策略。<br>
   > 🖥️ **仿真** Isaac Lab
-
-<!-- mmac-record: {"id": "2610.25114", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[代码]](https://github.com/Orillusion/embodied-skill-rsi)
-  > 离线构造技能并冻结复用。<br>
-  > 🖥️ **仿真** SAPIEN（AgileX ALOHA）
 
 <!-- mmac-record: {"id": "2610.27613", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4433,12 +4393,6 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让编程 Agent 根据失败的执行轨迹改写示范生成代码，以改进机器人策略训练。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN
 
-<!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
-
-- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[项目页]](https://xiyuanyang45.github.io/FlashRobo/) [[代码]](https://github.com/xiyuanyang45/FlashRobo) [[模型]](https://huggingface.co/DCTR/FlashRobo-27B) [[合集]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
-  > 通过后训练缩短视觉语言模型机器人策略的推理，并加快其解码。<br>
-  > 🖥️ **仿真** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
-
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-17394"></a>`2026.11` **[Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394)**
@@ -4517,7 +4471,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 训练多模态模型生成机器人行为程序。<br>
   > 🖥️ **仿真** Gazebo（Franka Panda、UR5） · 🦾 **真机** Franka Panda、UR5
 
-*另见:* [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778)
+*另见:* [FlashRobo](#paper-system-flashrobo) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -4825,6 +4779,63 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-ai-cad"></a>**[ai-cad](https://github.com/BorjaLL/ai-cad)** [[结果]](https://github.com/BorjaLL/ai-cad/blob/1ef2bf72de799006d069498d3ee146dae2e4f075/data/fits-measured.json)
   > 连接参数化 CAD 与人工打印试配。
+
+<p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
+
+<a id="s3-7"></a>
+
+### 3.7 效率与实时执行
+
+收录主要贡献在于降低机器人 Agent 运行代价（等待时间、模型调用、token、算力或费用），并同时报告任务成功率的工作。效率只是次要结果的工作保留在原章节，列在本节末尾的“另见”中。
+
+<!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[项目页]](https://xiyuanyang45.github.io/FlashRobo/) [[代码]](https://github.com/xiyuanyang45/FlashRobo) [[模型]](https://huggingface.co/DCTR/FlashRobo-27B) [[合集]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
+  > 通过后训练缩短视觉语言模型机器人策略的推理，并加快其解码。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
+
+<!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[项目页]](https://projects.zxhezexin.com/acap/)
+  > 为机器人的每个控制组配一个编程 Agent，让互不依赖的工作并行推进，相互耦合的步骤由主 Agent 接管。<br>
+  > 🦾 **真机** Galaxea R1 Pro 2025、AgileX PiPER、AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2611.40946", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40946"></a>`2026.11` **[RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling](https://arxiv.org/abs/2611.40946)**
+  > 让规划与机器人运动并行进行，并训练能在动作执行间隙内完成决策的本地小型规划器。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN · 🦾 **真机** Franka、RealMan、ReBot
+
+<!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
+  > 把 Agent 记忆编译成由多个原语串成的动作块，规划器按决策而非按原语调用。<br>
+  > 🖥️ **仿真** MuJoCo（Franka Panda）
+
+<!-- mmac-record: {"id": "2610.25114", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-25114"></a>`2026.10` **[Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114)** [[代码]](https://github.com/Orillusion/embodied-skill-rsi)
+  > 由前沿编程 Agent 离线编写并考核技能，部署时以普通代码运行或经廉价模型调用。<br>
+  > 🖥️ **仿真** SAPIEN（AgileX ALOHA）
+
+<!-- mmac-record: {"id": "2610.01939", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-01939"></a>`2026.10` **[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939)**
+  > 让 Agent 在 Python 单元中执行机器人原语、检查和重试，只回传所需输出，以减少模型调用和 token。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、ARX X5）
+
+<!-- mmac-record: {"id": "2610.30587", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-30587"></a>`2026.10` **[Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents](https://arxiv.org/abs/2610.30587)**
+  > 具身决策默认由快速的本地模型执行，评估模型发现进展不可靠时才交给云端模型。
+
+<!-- mmac-record: {"id": "2610.42053", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-42053"></a>`2026.10` **[REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053)** [[项目页]](https://mikeeeeeeeeeeeeee.github.io/REA/)
+  > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
+
+*另见:* [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

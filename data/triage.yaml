@@ -340,6 +340,18 @@ runs:
     models and inference-serving tools were not queued. For maintainer decision: FlashRobo, PEAR, ZAP and the pending
     Neso and RoMA train models that act through pose or motion commands, not written code, which the subgroup label
     "Post-training the coding agent" does not describe. Section structure is unchanged.'
+- date: '2026-12-05'
+  trigger: report
+  covered: Maintainer-requested new section 3.7, Efficiency and real-time execution. Re-read the full texts of the eight
+    proposed works and of 14 related works that report efficiency, and checked the pending queue for efficiency leads.
+  note: 'Moved RA-RT, ACAP, REA and Know When to Escalate from 3.1 delegation, Fewer Tokens, Better Action from 3.1
+    tools-interfaces, ChunkAct and Compile Once, Run Cheap from 3.5 experience-skill, and FlashRobo from 3.5 post-training.
+    Each keeps a see-also link to its former section. SOLVE stays in 3.1 because its main contribution is the keypose
+    interface; ChunkAct, whose main contribution is cutting planner calls, took its place. Added see-also links from 3.7,
+    with the efficiency evidence, to SOLVE, PEAR, Guava, TinyAstral, CaPtain, OmniBrain-0, Zetta, ZAP, Route Anything
+    and BT-Agent. The robotics branch places 3.7 in the Act step. The layout identifier stays three-stages-v1. The
+    hand-maintained Stage 3 guide has no 3.7 chapter yet. Pending leads that may belong in 3.7: 2612.06021, 2611.26341,
+    2611.31173, 2612.05002, 2611.28585, 2611.31694, 2611.22138, 2612.03077 and 2612.03729.'
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -7522,8 +7534,9 @@ candidates:
   precedent:
   - '2611.18562'
   - '2610.35817'
-  note: 'Placement: 3.5 post-training, Adjacent. A length-aware success reward updates PEAR-27B by GRPO (§3.1). The policy
-    writes one JSON pose and gripper command per round for the harness to execute (§2). The draft model and two-GPU megakernel
+  note: 'Placement: 3.7, Adjacent; added under 3.5 post-training and moved when 3.7 was created the same day. A length-aware
+    success reward updates PEAR-27B by GRPO (§3.1). The policy writes one JSON pose and gripper command per round for
+    the harness to execute (§2). The draft model and two-GPU megakernel
     (§3.2–3.3) are inference work. All results are simulated (§6). Technical report without an arXiv ID; record a later
     one as an alias.'
 - id: '2611.41797'

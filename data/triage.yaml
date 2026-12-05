@@ -331,6 +331,15 @@ runs:
   note: 'Added four works, including two identified via the December 4 HF list, and queued 48 leads. Partial coverage:
     no December 5 HF batch at final check, older empty HF dates remain unconfirmed, arXiv revision and historical Monday
     passes have gaps, and some official/X sources remain incomplete.'
+- date: '2026-12-05'
+  trigger: report
+  covered: The maintainer reported FlashRobo, a project-page technical report released December 3–4 with no arXiv listing.
+    Read the 15-page report in full, checked the official project page, repository tree and three Hugging Face checkpoints,
+    and compared its 22 references with the catalog and queue.
+  note: 'Added FlashRobo under 3.5 post-training, following PEAR. Queued RoMA; Neso was already pending. Cited action
+    models and inference-serving tools were not queued. For maintainer decision: FlashRobo, PEAR, ZAP and the pending
+    Neso and RoMA train models that act through pose or motion commands, not written code, which the subgroup label
+    "Post-training the coding agent" does not describe. Section structure is unchanged.'
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -7503,3 +7512,25 @@ candidates:
   via: Citation chase from 2612.06322
   decision: pending
   note: Check agentic reconstruction and shape-tracking feedback.
+- id: system:flashrobo
+  title: 'FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning'
+  url: https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf
+  found: '2026-12-05'
+  via: maintainer report of the official project page
+  decision: added
+  decided: '2026-12-05'
+  precedent:
+  - '2611.18562'
+  - '2610.35817'
+  note: 'Placement: 3.5 post-training, Adjacent. A length-aware success reward updates PEAR-27B by GRPO (§3.1). The policy
+    writes one JSON pose and gripper command per round for the harness to execute (§2). The draft model and two-GPU megakernel
+    (§3.2–3.3) are inference work. All results are simulated (§6). Technical report without an arXiv ID; record a later
+    one as an alias.'
+- id: '2611.41797'
+  title: 'RoMA: VLM as Universal Robot Policy via Environment Scaling'
+  url: https://arxiv.org/abs/2611.41797
+  found: '2026-12-05'
+  via: cited by the FlashRobo report (§7, ref. 3)
+  decision: pending
+  note: Check environment scaling for training a direct VLM policy and the reported zero-shot LIBERO-Pro and RoboLab-120
+    transfer. Nearest entries are PEAR and ZAP in 3.5 post-training.

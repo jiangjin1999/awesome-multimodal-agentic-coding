@@ -10,6 +10,16 @@ languages:
     label: 日本語
 repo: jiangjin1999/awesome-multimodal-agentic-coding
 updated: '2026-12-05'
+# Dated announcements shown near the top of the root and robotics READMEs, newest first. Each needs all three languages.
+news:
+- date: '2026-12-05'
+  en: 'A key gap for robot-use agents is efficiency and real-time execution: a robot cannot wait seconds for every decision,
+    and onboard compute is limited. We add it as a new dimension of the taxonomy, **[3.7 Efficiency and real-time execution](#s3-7)**,
+    starting with 8 works on asynchronous execution, cloud–local routing, fewer model calls and tokens, and faster reasoning.'
+  zh: Robot-use agent 的关键 gap 是效率与实时执行：机器人无法每一步都等模型思考数秒，本体算力也有限。我们因此加入这一新的分类维度 **[3.7 效率与实时执行](#s3-7)**，首批收录
+    8 篇，涵盖异步执行、云端与本地协同、减少模型调用与 token，以及加速推理。
+  ja: Robot-use agent の重要な課題は効率とリアルタイム実行です。ロボットは判断のたびに数秒待つことができず、搭載できる計算資源にも限りがあります。そこで新しい分類軸 **[3.7 効率とリアルタイム実行](#s3-7)**
+    を加え、非同期実行、クラウドとローカルの連携、モデル呼び出しとトークンの削減、推論の高速化を扱う 8 本から始めます。
 hero:
   light: assets/hero/hero-light.png
   dark: assets/hero/hero-dark.png
@@ -201,6 +211,10 @@ text:
     en: Last updated
     zh: 最后更新
     ja: 最終更新
+  news_title:
+    en: News
+    zh: 更新
+    ja: 更新情報
 source_labels:
   paper:
     en: Paper

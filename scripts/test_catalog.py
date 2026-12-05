@@ -39,18 +39,30 @@ class CatalogTests(unittest.TestCase):
                 rows[0]['tldr']['ja'] = summary
                 self.assertTrue(any('ja' in e or 'Japanese' in e for e in validate(self.site, rows, True)[0]))
 
+    def test_news_needs_three_languages_and_newest_first(self):
+        site = deepcopy(self.site)
+        site['news'][0]['ja'] = ''
+        self.assertTrue(any('news' in e and 'ja' in e for e in validate(site, self.works, True)[0]))
+        site = deepcopy(self.site)
+        site['news'].append({**site['news'][0], 'date': '2099-01-01'})
+        self.assertIn('news: items must be listed newest first', validate(site, self.works, True)[0])
+        text = render(self.site, self.works, 'en')
+        self.assertLess(text.index('## News'), text.index('## Our Vision'))
+
     def test_walkthrough_links_need_a_page_and_three_languages(self):
         guides = self.site['sections']['3.4']['guides']
         self.assertTrue(guides)
         default_site = deepcopy(self.site)
         default_site['sections']['3.4']['guides'][0].pop('in_contents')
+        def contents(text):
+            return text.split('<a id="contents"></a>', 1)[1].split('<a id="stage-1"></a>', 1)[0]
         for lang in self.site['languages']:
             link = f"]({guides[0]['url'][lang]})"
             text = render(self.site, self.works, lang)
-            self.assertNotIn(link, text.split('## ', 3)[2])
+            self.assertNotIn(link, contents(text))
             self.assertIn(link, text.split('<a id="s3-4"></a>', 1)[1].split('### 3.5', 1)[0])
             default_text = render(default_site, self.works, lang)
-            self.assertIn(link, default_text.split('## ', 3)[2])
+            self.assertIn(link, contents(default_text))
             self.assertEqual(default_text.count(link), 2)
         for broken in ({'page': 'stage3/missing/index.html'}, {'page': 'https://example.com/page'},
                        {'url': 'https://example.com/elsewhere/'}, {'note': {'en': 'x'}},

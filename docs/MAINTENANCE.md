@@ -38,6 +38,8 @@ Stage 1 covers visual feedback in artifact construction; Stage 2 covers models u
 
 Scope identities stay in canonical data and metadata comments for maintenance. Public entries display the title, source links, and summary without scope badges. Every generated entry has a `mmac-record` comment with `id`, `scope`, `primary`, `stage`, and `type`, and a stable `paper-…` anchor. `site.yaml` also retains older anchors through `anchor_aliases`. Update local references to current anchors while keeping published aliases working. Preserve source URLs when reorganizing entries; a primary link alone is insufficient if earlier entries included supporting code or data.
 
+Dated announcements live in `news` in `site.yaml`, newest first. Each item has a `date` (`YYYY-MM-DD`) and text in all three languages, and is rendered under a localized News heading near the top of the root and robotics READMEs. `--check` rejects a missing translation, a malformed date or an out-of-order list. Routine update runs do not add news; a maintainer does.
+
 ## Interactive walkthroughs
 
 A section may list walkthrough pages under `guides`. Each walkthrough is an interactive web page kept in this repository and served by GitHub Pages: `page` is its file in the repository, `url` is the address that serves it, and `title` and `note` are localized. Both `page` and `url` accept either one shared string or an `en`/`zh`/`ja` mapping with every language present. The generator puts a 📖 link to the matching language's URL at the top of the section. Set `in_contents: false` on a walkthrough to omit its link from the contents.

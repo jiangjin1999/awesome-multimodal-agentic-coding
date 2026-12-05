@@ -22,6 +22,10 @@ $ git checkout -b robotics awesome-multimodal-agentic-coding/stage-3
 Switched to a new branch 'robotics'
 ```
 
+## 更新
+
+- **2026-12-05** · Robot-use agent 的关键 gap 是效率与实时执行：机器人无法每一步都等模型思考数秒，本体算力也有限。我们因此加入这一新的分类维度 **[3.7 效率与实时执行](#s3-7)**，首批收录 8 篇，涵盖异步执行、云端与本地协同、减少模型调用与 token，以及加速推理。
+
 ## 概览
 
 多模态 Coding Agent 可以通过写代码来驱动机器人：调用感知、规划与控制模块，在真机或仿真中运行程序，观察结果，再修改代码。同一个 Agent 还能搭建自己练习用的仿真环境，并从中收集经验、不断提升。

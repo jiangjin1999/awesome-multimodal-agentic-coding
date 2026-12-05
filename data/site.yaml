@@ -419,6 +419,7 @@ stages:
   - '3.4'
   - '3.5'
   - '3.6'
+  - '3.7'
   extras:
   - anchor: s3-engines
     title:
@@ -2280,6 +2281,19 @@ sections:
         相关数字 Demo · [Google DeepMind — Agentic cheminformatics](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/)
       ja: |-
         関連するデジタルデモ · [Google DeepMind — Agentic cheminformatics](https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/)
+  '3.7':
+    en: Efficiency and real-time execution
+    zh: 效率与实时执行
+    ja: 効率とリアルタイム実行
+    subs:
+    - null
+    guide:
+      en: |-
+        Works whose main contribution is a lower runtime cost for a robot agent (waiting time, model calls, tokens, compute or money), measured together with task success. Works that report efficiency as a secondary result keep their main section and are listed under *See also* at the end of this section.
+      zh: |-
+        收录主要贡献在于降低机器人 Agent 运行代价（等待时间、模型调用、token、算力或费用），并同时报告任务成功率的工作。效率只是次要结果的工作保留在原章节，列在本节末尾的“另见”中。
+      ja: |-
+        ロボットエージェントの実行コスト（待ち時間、モデル呼び出し、トークン、計算資源、費用）を下げることが主な貢献で、タスク成功率もあわせて報告する研究を収めます。効率が副次的な結果にとどまる研究は元の節に置き、この節の末尾の「関連」に挙げます。
 engines:
   HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
   Three.js: https://threejs.org/docs/
@@ -2617,6 +2631,7 @@ robotics:
     - world: real
       sections:
       - '3.1'
+      - '3.7'
       - '2.6'
       label:
         en: Act
@@ -2712,3 +2727,4 @@ robotics:
       '3.4': Data
       '3.5': Training
       '3.6': Physical applications
+      '3.7': Efficiency

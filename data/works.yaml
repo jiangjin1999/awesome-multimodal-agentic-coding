@@ -6185,6 +6185,8 @@
   section: '2.6'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Studies routing among heterogeneous models and robot policies under matched quality–cost comparisons; scene-conditioned
       selection saves policy time without editing the selected policies.
@@ -6195,8 +6197,11 @@
   - https://github.com/InfRec-Cardinal/route-anything
   - https://huggingface.co/datasets/Lance1573/route-anything-data
   verification:
-    en: Matched input sets and fallback rules · held-out RoboTwin tasks · cost and uncertainty intervals.
-    zh: 统一输入集合及回退规则、留出 RoboTwin 任务、成本与不确定区间。
+    en: 'Matched input sets and fallback rules · held-out RoboTwin tasks · cost and uncertainty intervals · §4.2: on RoboTwin
+      scenes a router reading camera frames scores 71.55% vs. 70.45% for the best single policy, at 11.05 vs. 14.51 s of policy
+      time per scene.'
+    zh: 统一输入集合及回退规则、留出 RoboTwin 任务、成本与不确定区间 · §4.2：在 RoboTwin 场景上，读取相机画面的路由器成功率 71.55%，最佳单一策略为 70.45%，每个场景的策略时间 11.05 秒对 14.51
+      秒。
   tags:
   - Method
   - Inference
@@ -7194,15 +7199,16 @@
   title: 'REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control'
   url: https://arxiv.org/abs/2610.42053
   date: '2026.10'
-  section: '3.1'
-  sub: delegation
+  section: '3.7'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.1'
   tldr:
-    en: Separates fast robot execution from asynchronous model judging and route selection, coordinating fixed code policies
-      and action models with visual outcome checks at policy-return boundaries.
-    zh: 将快速机器人执行与异步模型判断、路径选择分离，在策略返回边界通过视觉结果检查协调固定代码策略和动作模型。
-    ja: 高速なロボット実行と非同期のモデル判断・経路選択を分離し、方策から戻る境界で視覚的な結果を確認して固定コード方策と行動モデルを調整する。
+    en: 'Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the
+      model only when a policy returns.'
+    zh: 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。
+    ja: 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。
   setup:
     engines:
     - MuJoCo
@@ -7218,9 +7224,14 @@
   - https://arxiv.org/abs/2610.42053
   - https://mikeeeeeeeeeeeeee.github.io/REA/
   verification:
-    en: 3,000 LIBERO-PRO episodes · shared recovery budgets · simulation versus small hardware studies · fixed test-time code
-      and routing.
-    zh: 3,000 回合 LIBERO-PRO · 共享恢复预算 · 仿真与小规模实机分列 · 测试时代码及路由固定。
+    en: '§3: route memory picks code or VLA policies from development-episode success; a judge checks the visual outcome when
+      a policy returns and escalates within a shared budget · 3,000 LIBERO-Pro episodes on one host: 95.9% success at 9.96
+      s control time per episode vs. 94.7% at 12.04 s for Agents SDK + GPT-6, and 94.1% at 13.33 s for a blocking advisor
+      that idles the robot 2.62 s per episode (§4.3, Table 4) · separate RoboTwin 2.0 and BEHAVIOR-1K studies; real Unitree
+      G1 8/10 trials (§4.7–4.8).'
+    zh: §3：路由记忆依据开发回合的成功率挑选代码或 VLA 策略；策略返回时由评判模型检查视觉结果，并在共享预算内逐级升级 · 同一主机上 3,000 个 LIBERO-Pro 回合：成功率 95.9%，每回合控制时间 9.96 秒；Agents
+      SDK + GPT-6 为 94.7% 和 12.04 秒；阻塞式顾问为 94.1% 和 13.33 秒，每回合让机器人空等 2.62 秒（§4.3、表 4） · RoboTwin 2.0 与 BEHAVIOR-1K 另行评测；Unitree
+      G1 实机 8/10（§4.7–4.8）。
   tags:
   - Method
   - Inference
@@ -7603,6 +7614,8 @@
   sub: tools-interfaces
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Composes perception and physical-action tools through fixed behavior-tree skills, using structured failures to retry
       or change task decisions while local guards supervise operator-approved onboard motion.
@@ -7619,9 +7632,10 @@
   sources:
   - https://arxiv.org/abs/2610.13862
   verification:
-    en: Text/Habitat task alignment · perception and motion failures · real-robot task completion · guard interruption · interface/feedback
-      ablations.
-    zh: 文本／Habitat 任务对齐 · 感知与运动失败 · 真机任务完成 · Guard 中断 · 接口／反馈消融。
+    en: 'Text/Habitat task alignment · perception and motion failures · real-robot task completion · guard interruption ·
+      interface/feedback ablations · §V-D: a 9B model runs fully onboard a quadruped, and local behavior-tree guards stop
+      motion without waiting for the next model decision.'
+    zh: 文本／Habitat 任务对齐 · 感知与运动失败 · 真机任务完成 · Guard 中断 · 接口／反馈消融 · §V-D：9B 模型完全在四足机器人本体上运行，本地行为树守卫无需等待下一次模型决策即可停止运动。
   tags:
   - Method
   - Benchmark
@@ -7662,28 +7676,37 @@
   title: 'Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens'
   url: https://arxiv.org/abs/2610.01939
   date: '2026.10'
-  section: '3.1'
-  sub: tools-interfaces
+  section: '3.7'
   type: paper
   scope: core
+  see_also:
+  - '3.1'
   tldr:
-    en: Batches robot primitives, computation, conditions and local retries inside Python cells, returning selected outputs
-      to the model.
-    zh: 让 Agent 在 Python 单元中组合机器人原语、局部检查和重试，减少回传上下文，并探索小型编程模型的强化学习。
-    ja: Agent が Python セル内でロボットの基本操作、局所的な確認、再試行を組み合わせ、戻すコンテキスト量を減らす。小型コードモデルの強化学習も検討する。
+    en: Runs robot primitives, checks and retries inside Python cells and returns only requested outputs, cutting model calls
+      and tokens.
+    zh: 让 Agent 在 Python 单元中执行机器人原语、检查和重试，只回传所需输出，以减少模型调用和 token。
+    ja: Python セル内でロボットの基本操作、確認、再試行を実行し、必要な出力だけを戻して、モデル呼び出しとトークンを減らす。
   setup:
     engines:
     - MuJoCo
     - SAPIEN
+    - Isaac Sim
     sim_robots:
     - Franka Panda
     - AgileX ALOHA
+    - ARX X5
   sources:
   - https://arxiv.org/abs/2610.01939
   verification:
-    en: Local program feedback and the model's next reasoning turn occur at different frequencies; the work also studies RL
-      for a smaller coder.
-    zh: 中间动作结果可留在运行时供程序判断；只有选中的状态、文本和图像在代码块结束后进入 LLM 上下文，再用于整体重规划。
+    en: '§§3.1–3.3: cells keep intermediate results in program state; only printed values and requested camera images enter
+      the model context · same GPT-6 Astra planner, RPent primitives and call budgets as tool calling, 700 simulated LIBERO-PRO,
+      RoboTwin 2.0 and RoboCasa365 instances: success 71.7% vs. 63.1%; on jointly solved instances 8.7 vs. 17.0 LLM calls,
+      276k vs. 788k input tokens and $0.74 vs. $1.63 per episode (§3.5, Table 2) · counting failed episodes, cost is about
+      equal on RoboCasa365 atomic tasks (§3.8) · RoboDojo 51.6% without VLA policies (§4) · a GRPO-trained 4B coder (§5) ·
+      one run per instance, no hardware (§6).'
+    zh: §§3.1–3.3：中间结果保留在程序状态中，只有打印的值和请求的相机图像进入模型上下文 · 与工具调用使用相同的 GPT-6 Astra 规划器、RPent 原语和调用预算，LIBERO-PRO、RoboTwin 2.0、RoboCasa365
+      共 700 个仿真实例：成功率 71.7%，工具调用为 63.1%；在双方都成功的实例上，LLM 调用 8.7 次对 17.0 次，输入 token 276k 对 788k，每回合 0.74 美元对 1.63 美元（§3.5、表 2）
+      · 计入失败回合后，RoboCasa365 单步任务的成本基本持平（§3.8） · RoboDojo 上不用 VLA 策略达到 51.6%（§4） · 另用 GRPO 训练 4B 编程模型（§5） · 每个实例只运行一次，无实机（§6）。
 - id: '2610.23479'
   title: 'HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World'
   url: https://arxiv.org/abs/2610.23479
@@ -11152,14 +11175,15 @@
   title: 'ChunkAct: Action Chunking for Agentic Robotics'
   url: https://arxiv.org/abs/2610.18874
   date: '2026.10'
-  section: '3.5'
-  sub: experience-skill
+  section: '3.7'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.5'
   tldr:
-    en: Compiles memory into autonomous action chunks.
-    zh: 把外部记忆编译成自主执行的动作块。
-    ja: 外部記憶を自律実行可能な動作ブロックへコンパイルする。
+    en: Compiles agent memory into chunks of chained primitives, so the planner is called per decision rather than per primitive.
+    zh: 把 Agent 记忆编译成由多个原语串成的动作块，规划器按决策而非按原语调用。
+    ja: エージェントの記憶を基本操作を連ねた動作チャンクへコンパイルし、プランナーを基本操作ごとではなく判断ごとに呼ぶ。
   setup:
     engines:
     - MuJoCo
@@ -11168,20 +11192,28 @@
   sources:
   - https://arxiv.org/abs/2610.18874
   verification:
-    en: Execution cost and success need joint assessment because reduced reasoning can also change recovery opportunities.
-    zh: 执行成本与成功率需联合分析，减少推理也会改变恢复机会。
+    en: '§§3.2–3.3: memory is compiled offline into chunks; one call launches a chunk, which runs without the model and returns
+      a typed error on failure · GPT-5.6-sol at high reasoning on LIBERO-Pro instruction and position perturbations, 10 seeds
+      per task: 83.8% vs. 78.8% for Harness VLA with the same planner, primitives and memory, using 8.3 vs. 24.2 planner calls,
+      0.5M vs. 2.2M input and 3.7k vs. 8.5k output tokens per episode (§4.2, Table 2) · chunks alone, with no planner, reach
+      57.5% · zero-shot LIBERO-Plus transfer (§4.4) · simulation only.'
+    zh: §§3.2–3.3：记忆离线编译成动作块；一次调用启动一个动作块，块内运行不调用模型，失败时返回带类型的错误 · GPT-5.6-sol 高推理强度，LIBERO-Pro 指令与位置扰动，每任务 10 个种子：成功率 83.8%，使用相同规划器、原语和记忆的
+      Harness VLA 为 78.8%；每回合规划器调用 8.3 次对 24.2 次，输入 token 0.5M 对 2.2M，输出 3.7k 对 8.5k（§4.2、表 2） · 不用规划器、只执行动作块时为 57.5% · LIBERO-Plus
+      零样本迁移（§4.4） · 仅有仿真。
 - id: '2610.25114'
   title: 'Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds'
   url: https://arxiv.org/abs/2610.25114
   date: '2026.10'
-  section: '3.5'
-  sub: experience-skill
+  section: '3.7'
   type: paper
   scope: core
+  see_also:
+  - '3.5'
   tldr:
-    en: Builds skills offline for inexpensive frozen reuse.
-    zh: 离线构造技能并冻结复用。
-    ja: オフラインでスキルを構築し、固定して再利用する。
+    en: Has a frontier coding agent write and qualify skills offline, so deployment runs them as plain code or through a cheap
+      model.
+    zh: 由前沿编程 Agent 离线编写并考核技能，部署时以普通代码运行或经廉价模型调用。
+    ja: 最先端のコーディングエージェントがオフラインでスキルを作成・検定し、展開時は通常のコードか安価なモデル経由で実行する。
   setup:
     engines:
     - SAPIEN
@@ -11191,8 +11223,15 @@
   - https://arxiv.org/abs/2610.25114
   - https://github.com/Orillusion/embodied-skill-rsi
   verification:
-    en: Development and deployment budgets are separate; frozen-skill tests assess what survives after optimization ends.
-    zh: 开发与部署预算分开，冻结技能测试检验优化结束后保留的能力。
+    en: '§4: the author writes, runs, diagnoses and repairs a skill on development layouts until it passes an exam on layouts
+      drawn after freezing · on seven cluttered RoboTwin 2.0 tasks, Claude Code compiled four tasks into seven frozen skills
+      at $4.29–8.22 of author cost each, or $55 per skill counting the 13 campaigns that did not compile; three tasks never
+      compiled (§7.1–7.2) · three frozen skills on 50 new layouts each: 148/150 successes with no model and 147/150 with a
+      DeepSeek-flash caller at $0.00028–0.00054 per episode (§7.6–7.7, Table 9) · no direct-control baseline, so no break-even
+      is reported · repair beats rewriting in 8 of 8 controlled campaigns (§7.4).'
+    zh: §4：作者 Agent 在开发布局上编写、运行、诊断并修复技能，直至通过冻结后抽取布局的考核 · 在七项杂乱桌面的 RoboTwin 2.0 任务上，Claude Code 把其中四项编译成七个冻结技能，每个作者成本 4.29–8.22
+      美元，计入 13 次未成功的编译尝试后每个技能 55 美元；另三项任务未能编译（§7.1–7.2） · 三个冻结技能各在 50 个新布局上复用：不用模型 148/150，经 DeepSeek-flash 调用 147/150，每回合模型成本
+      0.00028–0.00054 美元（§7.6–7.7、表 9） · 未设直接控制基线，因此未给出盈亏平衡点 · 受控对比中修复 8 次均胜过重写（§7.4）。
 - id: '2610.18867'
   title: 'EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence'
   url: https://arxiv.org/abs/2610.18867
@@ -11786,6 +11825,8 @@
   sub: experience-skill
   type: paper
   scope: core
+  see_also:
+  - '3.7'
   tldr:
     en: Evolves monitors and recovery around a frozen policy.
     zh: 围绕冻结动作策略演化监控器与恢复技能。
@@ -11798,8 +11839,9 @@
   sources:
   - https://arxiv.org/abs/2608.16590
   verification:
-    en: Online monitoring and offline code evolution are distinct loops; the action policy remains frozen.
-    zh: 在线监控与离线代码演化是不同循环，动作策略保持冻结。
+    en: Online monitoring and offline code evolution are distinct loops; the action policy remains frozen · inference latency
+      91% lower than RPent (§1); Z-Infra raises rollout throughput to 35.1 episodes/min vs. 1.72 for RPent (§4.6).
+    zh: 在线监控与离线代码演化是不同循环，动作策略保持冻结 · 推理延迟比 RPent 低 91%（§1）；Z-Infra 把 rollout 吞吐提高到每分钟 35.1 回合，RPent 为 1.72（§4.6）。
 - id: '2607.23784'
   title: 'A Few Words Go a Long Way: Language Guided Robot Policy Synthesis'
   url: https://arxiv.org/abs/2607.23784
@@ -12118,6 +12160,8 @@
   sub: post-training
   type: paper
   scope: core
+  see_also:
+  - '3.7'
   tldr:
     en: Trains a small model to act through robot code.
     zh: 训练小模型通过机器人代码行动。
@@ -12142,8 +12186,11 @@
   - https://waltstephen.github.io/captain/
   verification:
     en: Host versus explicit-finish success · privileged critic used only during training · cross-simulator API adaptation
-      · twin-adapted XR1 demonstrations.
-    zh: 环境判定与显式结束成功率 · 特权 critic 仅用于训练 · 跨仿真接口适配 · 经孪生适配的 XR1 实机演示。
+      · twin-adapted XR1 demonstrations · locally on two consumer GPUs at 1.2 s per request, tasks finish 4–15× faster than
+      with frontier models in the Codex harness (§1); about 52 GPU-seconds, or $0.03–0.06, of policy compute per LIBERO episode
+      (Appendix D.2).
+    zh: 环境判定与显式结束成功率 · 特权 critic 仅用于训练 · 跨仿真接口适配 · 经孪生适配的 XR1 实机演示 · 在两块消费级 GPU 上本地运行，每次请求 1.2 秒，完成任务比 Codex Harness 中的前沿模型快
+      4–15 倍（§1）；每个 LIBERO 回合约耗 52 GPU 秒策略算力，约 0.03–0.06 美元（附录 D.2）。
   tags:
   - Method
   - Dataset
@@ -12158,6 +12205,8 @@
   sub: post-training
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Transfers a refined teacher harness to a small agent.
     zh: 将改进后的教师 Harness 用于小模型训练。
@@ -12180,8 +12229,9 @@
   - https://huggingface.co/kehong/TinyAstral-weights
   - https://huggingface.co/datasets/kehong/TinyAstral-SFT
   verification:
-    en: Harness evolution and student weight learning are separate stages.
-    zh: Harness 演化与学生模型权重学习分为两个阶段。
+    en: 'Harness evolution and student weight learning are separate stages · §4.5: on 20 shared SimplerEnv episodes the 4B
+      student uses 25.3 accelerator-seconds per episode vs. 123.8 for its teacher, with 14/20 vs. 12/20 successes (Table 4).'
+    zh: Harness 演化与学生模型权重学习分为两个阶段 · §4.5：在 20 个相同的 SimplerEnv 回合上，4B 学生模型每回合耗用 25.3 加速器秒，教师模型为 123.8，成功 14/20 对 12/20（表 4）。
 - id: '2610.35817'
   title: 'Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics'
   url: https://arxiv.org/abs/2610.35817
@@ -12190,6 +12240,8 @@
   sub: post-training
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Teaches a small open VLM agent motion control from its own successes in simulation.
     zh: 仅凭自身在仿真中的成功轨迹，为小型开源 VLM Agent 补上运动控制能力。
@@ -12209,9 +12261,12 @@
   verification:
     en: Qwen 3.6 27B trained on 40 Isaac Sim tasks · each step returns SAM 3.1-annotated images, 3D readouts and controller
       feedback · bimanual-YAM RoboLab-120 74.0% vs. GPT-6 Astra 72.2% · real YAM 29/30 trials on 10 tasks, tied with GPT-6
-      Astra in the same harness · unseen simulated Franka 55.9%; handoff, tic-tac-toe and chess are qualitative examples.
-    zh: Qwen 3.6 27B 在 40 项 Isaac Sim 任务上训练 · 每步返回 SAM 3.1 标注图像、三维读数与控制器反馈 · 双臂 YAM 版 RoboLab-120 为 74.0%，GPT-6 Astra
-      为 72.2% · 真实 YAM 上 10 项任务 30 次试验成功 29 次，与同一 Harness 下的 GPT-6 Astra 持平 · 未训练过的仿真 Franka 为 55.9%；交接、井字棋与国际象棋仅为定性示例。
+      Astra in the same harness · unseen simulated Franka 55.9%; handoff, tic-tac-toe and chess are qualitative examples ·
+      on the real tasks ZAP takes 146 s and $0.29 per task vs. 397 s and $4.87 for GPT-6 Astra in the same harness (§4.1,
+      Table 2).
+    zh: Qwen 3.6 27B 在 40 项 Isaac Sim 任务上训练 · 每步返回 SAM 3.1 标注图像、三维读数与控制器反馈 · 双臂 YAM 版 RoboLab-120 为 74.0%，GPT-6 Astra 为 72.2%
+      · 真实 YAM 上 10 项任务 30 次试验成功 29 次，与同一 Harness 下的 GPT-6 Astra 持平 · 未训练过的仿真 Franka 为 55.9%；交接、井字棋与国际象棋仅为定性示例 · 在实机任务上，ZAP
+      每任务用时 146 秒、0.29 美元；同一 Harness 中的 GPT-6 Astra 为 397 秒、4.87 美元（§4.1、表 2）。
 - id: '2606.18363'
   title: 'Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness'
   url: https://arxiv.org/abs/2606.18363
@@ -12220,6 +12275,8 @@
   sub: post-training
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Distills a frontier model through a robot harness.
     zh: 通过机器人 Harness 蒸馏前沿模型能力。
@@ -12234,8 +12291,10 @@
   sources:
   - https://arxiv.org/abs/2606.18363
   verification:
-    en: Harness changes and student-model training are separate causes of improvement.
-    zh: Harness 改动与学生模型训练是两个不同的改进来源。
+    en: 'Harness changes and student-model training are separate causes of improvement · §3.3: local Guava-4B on one RTX 5090
+      cuts mean model-call latency 7.10× and generated tokens by 66.7% compared with the GPT-5.4 API, with similar request
+      counts.'
+    zh: Harness 改动与学生模型训练是两个不同的改进来源 · §3.3：在单块 RTX 5090 上本地运行的 Guava-4B 与调用 GPT-5.4 API 相比，单次调用平均延迟降为 1/7.10，生成 token 减少 66.7%，请求次数相近。
 - id: '2501.04268'
   title: 'Robotic Programmer: Video Instructed Policy Code Generation for Robotic Manipulation'
   url: https://arxiv.org/abs/2501.04268
@@ -13963,6 +14022,8 @@
   sub: post-training
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Consolidates manipulation and navigation experts into a compact multimodal agent that coordinates specialist tools,
       while rubric-guided feedback supplies reminders and verified trajectories for further learning.
@@ -13982,8 +14043,10 @@
   - https://public-bots.github.io/OmniBrain-0/
   verification:
     en: Five simulated task suites · tool-matched distillation/RSI ablations · three real manipulation tasks, 20 trials per
-      task and method; low-level skill reliability remains a dependency.
-    zh: 五组仿真任务 · 相同工具条件下的蒸馏／RSI消融 · 三项实机操控、每任务每方法20次试验；仍依赖底层技能可靠性。
+      task and method; low-level skill reliability remains a dependency · average LIBERO-Pro completion time 1.6 vs. 13.8
+      min for GPT-5.6-Sol, with fewer tokens per task on all five benchmarks (§6.2.1, §6.2.8).
+    zh: 五组仿真任务 · 相同工具条件下的蒸馏／RSI消融 · 三项实机操控、每任务每方法20次试验；仍依赖底层技能可靠性 · LIBERO-Pro 平均完成时间 1.6 分钟，GPT-5.6-Sol 为 13.8 分钟；五个基准上每任务
+      token 均更少（§6.2.1、§6.2.8）。
   tags:
   - Method
   - Training
@@ -15884,6 +15947,8 @@
   sub: post-training
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Post-trains a reasoning model in simulation to operate real robots.
     zh: 在仿真中用强化学习后训练推理模型，使其能直接操控真实机器人。
@@ -15908,17 +15973,20 @@
     en: 'Qwen3.8-27B uses camera frames and arm state to choose pose changes for the controller to execute (§3.1) · simulation
       RL on LIBERO and two RoboDojo tasks (§3.2–3.3) · LIBERO-only checkpoint: 74.4% vs. base 1.6% over 2,000 LIBERO episodes
       (§4.1, Fig. 3) · real dual-arm YAM: 18/30 vs. base 0/30 and LIBERO-only 7/30 on the two tasks practiced in simulation
-      (§4.4, Table 7) · qualitative demos on novel tasks.'
-    zh: Qwen3.8-27B 根据相机画面与机械臂状态选择位姿增量，由控制器执行（§3.1） · 在 LIBERO 和两项 RoboDojo 任务中进行仿真强化学习（§3.2–3.3） · LIBERO 阶段检查点在 2,000
-      次仿真评测中达到 74.4%，基础模型为 1.6%（§4.1、图 3） · 双臂 YAM 实机在两类仿真练过的任务上成功 18/30 次，基础模型为 0/30，LIBERO 阶段检查点为 7/30（§4.4、表 7） · 新任务仅作定性演示。
+      (§4.4, Table 7) · qualitative demos on novel tasks · with its megakernel the model decodes 747 tokens/s on one GB300,
+      so a round of xhigh reasoning takes about 4.3 s (§4.6).'
+    zh: Qwen3.8-27B 根据相机画面与机械臂状态选择位姿增量，由控制器执行（§3.1） · 在 LIBERO 和两项 RoboDojo 任务中进行仿真强化学习（§3.2–3.3） · LIBERO 阶段检查点在 2,000 次仿真评测中达到
+      74.4%，基础模型为 1.6%（§4.1、图 3） · 双臂 YAM 实机在两类仿真练过的任务上成功 18/30 次，基础模型为 0/30，LIBERO 阶段检查点为 7/30（§4.4、表 7） · 新任务仅作定性演示 · 借助其
+      megakernel，模型在单块 GB300 上解码 747 tokens/s，xhigh 推理每轮约 4.3 秒（§4.6）。
 - id: system:flashrobo
   title: 'FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning'
   url: https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf
   date: '2026.12'
-  section: '3.5'
-  sub: post-training
+  section: '3.7'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.5'
   tldr:
     en: Post-trains a VLM robot policy for shorter reasoning and speeds up its decoding.
     zh: 通过后训练缩短视觉语言模型机器人策略的推理，并加快其解码。
@@ -15938,21 +16006,21 @@
   - https://huggingface.co/DCTR/FlashRobo-27B
   - https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1
   verification:
-    en: 'Base PEAR-27B (Qwen3.8-27B); each round the model reads camera frames and arm state, reasons, and writes one
-      JSON end-effector pose and gripper command, which the harness executes through inverse kinematics before appending
-      the next observation (§2) · GRPO with a length-aware, success-gated reward: LoRA rank 64, 76 steps of 12 scenes
-      × 8 rollouts, on 1,024 LIBERO episodes and 256 RoboDojo layouts (§2, §3.1) · simulation only, both policies run
-      by the authors: 0.66× generated tokens per episode and +4.4 points success vs. PEAR-27B, averaged over four benchmarks
-      at 64k and 128k budgets (§3.1, Table 2) · at 128k: LIBERO 74.3% vs. 71.6%, RoboDojo 69.5% vs. 71.3%, LIBERO-Pro
-      63.6% vs. 62.6%, zero-shot RoboLab-120 33.3% vs. 31.7% (Table 2) · draft model trained on the policy''s rollouts:
-      acceptance length 4.06 vs. 3.2 (§3.2, Fig. 3) · two-GPU megakernel with NVFP4 weights: 803–880 vs. 423–534 tokens/s
-      for SGLang (§3.3) · LIBERO thinking time per decision 18.2 s → 1.3 s, a product of the three separately measured
-      factors (§4, Fig. 6) · no hardware trials (§6).'
+    en: 'Base PEAR-27B (Qwen3.8-27B); each round the model reads camera frames and arm state, reasons, and writes one JSON
+      end-effector pose and gripper command, which the harness executes through inverse kinematics before appending the next
+      observation (§2) · GRPO with a length-aware, success-gated reward: LoRA rank 64, 76 steps of 12 scenes × 8 rollouts,
+      on 1,024 LIBERO episodes and 256 RoboDojo layouts (§2, §3.1) · simulation only, both policies run by the authors: 0.66×
+      generated tokens per episode and +4.4 points success vs. PEAR-27B, averaged over four benchmarks at 64k and 128k budgets
+      (§3.1, Table 2) · at 128k: LIBERO 74.3% vs. 71.6%, RoboDojo 69.5% vs. 71.3%, LIBERO-Pro 63.6% vs. 62.6%, zero-shot RoboLab-120
+      33.3% vs. 31.7% (Table 2) · draft model trained on the policy''s rollouts: acceptance length 4.06 vs. 3.2 (§3.2, Fig.
+      3) · two-GPU megakernel with NVFP4 weights: 803–880 vs. 423–534 tokens/s for SGLang (§3.3) · LIBERO thinking time per
+      decision 18.2 s → 1.3 s, a product of the three separately measured factors (§4, Fig. 6) · no hardware trials (§6).'
     zh: 基础模型为 PEAR-27B（Qwen3.8-27B）；每轮读取相机画面与机械臂状态，推理后输出一条 JSON 末端位姿与夹爪指令，由 Harness 经逆运动学执行并追加新观测（§2） · 以带成功门控的长度感知奖励做 GRPO
       后训练：LoRA 秩 64，76 步，每步 12 个场景 × 8 次 rollout，使用 1,024 个 LIBERO 回合和 256 个 RoboDojo 布局（§2、§3.1） · 仅有仿真结果，两个策略均由作者评测：在四个基准、64k
-      与 128k 两档预算上平均，每回合生成 token 为 PEAR-27B 的 0.66 倍，成功率高 4.4 个百分点（§3.1、表 2） · 128k 预算：LIBERO 74.3% 对 71.6%，RoboDojo 69.5% 对
-      71.3%，LIBERO-Pro 63.6% 对 62.6%，RoboLab-120 零样本 33.3% 对 31.7%（表 2） · 用策略自身轨迹训练草稿模型，接受长度 4.06，原为 3.2（§3.2、图 3） · 双 GPU megakernel
-      配合 NVFP4 权重，803–880 tokens/s，SGLang 为 423–534（§3.3） · LIBERO 单次决策思考时间由 18.2 秒降至 1.3 秒，为三项分别测得的系数之积（§4、图 6） · 无实机试验（§6）。
+      与 128k 两档预算上平均，每回合生成 token 为 PEAR-27B 的 0.66 倍，成功率高 4.4 个百分点（§3.1、表 2） · 128k 预算：LIBERO 74.3% 对 71.6%，RoboDojo 69.5%
+      对 71.3%，LIBERO-Pro 63.6% 对 62.6%，RoboLab-120 零样本 33.3% 对 31.7%（表 2） · 用策略自身轨迹训练草稿模型，接受长度 4.06，原为 3.2（§3.2、图 3） · 双 GPU
+      megakernel 配合 NVFP4 权重，803–880 tokens/s，SGLang 为 423–534（§3.3） · LIBERO 单次决策思考时间由 18.2 秒降至 1.3 秒，为三项分别测得的系数之积（§4、图 6）
+      · 无实机试验（§6）。
 - id: '2609.19138'
   title: In-Context Robot Learning with VLM Agents
   url: https://arxiv.org/abs/2609.19138
@@ -18404,20 +18472,27 @@
   title: 'Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents'
   url: https://arxiv.org/abs/2610.30587
   date: '2026.10'
-  section: '3.1'
-  sub: delegation
+  section: '3.7'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.1'
   tldr:
-    en: Escalates embodied decisions from a local model to a cloud executor when a critic detects unreliable progress.
-    zh: 由评估模型监测具身任务进展，在本地执行不可靠时把决策交给云端模型。
-    ja: タスクの進み具合を評価モデルで監視し、ローカル実行が不安定なときにクラウドモデルへ判断を引き継ぐ。
+    en: Runs embodied decisions on a fast local model and escalates to a cloud model only when a critic detects unreliable
+      progress.
+    zh: 具身决策默认由快速的本地模型执行，评估模型发现进展不可靠时才交给云端模型。
+    ja: 具身タスクの判断は高速なローカルモデルが担い、評価モデルが進行の不安定さを検知したときだけクラウドモデルへ引き継ぐ。
   sources:
   - https://arxiv.org/abs/2610.30587
   verification:
-    en: '§III: the critic monitors observations and action outcomes; both executors emit grounded action commands
-      and retain shared execution memory across handoffs. §§IV–V report benchmark rather than hardware latency.'
-    zh: §III：评估模型监测观测和动作结果，两个执行器都输出动作命令，交接时共享执行记忆。§§IV–V 的响应延迟来自基准环境。
+    en: '§III: a critic monitors observations and action outcomes; both executors emit grounded action commands and share
+      execution memory across handoffs · local Qwen3.6-35B-A3B executor and critic, Claude Sonnet 4.6 cloud executor (§IV-A)
+      · simulation only, 120 Habitat, 80 EmbodiedBench and 80 VLABench instances: success 92.5%, 75.0% and 87.5% vs. 91.7%,
+      80.0% and 85.0% for cloud-only, with 28.8–82.6% lower median time between actions and 24–34% of executor requests sent
+      to the cloud (Table I) · latencies are measured at the decision layer, not as physical robot response (§V).'
+    zh: §III：评估模型监测观测与动作结果，两个执行器都输出落地的动作命令，交接时共享执行记忆 · 本地执行器和评估模型为 Qwen3.6-35B-A3B，云端执行器为 Claude Sonnet 4.6（§IV-A） · 仅有仿真，Habitat
+      120 例、EmbodiedBench 80 例、VLABench 80 例：成功率 92.5%、75.0%、87.5%，纯云端为 91.7%、80.0%、85.0%；动作间隔中位数降低 28.8–82.6%，24–34% 的执行请求发往云端（表
+      I） · 延迟是在决策层测得的，不是机器人的实际响应（§V）。
 - id: '2611.11941'
   title: Flip Anything with Agentic Robotics Self-Learning
   url: https://arxiv.org/abs/2611.11941
@@ -18556,24 +18631,28 @@
   title: 'ACAP: Asynchronous Coding Agents for Efficient Robot Control'
   url: https://arxiv.org/abs/2611.31205
   date: '2026.11'
-  section: '3.1'
-  sub: delegation
+  section: '3.7'
   type: paper
   scope: core
+  see_also:
+  - '3.1'
   tldr:
-    en: Runs persistent coding agents concurrently over robot control groups, with a lead agent adapting task dependencies
-      and control ownership.
-    zh: 为机器人不同控制组分配可并行运行的编程 Agent，由主 Agent 根据现场反馈调整任务依赖和控制权。
-    ja: ロボットの制御グループごとにコーディングエージェントが並行動作し、現場の観測に応じて統括役がタスクの依存関係と制御権を調整する。
+    en: Gives each robot control group its own coding agent so independent work runs concurrently, with a lead agent taking
+      over coupled steps.
+    zh: 为机器人的每个控制组配一个编程 Agent，让互不依赖的工作并行推进，相互耦合的步骤由主 Agent 接管。
+    ja: ロボットの制御グループごとにコーディングエージェントを割り当てて独立した作業を並行させ、連動が必要な手順は統括役が引き取る。
   sources:
   - https://arxiv.org/abs/2611.31205
   - https://projects.zxhezexin.com/acap/
   verification:
-    en: '§3, §6 and Appendix E: members execute generated programs, examine RGB-D or measured motion and revise actions;
-      the lead can reassign coupled groups · §5.1: 28.2% lower task-balanced time cost versus Direct in 72 hardware rollouts
-      across 25 settings.'
-    zh: §3、§6 与附录 E：成员执行生成的程序，查看 RGB-D 或运动测量结果后修订动作，主 Agent 可收回有关联的控制组 · §5.1：25 种任务／平台组合的 72 次实机运行中，任务均衡时间成本比 Direct
-      低 28.2%。
+    en: '§3, §6 and Appendix E: members execute generated programs, examine RGB-D or measured motion and revise actions; the
+      lead can take over coupled groups · Astra lead at xhigh and members at medium reasoning (§4.4) · hardware only, 72 rollouts
+      in 25 task/platform settings: task-balanced mean time 13.67 vs. 19.04 min for a single-agent Direct policy, progress
+      AUC 72.9 vs. 62.3 (§5.1, Table 1); lower mean time than Fixed Delegation in all eight Collaborative settings (§5.2)
+      · §5.4: the gain comes mainly from overlapping reasoning with execution.'
+    zh: §3、§6 与附录 E：成员执行生成的程序，查看 RGB-D 或运动测量结果后修订动作，主 Agent 可接管相互耦合的控制组 · 主 Agent 使用 Astra xhigh 推理，成员使用 medium（§4.4） · 仅实机，25
+      种任务/平台组合共 72 次运行：任务均衡平均用时 13.67 分钟，单 Agent 的 Direct 为 19.04 分钟，进度 AUC 72.9 对 62.3（§5.1、表 1）；全部 8 个协作设置的平均用时都低于固定委派（§5.2）
+      · §5.4：收益主要来自推理与执行的重叠。
   setup:
     real_robots:
     - Galaxea R1 Pro 2025
@@ -18642,6 +18721,8 @@
   sub: tools-interfaces
   type: paper
   scope: adjacent
+  see_also:
+  - '3.7'
   tldr:
     en: Uses sparse 3D point queries and short ordered keypose sequences to ground direct robot actions.
     zh: 通过少量三维点查询为动作定位，并用短关键位姿序列直接控制机器人。
@@ -18651,8 +18732,12 @@
   - https://serenos.github.io/solve-website/
   verification:
     en: '§§3.1–3.4: the frozen model emits pose sequences as tool arguments; the executor returns images and motion outcomes
-      before the next call · §4 and Appendix E separate simulation with optional experience from zero-shot UR12e trials.'
-    zh: §§3.1–3.4：固定权重模型以工具参数发出位姿序列，执行器返回图像和运动结果供下一轮调用 · §4 与附录 E 分开报告可用经验的仿真配置与 UR12e 零样本实机试验。
+      before the next call · §4 and Appendix E separate simulation with optional experience from zero-shot UR12e trials ·
+      averaged over RoboDojo and RoboLab, $1.7 per episode with GPT-6 Astra vs. $21.1 published for a step-wise GPT-6 Astra
+      agent; on those 50 RoboDojo episodes, 74% vs. 26% success with 36 vs. 154 model calls (§4.2).'
+    zh: §§3.1–3.4：固定权重模型以工具参数发出位姿序列，执行器返回图像和运动结果供下一轮调用 · §4 与附录 E 分开报告可用经验的仿真配置与 UR12e 零样本实机试验 · 在 RoboDojo 与 RoboLab 上平均，使用
+      GPT-6 Astra 时每回合 1.7 美元，已公开的逐步控制 GPT-6 Astra Agent 为 21.1 美元；在其公开成本的 50 个 RoboDojo 回合上，成功率 74% 对 26%，模型调用 36 次对 154
+      次（§4.2）。
   setup:
     engines:
     - Isaac Sim
@@ -18801,21 +18886,30 @@
   title: 'RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling'
   url: https://arxiv.org/abs/2611.40946
   date: '2026.11'
-  section: '3.1'
-  sub: delegation
+  section: '3.7'
   type: paper
   scope: adjacent
+  see_also:
+  - '3.1'
   tldr:
-    en: Overlaps skill planning with motion and dispatches only after state checks, pairing the scheduler with a latency-trained
-      local planner.
-    zh: 在机器人运动期间并行规划技能，经状态检查后才发出指令，并训练适应实际延迟的本地规划器。
-    ja: ロボットの動作中に次のスキルを計画し、状態を確認してから実行する。実際の遅延に合わせたローカル計画器も学習する。
+    en: Plans the next skills while the robot is still moving, with a compact local planner trained to decide within motion
+      windows.
+    zh: 让规划与机器人运动并行进行，并训练能在动作执行间隙内完成决策的本地小型规划器。
+    ja: ロボットの動作中に次のスキルを計画し、動作の合間に判断を終えられる小型ローカル計画器を学習する。
   sources:
   - https://arxiv.org/abs/2611.40946
   verification:
-    en: '§3.1: mid-skill events and post-motion observations govern dispatch or cancellation of fixed skills · §§3.2–3.4
-      train a latency-aware planner; §4.5 separates 60 hardware trials from real-time simulation.'
-    zh: §3.1：执行中的事件和动作结束后的观测决定派发或取消预先定义的技能 · §§3.2–3.4 训练适应延迟的规划器，§4.5 单独报告 60 次实机试验。
+    en: '§3.1: skill calls return pending receipts, so the planner reasons during motion; mid-skill reports and post-motion
+      observations govern dispatch or cancellation · §§3.3–3.4: Qwen3.5-9B planner trained from DeepSeek-V4.1-Flash with latency-aligned
+      DAgger, a reasoning cap and speculative decoding · real-time 20 Hz simulation, 148 LIBERO, LIBERO-Pro and LIBERO-Plus
+      tasks: with the API planner fixed, asynchronous scheduling raises mean success from 80.2% to 86.8% and cuts median time
+      from 158.5 s to 60.0 s (600 s cap, Table 2); at a 200 s budget the 9B planner averages 73.6% vs. 21.3% for RPent (Table
+      1) · 60 zero-shot hardware trials on four setups: 9B asynchronous 37/60 vs. serial 25/60, first-token latency 395 ms
+      vs. 938–1,385 ms for the API planner (§4.5, Table 3).'
+    zh: §3.1：技能调用立即返回待定回执，规划器可在运动期间推理；执行中报告和动作后观测决定派发或取消 · §§3.3–3.4：以 DeepSeek-V4.1-Flash 为教师训练 Qwen3.5-9B 规划器，结合延迟对齐的 DAgger、推理长度上限和推测解码
+      · 20 Hz 实时仿真，LIBERO、LIBERO-Pro、LIBERO-Plus 共 148 项任务：固定 API 规划器时，异步调度把平均成功率从 80.2% 提高到 86.8%，中位用时从 158.5 秒降到 60.0 秒（600
+      秒上限，表 2）；200 秒预算下 9B 规划器平均 73.6%，RPent 为 21.3%（表 1） · 四套实机共 60 次零样本试验：9B 异步 37/60，串行 25/60；首 token 延迟 395 毫秒，API 规划器为
+      938–1,385 毫秒（§4.5、表 3）。
   setup:
     engines:
     - MuJoCo

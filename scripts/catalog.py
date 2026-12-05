@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlsplit
 import yaml
 
 LAYOUT = 'three-stages-v1'
-NUMBERED_SECTIONS = {f'{a}.{b}' for a, n in ((1, 7), (2, 6), (3, 6)) for b in range(1, n + 1)}
+NUMBERED_SECTIONS = {f'{a}.{b}' for a, n in ((1, 7), (2, 6), (3, 7)) for b in range(1, n + 1)}
 EXPECTED = NUMBERED_SECTIONS | {'SV'}
 LANGS = ('en', 'zh', 'ja')
 SCOPES = {'core', 'adjacent', 'resource', 'survey', 'demo', 'reading'}
@@ -68,7 +68,7 @@ def validate_catalog(site, works, strict_ja=True):
     if site.get('layout') != LAYOUT:
         errors.append('unknown public layout; migrate the data contract explicitly')
     if set(site['sections']) != NUMBERED_SECTIONS:
-        errors.append('Expected 19 numbered sections across three stages')
+        errors.append('Expected 20 numbered sections across three stages')
     stage_sections = [sec for stage in site['stages'] for sec in stage['sections']]
     if set(stage_sections) != NUMBERED_SECTIONS or len(stage_sections) != len(set(stage_sections)):
         errors.append('Stages must partition the public sections exactly once')

@@ -65,3 +65,9 @@ Run the commands in the [contribution guide](../CONTRIBUTING.md#submit-a-pull-re
 Before publishing, compare the canonical ID/scope/source inventory with the previous main, inspect the rendered READMEs at mobile and desktop widths, and review the diff. Preserve release announcements, version information, and CITATION unless a maintainer explicitly requests a release change. Update the maintenance date only for real content changes.
 
 Automated update runs follow the [automated update rules](./AUTO_UPDATE.md) and record every candidate decision in `data/triage.yaml`, which `--check` validates against the catalog. The research workspace has additional private discovery, preservation, and digest checks. Its 12 discovery directions and method/evaluation/data searches are search axes, not public section numbers. New daily records use `routing.primary`, `routing.stage`, optional `routing.discovery_directions`, and evidence-bearing `routing.related` references with a saved `three-stages-v1` repository map. Historical `directions-v4` digests keep their original maps and rendering; a layout migration does not authorize resending a delivered email.
+
+## Hugging Face Space
+
+The [publishing workflow](../.github/workflows/space.yml) builds the searchable English, Chinese and Japanese catalog from `data/works.yaml` and `data/site.yaml` on updates to main. To preview it locally, run `python scripts/build_space.py /tmp/mmac-space` and open the generated `index.html`.
+
+Set the repository Actions secret `HF_TOKEN` to a Hugging Face token with permission to create and update the Space. The default destination is the token owner's personal `Awesome-Multimodal-Agentic-Coding` Space. To publish under an organization, set the repository variable `HF_SPACE_ID` to its full `owner/space-name`. Run **Publish Hugging Face Space** manually after initial setup or a credential change.

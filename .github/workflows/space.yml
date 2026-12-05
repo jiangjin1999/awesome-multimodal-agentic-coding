@@ -1,0 +1,91 @@
+name: Publish Hugging Face Space
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/works.yaml'
+      - 'data/site.yaml'
+      - 'space/**'
+      - 'scripts/**'
+      - '.github/workflows/space.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-mmac-space
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.auth.outputs.ready }}
+      revision: ${{ steps.source.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Record catalog revision
+        id: source
+        run: echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build the catalog
+        run: |
+          python -m pip install -r scripts/requirements.txt
+          python scripts/build_readme.py --check
+          python scripts/build_space.py "$RUNNER_TEMP/space"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mmac-space
+          path: ${{ runner.temp }}/space
+          retention-days: 7
+      - name: Check publishing credential
+        id: auth
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -n "$HF_TOKEN" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo 'Space publication pending. Set HF_TOKEN and rerun the workflow.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  publish:
+    needs: build
+    if: needs.build.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: mmac-space
+          path: ${{ runner.temp }}/space
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'huggingface_hub>=1,<2'
+      - name: Publish the static site
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          CATALOG_REVISION: ${{ needs.build.outputs.revision }}
+          HF_SPACE_ID: ${{ vars.HF_SPACE_ID }}
+        shell: python
+        run: |
+          import os
+          from pathlib import Path
+          from huggingface_hub import HfApi
+
+          api = HfApi()
+          target = os.environ.get('HF_SPACE_ID') or api.whoami()['name'] + '/Awesome-Multimodal-Agentic-Coding'
+          api.create_repo(target, repo_type='space', space_sdk='static', private=False, exist_ok=True)
+          sha = os.environ['CATALOG_REVISION']
+          api.upload_folder(repo_id=target, repo_type='space', folder_path=Path(os.environ['RUNNER_TEMP']) / 'space',
+                            commit_message='Sync GitHub catalog ' + sha[:12])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              print(f'Published [{target}](https://huggingface.co/spaces/{target}) from `{sha}`.', file=summary)
+          print('Uploaded https://huggingface.co/spaces/' + target)

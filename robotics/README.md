@@ -22,6 +22,10 @@ $ git checkout -b robotics awesome-multimodal-agentic-coding/stage-3
 Switched to a new branch 'robotics'
 ```
 
+## News
+
+- **2026-12-05** · A key gap for robot-use agents is efficiency and real-time execution: a robot cannot wait seconds for every decision, and onboard compute is limited. We add it as a new dimension of the taxonomy, **[3.7 Efficiency and real-time execution](#s3-7)**, starting with 8 works on asynchronous execution, cloud–local routing, fewer model calls and tokens, and faster reasoning.
+
 ## Overview
 
 A multimodal coding agent can drive a robot by writing code. It calls perception, planning and control, runs the program on hardware or in a simulator, looks at the result, and revises the code. The same agent can build the simulators it practises in and improve from the experience it collects there.

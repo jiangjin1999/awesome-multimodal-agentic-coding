@@ -98,6 +98,15 @@ def validate(site, works, strict_ja):
         for k in ks:
             if k not in byid:
                 errors.append(f'see_also {sec}: id {k} not found')
+    dates = [str(n.get('date')) for n in site.get('news') or []]
+    for n, date in zip(site.get('news') or [], dates):
+        if not re.fullmatch(r'20\d\d-\d\d-\d\d', date):
+            errors.append(f'news: date must be YYYY-MM-DD, got {date}')
+        for lang in LANGS:
+            if not str(n.get(lang) or '').strip():
+                errors.append(f'news {date}: missing {lang}')
+    if dates != sorted(dates, reverse=True):
+        errors.append('news: items must be listed newest first')
     errors += engine_map.validate_all(site)
     errors += eval_ladder.validate(site, works)
     errors += stage_chart.validate(site, byid)
@@ -130,6 +139,14 @@ def guide_value(guide, field, lang):
 
 def sub_anchor(sec, sub):
     return f'{sec_anchor(sec)}-{sub}'
+
+
+def news_lines(site, lang):
+    """Dated announcements, newest first, under a localized heading; nothing when there are none."""
+    items = site.get('news') or []
+    if not items:
+        return []
+    return [f"## {t(site, 'news_title', lang)}\n"] + [f"- **{n['date']}** · {n[lang].strip()}" for n in items] + ['']
 
 
 def short_title(title):
@@ -415,6 +432,7 @@ def render(site, works, lang):
     o('</div>\n')
     if lang == 'ja':
         o(f"> [!NOTE]\n> {t(site, 'machine_note', lang)}\n")
+    out += news_lines(site, lang)
 
     # vision
     o(f"## {t(site, 'vision_title', lang)}\n")
@@ -595,6 +613,7 @@ def render_robotics(site, works, lang):
     o(f"```console\n{rb['console'].strip()}\n```\n")
     if lang == 'ja':
         o(f"> [!NOTE]\n> {t(site, 'machine_note', lang)}\n")
+    out += news_lines(site, lang)
 
     # what the list is about, then its taxonomy, which doubles as the contents
     o(f"## {robotics_text(site, 'overview_title', lang)}\n")

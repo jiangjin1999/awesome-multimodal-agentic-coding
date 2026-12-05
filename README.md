@@ -19,6 +19,10 @@ A research map of multimodal agents that write code, observe what it does, and i
 
 </div>
 
+## News
+
+- **2026-12-05** · A key gap for robot-use agents is efficiency and real-time execution: a robot cannot wait seconds for every decision, and onboard compute is limited. We add it as a new dimension of the taxonomy, **[3.7 Efficiency and real-time execution](#s3-7)**, starting with 8 works on asynchronous execution, cloud–local routing, fewer model calls and tokens, and faster reasoning.
+
 ## Our Vision
 
 From a coding perspective, we see three stages in multimodal agents' evolution from the digital world to the physical world:

@@ -352,6 +352,17 @@ runs:
     and BT-Agent. The robotics branch places 3.7 in the Act step. The layout identifier stays three-stages-v1. The
     hand-maintained Stage 3 guide has no 3.7 chapter yet. Pending leads that may belong in 3.7: 2612.06021, 2611.26341,
     2611.31173, 2612.05002, 2611.28585, 2611.31694, 2611.22138, 2612.03077 and 2612.03729.'
+- date: '2026-12-06'
+  trigger: sweep
+  covered: November 22–December 6 overlap. Rechecked nine arXiv new/recent category lists, including all 175 cs.RO
+    titles in the December 4 batch shown at the final check. Paginated dated HF Daily Papers and checked the delta
+    from the previous verified December 4 inventory. Ran 20 topical queries across code feedback, model/tool capabilities,
+    physical intelligence, robotics evaluation, data and community demos. Checked suggestion issues, benchmark pages,
+    three awesome lists and Tripo changes. Reviewed the oldest model-resource candidates, four prioritized benchmark
+    full texts and their references.
+  note: 'Published four Stage 3 benchmarks and two model resources. Queued 7 additional leads. RoboClock, AWAIT and
+    RoboTeam link to section 3.7. Partial: historical arXiv revision pagination and some official sources remain open.
+    HF accepted no December 6 batch; the exact December 5 response was empty, so both dates remain open.'
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1049,17 +1060,25 @@ candidates:
   url: https://arxiv.org/abs/2606.02800
   found: '2026-11-17'
   via: cited by 2611.18562v1 (§4, NVIDIA 2026a)
-  decision: pending
-  note: Check the report and released generation, prediction and action checkpoints for Stage 2 resource coverage and
-    overlap with the existing Cosmos3-Nano-Sim-Auto entry.
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - res:cosmos3-nano-sim-auto
+  - res:genie-4
+  note: Reusable model family for reasoning and generation with modality-dependent inputs and outputs. The separately
+    cataloged Sim-Auto checkpoint serves a specific driving simulation task.
 - id: '2608.10860'
   title: 'Flex-π: A Multi-Stream World-Action Model with Compute Flexibility'
   url: https://arxiv.org/abs/2608.10860
   found: '2026-11-17'
   via: cited by 2611.18562v1 (§4, Yan et al. 2026)
-  decision: pending
-  note: Check the independently usable visual and action streams and whether weights or code support a Stage 2 resource
-    entry.
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - res:bridgewam
+  - '2607.15275'
+  note: Reusable world-action checkpoint with selectable perception and prediction streams; official implementation
+    and RoboTwin weights are public.
 - id: web:ora-robot-use-agents
   title: 'ORA: Open Robot-Use Agents'
   url: https://haoailab.com/blogs/ora/
@@ -1292,8 +1311,13 @@ candidates:
   url: https://arxiv.org/abs/2611.22138
   found: '2026-11-19'
   via: cs.AI-recent, cs.AI-new, cs.RO-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check the real-time camera-only multi-arm benchmark, code and tool configurations, and task/reset/evaluation contract.
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - '2611.08209'
+  - '2609.39507'
+  note: Benchmark for multiple arms with camera-only observations and fixed motion commands. Some configurations use
+    code for image geometry. Section 3.1 capability evaluation with a link from 3.7.
 - id: '2611.22291'
   title: 'When the World Is the Test Suite: Agentic Intelligence for the Physical World'
   url: https://arxiv.org/abs/2611.22291
@@ -3024,9 +3048,13 @@ candidates:
   url: https://arxiv.org/abs/2611.29558
   found: '2026-11-25'
   via: cs.RO November 24 announcement
-  decision: pending
-  note: Discovery title or abstract retained. Read the original work and verify the contribution, execution feedback
-    and public release before placing it.
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - '2609.39507'
+  - '2610.27039'
+  note: Measures timing compliance using an isolated judge and shared simulation clock. Section 3.1 capability evaluation
+    with a link from 3.7.
 - id: '2611.29662'
   title: 'Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models'
   url: https://arxiv.org/abs/2611.29662
@@ -3505,12 +3533,17 @@ candidates:
   decision: pending
   note: Plausible title or abstract lead. Verify contribution, conditions and feedback in the original work before routing.
 - id: '2611.32233'
-  title: 'Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence'
+  title: 'RoboClock: A Unified Benchmark for Time-Aware Robotic Intelligence'
   url: https://arxiv.org/abs/2611.32233
   found: '2026-11-26'
   via: cs.RO November 25 new/cross-list/replacement entries
-  decision: pending
-  note: Plausible title or abstract lead. Verify contribution, conditions and feedback in the original work before routing.
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - '2609.39507'
+  - '2610.00854'
+  note: Temporal task and latency-aligned evaluation, with a separate hardware pilot. Section 3.1 capability evaluation
+    with a link from 3.7.
 - id: '2611.32238'
   title: Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation
   url: https://arxiv.org/abs/2611.32238
@@ -7547,3 +7580,65 @@ candidates:
   decision: pending
   note: Check environment scaling for training a direct VLM policy and the reported zero-shot LIBERO-Pro and RoboLab-120
     transfer. Nearest entries are PEAR and ZAP in 3.5 post-training.
+- id: '2610.18053'
+  title: 'LADDER: A Long-Horizon Robot Manipulation Benchmark'
+  url: https://arxiv.org/abs/2610.18053
+  found: '2026-12-06'
+  via: Stage 3 benchmark coverage audit, original full text
+  decision: added
+  decided: '2026-12-06'
+  precedent:
+  - '2610.27039'
+  - '2609.39507'
+  note: Controlled sweep of task horizon with matched scenes and a separate hardware subset. Evaluates both policy
+    delegation and tool orchestration.
+- id: '2610.24579'
+  title: 'LIBERO-Dynamic: Benchmarking Robotic Manipulation in Dynamic Environments'
+  url: https://arxiv.org/abs/2610.24579
+  found: '2026-12-06'
+  via: Citation chase from RoboClock (2611.32233)
+  decision: pending
+  note: Assess dynamic-task action and observation timing.
+- id: '2610.07922'
+  title: 'OpenWAM: An Open Framework for Composable World-Action Models'
+  url: https://arxiv.org/abs/2610.07922
+  found: '2026-12-06'
+  via: Citation chase from RoboClock (2611.32233)
+  decision: pending
+  note: Assess callable world-action implementation and supported interfaces.
+- id: '2510.23571'
+  title: 'RobotArena ∞: Scalable Robot Benchmarking via Real-to-Sim Translation'
+  url: https://arxiv.org/abs/2510.23571
+  found: '2026-12-06'
+  via: Stage 3 audit; original project linked in LADDER
+  decision: pending
+  note: Verify paired real-to-sim conditions and VLM judging.
+- id: '2605.20774'
+  title: 'VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2605.20774
+  found: '2026-12-06'
+  via: Stage 3 benchmark coverage audit
+  decision: pending
+  note: Verify reproducible hardware evaluation and task protocol.
+- id: '2611.27305'
+  title: 'ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.27305
+  found: '2026-12-06'
+  via: Stage 3 benchmark coverage audit
+  decision: pending
+  note: Verify diagnostic evaluation of instruction following and manipulation generalization.
+- id: web:robodojo-rc-coding-agents
+  title: RoboDojo-RC Tier 1 (Coding Agents)
+  url: https://robocurve.org/all-runs/?benchmark=robodojo-rc-coding-agent
+  found: '2026-12-06'
+  via: Stage 3 audit; Robocurve official leaderboard
+  decision: pending
+  note: Verify stable task and timing protocol, robot interfaces, and whether session traces are public. Distinguish
+    from StationeryBench and RoboDojo-RealEval.
+- id: web:robochallenge-zero
+  title: 'RoboChallenge Zero: A Continually Evolving Benchmark for Zero-Shot Evaluation on Real Robots'
+  url: https://robochallenge.ai/docs/robochallenge_techreport_ZERO.pdf
+  found: '2026-12-06'
+  via: Stage 3 audit; RoboChallenge official competition and technical report
+  decision: pending
+  note: Review task criteria, policy and skill interfaces, and protocol changes relative to the original RoboChallenge.

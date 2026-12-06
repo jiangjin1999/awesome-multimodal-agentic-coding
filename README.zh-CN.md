@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-811-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--05-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-817-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--06-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -57,11 +57,11 @@
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (18)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (17)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (18)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (22)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (23)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (118)
+  - [3.1 具身框架（Harness）](#s3-1) (122)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
@@ -2158,6 +2158,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2606-17730"></a>`2026.06` **[ActWorld: From Explorable to Interactive World Model via Action-Aware Memory](https://arxiv.org/abs/2606.17730)** [[项目页]](https://interactwm.github.io/ActWorld/)
   > 根据键鼠指令生成导航及物体交互，并用动作感知记忆维持上下文。
 
+<!-- mmac-record: {"id": "2606.02800", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-02800"></a>`2026.06` **[Cosmos 3: Omnimodal World Models for Physical AI](https://arxiv.org/abs/2606.02800)** [[代码]](https://github.com/NVIDIA/cosmos) [[合集]](https://huggingface.co/collections/nvidia/cosmos3)
+  > 提供用于视觉推理和多模态世界生成的模型系列，部分变体支持给定动作的预测与机器人控制。
+
 <!-- mmac-record: {"id": "2402.15391", "scope": "Resource", "primary": "2.4", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2402-15391"></a>`2024.02` **[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
@@ -2336,6 +2341,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 将场景接地、空间查询和视觉可供性工具与既有运动规划技能组合，失败后刷新对象地图并重试工具动作。
 
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2608-10860"></a>`2026.08` **[Flex-π: A Multi-Stream World-Action Model with Compute Flexibility](https://arxiv.org/abs/2608.10860)** [[项目页]](https://flex-pi.github.io/) [[代码]](https://github.com/geyan21/flex-pi) [[模型]](https://huggingface.co/flex-pi/flexpi-robotwin)
+  > 用同一机器人策略按算力预算选择仅输出动作，或同时预测未来的 RGB、三维信息与视觉特征。
 
 <!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2787,6 +2797,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[项目页]](https://forall-labs.github.io/OpenCaP/) [[代码]](https://github.com/forall-labs/OpenCaP) [[数据集]](https://huggingface.co/datasets/savoji/OpenCaP)
   > 审计代码策略评测中的失败类型、修复成本及对仿真特权信息的依赖。
 
+<!-- mmac-record: {"id": "2611.29558", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-29558"></a>`2026.11` **[Action Windows Are Inherently Temporal: A Benchmark for Time-Sensitive Robotic Manipulation](https://arxiv.org/abs/2611.29558)** [[项目页]](https://eyja42.github.io/await-site/)
+  > 将决策与动作耗时算进同一个仿真时钟，评估机器人 Agent 能否在物理过程决定的时间窗口内介入。<br>
+  > 🖥️ **仿真** Isaac Sim（AgileX PiPER）
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -2817,11 +2833,23 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 在随机化长程 MuJoCo 任务上评测视觉机器人控制 Agent，分别比较接口、上下文示范和跨尝试文本工作流优化。<br>
   > 🖥️ **仿真** MuJoCo + Blender（Franka Panda、I2RT YAM）
 
+<!-- mmac-record: {"id": "2611.32233", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-32233"></a>`2026.11` **[RoboClock: A Unified Benchmark for Time-Aware Robotic Intelligence](https://arxiv.org/abs/2611.32233)** [[项目页]](https://roboclockai.github.io/) [[代码]](https://github.com/roboclockai/roboclock)
+  > 将推理耗时计入环境时钟，评估机器人能否满足干预窗口、响应截止时间与吞吐要求。<br>
+  > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** UFACTORY xArm 6
+
 <!-- mmac-record: {"id": "2611.02497", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-02497"></a>`2026.11` **[RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild](https://arxiv.org/abs/2611.02497)** [[仓库]](https://github.com/RoboColosseum) [[项目页]](https://robocolosseum.ai/)
   > 通过跨站点、条件匹配的盲测实机试验比较冻结 Agent 与 VLA，并另设适配赛道分析不同机器人上的排名变化。<br>
   > 🦾 **真机** SO-101、I2RT YAM、Franka Panda、Unitree G1
+
+<!-- mmac-record: {"id": "2611.22138", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[项目页]](https://changxuanfan.github.io/RoboTeam/) [[代码]](https://github.com/changxuanfan/RoboTeam)
+  > 在连续运行的仿真中评估仅凭相机画面进行多臂协作的 Agent，记录任务完成、失败尝试、耗时和 token 成本。<br>
+  > 🖥️ **仿真** MuJoCo（Franka Panda）
 
 <!-- mmac-record: {"id": "2611.06881", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2869,6 +2897,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2610-22471"></a>`2026.10` **[Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471)** [[文章]](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) [[代码]](https://github.com/OpenSenseNova/SenseNova-RoboRSI) [[数据集]](https://huggingface.co/datasets/sensenova/SenseNova-RoboRSI-Log) [[数据集]](https://huggingface.co/datasets/sensenova/SenseNova-RoboRSI-Packages)
   > 在十二项具身基准上研究示范辅助的直接控制与 VLA 动作审查，将扩大交互预算的收益与八种真实机器人配置上的零样本试验分别评估。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo + Habitat（ARX X5、Franka Panda） · 🦾 **真机** Franka FR3、Franka Panda、AgileX PiPER、Tianji M6S、Galaxea R1 Pro、xArm7、Unitree G1
+
+<!-- mmac-record: {"id": "2610.18053", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-18053"></a>`2026.10` **[LADDER: A Long-Horizon Robot Manipulation Benchmark](https://arxiv.org/abs/2610.18053)**
+  > 在匹配的场景中逐步增加操作子目标，测量低层策略与 Agent 编排器应对长程任务的能力。<br>
+  > 🖥️ **仿真** SAPIEN + Isaac Lab（WidowX、Franka） · 🦾 **真机** WidowX、Franka
 
 <!-- mmac-record: {"id": "2610.28259", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4839,7 +4873,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
+*另见:* [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

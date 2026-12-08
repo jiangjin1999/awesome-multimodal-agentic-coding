@@ -19452,3 +19452,137 @@
   - https://flex-pi.github.io/
   - https://github.com/geyan21/flex-pi
   - https://huggingface.co/flex-pi/flexpi-robotwin
+- id: web:ora-robot-use-agents
+  title: 'ORA: Open Robot-Use Agents'
+  url: https://haoailab.com/blogs/ora/
+  date: '2026.10'
+  section: '3.1'
+  sub: tools-interfaces
+  scope: core
+  type: paper
+  tldr:
+    en: Lets open-weight models write and execute reusable Python robot routines that adapt to camera observations and
+      supervised motion receipts.
+    zh: 让开放权重模型编写和运行可复用的机器人 Python 程序，根据相机观测与受监督动作的回执调整操作。
+    ja: オープンウェイトモデルが再利用可能なロボット操作用 Python を書いて実行し、カメラ画像と監督付き動作の結果を次の操作に反映する。
+  verification:
+    en: 'November v0.1 report, Code mode and Supervision: sandboxed Python calls shared perception and motion tools
+      · RoboDojo traces show scripts using measurements and motion replies to check placement and adapt later actions
+      · the October preview used individual tool calls, with operator approval in hardware demonstrations.'
+    zh: 11 月 v0.1 的 Code mode 与 Supervision：沙箱中的 Python 调用共享感知和运动工具 · RoboDojo 轨迹展示程序利用测量与动作回执检查放置并调整后续动作 · 10 月预览逐次调用工具，实机演示的每次动作经人批准。
+  sources:
+  - https://haoailab.com/blogs/ora/
+  - https://fastrua.ai/blog/2026-11-code-mode/
+  - https://github.com/fast-rua/ORA
+- id: '2606.30457'
+  title: What Enables In-Context Behavior Prompting for Manipulation?
+  url: https://arxiv.org/abs/2606.30457
+  date: '2026.06'
+  section: '2.6'
+  sub: models
+  scope: resource
+  type: resource
+  tldr:
+    en: Conditions a robot policy on one sensorimotor demonstration plus live observations to adapt its actions to unfamiliar
+      drawing and manipulation tasks.
+    zh: 将一段感知与动作示范及当前观测输入机器人策略，使其适应未见过的绘图和操作任务。
+    ja: 感覚と動作を含む実演と現在の観測をロボット方策に与え、未経験の描画や操作課題に適応させる。
+  sources:
+  - https://arxiv.org/abs/2606.30457
+  - https://behavior-prompting.github.io/
+  - https://github.com/real-stanford/behavior_prompting
+  - https://github.com/real-stanford/iPhUMI
+- id: '2608.26103'
+  title: 'Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization'
+  url: https://arxiv.org/abs/2608.26103
+  date: '2026.08'
+  section: '2.6'
+  sub: models
+  scope: resource
+  type: resource
+  tldr:
+    en: Uses a human demonstration video and live robot observations to predict future robot views and executable action
+      chunks for unseen tasks.
+    zh: 根据人类示范视频与机器人现场观测，预测未见任务的后续画面和可执行动作片段。
+    ja: 人の実演動画とロボットの現在の観測から、未経験の課題での将来画像と実行可能な一連の動作を予測する。
+  sources:
+  - https://arxiv.org/abs/2608.26103
+  - https://robbyant-research.github.io/Zero-WAM/
+  - https://github.com/robbyant-research/Zero-WAM
+  - https://huggingface.co/Robbyant-Research/zero-wam-posttrain-robotwin
+  - https://huggingface.co/datasets/Robbyant-Research/HumanGen
+- id: '2612.07890'
+  title: 'CodeV: Taming Video Generation via Agentic Coding'
+  url: https://arxiv.org/abs/2612.07890
+  date: '2026.12'
+  section: '2.2'
+  scope: core
+  type: paper
+  tldr:
+    en: Builds and repairs executable video proxies from visual checks before a diffusion model renders their timing,
+      motion and camera instructions photorealistically.
+    zh: 根据视觉检查构建和修订可执行的视频代理场景，再用扩散模型保留其节奏、运动和镜头指令，生成写实视频。
+    ja: 見え方を確かめながら動画の下地となるシーンをコードで作って直し、そのタイミング、動き、カメラ指示に沿って拡散モデルが写実的な動画を生成する。
+  verification:
+    en: '§3.2.2: the verifier reads pose previews, Three.js proxy renders and execution metadata · it routes defects
+      to the plan, motion or code agent and reruns the revision · §3.3 uses the verified proxy to condition diffusion
+      rendering · §4 separately defines CodeVid-Bench.'
+    zh: §3.2.2：验证器读取姿态预览、Three.js 场景渲染和执行元数据 · 将问题交给规划、动作或编码 Agent 修订，再重跑检查 · §3.3 用验证后的代理画面约束扩散渲染 · §4 单独定义 CodeVid-Bench。
+  sources:
+  - https://arxiv.org/abs/2612.07890
+  - https://codev-project.github.io/
+  - https://github.com/robingg1/CodeV
+- id: '2612.06958'
+  title: 'Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work'
+  url: https://arxiv.org/abs/2612.06958
+  date: '2026.12'
+  section: '3.1'
+  sub: delegation
+  scope: core
+  type: paper
+  see_also:
+  - '3.5'
+  tldr:
+    en: Coordinates persistent work across robots and uses execution feedback to repair task programs during RoboDojo
+      development.
+    zh: 编排多台机器人的持续任务，并在 RoboDojo 开发环中根据执行反馈修订任务程序。
+    ja: 複数のロボットによる継続作業を調整し、RoboDojo での開発中に実行結果をもとにタスクプログラムを修正する。
+  setup:
+    engines:
+    - Isaac Sim
+    - MuJoCo
+    sim_robots:
+    - ARX X5
+    real_robots:
+    - AGIBOT G1
+    - AGIBOT G2
+    - ARX AC ONE
+  verification:
+    en: 'Appendix A.1–A.5: the coding agent writes Python task routines for RoboDojo, inspects RGB snapshots and logs,
+      and repairs segmentation or grasp search before matched reruns · final program retention is human-approved · §4.1–4.2
+      covers separate physical workflow experiments.'
+    zh: 附录 A.1–A.5：编码 Agent 为 RoboDojo 编写 Python 任务程序，读取 RGB 快照和日志，据此修订分割或抓取搜索，再在匹配条件下重跑 · 最终是否保留改动由人确认 · §4.1–4.2 为独立的实机流程实验。
+  sources:
+  - https://arxiv.org/abs/2612.06958
+- id: '2612.07934'
+  title: 'Cléo: From Robot-Use To Robot-Dev Agents'
+  url: https://arxiv.org/abs/2612.07934
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  scope: core
+  type: paper
+  see_also:
+  - '3.7'
+  tldr:
+    en: Builds simulators and trains robot policies, refining both from rollouts.
+    zh: 构建仿真环境并训练机器人策略，再根据执行结果迭代两者。
+    ja: シミュレーターを構築してロボット方策を訓練し、実行結果をもとに両方を改善する。
+  verification:
+    en: '§§3.1–3.4 and Fig. 3: a coding agent writes simulated teachers, inspects failed rollouts and revises controllers
+      or data; hardware rollouts can change simulation ranges before retraining · Fig. 6 separates simulated and physical
+      pickup and compares inference time in simulation.'
+    zh: §§3.1–3.4 与图 3：编码 Agent 编写仿真教师控制器，检查失败轨迹并修订控制或数据 · 实机轨迹可促使 Agent 修改仿真范围后重训 · 图 6 分开报告仿真与实机抓取，并在仿真中比较推理耗时。
+  sources:
+  - https://arxiv.org/abs/2612.07934
+  - https://cleo.blog/

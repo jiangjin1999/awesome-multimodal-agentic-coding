@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-817-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--06-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-823-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -58,17 +58,17 @@
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
-  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (18)
+  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (19)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (18)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (23)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (25)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (122)
+  - [3.1 身体性ハーネス](#s3-1) (124)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (97)
+  - [3.5 学習と能力向上](#s3-5) (98)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [3.7 効率とリアルタイム実行](#s3-7) (8)
@@ -1915,6 +1915,11 @@
 
 ### 2.2 動画生成モデル × 動画制作・編集
 
+<!-- mmac-record: {"id": "2612.07890", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-07890"></a>`2026.12` **[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)** [[プロジェクトページ]](https://codev-project.github.io/) [[コード]](https://github.com/robingg1/CodeV)
+  > 見え方を確かめながら動画の下地となるシーンをコードで作って直し、そのタイミング、動き、カメラ指示に沿って拡散モデルが写実的な動画を生成する。
+
 <!-- mmac-record: {"id": "2611.16221", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-16221"></a>`2026.11` **[BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221)** [[プロジェクトページ]](https://bwm-forge.github.io/) [[コード]](https://github.com/Lcixs/BWM-Forge)
@@ -2350,10 +2355,20 @@
 - <a id="paper-2608-10860"></a>`2026.08` **[Flex-π: A Multi-Stream World-Action Model with Compute Flexibility](https://arxiv.org/abs/2608.10860)** [[プロジェクトページ]](https://flex-pi.github.io/) [[コード]](https://github.com/geyan21/flex-pi) [[モデル]](https://huggingface.co/flex-pi/flexpi-robotwin)
   > 同じロボット方策で、計算予算に応じて行動だけを出すか、未来の RGB・3D 情報・視覚特徴も同時に予測するかを選べる。
 
+<!-- mmac-record: {"id": "2608.26103", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2608-26103"></a>`2026.08` **[Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization](https://arxiv.org/abs/2608.26103)** [[プロジェクトページ]](https://robbyant-research.github.io/Zero-WAM/) [[コード]](https://github.com/robbyant-research/Zero-WAM) [[モデル]](https://huggingface.co/Robbyant-Research/zero-wam-posttrain-robotwin) [[データセット]](https://huggingface.co/datasets/Robbyant-Research/HumanGen)
+  > 人の実演動画とロボットの現在の観測から、未経験の課題での将来画像と実行可能な一連の動作を予測する。
+
 <!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[プロジェクトページ]](https://research.nvidia.com/labs/gear/robottt/)
   > 長い視覚運動の履歴を条件として、推論時にロボットの動作を生成する。
+
+<!-- mmac-record: {"id": "2606.30457", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-30457"></a>`2026.06` **[What Enables In-Context Behavior Prompting for Manipulation?](https://arxiv.org/abs/2606.30457)** [[プロジェクトページ]](https://behavior-prompting.github.io/) [[コード]](https://github.com/real-stanford/behavior_prompting) [[コード]](https://github.com/real-stanford/iPhUMI)
+  > 感覚と動作を含む実演と現在の観測をロボット方策に与え、未経験の描画や操作課題に適応させる。
 
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2504,6 +2519,11 @@
 - <a id="paper-2610-02459"></a>`2026.10` **[OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459)** [[コード]](https://github.com/terminalworld/OpenRUA)
   > 既存の Coding Agent に端末、ROS 2 の文書、ロボットの作業環境だけを与え、ロボット固有のインターフェースを直接プログラミングするゼロショット能力を調べる。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim（Franka Panda）
+
+<!-- mmac-record: {"id": "web:ora-robot-use-agents", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-web-ora-robot-use-agents"></a>`2026.10` **[ORA: Open Robot-Use Agents](https://haoailab.com/blogs/ora/)** [[記事]](https://fastrua.ai/blog/2026-11-code-mode/) [[コード]](https://github.com/fast-rua/ORA)
+  > オープンウェイトモデルが再利用可能なロボット操作用 Python を書いて実行し、カメラ画像と監督付き動作の結果を次の操作に反映する。
 
 <!-- mmac-record: {"id": "2610.06843", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2702,6 +2722,12 @@
   > 🖥️ **シミュレーション** Unity · 🦾 **実機** Franka Panda
 
 #### 既存ポリシーへの委任
+
+<!-- mmac-record: {"id": "2612.06958", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-06958"></a>`2026.12` **[Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](https://arxiv.org/abs/2612.06958)**
+  > 複数のロボットによる継続作業を調整し、RoboDojo での開発中に実行結果をもとにタスクプログラムを修正する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + MuJoCo（ARX X5） · 🦾 **実機** AGIBOT G1、AGIBOT G2、ARX AC ONE
 
 <!-- mmac-record: {"id": "2611.30550", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3938,6 +3964,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### プログラムとポリシーの開発
 
+<!-- mmac-record: {"id": "2612.07934", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[プロジェクトページ]](https://cleo.blog/)
+  > シミュレーターを構築してロボット方策を訓練し、実行結果をもとに両方を改善する。
+
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[プロジェクトページ]](https://berkeleyautomation.github.io/flipanything/)
@@ -4512,7 +4543,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > ロボットの行動プログラムを生成するマルチモーダルモデルを訓練する。<br>
   > 🖥️ **シミュレーション** Gazebo（Franka Panda、UR5） · 🦾 **実機** Franka Panda、UR5
 
-*関連:* [FlashRobo](#paper-system-flashrobo) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
+*関連:* [FlashRobo](#paper-system-flashrobo) · [Genie Master-Harness](#paper-2612-06958) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -4876,7 +4907,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

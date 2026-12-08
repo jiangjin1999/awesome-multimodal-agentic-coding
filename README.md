@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-823-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-830-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -48,16 +48,16 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
 - [Stage 1 · Visual as Feedback](#stage-1)
   - [1.1 Web, UI and applications](#s1-1) (53)
   - [1.2 GUI and software training environments](#s1-2) (15)
-  - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (48)
+  - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (49)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (39)
   - [1.5 3D and CAD](#s1-5) (99)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (10)
-  - [2.2 Video generation models × video creation and editing](#s2-2) (19)
+  - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
-  - [2.4 Generative world models × interactive environments](#s2-4) (18)
+  - [2.4 Generative world models × interactive environments](#s2-4) (19)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
   - [2.6 Action models × robot manipulation](#s2-6) (25)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
@@ -65,7 +65,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (98)
+  - [3.5 Training and capability improvement](#s3-5) (102)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [3.7 Efficiency and real-time execution](#s3-7) (8)
@@ -474,6 +474,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 *Common execution environments:* [D3](https://d3js.org/) · [Mermaid](https://mermaid.js.org/) · [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) · [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) · [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG) · [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) · [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) · [WebGPU](https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API) · [Vega-Lite](https://vega.github.io/vega-lite/) · [Plotly.js](https://plotly.com/javascript/) · [Graphviz](https://graphviz.org/documentation/) · [PlantUML](https://plantuml.com/) · [Typst](https://typst.app/docs/) · [TikZ](https://tikz.dev/)
 
 #### Methods
+
+<!-- mmac-record: {"id": "2612.11037", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11037"></a>`2026.12` **[PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037)**
+  > Compiles hierarchical diagram descriptions to editable SVG in one pass using visual preference feedback during training.
 
 <!-- mmac-record: {"id": "2611.10840", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -1980,6 +1985,11 @@ The agent **calls other models through code** — image, video and world generat
 
 #### Callable models
 
+<!-- mmac-record: {"id": "2612.05429", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-05429"></a>`2026.12` **[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://arxiv.org/abs/2612.05429)** [[Code]](https://github.com/shengshu-ai/Vidu-S3) [[Model]](https://huggingface.co/GensPI/Vidu-S3) [[Project page]](https://vidu.com/vidu-stream)
+  > Streams interactive avatars and live video edits; the technical report also describes a neural renderer for code-driven gameplay.
+
 <!-- mmac-record: {"id": "2611.37359", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2611-37359"></a>`2026.11` **[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359)** [[Project page]](https://dantargaryen.github.io/memorenderer-project-page/)
@@ -2100,6 +2110,11 @@ The agent **calls other models through code** — image, video and world generat
 <a id="s2-4"></a>
 
 ### 2.4 Generative world models × interactive environments
+
+<!-- mmac-record: {"id": "2612.06486", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-06486"></a>`2026.12` **[MemCWM: Memory for Revisits in Code World Models](https://arxiv.org/abs/2612.06486)** [[Project page]](https://leduy99.github.io/MemCWM/)
+  > Uses depth and camera poses from a code world to reproject earlier generated colors into the video renderer when revisiting surfaces.
 
 <!-- mmac-record: {"id": "2611.02341", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
@@ -3617,7 +3632,7 @@ All 68 works, step by step, including verification & revision and variant expans
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > A CLI and agent skills support rapid construction and inspection of MuJoCo scenes.
 
-*See also:* [CoEnv](#paper-2604-05484)
+*See also:* [Code2RSI](#paper-2611-40749) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -3966,6 +3981,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[Project page]](https://cleo.blog/)
   > Builds simulators and trains robot policies, refining both from rollouts.
 
+<!-- mmac-record: {"id": "2612.01225", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01225"></a>`2026.12` **[SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)**
+  > Uses verified stage handoffs to replan robot code policies from partial progress.<br>
+  > 🖥️ **Sim** Isaac Sim · 🦾 **Real** Cobot Magic
+
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[Project page]](https://berkeleyautomation.github.io/flipanything/)
@@ -4127,6 +4148,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 #### Experience, memory and skill learning
 
+<!-- mmac-record: {"id": "2612.02290", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-02290"></a>`2026.12` **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
+  > Revises robot controller code from failed rollouts and archives verified skills.<br>
+  > 🖥️ **Sim** Isaac Sim + MuJoCo · 🦾 **Real** AgileX Cobot Magic
+
 <!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[Project page]](https://flyingc2004.github.io/TouchMem/)
@@ -4143,6 +4170,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[Project page]](https://acerobotics2025.github.io/ACE-CaP/)
   > Refines robot programs with requested demonstrations and on-demand simulation.<br>
   > 🦾 **Real** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40749"></a>`2026.11` **[Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749)** [[Project page]](https://aigeeksgroup.github.io/Code2RSI/) [[Code]](https://github.com/AIGeeksGroup/Code2RSI)
+  > Repairs executable simulation programs and retains successful construction routines.<br>
+  > 🖥️ **Sim** Blender + PyBullet (Franka Panda)
 
 <!-- mmac-record: {"id": "reading:lance-martin-anthropic-the-components-of-agent-memory", "scope": "Reading", "primary": "3.5", "stage": 3, "type": "reading"} -->
 
@@ -4172,6 +4205,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2611-11509"></a>`2026.11` **[Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)**
   > Rewrites textual working memory from training episodes before freezing it for deployment.<br>
   > 🖥️ **Sim** Isaac Sim (ARX Lift 2, ARX X5)
+
+<!-- mmac-record: {"id": "2611.37676", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-37676"></a>`2026.11` **[Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)**
+  > Uses adversarial scenes and cooperative task curricula to refine executable robot policies.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim · 🦾 **Real** Franka Panda
 
 <!-- mmac-record: {"id": "2611.12885", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

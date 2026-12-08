@@ -374,6 +374,18 @@ runs:
     Stage 3 guides. Coverage remains partial: the replacement scan for the missed Monday 30-day arXiv API sweep stopped
     at timeouts, throttling or transport errors. The December 8 HF batch was unavailable at recheck. Some earlier HF
     dates, official/X sources, deferred and queued full-text reviews remain open.'
+- date: '2026-12-08'
+  trigger: sweep
+  covered: 'Manual follow-up to the December 8 morning report: paginated official arXiv OAI-PMH arXivRaw records for
+    November 7–December 7 by metadata modification date across cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL, cs.SE, cs.HC
+    and cs.MM. All nine sets reached their final page: 24,459 unique records, including 3,088 in cs.RO. Indexed titles,
+    abstracts and version history, and screened for visual code artifacts, model orchestration and capability, embodied
+    harnesses and benchmark/transfer evidence. Reviewed selected full texts and recent references. Paginated all 48
+    December 8 HF Daily Papers entries and checked the December 7 batch delta (now 54 entries).'
+  note: Added six papers and one resource; queued 39 leads. The 1,413 broad retrieval hits were an initial screen, with
+    selected full-text reviews. OAI metadata dates differ from announcement or version dates. Empty exact-date HF responses
+    remain unresolved, including December 5 and 6. RoboSimReady remains in the queue for evidence-aware routing in simulator
+    evaluation.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -5227,8 +5239,14 @@ candidates:
   url: https://arxiv.org/abs/2611.37676
   found: '2026-12-01'
   via: cs.AI-new.raw November 30 observed listing
-  decision: pending
-  note: Inspect full paper and execution evidence before deciding scope.
+  decision: added
+  note: A curriculum agent proposes scene variations; the policy agent revises executable code from simulation outcomes
+    and RGB evidence. Frozen policy trials separately establish hardware transfer.
+  decided: '2026-12-08'
+  precedent:
+  - '2606.19419'
+  - '2609.37359'
+  - '2611.09030'
 - id: '2611.37941'
   title: 'COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields'
   url: https://arxiv.org/abs/2611.37941
@@ -6491,8 +6509,14 @@ candidates:
   url: https://arxiv.org/abs/2612.02290
   found: '2026-12-03'
   via: December 2 arXiv cs.AI announcement or cross-list
-  decision: pending
-  note: Failure rollouts and reusable skills; distinguish real from simulated evidence
+  decision: added
+  note: Controller mutations use development traces and image evidence. Matched evaluation controls whether a patch
+    is retained.
+  decided: '2026-12-08'
+  precedent:
+  - '2609.31760'
+  - '2606.19419'
+  - '2610.20474'
 - id: '2612.02446'
   title: 'WASD: Writing Agents Steer Dreams'
   url: https://arxiv.org/abs/2612.02446
@@ -7971,3 +7995,338 @@ candidates:
   via: Citation chase from 2612.07934
   decision: pending
   note: Check reusable action tokenizer artifacts and robot-embodiment support.
+- id: '2612.11037'
+  title: 'PaperAvocado: Text-to-SVG Generation for Academic Illustrations'
+  url: https://arxiv.org/abs/2612.11037
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; arXiv full text
+  decision: added
+  decided: '2026-12-08'
+  precedent:
+  - '2603.09312'
+  - '2607.27699'
+  note: Visual preference trains the generator, while inference emits a single SVG program.
+- id: '2612.06486'
+  title: 'MemCWM: Memory for Revisits in Code World Models'
+  url: https://arxiv.org/abs/2612.06486
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; arXiv full text
+  decision: added
+  decided: '2026-12-08'
+  precedent:
+  - '2610.36371'
+  - '2611.02341'
+  note: Proxy-based appearance memory changes renderer references under fixed world code.
+- id: '2612.05429'
+  title: 'Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming'
+  url: https://arxiv.org/abs/2612.05429
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; arXiv full text
+  decision: added
+  decided: '2026-12-08'
+  precedent:
+  - res:bernini
+  - res:omnishowcase-omnidirectional-subject-consistent-video-generation-from-multi-view-images
+  note: Official inference code and weights cover Avatar/Editing; the paper separately describes Game.
+- id: '2612.01225'
+  title: 'SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation'
+  url: https://arxiv.org/abs/2612.01225
+  found: '2026-12-08'
+  via: arXiv OAI-PMH backfill; original full text
+  decision: added
+  decided: '2026-12-08'
+  precedent:
+  - '2610.12369'
+  - '2608.16978'
+  - '2612.07934'
+  note: Receipts and fresh observations constrain executable policy recovery. The reported hardware pilot omits the
+    receipt mechanism and uses human input in pre-evaluation refinement.
+- id: '2611.40749'
+  title: 'Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models'
+  url: https://arxiv.org/abs/2611.40749
+  found: '2026-12-08'
+  via: arXiv OAI-PMH backfill; original full text
+  decision: added
+  decided: '2026-12-08'
+  precedent:
+  - '2609.35432'
+  - '2611.36808'
+  - '2610.18867'
+  note: Two nested loops repair the current world program and retain validated changes to construction skills. Includes
+    a separate simulation-construction role.
+- id: '2612.11222'
+  title: 'Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds'
+  url: https://arxiv.org/abs/2612.11222
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify what street scene states are programmable and what the downloadable representation contains.
+- id: '2612.11007'
+  title: 'ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer'
+  url: https://arxiv.org/abs/2612.11007
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify cross-embodiment transfer mechanism and any reusable data or action interface.
+- id: '2612.07585'
+  title: 'UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes'
+  url: https://arxiv.org/abs/2612.07585
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify composable Gaussian scene representation, executable interface and released artifacts.
+- id: '2612.10531'
+  title: 'Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation'
+  url: https://arxiv.org/abs/2612.10531
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Inspect the motion plan passed to the video renderer, including how edits are represented.
+- id: '2612.07983'
+  title: 'ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene
+    Reconstruction'
+  url: https://arxiv.org/abs/2612.07983
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify physically stable scene reconstruction artifacts and independent physical checks.
+- id: '2612.11709'
+  title: 'WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild'
+  url: https://arxiv.org/abs/2612.11709
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify the reusable 3D grounding model interface and release.
+- id: '2612.10424'
+  title: 'ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration'
+  url: https://arxiv.org/abs/2612.10424
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Inspect the tools, actual observations and generated artifacts of the multimodal agent.
+- id: '2612.11034'
+  title: 'VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image'
+  url: https://arxiv.org/abs/2612.11034
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check which visual and physical feedback shapes the generated scene, and inspect the implementation.
+- id: '2612.11071'
+  title: 'LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and
+    World Interaction'
+  url: https://arxiv.org/abs/2612.11071
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify the director's code, input observations and released video orchestration components.
+- id: '2612.09018'
+  title: 'SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning'
+  url: https://arxiv.org/abs/2612.09018
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check whether the task graph is executable and updated from multimodal evidence.
+- id: '2612.07980'
+  title: 'AOPSI: Assisted On-Policy Self-Improvement for World Action Models'
+  url: https://arxiv.org/abs/2612.07980
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check the policy correction loop and open world-action model artifacts.
+- id: '2612.10944'
+  title: 'JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control'
+  url: https://arxiv.org/abs/2612.10944
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Verify the reusable action predictor and reported robot deployment protocol.
+- id: '2612.11602'
+  title: 'MIRAGE: Unlocking Proactive Video Understanding from Image Streams'
+  url: https://arxiv.org/abs/2612.11602
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check the observation/response interface and potential reusable verification role.
+- id: '2612.11702'
+  title: 'WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling'
+  url: https://arxiv.org/abs/2612.11702
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check public data access and the proxy-to-render correspondence and modalities.
+- id: '2612.10066'
+  title: 'MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation'
+  url: https://arxiv.org/abs/2612.10066
+  found: '2026-12-08'
+  via: HF Daily Papers, 2026-12-08; title and abstract
+  decision: pending
+  note: Check reusable controllable video generation capability and released interfaces.
+- id: '2612.07612'
+  title: 'BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance'
+  url: https://arxiv.org/abs/2612.07612
+  found: '2026-12-08'
+  via: HF Daily Papers, revised 2026-12-07 batch; title and abstract
+  decision: pending
+  note: Check the release and applicability of the proactive streaming video response controller.
+- id: '2611.36206'
+  title: 'ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes'
+  url: https://arxiv.org/abs/2611.36206
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify editable Blender reconstruction benchmark and per-configuration render feedback.
+- id: '2612.07009'
+  title: 'Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds'
+  url: https://arxiv.org/abs/2612.07009
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify code or geometry scaffolds, appearance memory and persistent interaction interface.
+- id: '2612.06860'
+  title: 'SpecMotion: Toward Open-Ended Robot Motion Control'
+  url: https://arxiv.org/abs/2612.06860
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check executable motion interface and what the policy receives and returns.
+- id: '2611.12557'
+  title: 'WanderBench: Can World Models Explore Dynamic Worlds from Video?'
+  url: https://arxiv.org/abs/2611.12557
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify the world-model exploration benchmark and its underlying observation and action protocol.
+- id: '2611.21782'
+  title: 'Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models'
+  url: https://arxiv.org/abs/2611.21782
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check camera-state errors and the interactive-video evaluation protocol.
+- id: '2612.00978'
+  title: 'Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents'
+  url: https://arxiv.org/abs/2612.00978
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify released world-action checkpoints and same-episode feedback used by the agent.
+- id: '2612.06940'
+  title: Code-As-Policy Towards Agentic Generative Intelligence
+  url: https://arxiv.org/abs/2612.06940
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Review executable policy examples and distinguish position-paper proposals from validated methods.
+- id: '2611.13034'
+  title: 'RoboACE: Adversarial Co-Evolution for Robot Self-Improvement'
+  url: https://arxiv.org/abs/2611.13034
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check which agent proposes perturbations and what execution feedback changes.
+- id: '2611.30195'
+  title: 'Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action
+    Models'
+  url: https://arxiv.org/abs/2611.30195
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check measured runtime savings together with robot task outcomes.
+- id: '2611.32445'
+  title: 'A Mesh to Remember: Persistent Appearance for Interactive Video Worlds'
+  url: https://arxiv.org/abs/2611.32445
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify scene persistence and rendered-view feedback for an interactive video world.
+- id: '2611.39179'
+  title: 'RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts'
+  url: https://arxiv.org/abs/2611.39179
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check runtime memory interface, recovery behavior and physical evidence.
+- id: '2611.40848'
+  title: 'ClayBench: Evaluating Text-to-Clay-to-Video Generation'
+  url: https://arxiv.org/abs/2611.40848
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check the text-to-proxy-to-video benchmark and how it scores executable structure.
+- id: '2611.41277'
+  title: 'Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds'
+  url: https://arxiv.org/abs/2611.41277
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify the rendered proxy interface and reusable neural renderer artifacts.
+- id: '2611.34237'
+  title: 'VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation'
+  url: https://arxiv.org/abs/2611.34237
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check the render and verification path in generated motion graphics.
+- id: '2611.37090'
+  title: 'FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation'
+  url: https://arxiv.org/abs/2611.37090
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check what the evolving video harness changes and how it is independently evaluated.
+- id: '2611.38151'
+  title: 'VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation'
+  url: https://arxiv.org/abs/2611.38151
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check whether verifiable code-to-video repairs transfer across tasks.
+- id: '2611.38699'
+  title: 'DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models'
+  url: https://arxiv.org/abs/2611.38699
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check fine-grained robot world-model control and interaction-fidelity evaluation.
+- id: '2611.40568'
+  title: 'LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics'
+  url: https://arxiv.org/abs/2611.40568
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check real laboratory hardware scope and how execution evidence is used to revise the harness.
+- id: '2612.01851'
+  title: 'SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows'
+  url: https://arxiv.org/abs/2612.01851
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check scientific benchmark task contracts and independent scoring.
+- id: '2612.02018'
+  title: 'PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization'
+  url: https://arxiv.org/abs/2612.02018
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Verify 3D previs artifacts, video benchmarks and evaluation roles.
+- id: '2612.04169'
+  title: 'DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory'
+  url: https://arxiv.org/abs/2612.04169
+  found: '2026-12-08'
+  via: arXiv OAI-PMH metadata backfill, 2026-11-07 to 2026-12-07; title and abstract
+  decision: pending
+  note: Check programmable traffic-scene state and instance appearance memory.
+- id: '2611.28878'
+  title: Eidetic Code World Model
+  url: https://arxiv.org/abs/2611.28878
+  found: '2026-12-08'
+  via: Citation chase from MemCWM; cross-checked against arXiv metadata
+  decision: pending
+  note: Review persistent appearance memory and code-world rendering mechanism.
+- id: '2611.25838'
+  title: 'ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds'
+  url: https://arxiv.org/abs/2611.25838
+  found: '2026-12-08'
+  via: Citation chase from MemCWM and Vidu S3; cross-checked against arXiv metadata
+  decision: pending
+  note: Verify dynamic-context video rendering and degree of artifact release.

@@ -19586,3 +19586,169 @@
   sources:
   - https://arxiv.org/abs/2612.07934
   - https://cleo.blog/
+- id: '2612.11037'
+  title: 'PaperAvocado: Text-to-SVG Generation for Academic Illustrations'
+  url: https://arxiv.org/abs/2612.11037
+  date: '2026.12'
+  section: '1.3'
+  sub: method
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Compiles hierarchical diagram descriptions to editable SVG in one pass using visual preference feedback during
+      training.
+    zh: 训练时用渲染图的视觉偏好优化模型，推理时一次生成可编译为可编辑 SVG 的层级图示。
+    ja: 学習時にレンダリング画像への選好を使い、生成時は編集可能な SVG に変換できる階層的な図を一度で出力する。
+  verification:
+    en: '§§3.1–3.3, Table 6: a deterministic compiler resolves symbolic ports and emits SVG; a frozen visual judge compares
+      rendered training samples with references. The deployed generator runs in a single pass.'
+    zh: §§3.1–3.3、表 6：编译器解析符号连接点并输出 SVG，冻结的视觉评判模型在训练中比较渲染图与参考图；部署时只生成一次。
+  sources:
+  - https://arxiv.org/abs/2612.11037
+- id: '2612.06486'
+  title: 'MemCWM: Memory for Revisits in Code World Models'
+  url: https://arxiv.org/abs/2612.06486
+  date: '2026.12'
+  section: '2.4'
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Uses depth and camera poses from a code world to reproject earlier generated colors into the video renderer
+      when revisiting surfaces.
+    zh: 利用代码世界提供的深度和相机位姿，把先前生成的颜色重投影给视频渲染器，以保持重访表面的外观。
+    ja: コードで構成された世界の深度とカメラ姿勢を使い、再訪した面の色を過去の生成画像から再投影して動画レンダラーに渡す。
+  verification:
+    en: '§§3.2–3.4: visibility-tested surface colors from generated keyframes enter the existing reference channel;
+      a revisit gate limits their use. §4.1 separates consistency and reference fidelity.'
+    zh: §§3.2–3.4：用生成关键帧中通过可见性检查的表面颜色填入既有参考输入，并用重访条件控制触发；§4.1 区分重访一致性和相对真实参考的保真度。
+  sources:
+  - https://arxiv.org/abs/2612.06486
+  - https://leduy99.github.io/MemCWM/
+- id: '2612.05429'
+  title: 'Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming'
+  url: https://arxiv.org/abs/2612.05429
+  date: '2026.12'
+  section: '2.2'
+  sub: models
+  scope: resource
+  type: resource
+  tldr:
+    en: Streams interactive avatars and live video edits; the technical report also describes a neural renderer for
+      code-driven gameplay.
+    zh: 提供实时交互角色与视频编辑模型，并在技术报告中展示如何给代码驱动的游戏画面做神经渲染。
+    ja: 対話型アバターとライブ映像編集をストリーミングで実行し、技術報告ではコードで動くゲーム画面向けのニューラル描画も紹介する。
+  verification:
+    en: Official public code and weights cover Avatar and Editing. The Game experiment (§§4, 6.4) evaluates rendered
+      clips from low-fidelity gameplay and style references; the release does not establish availability of the Game
+      model.
+    zh: 官方代码与权重覆盖 Avatar 和 Editing。Game 实验（§§4、6.4）评价由低保真游戏画面和风格参考生成的片段，公开发布未核实含 Game 模型。
+  sources:
+  - https://arxiv.org/abs/2612.05429
+  - https://github.com/shengshu-ai/Vidu-S3
+  - https://huggingface.co/GensPI/Vidu-S3
+  - https://vidu.com/vidu-stream
+- id: '2611.37676'
+  title: Structuring Robotic Harnesses Through Adversarial and Collaborative Play
+  url: https://arxiv.org/abs/2611.37676
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  scope: core
+  type: paper
+  tldr:
+    en: Uses adversarial scenes and cooperative task curricula to refine executable robot policies.
+    zh: 用对抗场景和协作任务课程迭代可执行的机器人策略。
+    ja: 対抗的な場面と協調的な課題のカリキュラムで、実行可能なロボット方策を改善する。
+  verification:
+    en: '§§3.1–3.3: Alice selects scene perturbations or related tasks; Bob executes and revises code policies using
+      recorded visual observations and failure traces. §4.5/Table 5 transfers policies frozen after simulated refinement
+      to separate Franka Panda trials.'
+    zh: §§3.1–3.3：Alice 选择场景扰动或相关任务，Bob 执行代码策略，结合视觉观测和失败轨迹修订。§4.5、表 5 将仿真中修订后冻结的策略迁移到独立的 Franka Panda 实机试验。
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+    - Isaac Sim
+    real_robots:
+    - Franka Panda
+  sources:
+  - https://arxiv.org/abs/2611.37676
+- id: '2612.01225'
+  title: 'SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation'
+  url: https://arxiv.org/abs/2612.01225
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  scope: core
+  type: paper
+  tldr:
+    en: Uses verified stage handoffs to replan robot code policies from partial progress.
+    zh: 用经验证的阶段交接，从已完成的状态续跑和重规划机器人代码策略。
+    ja: 検証済みの工程引き継ぎを使い、進行済みのロボット作業を再開してコード方策を組み直す。
+  verification:
+    en: '§§3.2–3.4 and 4.1–4.3: executable policies run in RoboDojo with RGB and proprioception; fresh observations
+      and typed receipts constrain replanning from retained state. §4.4/Table 4 reports a separate Cobot Magic setup
+      with human-assisted pre-evaluation refinement and no typed receipts during physical execution.'
+    zh: §§3.2–3.4、4.1–4.3：可执行策略在 RoboDojo 中使用 RGB 与本体状态，遇阻后根据新观测及结构化回执从保留状态重规划。§4.4、表 4 单列 Cobot Magic 实验，评测前有人辅助修订，实机执行未启用结构化回执。
+  setup:
+    engines:
+    - Isaac Sim
+    real_robots:
+    - Cobot Magic
+  sources:
+  - https://arxiv.org/abs/2612.01225
+- id: '2611.40749'
+  title: 'Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models'
+  url: https://arxiv.org/abs/2611.40749
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  scope: core
+  type: paper
+  see_also:
+  - '3.2'
+  tldr:
+    en: Repairs executable simulation programs and retains successful construction routines.
+    zh: 修订可执行仿真程序，并保留成功的构建流程供后续复用。
+    ja: 実行可能なシミュレーションを修正し、成功した構築手順を再利用できる形で残す。
+  verification:
+    en: '§§3.1–3.3 and Appendix A: a coding agent runs world programs, reviews render and simulator traces, repairs
+      geometry, dynamics or control, then reruns. An outer loop retains repeatedly verified edits to modeling guidance
+      and tool routines.'
+    zh: §§3.1–3.3、附录 A：编码 Agent 执行世界程序，查看渲染和仿真轨迹，修订几何、动力学或控制后重跑；外层循环保留经复验的建模指引和工具流程。
+  setup:
+    engines:
+    - Blender
+    - PyBullet
+    sim_robots:
+    - Franka Panda
+  sources:
+  - https://arxiv.org/abs/2611.40749
+  - https://aigeeksgroup.github.io/Code2RSI/
+  - https://github.com/AIGeeksGroup/Code2RSI
+- id: '2612.02290'
+  title: 'GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real
+    Robots'
+  url: https://arxiv.org/abs/2612.02290
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  scope: core
+  type: paper
+  tldr:
+    en: Revises robot controller code from failed rollouts and archives verified skills.
+    zh: 根据失败轨迹迭代机器人控制代码，并归档验证过的技能。
+    ja: 失敗軌跡をもとにロボットの制御コードを直し、検証済みのスキルを蓄積する。
+  verification:
+    en: '§§3.3–3.4 and Fig. 5: a coding agent reads rollout evidence and patches controller source; a smoke-detector
+      example uses head and wrist views to diagnose mounting failures before testing a revised stance on matched layouts.
+      The paper reports separate simulated and physical studies.'
+    zh: §§3.3–3.4、图 5：编码 Agent 阅读轨迹证据并修改控制源码；烟雾报警器案例使用头部和腕部相机画面定位安装失败，在匹配布局上测试更换站位的版本。仿真和实机研究分开报告。
+  setup:
+    engines:
+    - Isaac Sim
+    - MuJoCo
+    real_robots:
+    - AgileX Cobot Magic
+  sources:
+  - https://arxiv.org/abs/2612.02290

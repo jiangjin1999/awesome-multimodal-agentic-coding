@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-823-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-830-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -48,16 +48,16 @@
 - [Stage 1 · 视觉作为反馈](#stage-1)
   - [1.1 网页、UI 与应用](#s1-1) (53)
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
-  - [1.3 图表、科学可视化与可编辑图形](#s1-3) (48)
+  - [1.3 图表、科学可视化与可编辑图形](#s1-3) (49)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (39)
   - [1.5 3D 与 CAD](#s1-5) (99)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
-  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (19)
+  - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (18)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (19)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
   - [2.6 动作模型 × 机器人操作](#s2-6) (25)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
@@ -65,7 +65,7 @@
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (98)
+  - [3.5 训练与能力提升](#s3-5) (102)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [3.7 效率与实时执行](#s3-7) (8)
@@ -474,6 +474,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 *常用执行环境:* [D3](https://d3js.org/) · [Mermaid](https://mermaid.js.org/) · [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) · [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) · [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG) · [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) · [WebGL](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) · [WebGPU](https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API) · [Vega-Lite](https://vega.github.io/vega-lite/) · [Plotly.js](https://plotly.com/javascript/) · [Graphviz](https://graphviz.org/documentation/) · [PlantUML](https://plantuml.com/) · [Typst](https://typst.app/docs/) · [TikZ](https://tikz.dev/)
 
 #### 方法
+
+<!-- mmac-record: {"id": "2612.11037", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11037"></a>`2026.12` **[PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037)**
+  > 训练时用渲染图的视觉偏好优化模型，推理时一次生成可编译为可编辑 SVG 的层级图示。
 
 <!-- mmac-record: {"id": "2611.10840", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -1980,6 +1985,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### 可调用模型
 
+<!-- mmac-record: {"id": "2612.05429", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-05429"></a>`2026.12` **[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://arxiv.org/abs/2612.05429)** [[代码]](https://github.com/shengshu-ai/Vidu-S3) [[模型]](https://huggingface.co/GensPI/Vidu-S3) [[项目页]](https://vidu.com/vidu-stream)
+  > 提供实时交互角色与视频编辑模型，并在技术报告中展示如何给代码驱动的游戏画面做神经渲染。
+
 <!-- mmac-record: {"id": "2611.37359", "scope": "Resource", "primary": "2.2", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2611-37359"></a>`2026.11` **[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359)** [[项目页]](https://dantargaryen.github.io/memorenderer-project-page/)
@@ -2100,6 +2110,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 <a id="s2-4"></a>
 
 ### 2.4 生成式世界模型 × 可交互环境
+
+<!-- mmac-record: {"id": "2612.06486", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-06486"></a>`2026.12` **[MemCWM: Memory for Revisits in Code World Models](https://arxiv.org/abs/2612.06486)** [[项目页]](https://leduy99.github.io/MemCWM/)
+  > 利用代码世界提供的深度和相机位姿，把先前生成的颜色重投影给视频渲染器，以保持重访表面的外观。
 
 <!-- mmac-record: {"id": "2611.02341", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
@@ -3617,7 +3632,7 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > CLI 与 Agent Skills 支持快速构建和检查 MuJoCo 场景。
 
-*另见:* [CoEnv](#paper-2604-05484)
+*另见:* [Code2RSI](#paper-2611-40749) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -3966,6 +3981,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[项目页]](https://cleo.blog/)
   > 构建仿真环境并训练机器人策略，再根据执行结果迭代两者。
 
+<!-- mmac-record: {"id": "2612.01225", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-01225"></a>`2026.12` **[SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)**
+  > 用经验证的阶段交接，从已完成的状态续跑和重规划机器人代码策略。<br>
+  > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Cobot Magic
+
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[项目页]](https://berkeleyautomation.github.io/flipanything/)
@@ -4127,6 +4148,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 经验、记忆与技能学习
 
+<!-- mmac-record: {"id": "2612.02290", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-02290"></a>`2026.12` **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
+  > 根据失败轨迹迭代机器人控制代码，并归档验证过的技能。<br>
+  > 🖥️ **仿真** Isaac Sim + MuJoCo · 🦾 **真机** AgileX Cobot Magic
+
 <!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[项目页]](https://flyingc2004.github.io/TouchMem/)
@@ -4143,6 +4170,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[项目页]](https://acerobotics2025.github.io/ACE-CaP/)
   > 按需请求示范和调用仿真，迭代改进可独立运行的机器人程序。<br>
   > 🦾 **真机** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-40749"></a>`2026.11` **[Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749)** [[项目页]](https://aigeeksgroup.github.io/Code2RSI/) [[代码]](https://github.com/AIGeeksGroup/Code2RSI)
+  > 修订可执行仿真程序，并保留成功的构建流程供后续复用。<br>
+  > 🖥️ **仿真** Blender + PyBullet（Franka Panda）
 
 <!-- mmac-record: {"id": "reading:lance-martin-anthropic-the-components-of-agent-memory", "scope": "Reading", "primary": "3.5", "stage": 3, "type": "reading"} -->
 
@@ -4172,6 +4205,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-11509"></a>`2026.11` **[Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents](https://arxiv.org/abs/2611.11509)**
   > 复盘训练回合并改写文字工作记忆，部署前冻结。<br>
   > 🖥️ **仿真** Isaac Sim（ARX Lift 2、ARX X5）
+
+<!-- mmac-record: {"id": "2611.37676", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-37676"></a>`2026.11` **[Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676)**
+  > 用对抗场景和协作任务课程迭代可执行的机器人策略。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim · 🦾 **真机** Franka Panda
 
 <!-- mmac-record: {"id": "2611.12885", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -13,7 +13,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-830-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-836-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--09-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -50,22 +50,22 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (49)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (39)
-  - [1.5 3D and CAD](#s1-5) (99)
+  - [1.5 3D and CAD](#s1-5) (100)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (10)
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
-  - [2.4 Generative world models × interactive environments](#s2-4) (19)
+  - [2.4 Generative world models × interactive environments](#s2-4) (20)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
   - [2.6 Action models × robot manipulation](#s2-6) (25)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (124)
+  - [3.1 Embodied harnesses](#s3-1) (126)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (29)
   - [3.4 Data](#s3-4) (15)
-  - [3.5 Training and capability improvement](#s3-5) (102)
+  - [3.5 Training and capability improvement](#s3-5) (104)
   - [3.6 Physical applications and experiments](#s3-6) (51)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [3.7 Efficiency and real-time execution](#s3-7) (8)
@@ -956,6 +956,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 *Common execution environments:* [Blender Python API](https://docs.blender.org/api/current/) · [OpenSCAD](https://openscad.org/documentation.html) · [Three.js](https://threejs.org/docs/) · [Babylon.js](https://doc.babylonjs.com/) · [React Three Fiber](https://r3f.docs.pmnd.rs/getting-started/introduction) · [CadQuery](https://cadquery.readthedocs.io/en/latest/) · [build123d](https://build123d.readthedocs.io/en/latest/) · [FreeCAD](https://wiki.freecad.org/Power_users_hub) · [Zoo/KCL](https://zoo.dev/docs/kcl)
 
 #### Methods
+
+<!-- mmac-record: {"id": "2612.10754", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-10754"></a>`2026.12` **[CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)**
+  > Generates editable CadQuery programs from text and multi-view images, then evaluates the executed geometry with rendered and geometric metrics.
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2126,6 +2131,11 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[Project page]](https://primebottech.github.io/PrimeSim-website) [[Code]](https://github.com/PrimebotTech/PrimeSim) [[Model]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > Uses an action-conditioned multiview video model as a closed-loop policy simulator and tests whether policy rankings and short-budget RL gains transfer back to the LIBERO physics simulator.
 
+<!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[Project page]](https://flip-test.github.io/)
+  > Tests whether video world models predict different futures when physical initial conditions cross a decisive boundary.
+
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-01215"></a>`2026.10` **[AutoGUIWorld: Image Generators as Visual World Models for GUI Agent](https://arxiv.org/abs/2610.01215)** [[Model]](https://huggingface.co/YangC777/AGW-35B)
@@ -2478,6 +2488,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Connects Qwen3.8-Flash-Next and GPT-6 Astra to shared perception and motion tools so agents can run geometric checks, inspect action outcomes, and adjust their next move.<br>
   > 🖥️ **Sim** Isaac Sim (ARX X5) · 🦾 **Real** ARX AC One
 
+<!-- mmac-record: {"id": "2611.21099", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21099"></a>`2026.11` **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099)** [[Project page]](https://showlab.github.io/ForceHarness/) [[Code]](https://github.com/showlab/ForceHarness) [[Dataset]](https://huggingface.co/datasets/Jack97/ForceHarness-Data)
+  > Gives frozen models callable force-control primitives and interpretable contact measurements for choosing the next manipulation action.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Lab (Franka Panda) · 🦾 **Real** Franka FR3
+
 <!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[Project page]](https://zihaolu001.github.io/oap-project/) [[Code]](https://github.com/ZihaoLu001/OaP)
@@ -2746,6 +2762,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[Project page]](https://odessey159.github.io/roboharness-zero/) [[Code]](https://github.com/polyadic-research/roboharness0)
   > Supervises frozen robot policies by monitoring progress, rephrasing stalled instructions and briefly taking over before handing control back.<br>
   > 🖥️ **Sim** MuJoCo
+
+<!-- mmac-record: {"id": "2611.19952", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19952"></a>`2026.11` **[CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation](https://arxiv.org/abs/2611.19952)**
+  > Learns when a human correction should change one robot decision or a broader placement rule while reusing frozen execution skills.<br>
+  > 🖥️ **Sim** MuJoCo (Franka Panda)
 
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3632,7 +3654,7 @@ All 68 works, step by step, including verification & revision and variant expans
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > A CLI and agent skills support rapid construction and inspection of MuJoCo scenes.
 
-*See also:* [Code2RSI](#paper-2611-40749) · [CoEnv](#paper-2604-05484)
+*See also:* [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -4507,11 +4529,23 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Repairs failed rollouts with code and distills successful continuations into VLAs.<br>
   > 🖥️ **Sim** MuJoCo
 
+<!-- mmac-record: {"id": "2611.19196", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
+  > Turns egocentric human recordings into simulation-verified humanoid training trajectories.<br>
+  > 🖥️ **Sim** MuJoCo · 🦾 **Real** Unitree G1
+
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
   > Learns shared skill definitions, guidance and VLA behavior from teacher–student interactions.<br>
   > 🖥️ **Sim** Isaac Sim
+
+<!-- mmac-record: {"id": "2611.19081", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19081"></a>`2026.11` **[RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081)**
+  > Generates recovery programs from failures to post-train robot policies.<br>
+  > 🖥️ **Sim** Isaac Sim + SAPIEN + MuJoCo
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -19752,3 +19752,147 @@
     - AgileX Cobot Magic
   sources:
   - https://arxiv.org/abs/2612.02290
+- id: '2611.19081'
+  title: 'RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution'
+  url: https://arxiv.org/abs/2611.19081
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Generates recovery programs from failures to post-train robot policies.
+    zh: 根据失败案例生成恢复程序，并用程序收集的纠正轨迹后训练机器人策略。
+    ja: 失敗事例から復旧プログラムを作り、収集した修正軌跡でロボット方策を追加学習する。
+  verification:
+    en: '§§3.1–3.3 and 4.1: the agent inspects failed simulator rollouts and writes finite-state detectors and recovery
+      programs; accepted recoveries supply policy-training data. The recorder includes camera images, but the named
+      offline detectors operate on recorded scene states.'
+    zh: §§3.1–3.3、4.1：Agent 检查仿真失败轨迹并编写有限状态检测器和恢复程序，通过验证的恢复轨迹用于策略训练。记录包含相机图像，文中所述离线检测器处理记录下来的场景状态。
+  setup:
+    engines:
+    - Isaac Sim
+    - SAPIEN
+    - MuJoCo
+  sources:
+  - https://arxiv.org/abs/2611.19081
+- id: '2611.19196'
+  title: 'Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations'
+  url: https://arxiv.org/abs/2611.19196
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  scope: adjacent
+  type: paper
+  see_also:
+  - '3.2'
+  tldr:
+    en: Turns egocentric human recordings into simulation-verified humanoid training trajectories.
+    zh: 将人类第一视角示范转成经仿真检验的人形机器人训练轨迹。
+    ja: 人の一人称視点の実演から、シミュレーションで検証した人型ロボットの学習軌跡を作る。
+  verification:
+    en: '§§III-A–E and IV: the pipeline reconstructs visual and collision assets, adapts human motion to the robot and
+      filters trajectories through contact and execution checks before VLA training. Separate hardware trials use Unitree
+      G1.'
+    zh: §§III-A–E、IV：重建外观和碰撞资产，将人类动作适配到机器人，用接触和执行检查筛选轨迹，再训练 VLA。实机试验使用 Unitree G1。
+  setup:
+    engines:
+    - MuJoCo
+    real_robots:
+    - Unitree G1
+  sources:
+  - https://arxiv.org/abs/2611.19196
+- id: '2611.19952'
+  title: 'CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation'
+  url: https://arxiv.org/abs/2611.19952
+  date: '2026.11'
+  section: '3.1'
+  sub: delegation
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Learns when a human correction should change one robot decision or a broader placement rule while reusing frozen
+      execution skills.
+    zh: 判断人类纠正只适用于眼前情境，还是应推广成放置规则，同时复用已有执行技能。
+    ja: 固定した実行スキルを使いながら、人の訂正を目の前の判断に限るか、配置ルールとして広げるかを学ぶ。
+  verification:
+    en: '§§3–6 and Appendix A: a supervisor reads perceived facts and correction records, combines rules and memory,
+      and gates subsequent skill calls. Main studies test decisions; continuing-service experiments use a bounded simulator
+      setup.'
+    zh: §§3–6、附录 A：监督器读取感知事实与纠正记录，结合规则和记忆决定后续技能调用。主要研究检验决策，持续服务实验在受控仿真环境中运行。
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - Franka Panda
+  sources:
+  - https://arxiv.org/abs/2611.19952
+- id: '2611.21099'
+  title: 'ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models'
+  url: https://arxiv.org/abs/2611.21099
+  date: '2026.11'
+  section: '3.1'
+  sub: tools-interfaces
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Gives frozen models callable force-control primitives and interpretable contact measurements for choosing the
+      next manipulation action.
+    zh: 为冻结模型提供可调用的力控技能和可解释的接触测量，辅助选择下一步操作。
+    ja: 固定モデルに呼び出し可能な力制御スキルと解釈しやすい接触計測を与え、次の操作を選べるようにする。
+  verification:
+    en: '§§3.3–3.6 and 5: the controller closes the fast force loop; the model selects a tool from images, contact events
+      and physical estimates returned after execution. Main comparisons cover HiddenPhys, ForceBench and separate Franka
+      FR3 hardware tests.'
+    zh: §§3.3–3.6、5：低层控制器承担快速力反馈，模型根据图像、动作后返回的接触事件和物理量估计选择下一项工具。论文分别报告 HiddenPhys、ForceBench 与 Franka FR3 实机。
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Lab
+    sim_robots:
+    - Franka Panda
+    real_robots:
+    - Franka FR3
+  sources:
+  - https://arxiv.org/abs/2611.21099
+  - https://showlab.github.io/ForceHarness/
+  - https://github.com/showlab/ForceHarness
+  - https://huggingface.co/datasets/Jack97/ForceHarness-Data
+- id: '2611.19822'
+  title: 'The Flip Test: Video World Models Fail to Learn the World State'
+  url: https://arxiv.org/abs/2611.19822
+  date: '2026.11'
+  section: '2.4'
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Tests whether video world models predict different futures when physical initial conditions cross a decisive
+      boundary.
+    zh: 用跨越物理临界条件的对照图像，检验视频世界模型是否随初始状态变化预测不同结果。
+    ja: 物理的な境界の前後にある初期画像を比べ、動画世界モデルの予測がそれに応じて変わるかを検証する。
+  verification:
+    en: '§§3–5: uses minimal pairs, matched controls and dense sweeps; contrasts video forecasts with a VLM and an image-measuring
+      coding agent. The benchmark assesses predictions rather than a deployed control loop.'
+    zh: §§3–5：使用最小对照组、匹配控制组和连续扫描，对比视频预测、视觉语言模型及测量图像的编码 Agent；评测对象是预测结果。
+  sources:
+  - https://arxiv.org/abs/2611.19822
+  - https://flip-test.github.io/
+- id: '2612.10754'
+  title: 'CADeau: Multimodal Generation of CAD Models from Text and Images'
+  url: https://arxiv.org/abs/2612.10754
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Generates editable CadQuery programs from text and multi-view images, then evaluates the executed geometry with
+      rendered and geometric metrics.
+    zh: 根据文本和多视图图像生成可编辑的 CadQuery 程序，并用渲染和几何指标评估执行结果。
+    ja: テキストと複数視点の画像から編集可能な CadQuery プログラムを作り、実行後の形状を描画指標と幾何指標で評価する。
+  verification:
+    en: 'Method and Results: the model emits CAD code from text or multi-view RGB; execution and rendered comparisons
+      provide evaluation evidence. The paper does not describe test-time visual repair.'
+    zh: 方法与结果：模型由文本或多视图 RGB 生成 CAD 代码，执行与渲染比较用于评测。论文未描述推理时的视觉修订。
+  sources:
+  - https://arxiv.org/abs/2612.10754

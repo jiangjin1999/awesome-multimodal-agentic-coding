@@ -386,6 +386,18 @@ runs:
     selected full-text reviews. OAI metadata dates differ from announcement or version dates. Empty exact-date HF responses
     remain unresolved, including December 5 and 6. RoboSimReady remains in the queue for evidence-aware routing in simulator
     evaluation.
+- date: '2026-12-09'
+  trigger: sweep
+  covered: Searched the November 25–December 9 overlap using the verified previous OAI snapshot through December 7 and
+    the complete December 8–9 OAI-PMH delta in nine categories (2,697 new metadata-window records after deduplication);
+    OAI dates are metadata modifications. Screened nine arXiv announcement/recent listings including the 335 cs.RO new,
+    cross-listed and replacement titles of December 8. Read the 26 titles appended to HF Daily Papers December 8 (74
+    total), checked issues, benchmark feeds, three awesome lists, Tripo and official projects. Reviewed selected pending
+    and new full texts and their citations.
+  note: Added six papers in feedback-driven robot policies, robot harnesses, video world model evaluation and CAD generation;
+    queued 33 leads. The December 9 HF batch was unavailable when rechecked; older empty dates and official project/X
+    evidence remain incomplete. Selected deferred candidates were revisited; open proposals and benchmark inputs still
+    require follow-up. HiddenPhys is available in ForceHarness and is not a separate paper.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1142,36 +1154,61 @@ candidates:
   url: https://arxiv.org/abs/2611.19081
   found: '2026-11-18'
   via: arXiv cs.RO new listing, 2026-11-17 batch
-  decision: pending
-  note: Check the division of feedback between the agent and learned policy.
+  decision: added
+  note: Executable failure programs collect corrective demonstrations for successive VLA post-training rounds. The named
+    offline detectors process scene states and direct camera-based code repair was not verified.
+  decided: '2026-12-09'
+  precedent:
+  - '2611.17394'
+  - '2611.18176'
 - id: '2611.19196'
   title: 'Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations'
   url: https://arxiv.org/abs/2611.19196
   found: '2026-11-18'
   via: arXiv cs.RO new listing, 2026-11-17 batch
-  decision: pending
-  note: Check the agent-generated simulation artifact and its downstream humanoid policy evidence.
+  decision: added
+  note: Simulation reconstruction and validated trajectory generation serve humanoid policy training. The paper evaluates
+    the resulting policy separately on Unitree G1; the project link returned 404.
+  decided: '2026-12-09'
+  precedent:
+  - '2610.35817'
+  - '2611.17394'
 - id: '2611.19952'
   title: 'CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation'
   url: https://arxiv.org/abs/2611.19952
   found: '2026-11-18'
   via: arXiv cs.RO new listing, 2026-11-17 batch
-  decision: pending
-  note: Check the harness interface and what changes after execution feedback.
+  decision: added
+  note: The supervisor learns the reach of a requirement from corrections and uses fixed skills, with an evaluation
+    of continuing simulated service. The linked repository currently contains a README only.
+  decided: '2026-12-09'
+  precedent:
+  - '2610.21453'
+  - '2611.30550'
 - id: '2611.21099'
   title: 'ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models'
   url: https://arxiv.org/abs/2611.21099
   found: '2026-11-18'
   via: arXiv cs.RO new listing, 2026-11-17 batch
-  decision: pending
-  note: Check force observations and which subsequent action uses them.
+  decision: added
+  note: A force interface changes the next runtime tool choice and exposes physical estimates. Turn-by-turn assignment
+    is tool invocation; the code-as-policy condition is a separate comparison.
+  decided: '2026-12-09'
+  precedent:
+  - '2611.29377'
+  - '2609.29389'
 - id: '2611.19822'
   title: 'The Flip Test: Video World Models Fail to Learn the World State'
   url: https://arxiv.org/abs/2611.19822
   found: '2026-11-18'
   via: arXiv cs.RO new listing, 2026-11-17 batch
-  decision: pending
-  note: Check which state properties the video-world-model evaluation verifies.
+  decision: added
+  note: Counterfactual minimal pairs diagnose world-model predictions. The image-measuring code agent is a benchmark
+    comparison.
+  decided: '2026-12-09'
+  precedent:
+  - '2604.21686'
+  - '2610.36371'
 - id: '2611.20792'
   title: 'TRR: A Thermal Interaction Engine for Robot Simulation and RGBT Data Generation'
   url: https://arxiv.org/abs/2611.20792
@@ -8330,3 +8367,247 @@ candidates:
   via: Citation chase from MemCWM and Vidu S3; cross-checked against arXiv metadata
   decision: pending
   note: Verify dynamic-context video rendering and degree of artifact release.
+- id: '2612.10754'
+  title: 'CADeau: Multimodal Generation of CAD Models from Text and Images'
+  url: https://arxiv.org/abs/2612.10754
+  found: '2026-12-09'
+  via: December 8 arXiv cs.CV and CAD discovery; full text
+  decision: added
+  decided: '2026-12-09'
+  precedent:
+  - '2609.34494'
+  - '2608.05714'
+  note: Evaluates rendered, executable CAD generation from visual input. Rendering is for evaluation rather than test-time
+    repair; the full implementation and data are announced for publication.
+- id: '2612.08678'
+  title: 'Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic
+    Monocular Real2Sim'
+  url: https://arxiv.org/abs/2612.08678
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check whether simulation and visual verification change successive reconstruction programs.
+- id: '2612.11024'
+  title: 'R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents'
+  url: https://arxiv.org/abs/2612.11024
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify high-level agent and policy roles, revisions, and hardware results.
+- id: '2612.11069'
+  title: 'RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play'
+  url: https://arxiv.org/abs/2612.11069
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check tasks and releases for comparison of robot world models.
+- id: '2612.11103'
+  title: 'RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design'
+  url: https://arxiv.org/abs/2612.11103
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check chip/harness co-design by both latency and task completion.
+- id: '2612.11498'
+  title: 'Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World'
+  url: https://arxiv.org/abs/2612.11498
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check paired sim and real test conditions and release status.
+- id: '2612.08560'
+  title: 'RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models'
+  url: https://arxiv.org/abs/2612.08560
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check metric-constrained interaction and the executable scoring protocol.
+- id: '2612.08581'
+  title: 'EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation'
+  url: https://arxiv.org/abs/2612.08581
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify edge latency, measured task performance and model availability.
+- id: '2612.08422'
+  title: 'A Twin Knows What Pixels Don''t: Video Generators as Physically Grounded Robot World Models'
+  url: https://arxiv.org/abs/2612.08422
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify physically grounded video forecasting and how the executable environment is controlled.
+- id: '2612.08756'
+  title: 'SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies'
+  url: https://arxiv.org/abs/2612.08756
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Determine how failed outcomes revise the deployment-time controller.
+- id: '2612.08766'
+  title: 'Social Harness: Continual Self-Improvement for Robot Social Intelligence'
+  url: https://arxiv.org/abs/2612.08766
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check embodied perception and which changes are validated across robot interactions.
+- id: '2612.08837'
+  title: 'RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice'
+  url: https://arxiv.org/abs/2612.08837
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check scene observations, activities and reusable skills from robot practice.
+- id: '2612.08887'
+  title: 'DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?'
+  url: https://arxiv.org/abs/2612.08887
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Review changes to the demonstration under comparison and the robot evaluation.
+- id: '2612.09158'
+  title: 'SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models'
+  url: https://arxiv.org/abs/2612.09158
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check state-triggered replanning and execution observations.
+- id: '2612.09378'
+  title: 'Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2612.09378
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check spatial benchmark task contracts and whether a reproducible harness is released.
+- id: '2612.09980'
+  title: 'RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench'
+  url: https://arxiv.org/abs/2612.09980
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check paired simulation/hardware conditions and simulator validation.
+- id: '2612.10228'
+  title: 'Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation'
+  url: https://arxiv.org/abs/2612.10228
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Distinguish gaming-derived policy adaptation from autonomous physical feedback.
+- id: '2612.10255'
+  title: Fitting Execution Length to Inference Time for Asynchronous Visuomotor Policies
+  url: https://arxiv.org/abs/2612.10255
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check timing and success jointly for asynchronous execution.
+- id: '2612.10326'
+  title: 'From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model'
+  url: https://arxiv.org/abs/2612.10326
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Inspect how edited executable rules affect video generation.
+- id: '2612.10332'
+  title: 'Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding'
+  url: https://arxiv.org/abs/2612.10332
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check what the code agent sees after running corrective policies and how traces enter post-training.
+- id: '2612.10357'
+  title: 'CARIO: Coding Agents for Long-Horizon Mobile Manipulation'
+  url: https://arxiv.org/abs/2612.10357
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify program synthesis, physical observations and recovery during long-horizon mobile manipulation.
+- id: '2612.10458'
+  title: 'Patch, Don''t Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?'
+  url: https://arxiv.org/abs/2612.10458
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check whether model changes result from evaluated agent experiments.
+- id: '2612.10470'
+  title: 'RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation'
+  url: https://arxiv.org/abs/2612.10470
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check articulated assets, simulation verification and public code/data.
+- id: '2612.10501'
+  title: 'e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.10501
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check RUA evaluation, adaptation and release protocols.
+- id: '2612.10533'
+  title: 'ToaSt: Touch as a State for Agentic Robot Manipulation'
+  url: https://arxiv.org/abs/2612.10533
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify tactile observation and the actual action interface.
+- id: '2612.10606'
+  title: 'AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases'
+  url: https://arxiv.org/abs/2612.10606
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check executable skill synthesis and held-out dexterity evaluation.
+- id: '2612.10836'
+  title: 'AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation'
+  url: https://arxiv.org/abs/2612.10836
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify the articulated-asset creation interface and simulator-ready release.
+- id: '2612.11686'
+  title: 'WorldBind: Explicit Correspondence Makes 4D Composition Easy'
+  url: https://arxiv.org/abs/2612.11686
+  found: '2026-12-09'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check the reusable proxy-conditioned renderer, 4D state and actual release.
+- id: '2612.11710'
+  title: How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+  url: https://arxiv.org/abs/2612.11710
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check which judging signals are returned to the generator during test-time search.
+- id: '2612.10013'
+  title: 'RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning'
+  url: https://arxiv.org/abs/2612.10013
+  found: '2026-12-09'
+  via: December 8 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check reusable verification model and whether the reward is accessible at run time.
+- id: '2612.09474'
+  title: 'SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities'
+  url: https://arxiv.org/abs/2612.09474
+  found: '2026-12-09'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check reusable CAD parser outputs, code and data availability.
+- id: '2612.00307'
+  title: Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing
+  url: https://arxiv.org/abs/2612.00307
+  found: '2026-12-09'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Verify program-line visual attribution and whether it drives later source edits.
+- id: '2612.02078'
+  title: 'SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation'
+  url: https://arxiv.org/abs/2612.02078
+  found: '2026-12-09'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check physical speed/precision tradeoffs and actual release.
+- id: '2612.06201'
+  title: 'RealRecon: Learning 3D Reconstruction on Real-World Data'
+  url: https://arxiv.org/abs/2612.06201
+  found: '2026-12-09'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check representation, PBR material output and available implementation.

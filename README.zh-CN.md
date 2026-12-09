@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-830-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-836-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--09-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -50,22 +50,22 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (49)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (39)
-  - [1.5 3D 与 CAD](#s1-5) (99)
+  - [1.5 3D 与 CAD](#s1-5) (100)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (10)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (19)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (20)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
   - [2.6 动作模型 × 机器人操作](#s2-6) (25)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (124)
+  - [3.1 具身框架（Harness）](#s3-1) (126)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (29)
   - [3.4 数据](#s3-4) (15)
-  - [3.5 训练与能力提升](#s3-5) (102)
+  - [3.5 训练与能力提升](#s3-5) (104)
   - [3.6 物理应用与实验](#s3-6) (51)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [3.7 效率与实时执行](#s3-7) (8)
@@ -956,6 +956,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 *常用执行环境:* [Blender Python API](https://docs.blender.org/api/current/) · [OpenSCAD](https://openscad.org/documentation.html) · [Three.js](https://threejs.org/docs/) · [Babylon.js](https://doc.babylonjs.com/) · [React Three Fiber](https://r3f.docs.pmnd.rs/getting-started/introduction) · [CadQuery](https://cadquery.readthedocs.io/en/latest/) · [build123d](https://build123d.readthedocs.io/en/latest/) · [FreeCAD](https://wiki.freecad.org/Power_users_hub) · [Zoo/KCL](https://zoo.dev/docs/kcl)
 
 #### 方法
+
+<!-- mmac-record: {"id": "2612.10754", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-10754"></a>`2026.12` **[CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)**
+  > 根据文本和多视图图像生成可编辑的 CadQuery 程序，并用渲染和几何指标评估执行结果。
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2126,6 +2131,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[项目页]](https://primebottech.github.io/PrimeSim-website) [[代码]](https://github.com/PrimebotTech/PrimeSim) [[模型]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > 将动作条件多视角视频模型用作闭环策略仿真器，检验策略排序及短预算强化学习收益能否迁回 LIBERO 物理仿真器。
 
+<!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[项目页]](https://flip-test.github.io/)
+  > 用跨越物理临界条件的对照图像，检验视频世界模型是否随初始状态变化预测不同结果。
+
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-01215"></a>`2026.10` **[AutoGUIWorld: Image Generators as Visual World Models for GUI Agent](https://arxiv.org/abs/2610.01215)** [[模型]](https://huggingface.co/YangC777/AGW-35B)
@@ -2478,6 +2488,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 让 Qwen3.8-Flash-Next 和 GPT-6 Astra 通过统一接口调用感知与运动工具，运行几何检查，观察动作结果并调整下一步操作。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** ARX AC One
 
+<!-- mmac-record: {"id": "2611.21099", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21099"></a>`2026.11` **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099)** [[项目页]](https://showlab.github.io/ForceHarness/) [[代码]](https://github.com/showlab/ForceHarness) [[数据集]](https://huggingface.co/datasets/Jack97/ForceHarness-Data)
+  > 为冻结模型提供可调用的力控技能和可解释的接触测量，辅助选择下一步操作。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Lab（Franka Panda） · 🦾 **真机** Franka FR3
+
 <!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[项目页]](https://zihaolu001.github.io/oap-project/) [[代码]](https://github.com/ZihaoLu001/OaP)
@@ -2746,6 +2762,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[项目页]](https://odessey159.github.io/roboharness-zero/) [[代码]](https://github.com/polyadic-research/roboharness0)
   > 监测冻结策略的执行进展，停滞时先重写指令，必要时短暂接管，再把控制权交回策略。<br>
   > 🖥️ **仿真** MuJoCo
+
+<!-- mmac-record: {"id": "2611.19952", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19952"></a>`2026.11` **[CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation](https://arxiv.org/abs/2611.19952)**
+  > 判断人类纠正只适用于眼前情境，还是应推广成放置规则，同时复用已有执行技能。<br>
+  > 🖥️ **仿真** MuJoCo（Franka Panda）
 
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3632,7 +3654,7 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > CLI 与 Agent Skills 支持快速构建和检查 MuJoCo 场景。
 
-*另见:* [Code2RSI](#paper-2611-40749) · [CoEnv](#paper-2604-05484)
+*另见:* [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -4507,11 +4529,23 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 编程修复失败轨迹，并用成功续段后训练 VLA。<br>
   > 🖥️ **仿真** MuJoCo
 
+<!-- mmac-record: {"id": "2611.19196", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
+  > 将人类第一视角示范转成经仿真检验的人形机器人训练轨迹。<br>
+  > 🖥️ **仿真** MuJoCo · 🦾 **真机** Unitree G1
+
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
   > 从教师与学生的交互中改进共享技能定义、决策指导和 VLA 行为。<br>
   > 🖥️ **仿真** Isaac Sim
+
+<!-- mmac-record: {"id": "2611.19081", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19081"></a>`2026.11` **[RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081)**
+  > 根据失败案例生成恢复程序，并用程序收集的纠正轨迹后训练机器人策略。<br>
+  > 🖥️ **仿真** Isaac Sim + SAPIEN + MuJoCo
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

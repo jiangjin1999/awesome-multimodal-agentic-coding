@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-830-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--08-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-836-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--09-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -53,22 +53,22 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (49)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (39)
-  - [1.5 3D と CAD](#s1-5) (99)
+  - [1.5 3D と CAD](#s1-5) (100)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
-  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (19)
+  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (20)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
   - [2.6 行動モデル × ロボット操作](#s2-6) (25)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (124)
+  - [3.1 身体性ハーネス](#s3-1) (126)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (29)
   - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (102)
+  - [3.5 学習と能力向上](#s3-5) (104)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [3.7 効率とリアルタイム実行](#s3-7) (8)
@@ -959,6 +959,11 @@
 *主な実行環境:* [Blender Python API](https://docs.blender.org/api/current/) · [OpenSCAD](https://openscad.org/documentation.html) · [Three.js](https://threejs.org/docs/) · [Babylon.js](https://doc.babylonjs.com/) · [React Three Fiber](https://r3f.docs.pmnd.rs/getting-started/introduction) · [CadQuery](https://cadquery.readthedocs.io/en/latest/) · [build123d](https://build123d.readthedocs.io/en/latest/) · [FreeCAD](https://wiki.freecad.org/Power_users_hub) · [Zoo/KCL](https://zoo.dev/docs/kcl)
 
 #### 手法
+
+<!-- mmac-record: {"id": "2612.10754", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-10754"></a>`2026.12` **[CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)**
+  > テキストと複数視点の画像から編集可能な CadQuery プログラムを作り、実行後の形状を描画指標と幾何指標で評価する。
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2129,6 +2134,11 @@
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[プロジェクトページ]](https://primebottech.github.io/PrimeSim-website) [[コード]](https://github.com/PrimebotTech/PrimeSim) [[モデル]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > 行動条件付き多視点動画モデルを閉ループの方策シミュレータに使い、方策の順位と短い予算での強化学習の利得が LIBERO の物理シミュレータへ移るかを検査する。
 
+<!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[プロジェクトページ]](https://flip-test.github.io/)
+  > 物理的な境界の前後にある初期画像を比べ、動画世界モデルの予測がそれに応じて変わるかを検証する。
+
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-01215"></a>`2026.10` **[AutoGUIWorld: Image Generators as Visual World Models for GUI Agent](https://arxiv.org/abs/2610.01215)** [[モデル]](https://huggingface.co/YangC777/AGW-35B)
@@ -2481,6 +2491,12 @@
   > Qwen3.8-Flash-Next と GPT-6 Astra が統一インターフェースで知覚・運動ツールを呼び、幾何チェックと動作結果の観察から次の操作を調整する。<br>
   > 🖥️ **シミュレーション** Isaac Sim（ARX X5） · 🦾 **実機** ARX AC One
 
+<!-- mmac-record: {"id": "2611.21099", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21099"></a>`2026.11` **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099)** [[プロジェクトページ]](https://showlab.github.io/ForceHarness/) [[コード]](https://github.com/showlab/ForceHarness) [[データセット]](https://huggingface.co/datasets/Jack97/ForceHarness-Data)
+  > 固定モデルに呼び出し可能な力制御スキルと解釈しやすい接触計測を与え、次の操作を選べるようにする。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Lab（Franka Panda） · 🦾 **実機** Franka FR3
+
 <!-- mmac-record: {"id": "2611.18298", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18298"></a>`2026.11` **[Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298)** [[プロジェクトページ]](https://zihaolu001.github.io/oap-project/) [[コード]](https://github.com/ZihaoLu001/OaP)
@@ -2749,6 +2765,12 @@
 - <a id="paper-2611-30550"></a>`2026.11` **[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550)** [[プロジェクトページ]](https://odessey159.github.io/roboharness-zero/) [[コード]](https://github.com/polyadic-research/roboharness0)
   > 固定したロボット方策の進捗を監視し、停滞時は指示を言い換え、必要な間だけ制御を引き取ってから方策に戻す。<br>
   > 🖥️ **シミュレーション** MuJoCo
+
+<!-- mmac-record: {"id": "2611.19952", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19952"></a>`2026.11` **[CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation](https://arxiv.org/abs/2611.19952)**
+  > 固定した実行スキルを使いながら、人の訂正を目の前の判断に限るか、配置ルールとして広げるかを学ぶ。<br>
+  > 🖥️ **シミュレーション** MuJoCo（Franka Panda）
 
 <!-- mmac-record: {"id": "2611.03585", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3635,7 +3657,7 @@
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > CLI と Agent Skills により、MuJoCo シーンの迅速な構築と確認を支援する。
 
-*関連:* [Code2RSI](#paper-2611-40749) · [CoEnv](#paper-2604-05484)
+*関連:* [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -4510,11 +4532,23 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 失敗した試行をコードで修復し、成功した後続の軌跡を VLA の追加学習に使う。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "2611.19196", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
+  > 人の一人称視点の実演から、シミュレーションで検証した人型ロボットの学習軌跡を作る。<br>
+  > 🖥️ **シミュレーション** MuJoCo · 🦾 **実機** Unitree G1
+
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-18176"></a>`2026.11` **[ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176)**
   > 教師と生徒の相互作用を使って、共通のスキル定義、判断の指針、VLA の動作を改良する。<br>
   > 🖥️ **シミュレーション** Isaac Sim
+
+<!-- mmac-record: {"id": "2611.19081", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-19081"></a>`2026.11` **[RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081)**
+  > 失敗事例から復旧プログラムを作り、収集した修正軌跡でロボット方策を追加学習する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + SAPIEN + MuJoCo
 
 <!-- mmac-record: {"id": "2611.18562", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -6,7 +6,7 @@
 
 # Awesome Multimodal Agentic Coding
 
-**[在 X 上查看项目介绍](https://x.com/JiangJin_PKU/status/2122676234727592326)**
+[![在 X 上查看项目介绍](assets/x-project-intro.svg)](https://x.com/JiangJin_PKU/status/2122676234727592326)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.png">

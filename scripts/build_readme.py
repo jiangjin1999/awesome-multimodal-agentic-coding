@@ -418,7 +418,7 @@ def render(site, works, lang):
     o('# Awesome Multimodal Agentic Coding\n')
     announcement = site.get('announcement')
     if announcement:
-        o(f'**[{announcement[lang]}]({announcement["url"]})**\n')
+        o(f'[![{announcement[lang]}](assets/x-project-intro.svg)]({announcement["url"]})\n')
     h = site['hero']
     o(f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{h["dark"]}">\n'
       f'  <img src="{h["light"]}" alt="{h["alt"]}" width="100%">\n</picture>\n')

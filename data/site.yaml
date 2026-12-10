@@ -10,6 +10,11 @@ languages:
     label: 日本語
 repo: jiangjin1999/awesome-multimodal-agentic-coding
 updated: '2026-12-10'
+announcement:
+  url: https://x.com/JiangJin_PKU/status/2122676234727592326
+  en: Project announcement on X
+  zh: 在 X 上查看项目介绍
+  ja: X でプロジェクト紹介を読む
 # Dated announcements shown near the top of the root and robotics READMEs, newest first. Each needs all three languages.
 news:
 - date: '2026-12-05'

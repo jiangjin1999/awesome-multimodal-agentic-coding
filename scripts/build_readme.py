@@ -416,6 +416,9 @@ def render(site, works, lang):
     o(f'<!-- mmac-layout: {LAYOUT} -->\n')
     o('<div align="center">\n')
     o('# Awesome Multimodal Agentic Coding\n')
+    announcement = site.get('announcement')
+    if announcement:
+        o(f'**[{announcement[lang]}]({announcement["url"]})**\n')
     h = site['hero']
     o(f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{h["dark"]}">\n'
       f'  <img src="{h["light"]}" alt="{h["alt"]}" width="100%">\n</picture>\n')

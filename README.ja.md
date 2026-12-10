@@ -6,6 +6,8 @@
 
 # Awesome Multimodal Agentic Coding
 
+**[X でプロジェクト紹介を読む](https://x.com/JiangJin_PKU/status/2122676234727592326)**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.png">
   <img src="assets/hero/hero-light.png" alt="Awesome Multimodal Agentic Coding — three cumulative stages. 01 Visual as Feedback: an agent writes code, builds an artifact, and observes it. 02 Orchestrating Models as Tools: the same loop calls image, video and world models. 03 Bridging Digital & Physical Worlds: the agent acts and observes in simulation and reality, with simulation built from the real world and practice in simulation strengthening the agent." width="100%">

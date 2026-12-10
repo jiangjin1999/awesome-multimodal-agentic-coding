@@ -13,7 +13,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-836-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--09-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-843-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--10-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -50,7 +50,7 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (49)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (39)
-  - [1.5 3D 与 CAD](#s1-5) (100)
+  - [1.5 3D 与 CAD](#s1-5) (103)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -61,9 +61,9 @@
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
   - [2.6 动作模型 × 机器人操作](#s2-6) (25)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (126)
+  - [3.1 具身框架（Harness）](#s3-1) (128)
   - [3.2 仿真器构建](#s3-2) (72)
-  - [3.3 仿真器质量评估](#s3-3) (29)
+  - [3.3 仿真器质量评估](#s3-3) (31)
   - [3.4 数据](#s3-4) (15)
   - [3.5 训练与能力提升](#s3-5) (104)
   - [3.6 物理应用与实验](#s3-6) (51)
@@ -962,6 +962,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2612-10754"></a>`2026.12` **[CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)**
   > 根据文本和多视图图像生成可编辑的 CadQuery 程序，并用渲染和几何指标评估执行结果。
 
+<!-- mmac-record: {"id": "2612.11712", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11712"></a>`2026.12` **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)** [[项目页]](https://dyfcalid.github.io/code-any-shape/) [[代码]](https://github.com/dyfcalid/code-any-shape) [[数据集]](https://huggingface.co/datasets/Dyfcalid/CAS-600K)
+  > 用程序执行结果指导训练，让模型从单张图像一次生成可编辑的 Blender 几何程序。
+
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[项目页]](https://sensetime-fvg.github.io/BlenderFORGE/)
@@ -971,6 +976,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[代码]](https://github.com/kulibinai/cadmageddon)
   > 在本地组合参数化特征，并根据渲染出的几何差异反复修订可编辑 CAD。
+
+<!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-20533"></a>`2026.11` **[RemeshingAgent: An Iterative Agent for Repair-Based Decimation of Generated Building Meshes](https://arxiv.org/abs/2611.20533)**
+  > 通过几何与拓扑检查筛选可重用的修复流程，简化有大量碎片的建筑网格。
 
 <!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1395,6 +1405,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-res-claude-blender"></a>**[Claude Blender](https://github.com/minihellboy/claude-blender)**
   > 执行 Blender Python，并向外部 Agent 返回视口／渲染图、多视图拼图与场景差异；接口支持检查与修订，但不是自主修复性能基准。
+
+<!-- mmac-record: {"id": "web:cli-cad", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-web-cli-cad"></a>**[cli-cad](https://github.com/andrewimm/cli-cad)**
+  > 为 Coding Agent 提供可脚本化的 CAD 运行环境，支持无界面预览、尺寸检查和 STEP 导出。
 
 <!-- mmac-record: {"id": "demo:human-atlas", "scope": "Demo", "primary": "1.5", "stage": 1, "type": "demo"} -->
 
@@ -2465,6 +2480,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### 工具与控制接口
 
+<!-- mmac-record: {"id": "kinex", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-kinex"></a>`2026.12` **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)** [[代码]](https://github.com/stacx-lab/kinex) [[项目页]](https://kinex-agent.org)
+  > 让 Coding Agent 用 Python 组合机器人设备、观察实时反馈，并将经验提炼为可复用的程序策略与技能。<br>
+  > 🖥️ **仿真** Isaac Sim · 🦾 **真机** I2RT YAM
+
 <!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
@@ -2855,6 +2876,18 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 #### Agent 能力评测
 
+<!-- mmac-record: {"id": "2612.11989", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-11989"></a>`2026.12` **[HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989)** [[项目页]](https://humanoiddojo.github.io/)
+  > 在仿真和实机中按子任务进度与完成情况评估人形机器人的全身操作。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Sim（Unitree G1） · 🦾 **真机** Unitree G1
+
+<!-- mmac-record: {"id": "2612.12064", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-12064"></a>`2026.12` **[RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064)** [[项目页]](https://robo-commons.github.io) [[代码]](https://github.com/robo-commons/robocommons)
+  > 将用户需求转换为可执行的机器人评测任务，并用任务难度校准策略比较。<br>
+  > 🖥️ **仿真** MuJoCo
+
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[项目页]](https://forall-labs.github.io/OpenCaP/) [[代码]](https://github.com/forall-labs/OpenCaP) [[数据集]](https://huggingface.co/datasets/savoji/OpenCaP)
@@ -3119,11 +3152,6 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 - <a id="paper-reading-kanishka-rao-google-gemini-4-argon-for-robotics"></a>`2026.10` **[Kanishka Rao / Google — Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics)**
   > *与本主题的关联：* 展示模型工具调用、视频世界模型引导、MuJoCo 数字孪生构建与硬件反馈修订；文中的代表性提示词和厂商案例应区分生成视频、仿真及真实机器人结果，不等同于独立验证。
-
-<!-- mmac-record: {"id": "kinex", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
-
-- <a id="paper-kinex"></a>`2026.10` **[Kinex](https://github.com/stacx-lab/kinex)**
-  > 把设备、工具、技能和会话执行组织成 Coding Agent 可使用的机器人运行层，并提供仿真与实机适配入口。
 
 <!-- mmac-record: {"id": "qwen-mhs", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -3682,6 +3710,17 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 | L4b | 下游：训练 | 在仿真中训练的策略，到真实世界还有效吗？ | 暂无评估工作 |
 
 P0 是前提关卡，只判过不过；其余各层检查不同的失败模式，不加成总分。† 表示评估器，即主要贡献是评估工具的工作。每篇按论文主打的创新点归层，WorldCoder-Bench 同时覆盖 L2a 和 L2b。完整说明见 [仿真器质量评估：检验层级](stage3/simulator-evaluation.zh-CN.md)。
+
+<!-- mmac-record: {"id": "2612.13404", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-13404"></a>`2026.12` **[PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404)** [[项目页]](https://pbench-team.github.io/PrototypeBench/) [[代码]](https://github.com/PBench-Team/PBench-VLA-Sim) [[代码]](https://github.com/PBench-Team/PBench-VLM)
+  > 将可复现的实机任务与对应仿真配对，分别评估机器人操作表现和对视频中具体事件的理解。<br>
+  > 🖥️ **仿真** MuJoCo（SO-101） · 🦾 **真机** SO-101
+
+<!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
+  > 用 Agent 编程并审查生成的参考轨迹，检验机器人世界模型能否忠实复现操作失败。
 
 <!-- mmac-record: {"id": "2611.15020", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
@@ -4977,7 +5016,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Cléo](#paper-2612-07934) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
+*另见:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

@@ -7315,22 +7315,36 @@
       VLA execution has its own observation loop.
     zh: 工具返回后，上层得到图像、深度、机器人状态与执行诊断，决定继续、调整物体或重新设置条件；VLA 内部也用自己的观测持续控制。
 - id: kinex
-  title: Kinex
-  url: https://github.com/stacx-lab/kinex
-  date: '2026.10'
+  aliases:
+  - '2612.12448'
+  title: 'Kinex: One Self-Improving Agent for Every Robot'
+  url: https://arxiv.org/abs/2612.12448
+  date: '2026.12'
   section: '3.1'
-  sub: skills-runtime
-  type: resource
-  scope: resource
+  sub: tools-interfaces
+  see_also:
+  - '3.7'
+  scope: core
+  type: paper
   tldr:
-    en: Organizes devices, tools, skills and session execution into a robot runtime with simulation and hardware adapters.
-    zh: 把设备、工具、技能和会话执行组织成 Coding Agent 可使用的机器人运行层，并提供仿真与实机适配入口。
-    ja: 機器、ツール、スキル、セッション実行をコーディングエージェント向けのロボット実行層へまとめ、仮想環境と実機への適応インターフェースを提供する。
-  sources:
-  - https://github.com/stacx-lab/kinex
+    en: Lets coding agents compose robot devices through Python, inspect live feedback and distill reusable policies
+      and skills.
+    zh: 让 Coding Agent 用 Python 组合机器人设备、观察实时反馈，并将经验提炼为可复用的程序策略与技能。
+    ja: コーディングエージェントが Python で機器を組み合わせ、実行時の観測を確認し、再利用できる方策とスキルを蓄積する。
   verification:
-    en: Supported adapters and published examples bound the available functionality.
-    zh: 能力以适配器和已发布示例为边界；不把安装成功当作物理任务完成。
+    en: 'Figure 5: an inline Python call returns RGB and state, which the agent inspects before writing and running
+      the next script. §§4 and 5.4 report iterative program and skill refinement, plus separate tests on an I2RT bimanual
+      robot. Table 2 compares task success and wall time on the same two tasks.'
+    zh: 图 5 中，内联 Python 执行后返回 RGB 和状态，Agent 查看后编写并运行下一段脚本。第 4 节和第 5.4 节报告程序与技能的迭代，并在 I2RT 双臂机器人上单独验证。表 2 在相同的两项任务上比较成功情况与总耗时。
+  setup:
+    engines:
+    - Isaac Sim
+    real_robots:
+    - I2RT YAM
+  sources:
+  - https://arxiv.org/abs/2612.12448
+  - https://github.com/stacx-lab/kinex
+  - https://kinex-agent.org
 - id: qwen-mhs
   title: Qwen-MM-Plugins — MHS
   url: https://github.com/QwenLM/Qwen-MM-Plugins
@@ -19896,3 +19910,160 @@
     zh: 方法与结果：模型由文本或多视图 RGB 生成 CAD 代码，执行与渲染比较用于评测。论文未描述推理时的视觉修订。
   sources:
   - https://arxiv.org/abs/2612.10754
+- id: '2612.11851'
+  title: 'WorldTruth: Benchmarking Failure Fidelity in Robotic World Models'
+  url: https://arxiv.org/abs/2612.11851
+  date: '2026.12'
+  section: '3.3'
+  scope: core
+  type: paper
+  tldr:
+    en: Tests whether robotic world models reproduce manipulation failures using references built by an agentic program-and-review
+      loop.
+    zh: 用 Agent 编程并审查生成的参考轨迹，检验机器人世界模型能否忠实复现操作失败。
+    ja: エージェントがプログラムを作成・レビューして得た参照軌跡を使い、ロボット世界モデルが操作の失敗を忠実に再現できるかを測る。
+  verification:
+    en: '§4 and Appendix C: a review agent examines executed trajectories and videos, flags the failing step, and the
+      programming agent revises and reruns the code. Appendix E defines failure-event preservation across action- and
+      text-conditioned models. Appendix I announces the release.'
+    zh: 第 4 节和附录 C 中，审查 Agent 查看执行轨迹和视频、指出偏差步骤，编程 Agent 修订后重新执行。附录 E 定义动作条件和文本条件模型的失败事件保留指标。附录 I 公布发布计划。
+  sources:
+  - https://arxiv.org/abs/2612.11851
+- id: '2612.12064'
+  title: 'RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies'
+  url: https://arxiv.org/abs/2612.12064
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Compiles user requests into executable robot tasks and calibrates comparisons across task difficulty.
+    zh: 将用户需求转换为可执行的机器人评测任务，并用任务难度校准策略比较。
+    ja: ユーザーの要望を実行可能なロボット評価タスクに変換し、難易度を考慮して方策を比較する。
+  verification:
+    en: '§§III-B–D: the authoring agent writes or adjusts Python scene and scoring logic using reset, reachability,
+      collision and goal-state checks. §IV-D compares policies over 300 tasks. §IV-F describes a separate hardware check.'
+    zh: 第 III-B 至 III-D 节中，构建 Agent 根据重置、可达性、碰撞和目标状态检查编写或调整 Python 场景与评分逻辑。第 IV-D 节用 300 个任务比较策略，第 IV-F 节另做实机验证。
+  setup:
+    engines:
+    - MuJoCo
+  sources:
+  - https://arxiv.org/abs/2612.12064
+  - https://robo-commons.github.io
+  - https://github.com/robo-commons/robocommons
+- id: '2612.11989'
+  title: 'HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon
+    Tasks'
+  url: https://arxiv.org/abs/2612.11989
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Scores whole-body humanoid manipulation by subtask progress and completion across simulation and hardware.
+    zh: 在仿真和实机中按子任务进度与完成情况评估人形机器人的全身操作。
+    ja: シミュレーションと実機で、サブタスクの進捗と達成度からヒューマノイドの全身操作を評価する。
+  verification:
+    en: '§§3–5: 40 main tasks and separate dexterity, tactile and hardware suites. The agent baseline uses vision, proprioception
+      and execution feedback to emit structured joint and base commands. The hardware results are reported separately.'
+    zh: 第 3 至 5 节包含 40 项主任务和单独的灵巧操作、触觉、实机测试。Agent 基线依视觉、本体感知及执行反馈发出结构化关节和底盘指令。实机结果单独报告。
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    sim_robots:
+    - Unitree G1
+    real_robots:
+    - Unitree G1
+  sources:
+  - https://arxiv.org/abs/2612.11989
+  - https://humanoiddojo.github.io/
+- id: '2611.20533'
+  title: 'RemeshingAgent: An Iterative Agent for Repair-Based Decimation of Generated Building Meshes'
+  url: https://arxiv.org/abs/2611.20533
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Simplifies fragmented building meshes by retaining repair pipelines that pass geometric and topology checks.
+    zh: 通过几何与拓扑检查筛选可重用的修复流程，简化有大量碎片的建筑网格。
+    ja: 幾何・トポロジー検査に合格した修復手順を再利用し、断片の多い建物メッシュを簡略化する。
+  verification:
+    en: 'Methods and evaluation: a held-out geometry gate determines which planner and operator updates are retained.
+      The main training run disables the visual bonus. Tests compare agentic refinement with retrieval-only pipeline
+      replay.'
+    zh: 方法与评测部分用留出网格上的几何检验决定是否保留规划器和算子更新。主要训练实验关闭视觉奖励。测试比较了 Agent 迭代和仅检索后重放流程。
+  sources:
+  - https://arxiv.org/abs/2611.20533
+- id: '2612.11712'
+  title: 'Code Any Shape: Feedforward 3D Program Generation from a Single Image'
+  url: https://arxiv.org/abs/2612.11712
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Generates editable Blender geometry programs from one image using execution-grounded training and single-pass
+      inference.
+    zh: 用程序执行结果指导训练，让模型从单张图像一次生成可编辑的 Blender 几何程序。
+    ja: プログラムの実行結果を学習に使い、画像1枚から編集可能な Blender の形状プログラムを一度で生成する。
+  verification:
+    en: 'Methods and results: GeoFunc runs in Blender; training rewards incorporate executed shape and rendered appearance.
+      CAS-Bench evaluates the single generated program. The CAS-600K data and benchmark code have public repositories.'
+    zh: 方法与结果部分说明 GeoFunc 在 Blender 执行，训练奖励包含执行后的形状和渲染外观。CAS-Bench 评估一次生成的程序。CAS-600K 数据和基准代码有公开仓库。
+  sources:
+  - https://arxiv.org/abs/2612.11712
+  - https://dyfcalid.github.io/code-any-shape/
+  - https://github.com/dyfcalid/code-any-shape
+  - https://huggingface.co/datasets/Dyfcalid/CAS-600K
+- id: web:cli-cad
+  title: cli-cad
+  url: https://github.com/andrewimm/cli-cad
+  section: '1.5'
+  sub: tools
+  scope: resource
+  type: resource
+  tldr:
+    en: Gives coding agents a scriptable CAD runtime with headless previews, dimensional checks and STEP export.
+    zh: 为 Coding Agent 提供可脚本化的 CAD 运行环境，支持无界面预览、尺寸检查和 STEP 导出。
+    ja: コーディングエージェント向けのスクリプト対応 CAD ランタイムで、ヘッドレス表示、寸法検査、STEP 書き出しを扱える。
+  verification:
+    en: The upstream source includes a CAD CLI, daemon, geometry engine bindings and an agent skill. Its reference workflow
+      uses measurements and rendered previews to guide editing.
+    zh: 上游源码包含命令行、后台进程、几何引擎接口和 Agent Skill。文档中的流程用尺寸测量和渲染预览指导修改。
+  sources:
+  - https://github.com/andrewimm/cli-cad
+- id: '2612.13404'
+  title: 'PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process
+    Understanding'
+  url: https://arxiv.org/abs/2612.13404
+  date: '2026.12'
+  section: '3.3'
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Pairs reproducible physical tasks with matched simulations and scores robot performance and event-level video
+      understanding.
+    zh: 将可复现的实机任务与对应仿真配对，分别评估机器人操作表现和对视频中具体事件的理解。
+    ja: 再現可能な実機タスクを対応するシミュレーションと組み合わせ、ロボットの操作性能と動画中の事象理解をそれぞれ評価する。
+  verification:
+    en: '§§3–5: physical fixtures reproduce task layouts and switch scenes. The matched MuJoCo setting uses the same
+      subtask scoring. A separate video evaluation checks events and temporal boundaries.'
+    zh: 第 3 至 5 节报告可复现布局和切换场景的实机夹具、沿用子任务评分的 MuJoCo 对照，以及独立检验事件和时间边界的视频评测。
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - SO-101
+    real_robots:
+    - SO-101
+  sources:
+  - https://arxiv.org/abs/2612.13404
+  - https://pbench-team.github.io/PrototypeBench/
+  - https://github.com/PBench-Team/PBench-VLA-Sim
+  - https://github.com/PBench-Team/PBench-VLM

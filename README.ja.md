@@ -13,7 +13,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-836-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--09-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-843-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--10-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -53,7 +53,7 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (49)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (39)
-  - [1.5 3D と CAD](#s1-5) (100)
+  - [1.5 3D と CAD](#s1-5) (103)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -64,9 +64,9 @@
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
   - [2.6 行動モデル × ロボット操作](#s2-6) (25)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (126)
+  - [3.1 身体性ハーネス](#s3-1) (128)
   - [3.2 シミュレータ構築](#s3-2) (72)
-  - [3.3 シミュレータ品質評価](#s3-3) (29)
+  - [3.3 シミュレータ品質評価](#s3-3) (31)
   - [3.4 データ](#s3-4) (15)
   - [3.5 学習と能力向上](#s3-5) (104)
   - [3.6 物理応用と実験](#s3-6) (51)
@@ -965,6 +965,11 @@
 - <a id="paper-2612-10754"></a>`2026.12` **[CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)**
   > テキストと複数視点の画像から編集可能な CadQuery プログラムを作り、実行後の形状を描画指標と幾何指標で評価する。
 
+<!-- mmac-record: {"id": "2612.11712", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11712"></a>`2026.12` **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)** [[プロジェクトページ]](https://dyfcalid.github.io/code-any-shape/) [[コード]](https://github.com/dyfcalid/code-any-shape) [[データセット]](https://huggingface.co/datasets/Dyfcalid/CAS-600K)
+  > プログラムの実行結果を学習に使い、画像1枚から編集可能な Blender の形状プログラムを一度で生成する。
+
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[プロジェクトページ]](https://sensetime-fvg.github.io/BlenderFORGE/)
@@ -974,6 +979,11 @@
 
 - <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[コード]](https://github.com/kulibinai/cadmageddon)
   > ローカルでパラメトリックな形状要素を組み立て、可視化された形状の差分を見ながら編集可能な CAD を再構築する。
+
+<!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-20533"></a>`2026.11` **[RemeshingAgent: An Iterative Agent for Repair-Based Decimation of Generated Building Meshes](https://arxiv.org/abs/2611.20533)**
+  > 幾何・トポロジー検査に合格した修復手順を再利用し、断片の多い建物メッシュを簡略化する。
 
 <!-- mmac-record: {"id": "2611.25340", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1398,6 +1408,11 @@
 
 - <a id="paper-res-claude-blender"></a>**[Claude Blender](https://github.com/minihellboy/claude-blender)**
   > Blender Python を実行し、視点画像・描画、多視点一覧、場面差分を外部エージェントへ返す。検査と修正を支えるインターフェースであり、自律修復性能のベンチマークではない。
+
+<!-- mmac-record: {"id": "web:cli-cad", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-web-cli-cad"></a>**[cli-cad](https://github.com/andrewimm/cli-cad)**
+  > コーディングエージェント向けのスクリプト対応 CAD ランタイムで、ヘッドレス表示、寸法検査、STEP 書き出しを扱える。
 
 <!-- mmac-record: {"id": "demo:human-atlas", "scope": "Demo", "primary": "1.5", "stage": 1, "type": "demo"} -->
 
@@ -2468,6 +2483,12 @@
 
 #### ツールと制御インターフェース
 
+<!-- mmac-record: {"id": "kinex", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-kinex"></a>`2026.12` **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)** [[コード]](https://github.com/stacx-lab/kinex) [[プロジェクトページ]](https://kinex-agent.org)
+  > コーディングエージェントが Python で機器を組み合わせ、実行時の観測を確認し、再利用できる方策とスキルを蓄積する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim · 🦾 **実機** I2RT YAM
+
 <!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
@@ -2858,6 +2879,18 @@
 
 #### エージェント能力の評価
 
+<!-- mmac-record: {"id": "2612.11989", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-11989"></a>`2026.12` **[HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989)** [[プロジェクトページ]](https://humanoiddojo.github.io/)
+  > シミュレーションと実機で、サブタスクの進捗と達成度からヒューマノイドの全身操作を評価する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim（Unitree G1） · 🦾 **実機** Unitree G1
+
+<!-- mmac-record: {"id": "2612.12064", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-12064"></a>`2026.12` **[RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064)** [[プロジェクトページ]](https://robo-commons.github.io) [[コード]](https://github.com/robo-commons/robocommons)
+  > ユーザーの要望を実行可能なロボット評価タスクに変換し、難易度を考慮して方策を比較する。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[プロジェクトページ]](https://forall-labs.github.io/OpenCaP/) [[コード]](https://github.com/forall-labs/OpenCaP) [[データセット]](https://huggingface.co/datasets/savoji/OpenCaP)
@@ -3122,11 +3155,6 @@
 
 - <a id="paper-reading-kanishka-rao-google-gemini-4-argon-for-robotics"></a>`2026.10` **[Kanishka Rao / Google — Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics)**
   > モデルのツール呼び出し、動画世界モデルによる誘導、MuJoCo デジタルツインの構築、ハードウェアのフィードバックによる修正を示す。代表的なプロンプトと提供企業の事例では、生成動画、シミュレーション、実機結果を区別する必要があり、独立した検証とは同一視できない。
-
-<!-- mmac-record: {"id": "kinex", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
-
-- <a id="paper-kinex"></a>`2026.10` **[Kinex](https://github.com/stacx-lab/kinex)**
-  > 機器、ツール、スキル、セッション実行をコーディングエージェント向けのロボット実行層へまとめ、仮想環境と実機への適応インターフェースを提供する。
 
 <!-- mmac-record: {"id": "qwen-mhs", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -3685,6 +3713,17 @@
 | L4b | 下流：学習 | シミュレーションで学習した方策は、現実世界でも有効か？ | 評価研究はまだない |
 
 P0 は前提となる関門で、合否だけを判定します。ほかの各レベルは異なる失敗モードを調べるもので、合計点にはなりません。† は評価器、つまり主な貢献が評価ツールである作品を示します。各作品は論文が主張する主な貢献で配置しており、WorldCoder-Bench は L2a と L2b の両方に当たります。詳しい説明は英語版 [Simulator quality evaluation: a fidelity ladder](stage3/simulator-evaluation.md) を参照してください。
+
+<!-- mmac-record: {"id": "2612.13404", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-13404"></a>`2026.12` **[PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404)** [[プロジェクトページ]](https://pbench-team.github.io/PrototypeBench/) [[コード]](https://github.com/PBench-Team/PBench-VLA-Sim) [[コード]](https://github.com/PBench-Team/PBench-VLM)
+  > 再現可能な実機タスクを対応するシミュレーションと組み合わせ、ロボットの操作性能と動画中の事象理解をそれぞれ評価する。<br>
+  > 🖥️ **シミュレーション** MuJoCo（SO-101） · 🦾 **実機** SO-101
+
+<!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
+  > エージェントがプログラムを作成・レビューして得た参照軌跡を使い、ロボット世界モデルが操作の失敗を忠実に再現できるかを測る。
 
 <!-- mmac-record: {"id": "2611.15020", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
@@ -4980,7 +5019,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

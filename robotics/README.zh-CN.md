@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-434-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--10-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-440-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--11-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (128)<br>[工具与控制接口](#s3-1-tools-interfaces) (49) · [委派已有策略](#s3-1-delegation) (17) · [Agent 能力评测](#s3-1-capability-eval) (46) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (8)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (25) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
-| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (31) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (15)<br>[Real](#s3-4-real-data) (4) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (104)<br>[程序与策略研发](#s3-5-program-policy) (29) · [经验、记忆与技能学习](#s3-5-experience-skill) (59) · [Coding Agent 后训练](#s3-5-post-training) (16) |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (129)<br>[工具与控制接口](#s3-1-tools-interfaces) (49) · [委派已有策略](#s3-1-delegation) (17) · [Agent 能力评测](#s3-1-capability-eval) (47) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (8)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (25) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (32) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (17)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 训练与能力提升](#s3-5)** (106)<br>[程序与策略研发](#s3-5-program-policy) (29) · [经验、记忆与技能学习](#s3-5-experience-skill) (60) · [Coding Agent 后训练](#s3-5-post-training) (17) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (51)<br>[机器人交互与操作](#s3-6-robot-interaction) (13) · [科学实验（AI4Science）](#s3-6-experiments) (27) · [物理设计、制造与验证](#s3-6-physical-design) (11) |
 
 🧭 [仿真引擎一览](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
   commit id: "3.7 效率与实时执行"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 434 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 440 项"
   checkout main
-  commit id: "…" tag: "上游 843 项"
+  commit id: "…" tag: "上游 850 项"
 ```
 
 <a id="stage-3"></a>
@@ -506,6 +506,12 @@ gitGraph
 
 - <a id="paper-2612-12064"></a>`2026.12` **[RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064)** [[项目页]](https://robo-commons.github.io) [[代码]](https://github.com/robo-commons/robocommons)
   > 将用户需求转换为可执行的机器人评测任务，并用任务难度校准策略比较。<br>
+  > 🖥️ **仿真** MuJoCo
+
+<!-- mmac-record: {"id": "2612.15352", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-15352"></a>`2026.12` **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** [[代码]](https://github.com/tapeo-ai/robot-daily-exam)
+  > 在连续的仿真工作日评测机器人 Agent，保留控制脚本，并用独立的物理状态核查评分。<br>
   > 🖥️ **仿真** MuJoCo
 
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
@@ -1299,7 +1305,7 @@ gitGraph
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > CLI 与 Agent Skills 支持快速构建和检查 MuJoCo 场景。
 
-*另见:* [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
+*另见:* [RobotArena∞ 360](#paper-2612-15479) · [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -1328,6 +1334,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-13404"></a>`2026.12` **[PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404)** [[项目页]](https://pbench-team.github.io/PrototypeBench/) [[代码]](https://github.com/PBench-Team/PBench-VLA-Sim) [[代码]](https://github.com/PBench-Team/PBench-VLM)
   > 将可复现的实机任务与对应仿真配对，分别评估机器人操作表现和对视频中具体事件的理解。<br>
   > 🖥️ **仿真** MuJoCo（SO-101） · 🦾 **真机** SO-101
+
+<!-- mmac-record: {"id": "2612.15479", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-15479"></a>`2026.12` **[RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479)**
+  > 从实拍图像重建可交互场景，并编写基于仿真状态的任务成功和过程进度评分器。<br>
+  > 🖥️ **仿真** Genesis
 
 <!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
@@ -1547,6 +1559,17 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2611-17060"></a>`2026.11` **[Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors](https://arxiv.org/abs/2611.17060)** [[项目页]](https://ropedia.com/xperience/2-research/) [[数据集]](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)
   > 联合采集米制三维扫描与第一视角任务记录，并示范如何将其复用于交互仿真与机器人全身轨迹生成。
+
+<!-- mmac-record: {"id": "2609.28314", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-28314"></a>`2026.09` **[TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning](https://arxiv.org/abs/2609.28314)** [[项目页]](https://prpl-group.com/tandem/) [[代码]](https://github.com/SamratSahoo/TANDEM)
+  > 交替使用自主规划和人工操作，为规划器难以执行的阶段补充示范并记录整条轨迹。
+
+<!-- mmac-record: {"id": "2606.16491", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-16491"></a>`2026.06` **[HATS: A Human-Agent Teleoperation System for Multi-Arm Data Collection](https://arxiv.org/abs/2606.16491)**
+  > 让一名操作者遥控主臂，多模态 Agent 协调辅助臂，共同采集四臂操作示范。<br>
+  > 🦾 **真机** Agilex Piper
 
 <!-- mmac-record: {"id": "2406.18915", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -2112,6 +2135,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 把无任务探索转化为持久代码技能。<br>
   > 🖥️ **仿真** MuJoCo（Franka Panda）
 
+<!-- mmac-record: {"id": "2606.18328", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-18328"></a>`2026.06` **[Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures](https://arxiv.org/abs/2606.18328)** [[项目页]](https://jaraxxus-me.github.io/ReSYNC/) [[代码]](https://github.com/Jaraxxus-Me/ReSYNC)
+  > 从机器人任务失败中学习恢复技能和符号规划概念。
+
 <!-- mmac-record: {"id": "2605.10332", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2605-10332"></a>`2026.05` **[EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents](https://arxiv.org/abs/2605.10332)** [[代码]](https://github.com/air-embodied-brain/EmbodiSkill)
@@ -2251,6 +2279,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2606-18363"></a>`2026.06` **[Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness](https://arxiv.org/abs/2606.18363)**
   > 通过机器人 Harness 蒸馏前沿模型能力。<br>
   > 🖥️ **仿真** MuJoCo（Franka Panda） · 🦾 **真机** Franka FR3
+
+<!-- mmac-record: {"id": "2606.18247", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-18247"></a>`2026.06` **[Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement](https://arxiv.org/abs/2606.18247)** [[项目页]](https://veritas-improvement.github.io/veritas-improvement.github.io/) [[代码]](https://github.com/princeton-prism/veritas)
+  > 用视觉验证选择机器人动作，并用通过验证的轨迹继续训练策略。
 
 <!-- mmac-record: {"id": "2501.04268", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2839,4 +2872,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-10</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-11</sub></p>

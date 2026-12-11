@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-843-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--10-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-850-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--11-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -54,7 +54,7 @@
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (49)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (39)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (40)
   - [1.5 3D と CAD](#s1-5) (103)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
@@ -66,11 +66,11 @@
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
   - [2.6 行動モデル × ロボット操作](#s2-6) (25)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (128)
+  - [3.1 身体性ハーネス](#s3-1) (129)
   - [3.2 シミュレータ構築](#s3-2) (72)
-  - [3.3 シミュレータ品質評価](#s3-3) (31)
-  - [3.4 データ](#s3-4) (15)
-  - [3.5 学習と能力向上](#s3-5) (104)
+  - [3.3 シミュレータ品質評価](#s3-3) (32)
+  - [3.4 データ](#s3-4) (17)
+  - [3.5 学習と能力向上](#s3-5) (106)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [3.7 効率とリアルタイム実行](#s3-7) (8)
@@ -744,6 +744,11 @@
 *主な実行環境:* [Manim](https://docs.manim.community/) · [Mermaid](https://mermaid.js.org/) · [Graphviz](https://graphviz.org/documentation/) · [PlantUML](https://plantuml.com/) · [Typst](https://typst.app/docs/) · [TikZ](https://tikz.dev/) · [Remotion](https://www.remotion.dev/docs/) · [FFmpeg](https://ffmpeg.org/documentation.html)
 
 #### 手法
+
+<!-- mmac-record: {"id": "2612.11425", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11425"></a>`2026.12` **[Code2LiveDeck: Agentic Generation of Dynamic Presentations](https://arxiv.org/abs/2612.11425)** [[プロジェクトページ]](https://ruize-ma.github.io/Code2LiveDeck/) [[コード]](https://github.com/Ruize-Ma/Code2LiveDeck) [[コード]](https://github.com/ZUOHS/LiveDeckBench)
+  > インタラクティブな HTML スライドをページごとに実装し、ブラウザー画像と操作テストの結果を見て修正する。
 
 <!-- mmac-record: {"id": "2612.03471", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
@@ -2893,6 +2898,12 @@
   > ユーザーの要望を実行可能なロボット評価タスクに変換し、難易度を考慮して方策を比較する。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "2612.15352", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-15352"></a>`2026.12` **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** [[コード]](https://github.com/tapeo-ai/robot-daily-exam)
+  > シミュレーション内で勤務日を重ね、制御スクリプトを保持するロボット利用エージェントを、独立した物理状態の判定で評価する。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-02930"></a>`2026.12` **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)** [[プロジェクトページ]](https://forall-labs.github.io/OpenCaP/) [[コード]](https://github.com/forall-labs/OpenCaP) [[データセット]](https://huggingface.co/datasets/savoji/OpenCaP)
@@ -3687,7 +3698,7 @@
 - <a id="paper-mujoco-workbench"></a>**[mujoco-workbench](https://github.com/Hebbian-Robotics/mujoco-workbench)**
   > CLI と Agent Skills により、MuJoCo シーンの迅速な構築と確認を支援する。
 
-*関連:* [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
+*関連:* [RobotArena∞ 360](#paper-2612-15479) · [Code2RSI](#paper-2611-40749) · [Ego2Sim2Humanoid](#paper-2611-19196) · [CoEnv](#paper-2604-05484)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -3721,6 +3732,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-13404"></a>`2026.12` **[PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404)** [[プロジェクトページ]](https://pbench-team.github.io/PrototypeBench/) [[コード]](https://github.com/PBench-Team/PBench-VLA-Sim) [[コード]](https://github.com/PBench-Team/PBench-VLM)
   > 再現可能な実機タスクを対応するシミュレーションと組み合わせ、ロボットの操作性能と動画中の事象理解をそれぞれ評価する。<br>
   > 🖥️ **シミュレーション** MuJoCo（SO-101） · 🦾 **実機** SO-101
+
+<!-- mmac-record: {"id": "2612.15479", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-15479"></a>`2026.12` **[RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring](https://arxiv.org/abs/2612.15479)**
+  > 実画像から操作可能なシーンを再構築し、シミュレーターの状態からタスクの達成と途中経過を測る採点コードを生成する。<br>
+  > 🖥️ **シミュレーション** Genesis
 
 <!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
@@ -3944,6 +3961,17 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2611-17060"></a>`2026.11` **[Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors](https://arxiv.org/abs/2611.17060)** [[プロジェクトページ]](https://ropedia.com/xperience/2-research/) [[データセット]](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)
   > メートル尺度の3Dスキャンと一人称視点のタスク記録を組み合わせ、インタラクティブなシミュレーションとロボットの全身軌道生成に再利用する方法を示す。
+
+<!-- mmac-record: {"id": "2609.28314", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-28314"></a>`2026.09` **[TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning](https://arxiv.org/abs/2609.28314)** [[プロジェクトページ]](https://prpl-group.com/tandem/) [[コード]](https://github.com/SamratSahoo/TANDEM)
+  > 自律計画で実行できない段階のみ人が操作し、ロボットの一連の実演を記録する。
+
+<!-- mmac-record: {"id": "2606.16491", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-16491"></a>`2026.06` **[HATS: A Human-Agent Teleoperation System for Multi-Arm Data Collection](https://arxiv.org/abs/2606.16491)**
+  > 一人の操作者が主アームを遠隔操作し、マルチモーダルエージェントが補助アームを協調させ、4 本のアームによる実演を記録する。<br>
+  > 🦾 **実機** Agilex Piper
 
 <!-- mmac-record: {"id": "2406.18915", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -4507,6 +4535,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > タスクを指定しない探索を、永続的なコードスキルへ変換する。<br>
   > 🖥️ **シミュレーション** MuJoCo（Franka Panda）
 
+<!-- mmac-record: {"id": "2606.18328", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-18328"></a>`2026.06` **[Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures](https://arxiv.org/abs/2606.18328)** [[プロジェクトページ]](https://jaraxxus-me.github.io/ReSYNC/) [[コード]](https://github.com/Jaraxxus-Me/ReSYNC)
+  > ロボットのタスク失敗から復旧スキルと記号計画の概念を学ぶ。
+
 <!-- mmac-record: {"id": "2605.10332", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2605-10332"></a>`2026.05` **[EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents](https://arxiv.org/abs/2605.10332)** [[コード]](https://github.com/air-embodied-brain/EmbodiSkill)
@@ -4644,6 +4677,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2606-18363"></a>`2026.06` **[Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness](https://arxiv.org/abs/2606.18363)**
   > ロボット Harness を介して先端モデルの能力を蒸留する。<br>
   > 🖥️ **シミュレーション** MuJoCo（Franka Panda） · 🦾 **実機** Franka FR3
+
+<!-- mmac-record: {"id": "2606.18247", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-18247"></a>`2026.06` **[Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement](https://arxiv.org/abs/2606.18247)** [[プロジェクトページ]](https://veritas-improvement.github.io/veritas-improvement.github.io/) [[コード]](https://github.com/princeton-prism/veritas)
+  > 視覚検証でロボットの動作を選び、検証済みの軌跡で方策を再学習する。
 
 <!-- mmac-record: {"id": "2501.04268", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

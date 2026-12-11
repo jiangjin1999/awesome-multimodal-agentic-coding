@@ -20067,3 +20067,158 @@
   - https://pbench-team.github.io/PrototypeBench/
   - https://github.com/PBench-Team/PBench-VLA-Sim
   - https://github.com/PBench-Team/PBench-VLM
+- id: '2609.28314'
+  title: 'TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model
+    Fine-tuning'
+  url: https://arxiv.org/abs/2609.28314
+  date: '2026.09'
+  section: '3.4'
+  sub: real-data
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Collects robot demonstrations by alternating autonomous planning with human control for stages the planner cannot
+      execute.
+    zh: 交替使用自主规划和人工操作，为规划器难以执行的阶段补充示范并记录整条轨迹。
+    ja: 自律計画で実行できない段階のみ人が操作し、ロボットの一連の実演を記録する。
+  verification:
+    en: '§§IV–V: a VLM assigns symbolic subgoals to motion planning or teleoperation. Five physical tasks compare collection
+      success, intervention time and downstream VLA fine-tuning.'
+    zh: 第 IV、V 节中，VLM 把符号子目标分配给运动规划器或遥操作。五项实机任务比较采集成功率、人工介入时间和后续 VLA 微调效果。
+  sources:
+  - https://arxiv.org/abs/2609.28314
+  - https://prpl-group.com/tandem/
+  - https://github.com/SamratSahoo/TANDEM
+- id: '2606.16491'
+  title: 'HATS: A Human-Agent Teleoperation System for Multi-Arm Data Collection'
+  url: https://arxiv.org/abs/2606.16491
+  date: '2026.06'
+  section: '3.4'
+  sub: real-data
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Records four-arm demonstrations by letting one human teleoperate the primary arms while a multimodal agent coordinates
+      the assistive arms.
+    zh: 让一名操作者遥控主臂，多模态 Agent 协调辅助臂，共同采集四臂操作示范。
+    ja: 一人の操作者が主アームを遠隔操作し、マルチモーダルエージェントが補助アームを協調させ、4 本のアームによる実演を記録する。
+  verification:
+    en: '§§3.3–4 and Appendix A: RGB-D perception and structural checks determine when to revise parameterized primitive
+      plans. Physical experiments on Agilex Piper arms compare demonstrations and imitation policies with human-only
+      collection.'
+    zh: 第 3.3 至 4 节及附录 A 用 RGB-D 感知和结构检查决定何时重排参数化原语。Agilex Piper 实机实验比较人机协作和纯人工采集的示范及模仿策略。
+  setup:
+    real_robots:
+    - Agilex Piper
+  sources:
+  - https://arxiv.org/abs/2606.16491
+- id: '2606.18247'
+  title: Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement
+  url: https://arxiv.org/abs/2606.18247
+  date: '2026.06'
+  section: '3.5'
+  sub: post-training
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Uses visual verification to steer and retrain robot policies.
+    zh: 用视觉验证选择机器人动作，并用通过验证的轨迹继续训练策略。
+    ja: 視覚検証でロボットの動作を選び、検証済みの軌跡で方策を再学習する。
+  verification:
+    en: '§§4–6: a visual verifier scores projected candidate action traces against camera observations. Verified trajectories
+      train the policy offline. The paper separately evaluates simulation and real manipulation.'
+    zh: 第 4 至 6 节中，视觉验证器将候选动作投影到相机观测中评分，通过验证的轨迹用于离线训练。论文分别报告仿真和实机操作。
+  sources:
+  - https://arxiv.org/abs/2606.18247
+  - https://veritas-improvement.github.io/veritas-improvement.github.io/
+  - https://github.com/princeton-prism/veritas
+- id: '2606.18328'
+  title: 'Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures'
+  url: https://arxiv.org/abs/2606.18328
+  date: '2026.06'
+  section: '3.5'
+  sub: experience-skill
+  scope: adjacent
+  type: paper
+  tldr:
+    en: Learns recovery skills and planning concepts from failed tasks.
+    zh: 从机器人任务失败中学习恢复技能和符号规划概念。
+    ja: ロボットのタスク失敗から復旧スキルと記号計画の概念を学ぶ。
+  verification:
+    en: 'Methods and experiments: failed episodes identify where the current skills and predicates are insufficient.
+      Recovery exploration trains a skill, and new predicates and operators let the planner reuse it.'
+    zh: 方法和实验部分由失败回合定位现有技能及谓词的缺口，经探索学习恢复技能，再补充谓词和算子供规划器在新任务中调用。
+  sources:
+  - https://arxiv.org/abs/2606.18328
+  - https://jaraxxus-me.github.io/ReSYNC/
+  - https://github.com/Jaraxxus-Me/ReSYNC
+- id: '2612.15352'
+  title: 'Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work'
+  url: https://arxiv.org/abs/2612.15352
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  scope: core
+  type: paper
+  tldr:
+    en: Benchmarks robot-use agents across simulated workdays with persistent control scripts and independent physical-state
+      scoring.
+    zh: 在连续的仿真工作日评测机器人 Agent，保留控制脚本，并用独立的物理状态核查评分。
+    ja: シミュレーション内で勤務日を重ね、制御スクリプトを保持するロボット利用エージェントを、独立した物理状態の判定で評価する。
+  verification:
+    en: '§§3.2–3.5: agents run Python against RGB-D observations and revise scripts after execution and simulated-user
+      feedback. The workspace persists across 10 workdays, while the isolated evaluator scores ground-truth simulation
+      states in six workplaces.'
+    zh: 第 3.2 至 3.5 节中，Agent 基于 RGB-D 运行 Python，按执行结果和模拟用户反馈修订脚本。工作区跨 10 个工作日保留，独立评测器按六类工作场所的仿真真值评分。
+  setup:
+    engines:
+    - MuJoCo
+  sources:
+  - https://arxiv.org/abs/2612.15352
+  - https://github.com/tapeo-ai/robot-daily-exam
+- id: '2612.15479'
+  title: 'RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring'
+  url: https://arxiv.org/abs/2612.15479
+  date: '2026.12'
+  section: '3.3'
+  scope: core
+  type: paper
+  see_also:
+  - '3.2'
+  tldr:
+    en: Reconstructs interactive scenes from real images and writes simulator-state scorers for task success and incremental
+      progress.
+    zh: 从实拍图像重建可交互场景，并编写基于仿真状态的任务成功和过程进度评分器。
+    ja: 実画像から操作可能なシーンを再構築し、シミュレーターの状態からタスクの達成と途中経過を測る採点コードを生成する。
+  verification:
+    en: '§§3–4 and Appendices A.2 and B: a VLM inspects simulated scene renders and proposes corrections to executable
+      scene configurations. A coding agent authors state-based scoring programs. The comparisons cover 20 simulation
+      scenes reconstructed from DROID, without a paired hardware evaluation.'
+    zh: 第 3 至 4 节及附录 A.2、B 中，VLM 查看仿真渲染并修正可执行场景配置，编码 Agent 编写基于状态的评分程序。评测使用从 DROID 重建的 20 个仿真场景，未做对应的实机实验。
+  setup:
+    engines:
+    - Genesis
+  sources:
+  - https://arxiv.org/abs/2612.15479
+- id: '2612.11425'
+  title: 'Code2LiveDeck: Agentic Generation of Dynamic Presentations'
+  url: https://arxiv.org/abs/2612.11425
+  date: '2026.12'
+  section: '1.4'
+  sub: method
+  scope: core
+  type: paper
+  tldr:
+    en: Builds interactive HTML decks by writing pages, inspecting browser screenshots and testing interactions before
+      repair.
+    zh: 逐页编写交互式 HTML 演示文稿，查看浏览器截图并测试交互后修订。
+    ja: インタラクティブな HTML スライドをページごとに実装し、ブラウザー画像と操作テストの結果を見て修正する。
+  verification:
+    en: '§§3.2–3.4: a coding agent uses screenshot and runtime feedback to repair pages and interactions. LiveDeckBench
+      checks static layout and dynamic behavior by executing the deck.'
+    zh: 第 3.2 至 3.4 节中，编码 Agent 根据截图和运行反馈修复页面及交互。LiveDeckBench 执行演示文稿检查静态布局和动态行为。
+  sources:
+  - https://arxiv.org/abs/2612.11425
+  - https://ruize-ma.github.io/Code2LiveDeck/
+  - https://github.com/Ruize-Ma/Code2LiveDeck
+  - https://github.com/ZUOHS/LiveDeckBench

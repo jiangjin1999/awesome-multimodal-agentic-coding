@@ -408,6 +408,17 @@ runs:
     PrototypeBench and WorldTruth broaden Stage 3 evaluation. PrototypeBench (matched policy runs) and WorldTruth (failure
     fidelity) are leads for the simulator guide. The December 10 arXiv and HF batches were not available at the final
     check. Official projects and X coverage remain partial. TRR and One Code per Material await verifiable release artifacts.
+- date: '2026-12-11'
+  trigger: sweep
+  covered: Searched the November 27–December 11 title-and-abstract window using the archived nine-category OAI snapshot
+    and December 8–11 deltas (1,212 unique records in the latest delta). Reviewed all 149 new, cross-listed and revised
+    cs.RO titles in the December 10 announcement. Read the 66 December 10 HF Daily Papers titles and checked December
+    9, open suggestion issues, benchmark pages, related lists and official project feeds. Ran method, evaluation and
+    dataset searches for document/video authoring and learning from construction feedback.
+  note: Added seven papers including four historical queue items. Queued 28 leads. RobotArena Infinity 360 is a simulator-guide
+    candidate for task-stage and fidelity checks. TANDEM and HATS provide real demonstration-collection methods for
+    the data guide. December 11 announcements were unavailable at final recheck. Some earlier exact-date HF lists and
+    original-author coverage remain unresolved. Selected pending papers still await full decision.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1301,12 +1312,18 @@ candidates:
   - '2610.22496'
   - '2610.18867'
 - id: '2609.28314'
-  title: 'TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning'
+  title: 'TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model
+    Fine-tuning'
   url: https://arxiv.org/abs/2609.28314
   found: '2026-11-18'
   via: cited by 2611.16872v1 [38]
-  decision: pending
-  note: Check planning-domain construction, verification after human assistance, and data release.
+  decision: added
+  note: Demonstrations come from staged real manipulation with selected human control. The VLM supplies goals and executor
+    choices to a planner, which generates the motions.
+  decided: '2026-12-11'
+  precedent:
+  - '2406.18915'
+  - '2611.17060'
 - id: '2604.05484'
   title: 'CoEnv: Code-Driven Exploration in Real-to-Sim Digital Twins for Multi-Arm Manipulation'
   url: https://arxiv.org/abs/2604.05484
@@ -1338,22 +1355,37 @@ candidates:
   url: https://arxiv.org/abs/2606.16491
   found: '2026-11-18'
   via: cited by 2604.05484v2
-  decision: pending
-  note: Check the human-agent teleoperation contribution and whether 3.4 has a supported data role.
+  decision: added
+  note: Human primary-arm teleoperation and agent-selected assistive primitives jointly produce physical demonstration
+    data. Replanning uses structured constraints and perception checks.
+  decided: '2026-12-11'
+  precedent:
+  - '2406.18915'
+  - '2611.17060'
 - id: '2606.18247'
   title: Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement
   url: https://arxiv.org/abs/2606.18247
   found: '2026-11-18'
   via: cited by 2610.09228v1
-  decision: pending
-  note: Check how the visual verifier steers the policy during deployment and how feedback is used for adaptation.
+  decision: added
+  note: Camera-aligned visual verification selects candidate actions and filters trajectories for offline policy updates.
+    No executable policy code is synthesized by the verifier.
+  decided: '2026-12-11'
+  precedent:
+  - '2611.18176'
+  - '2611.19081'
 - id: '2606.18328'
   title: 'Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures'
   url: https://arxiv.org/abs/2606.18328
   found: '2026-11-18'
   via: cited by 2610.09228v1
-  decision: pending
-  note: Check how robot failures produce reusable planning abstractions and where the execution loop runs.
+  decision: added
+  note: Reuses learned recovery skills, predicates and planning operators after failures. Exploration and skill training
+    are central to the adaptation.
+  decided: '2026-12-11'
+  precedent:
+  - '2611.11509'
+  - '2611.12885'
 - id: '2606.24884'
   title: 'InSight: Self-Guided Skill Acquisition via Steerable VLAs'
   url: https://arxiv.org/abs/2606.24884
@@ -8892,3 +8924,235 @@ candidates:
   via: Cited by a work reviewed this run
   decision: pending
   note: Cited by Code Any Shape; check executable programs, dataset availability and evaluation of CAD edits.
+- id: '2612.15352'
+  title: 'Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work'
+  url: https://arxiv.org/abs/2612.15352
+  found: '2026-12-11'
+  via: December 10 arXiv announcement or HF Daily Papers; full-text review
+  decision: added
+  decided: '2026-12-11'
+  precedent:
+  - '2611.12177'
+  - '2611.08209'
+  note: The evaluation includes persistent Python control scripts, live multimodal observations and feedback-informed
+    revision, scored separately with simulator ground truth.
+- id: '2612.15479'
+  title: 'RobotArena∞ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring'
+  url: https://arxiv.org/abs/2612.15479
+  found: '2026-12-11'
+  via: December 10 arXiv announcement or HF Daily Papers; full-text review
+  decision: added
+  decided: '2026-12-11'
+  precedent:
+  - '2612.11851'
+  - '2612.13404'
+  note: Executable scene construction receives rendered simulation feedback. State-based milestone scoring diagnoses
+    simulator sensitivity and partial progress.
+- id: '2612.11425'
+  title: 'Code2LiveDeck: Agentic Generation of Dynamic Presentations'
+  url: https://arxiv.org/abs/2612.11425
+  found: '2026-12-11'
+  via: December 10 arXiv announcement or HF Daily Papers; full-text review
+  decision: added
+  decided: '2026-12-11'
+  precedent:
+  - '2611.25708'
+  - '2611.08294'
+  note: The agent renders each authored page, inspects screenshots and runtime feedback and repairs interactions. The
+    same work contributes a browser benchmark.
+- id: '2612.13810'
+  title: 'Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations'
+  url: https://arxiv.org/abs/2612.13810
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check actual observation and action interface for the always-on agent.
+- id: '2612.13848'
+  title: Agentic Progress Estimation for Robotic Tasks
+  url: https://arxiv.org/abs/2612.13848
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check the runtime observation contract and whether the estimator is reusable.
+- id: '2612.13865'
+  title: 'HARP: Hindsight Reflection Autonomously Improves Robot Policies'
+  url: https://arxiv.org/abs/2612.13865
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify how hindsight feedback alters policies and what evaluation is independent.
+- id: '2612.13899'
+  title: 'CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs'
+  url: https://arxiv.org/abs/2612.13899
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check the simulation benchmark protocol and separation of simulator and hardware tests.
+- id: '2612.14021'
+  title: 'RobotDLSS: Sim-to-Real Rendering from Reference Images'
+  url: https://arxiv.org/abs/2612.14021
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify rendered observations used for transfer and released assets.
+- id: '2612.14294'
+  title: 'The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real'
+  url: https://arxiv.org/abs/2612.14294
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check cross-world human data, calibration, and reproducible test.
+- id: '2612.14377'
+  title: 'MobileRUA: An Agent Framework for Household Mobile Manipulation'
+  url: https://arxiv.org/abs/2612.14377
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify mobile-robot execution, multimodal feedback and recurrent replanning.
+- id: '2612.14378'
+  title: 'Dataset as Policy: Generalizing Dexterity through Agentic Composition'
+  url: https://arxiv.org/abs/2612.14378
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check agentic composition of reusable demonstrations and adaptation.
+- id: '2612.14417'
+  title: Large Language Models Can Edit Robot Policies in Weight Space
+  url: https://arxiv.org/abs/2612.14417
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check the relation between weight-space editing, policy deployment and new observations.
+- id: '2612.14488'
+  title: 'ViewLA: Recovering Frozen VLA Performance through Active Camera Control'
+  url: https://arxiv.org/abs/2612.14488
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify what can be reused from active-camera control for frozen VLAs.
+- id: '2612.14496'
+  title: 'PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation'
+  url: https://arxiv.org/abs/2612.14496
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check failure detection, agent memory, and action repair during deployment.
+- id: '2612.14607'
+  title: 'SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation'
+  url: https://arxiv.org/abs/2612.14607
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check simulator renderer API, geometric/fidelity comparisons and implementation availability.
+- id: '2612.14646'
+  title: 'RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs'
+  url: https://arxiv.org/abs/2612.14646
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Review the real-robot benchmark protocol, task resets and scoring.
+- id: '2612.14682'
+  title: 'Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners'
+  url: https://arxiv.org/abs/2612.14682
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check coding-agent adaptation from observed manipulation failures and real-robot results.
+- id: '2612.14844'
+  title: 'PAD-WAM: Predict As Needed in World Action Model'
+  url: https://arxiv.org/abs/2612.14844
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check what determines whether prediction is needed and the policy’s action interface.
+- id: '2612.14929'
+  title: 'SpecRUA: Speculative Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.14929
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check verification of speculative actions, latency and success conditions.
+- id: '2612.15093'
+  title: 'RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding'
+  url: https://arxiv.org/abs/2612.15093
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check how latency is measured alongside success.
+- id: '2612.15228'
+  title: 'RoboExam: A Shared-Task Benchmark for Robotic Components and Systems'
+  url: https://arxiv.org/abs/2612.15228
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Verify common task interfaces and the scope of component versus agent comparison.
+- id: '2612.15470'
+  title: 'Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use'
+  url: https://arxiv.org/abs/2612.15470
+  found: '2026-12-11'
+  via: December 10 arXiv cs.RO new/cross-list/replacement
+  decision: pending
+  note: Check generated programs, execution feedback and release status.
+- id: '2612.11844'
+  title: Coding2Anything
+  url: https://arxiv.org/abs/2612.11844
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Review editable program formats and whether execution feedback changes generation.
+- id: '2612.13082'
+  title: 'OpticsLab: Can LLM Agents Run Laboratory Experiments?'
+  url: https://arxiv.org/abs/2612.13082
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Verify laboratory agent interaction, physical evidence and evaluation protocol.
+- id: '2612.13678'
+  title: 'Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation'
+  url: https://arxiv.org/abs/2612.13678
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check figure control programs, diffusion conditioning, and reference trajectories and benchmark releases.
+- id: '2612.13699'
+  title: 'TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images'
+  url: https://arxiv.org/abs/2612.13699
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check whether the visual navigation benchmark exposes programmable interventions.
+- id: '2612.07627'
+  title: 'MaskWM: Object-Centric World Modeling via Mask-Derived Geometry'
+  url: https://arxiv.org/abs/2612.07627
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check object-centric world-model conditioning and exposed visual tool outputs.
+- id: '2612.14085'
+  title: 'ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling'
+  url: https://arxiv.org/abs/2612.14085
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Check whether the edit state is reusable as a model tool across multiple rounds.
+- id: '2612.11116'
+  title: 'ClickWise: From Target Presence to Actionability in GUI Grounding'
+  url: https://arxiv.org/abs/2612.11116
+  found: '2026-12-11'
+  via: arXiv OAI dated overlap
+  decision: pending
+  note: Review actionability scoring as a reusable GUI grounding capability.
+- id: '2609.12316'
+  title: 'DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2609.12316
+  found: '2026-12-11'
+  via: Citation of 2609.28314
+  decision: pending
+  note: Compare autonomous demonstration synthesis with existing data-generation methods.
+- id: '2611.39988'
+  title: 'FrontierVideo: Benchmarking Coding Agents for Professional Video Production'
+  url: https://arxiv.org/abs/2611.39988
+  found: '2026-12-11'
+  via: Citation of 2612.11425
+  decision: pending
+  note: Check whether actual video execution and rendered evidence support a benchmark entry.

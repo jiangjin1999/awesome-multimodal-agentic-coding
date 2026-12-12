@@ -20222,3 +20222,142 @@
   - https://ruize-ma.github.io/Code2LiveDeck/
   - https://github.com/Ruize-Ma/Code2LiveDeck
   - https://github.com/ZUOHS/LiveDeckBench
+- id: '2606.24884'
+  title: 'InSight: Self-Guided Skill Acquisition via Steerable VLAs'
+  url: https://arxiv.org/abs/2606.24884
+  date: '2026.06'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Detects missing motion primitives and distills verified executions into a steerable VLA.
+    zh: 识别缺失的动作原语，把验证成功的执行轨迹蒸馏进可引导的 VLA。
+    ja: 不足する動作プリミティブを見つけ、検証に通った実行軌跡を制御可能な VLA に蒸留する。
+  verification:
+    en: '§III, Fig. 3 and Appendix C: the VLM proposes structured single-axis motions, checks execution images, and
+      selects successful segments for VLA retraining.'
+    zh: 第 III 节、图 3 和附录 C 中，VLM 提出结构化单轴动作、检查执行后的图像，再用成功的片段重训 VLA。
+  sources:
+  - https://arxiv.org/abs/2606.24884
+- id: '2607.17213'
+  title: 'Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2607.17213
+  date: '2026.07'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  see_also:
+  - '3.7'
+  tldr:
+    en: Coordinates perception, belief updates and robot skills at different rates so that replanning can overlap execution.
+    zh: 协调以不同频率运行的感知、信念更新和机器人技能，让重新规划与执行并行。
+    ja: 異なる周期で動く知覚・信念更新・ロボットスキルをつなぎ、再計画と実行を並行させる。
+  verification:
+    en: '§§V–VI and Appendix E: the planner emits skill chunks. Updated beliefs and skill progress can trigger new plans
+      during execution. Table IV compares progress-normalized time and success on two physical manipulation tasks.'
+    zh: 第 V–VI 节和附录 E 中，规划器输出技能片段，执行时的信念更新和技能进度可触发重规划。表 IV 对比两项实机任务的进度归一化耗时和成功率。
+  sources:
+  - https://arxiv.org/abs/2607.17213
+  - https://github.com/openretriever/retriever
+- id: '2607.21725'
+  title: Addressing the Orchestration Gap in Generalist Robots via Physical Agency
+  url: https://arxiv.org/abs/2607.21725
+  date: '2026.07'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses fresh visual observations to choose, verify and retry calls to frozen robot policies and motion-planning
+      tools.
+    zh: 用实时视觉观测选择、核验并重试对冻结机器人策略和运动规划工具的调用。
+    ja: 最新の視覚観測から、固定したロボット方策や動作計画ツールの呼び出しを選び、結果を確認して再試行する。
+  verification:
+    en: 'Method and Appendices 14–16: Pigey receives camera views and execution results and emits JSON tool calls. It
+      reacquires observations before declaring completion. LIBERO-PRO and Franka FR3 results are reported separately.'
+    zh: 方法部分和附录 14–16 中，Pigey 读取相机画面和执行结果，输出 JSON 工具调用，并在宣布完成前重新观测。论文分别报告 LIBERO-PRO 和 Franka FR3 实验。
+  setup:
+    real_robots:
+    - Franka FR3
+  sources:
+  - https://arxiv.org/abs/2607.21725
+  - https://lianegalanti.github.io/Pigey/
+- id: '2608.19891'
+  title: 'EXIMO: VLM Guided Exploration of VLA Policies'
+  url: https://arxiv.org/abs/2608.19891
+  date: '2026.08'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Distills VLM-guided exploration into a VLA before reinforcement learning.
+    zh: 把 VLM 引导探索所得的轨迹蒸馏进 VLA，再用强化学习优化。
+    ja: VLM が誘導した探索軌跡を VLA に蒸留し、強化学習で仕上げる。
+  verification:
+    en: '§§3–4: the VLM decomposes the task and routes subgoals to an existing VLA. The collected trajectories initialize
+      supervised tuning, followed by residual reinforcement learning.'
+    zh: 第 3–4 节中，VLM 拆解任务并将子目标分配给已有 VLA，采集到的轨迹用于监督微调，随后开展残差强化学习。
+  sources:
+  - https://arxiv.org/abs/2608.19891
+- id: '2612.17172'
+  title: 'PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent'
+  url: https://arxiv.org/abs/2612.17172
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: core
+  see_also:
+  - '3.5'
+  tldr:
+    en: Reduces robot-agent reasoning tokens by putting task context in executable Python actions that adapt to visual
+      feedback.
+    zh: 将任务上下文放进可按视觉反馈调整的 Python 动作程序，减少机器人 Agent 的推理 token。
+    ja: 視覚フィードバックに応じて更新できる Python の動作コードにタスクの文脈を織り込み、推論トークンを削減する。
+  verification:
+    en: §2.2 defines persistent Python execution and the inspection/action interface. §4.1 compares token cost and success
+      in simulation. §5.3 and Table 7 report repeated physical tasks and completion time on dual-arm Franka FR3.
+    zh: 第 2.2 节描述持久 Python 会话和观测／执行接口。第 4.1 节对比仿真成功率与 token 开销。第 5.3 节及表 7 报告双臂 Franka FR3 的重复实机试验和完成时间。
+  setup:
+    real_robots:
+    - Franka FR3
+  sources:
+  - https://arxiv.org/abs/2612.17172
+  - https://dagroup-pku.github.io/PyRUA-Lean/coder/
+- id: '2612.17346'
+  title: 'Code as Pixels: Language Model Programs for Better Image Diffusion'
+  url: https://arxiv.org/abs/2612.17346
+  date: '2026.12'
+  section: '2.1'
+  type: paper
+  scope: core
+  tldr:
+    en: Combines Python pixel edits with frozen diffusion and revises the code after inspecting rendered results.
+    zh: 将 Python 像素级编辑与冻结扩散模型结合，根据生成图像检查结果修订代码。
+    ja: Python による画素編集と固定した拡散モデルを組み合わせ、生成画像を確認してコードを修正する。
+  verification:
+    en: '§3.3 and Appendix G: the agent inspects each denoised preview and can rewrite incorrect geometry or placement
+      in Python before rerendering. The same interface supports generation and successive edits.'
+    zh: 第 3.3 节和附录 G 中，Agent 查看每轮去噪后的预览，用 Python 修改错误的形状或位置后重新生成。相同接口用于生成和多轮编辑。
+  sources:
+  - https://arxiv.org/abs/2612.17346
+- id: '2612.15631'
+  title: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation'
+  url: https://arxiv.org/abs/2612.15631
+  date: '2026.12'
+  section: '1.3'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Encodes typography, images, motion and audio as editable code that renders to their respective media.
+    zh: 把文字排版、图像、运动和声音统一为可编辑代码，并分别渲染成对应媒体。
+    ja: 文字組み、画像、動き、音声を編集可能なコードで表現し、それぞれのメディアに描画・再生する。
+  verification:
+    en: '§§3–4: SVG paths and animation describe visual media; a JavaScript renderer decodes audio coefficients. The
+      evaluated generation tasks do not establish a feedback-driven code repair loop.'
+    zh: 第 3–4 节以 SVG 路径和动画描述视觉媒体，并由 JavaScript 渲染器解码音频系数。论文中的生成任务未建立反馈驱动的代码修订闭环。
+  sources:
+  - https://arxiv.org/abs/2612.15631

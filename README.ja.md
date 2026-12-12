@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-850-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--11-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-857-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -53,27 +53,27 @@
 - [Stage 1 · フィードバックとしての視覚](#stage-1)
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
-  - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (49)
+  - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (40)
   - [1.5 3D と CAD](#s1-5) (103)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
-  - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (10)
+  - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (11)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (20)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
   - [2.6 行動モデル × ロボット操作](#s2-6) (25)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (129)
+  - [3.1 身体性ハーネス](#s3-1) (131)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (32)
   - [3.4 データ](#s3-4) (17)
-  - [3.5 学習と能力向上](#s3-5) (106)
+  - [3.5 学習と能力向上](#s3-5) (108)
   - [3.6 物理応用と実験](#s3-6) (51)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
-  - [3.7 効率とリアルタイム実行](#s3-7) (8)
+  - [3.7 効率とリアルタイム実行](#s3-7) (9)
   - [シミュレーションエンジン一覧](#s3-engines)
 - [サーベイと関連コレクション](#related)
 - [連絡とコントリビュート](#contact) · [引用](#citation)
@@ -484,6 +484,11 @@
 
 - <a id="paper-2612-11037"></a>`2026.12` **[PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037)**
   > 学習時にレンダリング画像への選好を使い、生成時は編集可能な SVG に変換できる階層的な図を一度で出力する。
+
+<!-- mmac-record: {"id": "2612.15631", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-15631"></a>`2026.12` **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)**
+  > 文字組み、画像、動き、音声を編集可能なコードで表現し、それぞれのメディアに描画・再生する。
 
 <!-- mmac-record: {"id": "2611.10840", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
@@ -1887,6 +1892,11 @@
 
 ### 2.1 画像生成モデル × 画像・ビジュアルデザイン
 
+<!-- mmac-record: {"id": "2612.17346", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-17346"></a>`2026.12` **[Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346)**
+  > Python による画素編集と固定した拡散モデルを組み合わせ、生成画像を確認してコードを修正する。
+
 <!-- mmac-record: {"id": "2611.32462", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-32462"></a>`2026.11` **[MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction](https://arxiv.org/abs/2611.32462)**
@@ -2848,11 +2858,22 @@
   > 持続的なシーングラフと、成功・失敗理由を含む実行結果で、ロボットの能力をエージェントが理解して呼び出せるツールにまとめる。<br>
   > 🦾 **実機** Astribot S1、AgileX Cobot Magic、Unitree G1
 
+<!-- mmac-record: {"id": "2607.21725", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2607-21725"></a>`2026.07` **[Addressing the Orchestration Gap in Generalist Robots via Physical Agency](https://arxiv.org/abs/2607.21725)** [[プロジェクトページ]](https://lianegalanti.github.io/Pigey/)
+  > 最新の視覚観測から、固定したロボット方策や動作計画ツールの呼び出しを選び、結果を確認して再試行する。<br>
+  > 🦾 **実機** Franka FR3
+
 <!-- mmac-record: {"id": "2607.08448", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2607-08448"></a>`2026.07` **[Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents](https://arxiv.org/abs/2607.08448)** [[コード]](https://github.com/RLinf/RPent)
   > コーディングエージェントに、固定 VLA と解析的な行動プリミティブを組み合わせさせる。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN（Franka Panda、AgileX ALOHA） · 🦾 **実機** Franka
+
+<!-- mmac-record: {"id": "2607.17213", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2607-17213"></a>`2026.07` **[Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation](https://arxiv.org/abs/2607.17213)** [[コード]](https://github.com/openretriever/retriever)
+  > 異なる周期で動く知覚・信念更新・ロボットスキルをつなぎ、再計画と実行を並行させる。
 
 <!-- mmac-record: {"id": "2607.18060", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4666,6 +4687,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 改善した教師 Harness を小型モデルの訓練に利用する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN（Franka Panda、AgileX ALOHA、WidowX 250、Google Robot） · 🦾 **実機** SO-101
 
+<!-- mmac-record: {"id": "2608.19891", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2608-19891"></a>`2026.08` **[EXIMO: VLM Guided Exploration of VLA Policies](https://arxiv.org/abs/2608.19891)**
+  > VLM が誘導した探索軌跡を VLA に蒸留し、強化学習で仕上げる。
+
 <!-- mmac-record: {"id": "2607.13818", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2607-13818"></a>`2026.07` **[Learning Robust Execution in Robotic Manipulation with Agentic Reinforcement Learning](https://arxiv.org/abs/2607.13818)**
@@ -4677,6 +4703,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2606-18363"></a>`2026.06` **[Guava: Distilling Frontier VLMs into a Compact Agent through a Robotic Manipulation Harness](https://arxiv.org/abs/2606.18363)**
   > ロボット Harness を介して先端モデルの能力を蒸留する。<br>
   > 🖥️ **シミュレーション** MuJoCo（Franka Panda） · 🦾 **実機** Franka FR3
+
+<!-- mmac-record: {"id": "2606.24884", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2606-24884"></a>`2026.06` **[InSight: Self-Guided Skill Acquisition via Steerable VLAs](https://arxiv.org/abs/2606.24884)**
+  > 不足する動作プリミティブを見つけ、検証に通った実行軌跡を制御可能な VLA に蒸留する。
 
 <!-- mmac-record: {"id": "2606.18247", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4695,7 +4726,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > ロボットの行動プログラムを生成するマルチモーダルモデルを訓練する。<br>
   > 🖥️ **シミュレーション** Gazebo（Franka Panda、UR5） · 🦾 **実機** Franka Panda、UR5
 
-*関連:* [FlashRobo](#paper-system-flashrobo) · [Genie Master-Harness](#paper-2612-06958) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
+*関連:* [FlashRobo](#paper-system-flashrobo) · [Genie Master-Harness](#paper-2612-06958) · [PyRUA-Coder 1.0](#paper-2612-17172) · [BlenderFORGE](#paper-2611-10768) · [On Agentic Manipulation Policies](#paper-2611-09892) · [Real2Worlds2Real](#paper-2611-31098) · [Toward Agentic Robotics](#paper-2611-34778) · [ChunkAct](#paper-2610-18874) · [Compile Once, Run Cheap](#paper-2610-25114)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -5018,6 +5049,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 視覚言語モデルのロボット方策を事後学習して推論を短くし、デコードも高速化する。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
 
+<!-- mmac-record: {"id": "2612.17172", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-17172"></a>`2026.12` **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** [[プロジェクトページ]](https://dagroup-pku.github.io/PyRUA-Lean/coder/)
+  > 視覚フィードバックに応じて更新できる Python の動作コードにタスクの文脈を織り込み、推論トークンを削減する。<br>
+  > 🦾 **実機** Franka FR3
+
 <!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[プロジェクトページ]](https://projects.zxhezexin.com/acap/)
@@ -5059,7 +5096,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

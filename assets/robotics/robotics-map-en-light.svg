@@ -15,10 +15,10 @@
 <text x="40" y="151" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#A35C0A">1 · ACT</text>
 <text x="40" y="176" font-size="17" font-weight="700" fill="#1F2328">Drive robots with code</text>
 <rect x="243" y="232" width="40" height="22" rx="11" fill="#FBEAD2"/>
-<text x="263" y="247.5" text-anchor="middle" font-size="13" font-weight="700" fill="#A35C0A">129</text>
+<text x="263" y="247.5" text-anchor="middle" font-size="13" font-weight="700" fill="#A35C0A">131</text>
 <text x="40" y="247" font-size="14" fill="#1F2328">3.1 Embodied harnesses</text>
 <rect x="243" y="264.5" width="40" height="22" rx="11" fill="#FBEAD2"/>
-<text x="263" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#A35C0A">8</text>
+<text x="263" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#A35C0A">9</text>
 <text x="40" y="279.5" font-size="14" fill="#1F2328">3.7 Efficiency and</text>
 <text x="40" y="298" font-size="14" fill="#1F2328">real-time execution</text>
 <rect x="243" y="315.5" width="40" height="22" rx="11" fill="#FBEAD2"/>
@@ -55,7 +55,7 @@
 <text x="901" y="247.5" text-anchor="middle" font-size="13" font-weight="700" fill="#2B57A4">17</text>
 <text x="678" y="247" font-size="14" fill="#1F2328">3.4 Data</text>
 <rect x="881" y="264.5" width="40" height="22" rx="11" fill="#DCE5F6"/>
-<text x="901" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#2B57A4">106</text>
+<text x="901" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#2B57A4">108</text>
 <text x="678" y="279.5" font-size="14" fill="#1F2328">3.5 Training and</text>
 <text x="678" y="298" font-size="14" fill="#1F2328">capability improvement</text>
 <line x1="943" y1="171" x2="973" y2="171" stroke="#59636E" stroke-width="1.8" marker-end="url(#arr)"/>

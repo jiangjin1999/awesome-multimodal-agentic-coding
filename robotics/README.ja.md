@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-445-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-449-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -48,10 +48,10 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (131)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (49) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (47) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (9)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (25) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (131)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (49) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (47) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (9)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (26) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (72)<br>**[3.3 シミュレータ品質評価](#s3-3)** (32) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (17)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (4)<br>**[3.5 学習と能力向上](#s3-5)** (108)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (29) · [経験・記憶・スキル学習](#s3-5-experience-skill) (60) · [コーディングエージェントの事後学習](#s3-5-post-training) (19) |
-| **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (51)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (13) · [科学実験（AI4Science）](#s3-6-experiments) (27) · [物理設計・製造・検証](#s3-6-physical-design) (11) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (109)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (29) · [経験・記憶・スキル学習](#s3-5-experience-skill) (61) · [コーディングエージェントの事後学習](#s3-5-post-training) (19) |
+| **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (52)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (14) · [科学実験（AI4Science）](#s3-6-experiments) (27) · [物理設計・製造・検証](#s3-6-physical-design) (11) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
 
@@ -78,9 +78,9 @@ gitGraph
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
   commit id: "3.7 効率とリアルタイム実行"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 445 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 449 件"
   checkout main
-  commit id: "…" tag: "上流 857 件"
+  commit id: "…" tag: "上流 864 件"
 ```
 
 <a id="stage-3"></a>
@@ -1551,9 +1551,10 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <tr><td nowrap>実演 + 失敗ラベル</td><td>レンダリングした多視点 RGB</td><td>意図的に注入した失敗</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
 </tbody>
 <tbody>
-<tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+<tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
 <tr><td nowrap>環境 + 実演</td><td>実際の動画から複製した環境でレンダリングし、実写の見た目に変える</td><td>複製した環境の中で求解</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
 <tr><td nowrap>環境 + 動画</td><td>実際の動画をもとに書いたシミュレーションプログラムからレンダリング</td><td>なし</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+<tr><td nowrap>実演 + 失敗ラベル</td><td>合成 RGB 動画</td><td>実測した失敗動作を転用</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
 </tbody>
 </table>
 
@@ -1645,6 +1646,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <a id="s3-4-mixed-data"></a>
 
 #### Real+Sim
+
+<!-- mmac-record: {"id": "2611.22367", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22367"></a>`2026.11` **[FailureGen: Scalable Robot Failure Data Generation with World Models](https://arxiv.org/abs/2611.22367)** [[プロジェクトページ]](https://akul-nv.github.io/failuregen/)
+  > 動作条件付き世界モデルで実測した失敗動作を別の場面に移し、失敗区間を付した RGB 動画を生成する。
 
 <!-- mmac-record: {"id": "2611.12411", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -1878,6 +1884,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[プロジェクトページ]](https://acerobotics2025.github.io/ACE-CaP/)
   > 必要に応じて実演を求め、シミュレーションを使って自律実行できるロボットプログラムを磨く。<br>
   > 🦾 **実機** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
+  > ナビゲーションの経験を再利用できる空間知識にまとめる。<br>
+  > 🦾 **実機** Wheeltec R550
 
 <!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2352,6 +2364,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > VLM が編集した目標画像を 6 自由度の目標姿勢に変換し、MuJoCo で衝突・貫通・安定性を確かめる。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "2611.21958", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21958"></a>`2026.11` **[Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor](https://arxiv.org/abs/2611.21958)**
+  > LLM がシミュレーションの数値を手がかりに操舵ネットワークの重みを直接書き換え、実機のトラクターで確認する。<br>
+  > 🦾 **実機** AMX G-trac
+
 <!-- mmac-record: {"id": "2610.12549", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-12549"></a>`2026.10` **[Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549)** [[プロジェクトページ]](https://fly-by-code.github.io/)
@@ -2733,6 +2751,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 ### 2.6 行動モデル × ロボット操作
 
+<!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
+  > 視覚言語エージェントが目標姿勢を指定し、VLA の動作案を確認して、要求や軌道の一部を修正できるようにする。
+
 <!-- mmac-record: {"id": "2611.08577", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-08577"></a>`2026.11` **[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577)** [[プロジェクトページ]](https://meituan-robotics.github.io/Meituan-Robotics-0/) [[コード]](https://github.com/Meituan-Robotics/Meituan-Robotics-0) [[モデル]](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0) [[データセット]](https://huggingface.co/datasets/MeituanRobotics/RoboDesk)
@@ -2902,4 +2925,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-12</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-13</sub></p>

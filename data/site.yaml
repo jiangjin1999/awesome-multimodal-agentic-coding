@@ -9,7 +9,7 @@ languages:
     file: README.ja.md
     label: 日本語
 repo: jiangjin1999/awesome-multimodal-agentic-coding
-updated: '2026-12-12'
+updated: '2026-12-13'
 announcement:
   url: https://x.com/JiangJin_PKU/status/2122676234727592326
   en: Project announcement on X
@@ -2215,9 +2215,10 @@ sections:
         <tr><td nowrap>Demonstrations<br>+ failure labels</td><td>Rendered multi-view RGB</td><td>Failures injected on purpose</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
         </tbody>
         <tbody>
-        <tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>Demonstrations</td><td>One synthesized head-camera view</td><td>Pseudo-actions inferred from the video</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+        <tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>Demonstrations</td><td>One synthesized head-camera view</td><td>Pseudo-actions inferred from the video</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
         <tr><td nowrap>Environment<br>+ demonstrations</td><td>Rendered in an environment replicated from real video, then given a real appearance</td><td>Solved in the replicated environment</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
         <tr><td nowrap>Environment + video</td><td>Rendered from a simulation program written from a real video</td><td>None</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+        <tr><td nowrap>Demonstrations + failure labels</td><td>Synthesized RGB video</td><td>Motion transferred from recorded failures</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
         </tbody>
         </table>
 
@@ -2238,9 +2239,10 @@ sections:
         <tr><td nowrap>示范 + 失败标签</td><td>仿真渲染的多视角 RGB</td><td>故意注入失败</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
         </tbody>
         <tbody>
-        <tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>示范</td><td>合成的单路头部视角视频</td><td>从视频推断的伪动作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+        <tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>示范</td><td>合成的单路头部视角视频</td><td>从视频推断的伪动作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
         <tr><td nowrap>环境 + 示范</td><td>照真实视频复刻环境，渲染后改成真实外观</td><td>在复刻的环境里求解</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
         <tr><td nowrap>环境 + 视频</td><td>照真实视频写成仿真程序，再渲染</td><td>无</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+        <tr><td nowrap>示范 + 失败标签</td><td>合成 RGB 视频</td><td>迁入真实失败轨迹</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
         </tbody>
         </table>
 
@@ -2261,9 +2263,10 @@ sections:
         <tr><td nowrap>実演 + 失敗ラベル</td><td>レンダリングした多視点 RGB</td><td>意図的に注入した失敗</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
         </tbody>
         <tbody>
-        <tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+        <tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
         <tr><td nowrap>環境 + 実演</td><td>実際の動画から複製した環境でレンダリングし、実写の見た目に変える</td><td>複製した環境の中で求解</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
         <tr><td nowrap>環境 + 動画</td><td>実際の動画をもとに書いたシミュレーションプログラムからレンダリング</td><td>なし</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+        <tr><td nowrap>実演 + 失敗ラベル</td><td>合成 RGB 動画</td><td>実測した失敗動作を転用</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
         </tbody>
         </table>
 

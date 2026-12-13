@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-857-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,23 +52,23 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (40)
-  - [1.5 3D and CAD](#s1-5) (103)
+  - [1.5 3D and CAD](#s1-5) (104)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (11)
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
-  - [2.4 Generative world models × interactive environments](#s2-4) (20)
+  - [2.4 Generative world models × interactive environments](#s2-4) (21)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
-  - [2.6 Action models × robot manipulation](#s2-6) (25)
+  - [2.6 Action models × robot manipulation](#s2-6) (26)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (131)
   - [3.2 Simulator construction](#s3-2) (72)
   - [3.3 Simulator quality evaluation](#s3-3) (32)
-  - [3.4 Data](#s3-4) (17)
-  - [3.5 Training and capability improvement](#s3-5) (108)
-  - [3.6 Physical applications and experiments](#s3-6) (51)
+  - [3.4 Data](#s3-4) (18)
+  - [3.5 Training and capability improvement](#s3-5) (109)
+  - [3.6 Physical applications and experiments](#s3-6) (52)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
   - [3.7 Efficiency and real-time execution](#s3-7) (9)
   - [Simulation engines at a glance](#s3-engines)
@@ -988,6 +988,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[Code]](https://github.com/kulibinai/cadmageddon)
   > Reconstructs editable CAD locally by composing parametric features and correcting them from rendered residuals.
+
+<!-- mmac-record: {"id": "2611.22132", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[Project page]](https://spatialagentlab.github.io/DailyBrick.github.io/)
+  > Writes brick assembly programs and repairs invalid placements after replaying the construction steps.
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2158,6 +2163,11 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2611-02341"></a>`2026.11` **[AgiWorld: An Agentic Video World Model for Building Persistent Worlds](https://arxiv.org/abs/2611.02341)** [[Project page]](https://bshfang.github.io/agiworld/)
   > Directs a video world model with metric camera paths and structured prompts, then reviews sampled frames and geometry to revise the layout, replan a route, or regenerate a chunk.
 
+<!-- mmac-record: {"id": "2611.22294", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22294"></a>`2026.11` **[Perception into Imagination: Executable Memory for World Models](https://arxiv.org/abs/2611.22294)**
+  > Evolves remembered spatial facts through imagined actions and uses them to estimate rewards and train policies.
+
 <!-- mmac-record: {"id": "2611.04870", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[Project page]](https://primebottech.github.io/PrimeSim-website) [[Code]](https://github.com/PrimebotTech/PrimeSim) [[Model]](https://huggingface.co/qiyuan-robot/PrimeSim)
@@ -2344,6 +2354,11 @@ The agent **calls other models through code** — image, video and world generat
 <a id="s2-6"></a>
 
 ### 2.6 Action models × robot manipulation
+
+<!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
+  > Lets a vision-language agent specify target poses, inspect a VLA’s proposed motion and revise requests or motion segments.
 
 <!-- mmac-record: {"id": "2611.08577", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3959,9 +3974,10 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
 <tr><td nowrap>Demonstrations<br>+ failure labels</td><td>Rendered multi-view RGB</td><td>Failures injected on purpose</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
 </tbody>
 <tbody>
-<tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>Demonstrations</td><td>One synthesized head-camera view</td><td>Pseudo-actions inferred from the video</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+<tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>Demonstrations</td><td>One synthesized head-camera view</td><td>Pseudo-actions inferred from the video</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
 <tr><td nowrap>Environment<br>+ demonstrations</td><td>Rendered in an environment replicated from real video, then given a real appearance</td><td>Solved in the replicated environment</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
 <tr><td nowrap>Environment + video</td><td>Rendered from a simulation program written from a real video</td><td>None</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+<tr><td nowrap>Demonstrations + failure labels</td><td>Synthesized RGB video</td><td>Motion transferred from recorded failures</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
 </tbody>
 </table>
 
@@ -4047,6 +4063,11 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > 🖥️ **Sim** MuJoCo (UR5e) · 🦾 **Real** UR5e
 
 #### Real+Sim
+
+<!-- mmac-record: {"id": "2611.22367", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22367"></a>`2026.11` **[FailureGen: Scalable Robot Failure Data Generation with World Models](https://arxiv.org/abs/2611.22367)** [[Project page]](https://akul-nv.github.io/failuregen/)
+  > Transfers recorded failure motions into new scenes with an action-conditioned world model, producing RGB clips with timed failure labels.
 
 <!-- mmac-record: {"id": "2611.12411", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -4282,6 +4303,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[Project page]](https://acerobotics2025.github.io/ACE-CaP/)
   > Refines robot programs with requested demonstrations and on-demand simulation.<br>
   > 🦾 **Real** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
+  > Distills navigation experience into reusable spatial knowledge.<br>
+  > 🦾 **Real** Wheeltec R550
 
 <!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4754,6 +4781,12 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
   > Turns a VLM-edited goal image into a 6-DoF goal pose that is checked for collision, penetration and stability in MuJoCo.<br>
   > 🖥️ **Sim** MuJoCo
 
+<!-- mmac-record: {"id": "2611.21958", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21958"></a>`2026.11` **[Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor](https://arxiv.org/abs/2611.21958)**
+  > Uses LLMs to directly write and repair steering-network weights with numerical simulator feedback, then tests the controllers on a tractor.<br>
+  > 🦾 **Real** AMX G-trac
+
 <!-- mmac-record: {"id": "2610.12549", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-12549"></a>`2026.10` **[Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549)** [[Project page]](https://fly-by-code.github.io/)
@@ -5133,6 +5166,11 @@ The next figure compares where each tool is especially strong. Ratings are broad
 
 - <a id="paper-2611-01860"></a>`2026.11` **[Advances in Agentic Computer Graphics](https://arxiv.org/abs/2611.01860)**
   > Organizes agentic graphics around task specifications, base models, orchestration, and graphics interfaces across 2D, static 3D, and dynamic assets.
+
+<!-- mmac-record: {"id": "2611.22291", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
+
+- <a id="paper-2611-22291"></a>`2026.11` **[When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291)** [[Project page]](https://physicalworldagent.github.io/)
+  > Surveys how coding agents write physical-world programs, test them in simulation or on hardware, and retain verified experience.
 
 <!-- mmac-record: {"id": "2610.40191", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
 

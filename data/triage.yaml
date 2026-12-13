@@ -429,6 +429,16 @@ runs:
     at the final check. Some recent listing or metadata endpoints timed out; historical exact-date HF and author-post
     coverage remains partial. The official PyRUA-Coder and Qwen-SVG repositories had no verified implementation files
     at check time.
+- date: '2026-12-13'
+  trigger: sweep
+  covered: Screened the November 29–December 13 overlap from archived OAI snapshots, available current listings and
+    the fresh nine-category OAI query. Compared all 150 titles in the latest cs.RO announcement (December 11) and checked
+    the December 10–11 Hugging Face lists. Checked work suggestions, benchmark pages, curated repositories and model
+    lineage. Ran the six task queries, four theme queries, two model capability queries and Sunday skill, judge and
+    demo searches.
+  note: Added six research papers and one survey from the historical queue; deferred RFW-S and queued 10 leads. FailureGen
+    is relevant to the data guide. Latest arXiv listing still dated December 11; December 12 and 13 HF batches could
+    not be verified. Some watched official pages, author posts and previous archive intervals remain incomplete.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1463,9 +1473,13 @@ candidates:
   url: https://arxiv.org/abs/2611.22132
   found: '2026-11-19'
   via: cs.CV-recent, cs.RO-new, cs.CV-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check programmatic brick construction, intermediate physical checks, and whether the external reviewer changes the
-    next construction program.
+  decision: added
+  note: Replay provides rejected steps, geometric constraint failures and the last valid state. The paper documents
+    recompilation and replay after targeted edits. Rendered-image feedback to the reviewer was not established.
+  decided: '2026-12-13'
+  precedent:
+  - '2609.36380'
+  - '2603.26512'
 - id: '2611.22138'
   title: 'RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time'
   url: https://arxiv.org/abs/2611.22138
@@ -1483,54 +1497,86 @@ candidates:
   url: https://arxiv.org/abs/2611.22291
   found: '2026-11-19'
   via: cs.AI-recent, cs.SE-recent, cs.AI-new, cs.RO-new, cs.SE-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Survey lead from cs.RO. Review the full survey and distinguish synthesis of prior systems from newly evaluated methods.
+  decision: added
+  note: Survey of programming, testing and learning for physical agents, with distinct roles for simulation, physical
+    trials, and evaluators.
+  decided: '2026-12-13'
+  precedent:
+  - '2611.01860'
+  - '2608.28122'
 - id: '2611.22321'
   title: 'Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation'
   url: https://arxiv.org/abs/2611.22321
   found: '2026-11-19'
   via: cs.RO-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check how evolving navigation experience changes subsequent decisions and whether the contribution fits an embodied
-    harness or skill-learning role.
+  decision: added
+  note: RGB-D exploration updates experience memory and informs future navigation decisions. The study does not synthesize
+    policy code.
+  decided: '2026-12-13'
+  precedent:
+  - '2610.39446'
+  - '2611.11509'
 - id: '2611.22367'
   title: 'FailureGen: Scalable Robot Failure Data Generation with World Models'
   url: https://arxiv.org/abs/2611.22367
   found: '2026-11-19'
   via: cs.AI-recent, cs.AI-new, cs.RO-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check world-model failure-video generation, event annotations, and actual data release separately from physical execution.
+  decision: added
+  note: Recorded failure motion and a world model produce synthetic RGB with temporal labels. A held-out recording session
+    tests the downstream detector.
+  decided: '2026-12-13'
+  precedent:
+  - '2607.23704'
+  - '2611.05163'
 - id: '2611.22584'
   title: 'InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation'
   url: https://arxiv.org/abs/2611.22584
   found: '2026-11-19'
   via: cs.RO-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check bidirectional VLA geometric steering, camera reprojections, subsequent target revisions, and the role of agent-generated
-    code.
+  decision: added
+  note: A pretrained VLA exposes candidate motions and their calibrated projections. The agent sends poses and adjusts
+    motion segments through the interface.
+  decided: '2026-12-13'
+  precedent:
+  - '2611.32245'
+  - '2509.19571'
 - id: '2611.21958'
-  title: 'Weight-space programming for tractor guidance controller: large language models natively write neural network weights
-    that steer a real tractor'
+  title: 'Weight-space programming for tractor guidance controller: large language models natively write neural network
+    weights that steer a real tractor'
   url: https://arxiv.org/abs/2611.21958
   found: '2026-11-19'
   via: cs.AI-recent, cs.LG-recent, cs.AI-new, cs.RO-new, cs.LG-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check direct edits of neural controller weights, simulation feedback, and tractor hardware evidence.
+  decision: added
+  note: The models write numeric network weights with simulator feedback. The completed policies then drive an actual
+    tractor in separate tests.
+  decided: '2026-12-13'
+  precedent:
+  - '2611.03268'
+  - '2403.07832'
 - id: '2611.22294'
   title: 'Perception into Imagination: Executable Memory for World Models'
   url: https://arxiv.org/abs/2611.22294
   found: '2026-11-19'
-  via: cs.AI-recent, cs.LG-recent, cs.CV-recent, cs.AI-new, cs.RO-new, cs.LG-new, cs.CV-new, cs.RO-recent; saved listing abstract
-    screened
-  decision: pending
-  note: Check executable perceptual memory as a composable prediction capability and its interface to policy learning.
+  via: cs.AI-recent, cs.LG-recent, cs.CV-recent, cs.AI-new, cs.RO-new, cs.LG-new, cs.CV-new, cs.RO-recent; saved listing
+    abstract screened
+  decision: added
+  note: The world model advances explicit perceptual memory along predicted actions for policy training. Recorded tactile
+    frames are separate from the simulator control experiments.
+  decided: '2026-12-13'
+  precedent:
+  - '2612.06486'
+  - '2610.36925'
 - id: '2611.23056'
   title: 'RFW-S: Everyday Deformable Objects with Independent Simulation Verification'
   url: https://arxiv.org/abs/2611.23056
   found: '2026-11-19'
   via: cs.CV-recent, cs.RO-new, cs.CV-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
+  decision: deferred
   note: Check physical asset construction, independent simulation verification, and released dataset files.
+  decided: '2026-12-13'
+  reason: The paper documents calibration and independent in-simulator probes. Confirm the public collection of simulation
+    assets and the runtime needed to reproduce those probes before routing it as a reusable resource or construction
+    work.
 - id: '2611.23118'
   title: 'Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D'
   url: https://arxiv.org/abs/2611.23118
@@ -9434,3 +9480,73 @@ candidates:
   via: Citation of 2612.17346
   decision: pending
   note: Check the separation of planning, rendered observation and edit revision.
+- id: '2609.34557'
+  title: 'SkillRubric: Co-Evolving Actor Guidance and Evaluator Rubrics for Multimodal Agents'
+  url: https://arxiv.org/abs/2609.34557
+  found: '2026-12-13'
+  via: Sunday judge search
+  decision: pending
+  note: Verify the screenshots available to the evaluator and whether rubric results change generated artifacts.
+- id: '2608.05573'
+  title: 'SkillTV-Bench: Benchmarking How Well Judges Perform on Skill-Augmented Agentic Execution'
+  url: https://arxiv.org/abs/2608.05573
+  found: '2026-12-13'
+  via: Sunday judge search
+  decision: pending
+  note: Check inspectable artifacts, verification protocol and released data.
+- id: '2612.17174'
+  title: 'MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents'
+  url: https://arxiv.org/abs/2612.17174
+  found: '2026-12-13'
+  via: Sunday skill routing search
+  decision: pending
+  note: Check the visual skill schema, release and whether the main evaluation tests routing or execution.
+- id: '2612.08883'
+  title: 'From Refined Skills to Better Agents: Rewarding Skill Adherence'
+  url: https://arxiv.org/abs/2612.08883
+  found: '2026-12-13'
+  via: Sunday judge search
+  decision: pending
+  note: Check trajectory evidence, the ALFRED simulations and resulting skill or agent updates.
+- id: '2609.19413'
+  title: 'From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation'
+  url: https://arxiv.org/abs/2609.19413
+  found: '2026-12-13'
+  via: Citation of 2611.22291
+  decision: pending
+  note: Check reset automation and physical evaluation contract.
+- id: '2609.31847'
+  title: 'Omni-IO Skills: Harnessing Your Agent Omni-Native'
+  url: https://arxiv.org/abs/2609.31847
+  found: '2026-12-13'
+  via: Citation of 2611.22291
+  decision: pending
+  note: Check native multimodal tool interfaces and actual execution evidence.
+- id: '2610.38388'
+  title: 'ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation'
+  url: https://arxiv.org/abs/2610.38388
+  found: '2026-12-13'
+  via: Citation of 2611.22291
+  decision: pending
+  note: Check failure feedback and what the agent modifies in subsequent runs.
+- id: '2607.22832'
+  title: 'MEMENTO: Memory-Guided Memetic Code-as-Policy Evolution'
+  url: https://arxiv.org/abs/2607.22832
+  found: '2026-12-13'
+  via: Citation of 2611.22291
+  decision: pending
+  note: Check what policy code is executed, observed and updated.
+- id: '2609.32416'
+  title: 'RE-0: Verified Recursive Improvement of Embodied Code-as-Policy Agents through Local On-Policy Distillation'
+  url: https://arxiv.org/abs/2609.32416
+  found: '2026-12-13'
+  via: Citation of 2611.22291
+  decision: pending
+  note: Check verification inputs and contributions to later policy code.
+- id: '2611.09625'
+  title: Encoding Memory in World Models with Test-Time Model-Based Reinforcement Learning
+  url: https://arxiv.org/abs/2611.09625
+  found: '2026-12-13'
+  via: Citation of 2611.22294
+  decision: pending
+  note: Check whether world-model memory is updated during execution and affects later actions.

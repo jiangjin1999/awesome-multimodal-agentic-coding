@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-857-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -52,23 +52,23 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (50)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (40)
-  - [1.5 3D 与 CAD](#s1-5) (103)
+  - [1.5 3D 与 CAD](#s1-5) (104)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (11)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (20)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (21)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (25)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (26)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (131)
   - [3.2 仿真器构建](#s3-2) (72)
   - [3.3 仿真器质量评估](#s3-3) (32)
-  - [3.4 数据](#s3-4) (17)
-  - [3.5 训练与能力提升](#s3-5) (108)
-  - [3.6 物理应用与实验](#s3-6) (51)
+  - [3.4 数据](#s3-4) (18)
+  - [3.5 训练与能力提升](#s3-5) (109)
+  - [3.6 物理应用与实验](#s3-6) (52)
     - [科学实验（AI4Science）](#s3-6-experiments) (27)
   - [3.7 效率与实时执行](#s3-7) (9)
   - [仿真引擎一览](#s3-engines)
@@ -988,6 +988,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[代码]](https://github.com/kulibinai/cadmageddon)
   > 在本地组合参数化特征，并根据渲染出的几何差异反复修订可编辑 CAD。
+
+<!-- mmac-record: {"id": "2611.22132", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[项目页]](https://spatialagentlab.github.io/DailyBrick.github.io/)
+  > 编写积木装配程序，逐步重放并修正无效的拼接步骤。
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2158,6 +2163,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2611-02341"></a>`2026.11` **[AgiWorld: An Agentic Video World Model for Building Persistent Worlds](https://arxiv.org/abs/2611.02341)** [[项目页]](https://bshfang.github.io/agiworld/)
   > 用度量相机轨迹与结构化提示驱动视频世界模型，再检查抽帧与几何，修订布局、重规划路线或重生成片段。
 
+<!-- mmac-record: {"id": "2611.22294", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22294"></a>`2026.11` **[Perception into Imagination: Executable Memory for World Models](https://arxiv.org/abs/2611.22294)**
+  > 随预测动作更新记忆中的空间事实，用它们估计奖励并训练策略。
+
 <!-- mmac-record: {"id": "2611.04870", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[项目页]](https://primebottech.github.io/PrimeSim-website) [[代码]](https://github.com/PrimebotTech/PrimeSim) [[模型]](https://huggingface.co/qiyuan-robot/PrimeSim)
@@ -2344,6 +2354,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 <a id="s2-6"></a>
 
 ### 2.6 动作模型 × 机器人操作
+
+<!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
+  > 让视觉语言 Agent 指定目标位姿、查看 VLA 建议的动作，再调整请求或局部轨迹。
 
 <!-- mmac-record: {"id": "2611.08577", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3959,9 +3974,10 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 <tr><td nowrap>示范 + 失败标签</td><td>仿真渲染的多视角 RGB</td><td>故意注入失败</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
 </tbody>
 <tbody>
-<tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>示范</td><td>合成的单路头部视角视频</td><td>从视频推断的伪动作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+<tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>示范</td><td>合成的单路头部视角视频</td><td>从视频推断的伪动作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
 <tr><td nowrap>环境 + 示范</td><td>照真实视频复刻环境，渲染后改成真实外观</td><td>在复刻的环境里求解</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
 <tr><td nowrap>环境 + 视频</td><td>照真实视频写成仿真程序，再渲染</td><td>无</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+<tr><td nowrap>示范 + 失败标签</td><td>合成 RGB 视频</td><td>迁入真实失败轨迹</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
 </tbody>
 </table>
 
@@ -4047,6 +4063,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 🖥️ **仿真** MuJoCo（UR5e） · 🦾 **真机** UR5e
 
 #### Real+Sim
+
+<!-- mmac-record: {"id": "2611.22367", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22367"></a>`2026.11` **[FailureGen: Scalable Robot Failure Data Generation with World Models](https://arxiv.org/abs/2611.22367)** [[项目页]](https://akul-nv.github.io/failuregen/)
+  > 用动作条件世界模型将实录失败轨迹迁入新场景，生成带失败时段标注的 RGB 视频。
 
 <!-- mmac-record: {"id": "2611.12411", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -4282,6 +4303,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[项目页]](https://acerobotics2025.github.io/ACE-CaP/)
   > 按需请求示范和调用仿真，迭代改进可独立运行的机器人程序。<br>
   > 🦾 **真机** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
+  > 将导航经历提炼成可复用的空间知识。<br>
+  > 🦾 **真机** Wheeltec R550
 
 <!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4754,6 +4781,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 把 VLM 编辑的目标图像转成 6 自由度目标位姿，并在 MuJoCo 中检查碰撞、穿透与稳定性。<br>
   > 🖥️ **仿真** MuJoCo
 
+<!-- mmac-record: {"id": "2611.21958", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21958"></a>`2026.11` **[Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor](https://arxiv.org/abs/2611.21958)**
+  > 让 LLM 根据仿真数值反馈直接编写和修订转向网络权重，再用实机试验验证控制器。<br>
+  > 🦾 **真机** AMX G-trac
+
 <!-- mmac-record: {"id": "2610.12549", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-12549"></a>`2026.10` **[Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549)** [[项目页]](https://fly-by-code.github.io/)
@@ -5133,6 +5166,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2611-01860"></a>`2026.11` **[Advances in Agentic Computer Graphics](https://arxiv.org/abs/2611.01860)**
   > 从任务规格、基础模型、编排流程和图形接口四个角度梳理面向二维、静态三维与动态资产的图形 Agent。
+
+<!-- mmac-record: {"id": "2611.22291", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
+
+- <a id="paper-2611-22291"></a>`2026.11` **[When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291)** [[项目页]](https://physicalworldagent.github.io/)
+  > 梳理编程 Agent 如何为物理世界写程序、借助仿真或实机测试，以及如何积累经过验证的经验。
 
 <!-- mmac-record: {"id": "2610.40191", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
 

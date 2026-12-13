@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-857-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--12-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,23 +55,23 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (40)
-  - [1.5 3D と CAD](#s1-5) (103)
+  - [1.5 3D と CAD](#s1-5) (104)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (11)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
-  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (20)
+  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (21)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (25)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (26)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (131)
   - [3.2 シミュレータ構築](#s3-2) (72)
   - [3.3 シミュレータ品質評価](#s3-3) (32)
-  - [3.4 データ](#s3-4) (17)
-  - [3.5 学習と能力向上](#s3-5) (108)
-  - [3.6 物理応用と実験](#s3-6) (51)
+  - [3.4 データ](#s3-4) (18)
+  - [3.5 学習と能力向上](#s3-5) (109)
+  - [3.6 物理応用と実験](#s3-6) (52)
     - [科学実験（AI4Science）](#s3-6-experiments) (27)
   - [3.7 効率とリアルタイム実行](#s3-7) (9)
   - [シミュレーションエンジン一覧](#s3-engines)
@@ -991,6 +991,11 @@
 
 - <a id="paper-2611-22563"></a>`2026.11` **[CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference](https://arxiv.org/abs/2611.22563)** [[コード]](https://github.com/kulibinai/cadmageddon)
   > ローカルでパラメトリックな形状要素を組み立て、可視化された形状の差分を見ながら編集可能な CAD を再構築する。
+
+<!-- mmac-record: {"id": "2611.22132", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[プロジェクトページ]](https://spatialagentlab.github.io/DailyBrick.github.io/)
+  > ブロックの組み立てプログラムを書き、手順を再生して不正な配置を修正する。
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2161,6 +2166,11 @@
 - <a id="paper-2611-02341"></a>`2026.11` **[AgiWorld: An Agentic Video World Model for Building Persistent Worlds](https://arxiv.org/abs/2611.02341)** [[プロジェクトページ]](https://bshfang.github.io/agiworld/)
   > 実寸尺度のカメラ軌道と構造化プロンプトで動画世界モデルを動かし、抽出フレームと形状を検査して配置修正、経路の再計画、部分動画の再生成を行う。
 
+<!-- mmac-record: {"id": "2611.22294", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22294"></a>`2026.11` **[Perception into Imagination: Executable Memory for World Models](https://arxiv.org/abs/2611.22294)**
+  > 予測した動作に合わせて記憶内の空間情報を更新し、報酬の推定と方策学習に利用する。
+
 <!-- mmac-record: {"id": "2611.04870", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[プロジェクトページ]](https://primebottech.github.io/PrimeSim-website) [[コード]](https://github.com/PrimebotTech/PrimeSim) [[モデル]](https://huggingface.co/qiyuan-robot/PrimeSim)
@@ -2347,6 +2357,11 @@
 <a id="s2-6"></a>
 
 ### 2.6 行動モデル × ロボット操作
+
+<!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
+  > 視覚言語エージェントが目標姿勢を指定し、VLA の動作案を確認して、要求や軌道の一部を修正できるようにする。
 
 <!-- mmac-record: {"id": "2611.08577", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3962,9 +3977,10 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 <tr><td nowrap>実演 + 失敗ラベル</td><td>レンダリングした多視点 RGB</td><td>意図的に注入した失敗</td><td><a href="#paper-2607-23704">LabRobFail</a></td></tr>
 </tbody>
 <tbody>
-<tr><td rowspan="3" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
+<tr><td rowspan="4" align="center"><b>Real+Sim</b></td><td nowrap>実演</td><td>合成した頭部視点 1 本</td><td>動画から推定した疑似動作</td><td><a href="#paper-2611-05163">RoboTryOn</a></td></tr>
 <tr><td nowrap>環境 + 実演</td><td>実際の動画から複製した環境でレンダリングし、実写の見た目に変える</td><td>複製した環境の中で求解</td><td><a href="#paper-2609-35318">DexAgent</a> · <a href="#paper-2611-05320">PyRUA-DataFarm</a></td></tr>
 <tr><td nowrap>環境 + 動画</td><td>実際の動画をもとに書いたシミュレーションプログラムからレンダリング</td><td>なし</td><td><a href="#paper-2611-12411">PhysOPSD</a></td></tr>
+<tr><td nowrap>実演 + 失敗ラベル</td><td>合成 RGB 動画</td><td>実測した失敗動作を転用</td><td><a href="#paper-2611-22367">FailureGen</a></td></tr>
 </tbody>
 </table>
 
@@ -4050,6 +4066,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 🖥️ **シミュレーション** MuJoCo（UR5e） · 🦾 **実機** UR5e
 
 #### Real+Sim
+
+<!-- mmac-record: {"id": "2611.22367", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22367"></a>`2026.11` **[FailureGen: Scalable Robot Failure Data Generation with World Models](https://arxiv.org/abs/2611.22367)** [[プロジェクトページ]](https://akul-nv.github.io/failuregen/)
+  > 動作条件付き世界モデルで実測した失敗動作を別の場面に移し、失敗区間を付した RGB 動画を生成する。
 
 <!-- mmac-record: {"id": "2611.12411", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -4285,6 +4306,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-16872"></a>`2026.11` **[ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872)** [[プロジェクトページ]](https://acerobotics2025.github.io/ACE-CaP/)
   > 必要に応じて実演を求め、シミュレーションを使って自律実行できるロボットプログラムを磨く。<br>
   > 🦾 **実機** AgileX PIPER X
+
+<!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
+  > ナビゲーションの経験を再利用できる空間知識にまとめる。<br>
+  > 🦾 **実機** Wheeltec R550
 
 <!-- mmac-record: {"id": "2611.40749", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -4757,6 +4784,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > VLM が編集した目標画像を 6 自由度の目標姿勢に変換し、MuJoCo で衝突・貫通・安定性を確かめる。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "2611.21958", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-21958"></a>`2026.11` **[Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor](https://arxiv.org/abs/2611.21958)**
+  > LLM がシミュレーションの数値を手がかりに操舵ネットワークの重みを直接書き換え、実機のトラクターで確認する。<br>
+  > 🦾 **実機** AMX G-trac
+
 <!-- mmac-record: {"id": "2610.12549", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-12549"></a>`2026.10` **[Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549)** [[プロジェクトページ]](https://fly-by-code.github.io/)
@@ -5136,6 +5169,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2611-01860"></a>`2026.11` **[Advances in Agentic Computer Graphics](https://arxiv.org/abs/2611.01860)**
   > タスク仕様、基盤モデル、編成の流れ、グラフィックス API の四つの観点から、2D、静的 3D、動的アセットを扱うグラフィックス Agent を整理する。
+
+<!-- mmac-record: {"id": "2611.22291", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
+
+- <a id="paper-2611-22291"></a>`2026.11` **[When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291)** [[プロジェクトページ]](https://physicalworldagent.github.io/)
+  > コーディングエージェントが物理世界向けのプログラムを書き、シミュレーションや実機で検証し、成功した経験を蓄積する方法を概観する。
 
 <!-- mmac-record: {"id": "2610.40191", "scope": "Survey", "primary": "SV", "stage": null, "type": "paper"} -->
 

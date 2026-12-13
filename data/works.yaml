@@ -20361,3 +20361,136 @@
     zh: 第 3–4 节以 SVG 路径和动画描述视觉媒体，并由 JavaScript 渲染器解码音频系数。论文中的生成任务未建立反馈驱动的代码修订闭环。
   sources:
   - https://arxiv.org/abs/2612.15631
+- id: '2611.22132'
+  title: 'DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions'
+  url: https://arxiv.org/abs/2611.22132
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Writes brick assembly programs and repairs invalid placements after replaying the construction steps.
+    zh: 编写积木装配程序，逐步重放并修正无效的拼接步骤。
+    ja: ブロックの組み立てプログラムを書き、手順を再生して不正な配置を修正する。
+  verification:
+    en: '§3.3: replay checks support, unobstructed insertion and compatible connections. The reviewer uses the rejected
+      step, violated constraint and last accepted state to revise and recompile the affected program.'
+    zh: 第 3.3 节中，重放检查积木支撑、插入路径和连接兼容性。评审 Agent 根据失败步骤、未满足的约束和上一次有效状态修改程序，再重新编译。
+  sources:
+  - https://arxiv.org/abs/2611.22132
+  - https://spatialagentlab.github.io/DailyBrick.github.io/
+- id: '2611.22291'
+  title: 'When the World Is the Test Suite: Agentic Intelligence for the Physical World'
+  url: https://arxiv.org/abs/2611.22291
+  date: '2026.11'
+  section: SV
+  type: paper
+  scope: survey
+  tldr:
+    en: Surveys how coding agents write physical-world programs, test them in simulation or on hardware, and retain
+      verified experience.
+    zh: 梳理编程 Agent 如何为物理世界写程序、借助仿真或实机测试，以及如何积累经过验证的经验。
+    ja: コーディングエージェントが物理世界向けのプログラムを書き、シミュレーションや実機で検証し、成功した経験を蓄積する方法を概観する。
+  sources:
+  - https://arxiv.org/abs/2611.22291
+  - https://physicalworldagent.github.io/
+- id: '2611.22321'
+  title: 'Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation'
+  url: https://arxiv.org/abs/2611.22321
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Distills navigation experience into reusable spatial knowledge.
+    zh: 将导航经历提炼成可复用的空间知识。
+    ja: ナビゲーションの経験を再利用できる空間知識にまとめる。
+  verification:
+    en: '§§3–4: RGB-D observations and outcomes update spatial memory. The resulting object and place associations guide
+      later goals in HM3D and separate Wheeltec R550 experiments.'
+    zh: 第 3–4 节中，RGB-D 观测和行动结果更新空间记忆；所得物体和场所关联用于规划后续目标。论文分别报告 HM3D 和 Wheeltec R550 实验。
+  setup:
+    real_robots:
+    - Wheeltec R550
+  sources:
+  - https://arxiv.org/abs/2611.22321
+- id: '2611.22367'
+  title: 'FailureGen: Scalable Robot Failure Data Generation with World Models'
+  url: https://arxiv.org/abs/2611.22367
+  date: '2026.11'
+  section: '3.4'
+  sub: mixed-data
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Transfers recorded failure motions into new scenes with an action-conditioned world model, producing RGB clips
+      with timed failure labels.
+    zh: 用动作条件世界模型将实录失败轨迹迁入新场景，生成带失败时段标注的 RGB 视频。
+    ja: 動作条件付き世界モデルで実測した失敗動作を別の場面に移し、失敗区間を付した RGB 動画を生成する。
+  verification:
+    en: '§§2–3 and Table 1: clips use motion from recorded failures and are labeled for observed events. The preliminary
+      detector comparison adds 75 generated clips to 66 real training episodes, with different training budgets.'
+    zh: 第 2–3 节和表 1 中，视频沿用真实失败轨迹并对生成结果中的事件标注。检测初步实验在 66 条实录训练轨迹上加入 75 段合成视频，两组训练预算有差别。
+  sources:
+  - https://arxiv.org/abs/2611.22367
+  - https://akul-nv.github.io/failuregen/
+- id: '2611.22584'
+  title: 'InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.22584
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Lets a vision-language agent specify target poses, inspect a VLA’s proposed motion and revise requests or motion
+      segments.
+    zh: 让视觉语言 Agent 指定目标位姿、查看 VLA 建议的动作，再调整请求或局部轨迹。
+    ja: 視覚言語エージェントが目標姿勢を指定し、VLA の動作案を確認して、要求や軌道の一部を修正できるようにする。
+  verification:
+    en: '§§3–4: the VLA is given a target pose and returns motion chunks and calibrated camera reprojections. The agent
+      can change the pose or a motion segment. Physical Dexmal evaluations are reported separately.'
+    zh: 第 3–4 节中，VLA 接收目标位姿，返回动作片段及校准后的相机重投影。Agent 可调整位姿或局部动作；论文另报 Dexmal 实机评测。
+  sources:
+  - https://arxiv.org/abs/2611.22584
+- id: '2611.21958'
+  title: 'Weight-space programming for tractor guidance controller: large language models natively write neural network
+    weights that steer a real tractor'
+  url: https://arxiv.org/abs/2611.21958
+  date: '2026.11'
+  section: '3.6'
+  sub: robot-interaction
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses LLMs to directly write and repair steering-network weights with numerical simulator feedback, then tests
+      the controllers on a tractor.
+    zh: 让 LLM 根据仿真数值反馈直接编写和修订转向网络权重，再用实机试验验证控制器。
+    ja: LLM がシミュレーションの数値を手がかりに操舵ネットワークの重みを直接書き換え、実機のトラクターで確認する。
+  verification:
+    en: 'Methods, Results and Appendix A: models directly edit network weights and get simulated tracking errors. The
+      chosen controllers are evaluated on an AMX G-trac separately, with no reported real-to-model feedback during writing.'
+    zh: 方法、结果与附录 A 中，模型直接修改网络权重，从仿真获取跟踪误差。定稿后的控制器另在 AMX G-trac 上测试，写入阶段未报告实机反馈回传。
+  setup:
+    real_robots:
+    - AMX G-trac
+  sources:
+  - https://arxiv.org/abs/2611.21958
+- id: '2611.22294'
+  title: 'Perception into Imagination: Executable Memory for World Models'
+  url: https://arxiv.org/abs/2611.22294
+  date: '2026.11'
+  section: '2.4'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Evolves remembered spatial facts through imagined actions and uses them to estimate rewards and train policies.
+    zh: 随预测动作更新记忆中的空间事实，用它们估计奖励并训练策略。
+    ja: 予測した動作に合わせて記憶内の空間情報を更新し、報酬の推定と方策学習に利用する。
+  verification:
+    en: '§§3–4: a world model advances latent dynamics and explicit memory together. Control is tested in Memory Maze
+      and MiniWorld. Real Tactile MNIST supplies recorded sensor frames for a separate probe.'
+    zh: 第 3–4 节中，世界模型同时推进潜在动态和显式记忆。控制实验在 Memory Maze 和 MiniWorld 中进行，另用 Real Tactile MNIST 的实录传感帧做单独测试。
+  sources:
+  - https://arxiv.org/abs/2611.22294

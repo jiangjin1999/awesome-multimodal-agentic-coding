@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-871-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--14-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -51,8 +51,8 @@
   - [1.1 网页、UI 与应用](#s1-1) (53)
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (50)
-  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (40)
-  - [1.5 3D 与 CAD](#s1-5) (104)
+  - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (41)
+  - [1.5 3D 与 CAD](#s1-5) (105)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -60,16 +60,16 @@
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (21)
-  - [2.5 感知模型 × 场景理解与重建](#s2-5) (15)
+  - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
   - [2.6 动作模型 × 机器人操作](#s2-6) (26)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (131)
   - [3.2 仿真器构建](#s3-2) (72)
-  - [3.3 仿真器质量评估](#s3-3) (32)
+  - [3.3 仿真器质量评估](#s3-3) (33)
   - [3.4 数据](#s3-4) (18)
   - [3.5 训练与能力提升](#s3-5) (109)
-  - [3.6 物理应用与实验](#s3-6) (52)
-    - [科学实验（AI4Science）](#s3-6-experiments) (27)
+  - [3.6 物理应用与实验](#s3-6) (54)
+    - [科学实验（AI4Science）](#s3-6-experiments) (28)
   - [3.7 效率与实时执行](#s3-7) (9)
   - [仿真引擎一览](#s3-engines)
 - [综述与相关合集](#related)
@@ -762,6 +762,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[项目页]](https://coda-davinci.github.io/) [[代码]](https://github.com/FrankYang-17/Coda)
   > 编写并渲染 Blender 场景来引导视频生成，再对照画面修改场景代码或视频生成条件。
 
+<!-- mmac-record: {"id": "2611.22967", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22967"></a>`2026.11` **[CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling](https://arxiv.org/abs/2611.22967)**
+  > 精确复用未变画面，并让检查与渲染并行，减少视频 Agent 等待每次修改结果的时间。
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[项目页]](https://liang-zhengyang.github.io/manimcode/)
@@ -993,6 +998,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[项目页]](https://spatialagentlab.github.io/DailyBrick.github.io/)
   > 编写积木装配程序，逐步重放并修正无效的拼接步骤。
+
+<!-- mmac-record: {"id": "2611.22307", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22307"></a>`2026.11` **[Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing Agents](https://arxiv.org/abs/2611.22307)** [[代码]](https://github.com/wbw520/ifcgym) [[数据集]](https://huggingface.co/datasets/wbw520wbw520/ifceditbench)
+  > 训练 Agent 以代码编辑建筑模型，并检查修改意图、依赖关系、有效性与原有元素的保留。
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2274,6 +2284,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > 将感知工具组合成可执行程序，通过渲染对照或几何一致性检查，修订对位姿、运动与结构的估计。
 
+<!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
+  > 把可追溯来源的物理前提转成辅助图，修订后使依赖旧前提的推理失效。
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[代码]](https://github.com/allenai/robotrack) [[模型]](https://huggingface.co/allenai/RoboTracker) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[数据集]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2305,6 +2320,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 - <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[代码]](https://github.com/pkucs-Ltf/Reviso) [[模型]](https://huggingface.co/TengfeiLiuCoder/Reviso)
   > 先低帧率浏览视频，再用视觉工具回看关键片段，根据新增证据调整观察计划并生成描述。
+
+<!-- mmac-record: {"id": "2611.23144", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-23144"></a>`2026.11` **[π⁴: A Foundation Model for 4D Scene Geometry and Motion](https://arxiv.org/abs/2611.23144)** [[代码]](https://github.com/yyfz/Pi4) [[项目页]](https://yyfz.github.io/pi4/)
+  > 从未经标定的 RGB 图像或视频恢复真实尺度的几何、相机位姿、运动掩码和点轨迹。
 
 <!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -3777,6 +3797,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
   > 用 Agent 编程并审查生成的参考轨迹，检验机器人世界模型能否忠实复现操作失败。
 
+<!-- mmac-record: {"id": "2611.23118", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23118"></a>`2026.11` **[Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118)** [[代码]](https://github.com/joyjeet-singh/rwm)
+  > 审计四足机器人的学习式仿真器，展示单步误差为何会误判模型在长轨迹中的表现。<br>
+  > 🖥️ **仿真** MuJoCo（ANYmal D）
+
 <!-- mmac-record: {"id": "2611.15020", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-15020"></a>`2026.11` **[Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation](https://arxiv.org/abs/2611.15020)** [[代码]](https://github.com/AgibotTech/genie_sim)
@@ -4850,6 +4876,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 科学实验（AI4Science）
 
+<!-- mmac-record: {"id": "2611.22136", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22136"></a>`2026.11` **[Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions](https://arxiv.org/abs/2611.22136)** [[代码]](https://github.com/grassyhilltop/pupavision)
+  > 用编程 Agent 维护现场成像仪器，由独立的采集服务持续记录实验。
+
 <!-- mmac-record: {"id": "2610.41383", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-41383"></a>`2026.10` **[BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols](https://arxiv.org/abs/2610.41383)**
@@ -5008,6 +5039,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
   > 在单块电路板实验中自动设计、制造和测试，并根据实测结果校准数字孪生、修订 KiCad 设计。<br>
   > 🖥️ **仿真** OPAL-RT
+
+<!-- mmac-record: {"id": "2611.22565", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[代码]](https://github.com/kulibinai/millbill)
+  > 将 Agent 的加工方案交给 CAM 系统模拟切削，再根据返回的几何偏差调整方案。
 
 <!-- mmac-record: {"id": "2611.08175", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 

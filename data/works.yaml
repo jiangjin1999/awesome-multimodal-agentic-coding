@@ -20494,3 +20494,143 @@
     zh: 第 3–4 节中，世界模型同时推进潜在动态和显式记忆。控制实验在 Memory Maze 和 MiniWorld 中进行，另用 Real Tactile MNIST 的实录传感帧做单独测试。
   sources:
   - https://arxiv.org/abs/2611.22294
+- id: '2611.23118'
+  title: 'Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D'
+  url: https://arxiv.org/abs/2611.23118
+  date: '2026.11'
+  section: '3.3'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Audits a learned legged-robot simulator and shows why one-step prediction scores can misrank models for long
+      rollouts.
+    zh: 审计四足机器人的学习式仿真器，展示单步误差为何会误判模型在长轨迹中的表现。
+    ja: 四足ロボットの学習型シミュレータを監査し、一歩先の予測精度だけでは長い軌道での性能を見誤ることを示す。
+  verification:
+    en: §§4–6 compare reproduced model behavior and held-out multistep errors. §9 tests policies in a separately built
+      MuJoCo model, not in new hardware trials.
+    zh: 第 4–6 节复现模型并比较留出轨迹上的多步误差。第 9 节在单独搭建的 MuJoCo 模型中测试策略。
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - ANYmal D
+  sources:
+  - https://arxiv.org/abs/2611.23118
+  - https://github.com/joyjeet-singh/rwm
+- id: '2611.22565'
+  title: 'MillBill: A Machining Agent with Geometric Feedback'
+  url: https://arxiv.org/abs/2611.22565
+  date: '2026.11'
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Pairs an agent's machining plan with a CAM harness that simulates the cut and returns geometric deviations for
+      revision.
+    zh: 将 Agent 的加工方案交给 CAM 系统模拟切削，再根据返回的几何偏差调整方案。
+    ja: エージェントの加工計画を CAM でシミュレーションし、形状のずれを返して計画を見直す。
+  verification:
+    en: '§§3.3–3.6 and §4: the model proposes structured operations, the CAM harness generates G-code and measures simulated
+      surface deviation, and unresolved defects prompt plan changes.'
+    zh: 第 3.3–3.6 节及第 4 节中，模型给出结构化工序，CAM 系统生成 G-code 并计算模拟加工的表面偏差，再将未解决的问题返回模型调整方案。
+  sources:
+  - https://arxiv.org/abs/2611.22565
+  - https://github.com/kulibinai/millbill
+- id: '2611.22307'
+  title: 'Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing
+    Agents'
+  url: https://arxiv.org/abs/2611.22307
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Trains agents to edit building models with executable code and check intent, dependencies, validity and preservation.
+    zh: 训练 Agent 以代码编辑建筑模型，并检查修改意图、依赖关系、有效性与原有元素的保留。
+    ja: コードで建物モデルを編集するエージェントを訓練し、指示、依存関係、妥当性、既存要素の保持を検査する。
+  verification:
+    en: '§§3.2–3.4 and Appendix C: an agent edits IFC in a CodeAct environment; four checkers jointly score the resulting
+      state and supervise training.'
+    zh: 第 3.2–3.4 节和附录 C 中，Agent 在 CodeAct 环境编辑 IFC，四类检查器联合评估模型状态，结果用于训练。
+  sources:
+  - https://arxiv.org/abs/2611.22307
+  - https://github.com/wbw520/ifcgym
+  - https://huggingface.co/datasets/wbw520wbw520/ifceditbench
+- id: '2611.22967'
+  title: 'CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling'
+  url: https://arxiv.org/abs/2611.22967
+  date: '2026.11'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Speeds up agents’ video editing loops by reusing exact frames and scheduling checks alongside renders.
+    zh: 精确复用未变画面，并让检查与渲染并行，减少视频 Agent 等待每次修改结果的时间。
+    ja: 変わらないフレームを正確に再利用し、チェックとレンダリングを並行させて、動画編集エージェントの待ち時間を減らす。
+  verification:
+    en: 'Fig. 1 and §§2, 4.4–4.5: coding agents run scene scripts, inspect the resulting film or check output and revise
+      source. Delivered final films match fresh renders in the live-agent comparison.'
+    zh: 图 1、第 2 节及第 4.4–4.5 节中，Agent 运行场景脚本，检查成片或错误报告并修改源代码。在线 Agent 实验中，交付的成片与从头渲染的结果一致。
+  sources:
+  - https://arxiv.org/abs/2611.22967
+- id: '2611.23010'
+  title: 'PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory'
+  url: https://arxiv.org/abs/2611.23010
+  date: '2026.11'
+  section: '2.5'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Renders source-linked physics premises for a visual reasoner and invalidates dependent steps after revisions.
+    zh: 把可追溯来源的物理前提转成辅助图，修订后使依赖旧前提的推理失效。
+    ja: 根拠に結びついた物理の前提を図にし、修正後は古い前提に依存する推論を無効にする。
+  verification:
+    en: 'Fig. 2 and §§3.1–3.5: the harness renders committed physical records, delivers visual snapshots and check results
+      to the VLM, and updates accepted premises and registered dependencies.'
+    zh: 图 2 和第 3.1–3.5 节中，框架从已记录的物理前提生成视图，把快照与检查结果发给 VLM，并更新获接受的前提及其依赖。
+  sources:
+  - https://arxiv.org/abs/2611.23010
+- id: '2611.23144'
+  title: 'π⁴: A Foundation Model for 4D Scene Geometry and Motion'
+  url: https://arxiv.org/abs/2611.23144
+  date: '2026.11'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Recovers metric geometry, camera poses, moving-object masks and point tracks from uncalibrated RGB observations.
+    zh: 从未经标定的 RGB 图像或视频恢复真实尺度的几何、相机位姿、运动掩码和点轨迹。
+    ja: キャリブレーションなしの RGB 画像や動画から、実寸スケールの形状、カメラ姿勢、動体マスク、点の軌跡を復元する。
+  verification:
+    en: '§§3.1, 3.3–3.4 and §5: geometry is predicted from RGB; multiview inputs additionally support point tracking
+      and motion masks.'
+    zh: 第 3.1、3.3–3.4 节及第 5 节从 RGB 估计几何，多视图输入还支持点跟踪与运动掩码。
+  sources:
+  - https://arxiv.org/abs/2611.23144
+  - https://github.com/yyfz/Pi4
+  - https://yyfz.github.io/pi4/
+- id: '2611.22136'
+  title: 'Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation
+    and Lifecycle Transitions'
+  url: https://arxiv.org/abs/2611.22136
+  date: '2026.11'
+  section: '3.6'
+  sub: experiments
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses a coding agent to maintain a live imaging instrument while an independent capture service records the experiment.
+    zh: 用编程 Agent 维护现场成像仪器，由独立的采集服务持续记录实验。
+    ja: コーディングエージェントが撮影装置を保守し、独立した撮影サービスが実験を記録し続ける。
+  verification:
+    en: §§2, 4–5 distinguish the unattended capture service from agent-assisted diagnostics and document a camera-capture
+      code change during development.
+    zh: 第 2、4–5 节区分自动采集服务和 Agent 辅助诊断，并记录了开发阶段对相机采集代码的修改。
+  sources:
+  - https://arxiv.org/abs/2611.22136
+  - https://github.com/grassyhilltop/pupavision

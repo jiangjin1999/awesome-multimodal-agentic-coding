@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-871-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--14-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -51,8 +51,8 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.1 Web, UI and applications](#s1-1) (53)
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
-  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (40)
-  - [1.5 3D and CAD](#s1-5) (104)
+  - [1.4 Documents, slides, posters and code-driven media](#s1-4) (41)
+  - [1.5 3D and CAD](#s1-5) (105)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
@@ -60,16 +60,16 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
   - [2.4 Generative world models × interactive environments](#s2-4) (21)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (15)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
   - [2.6 Action models × robot manipulation](#s2-6) (26)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (131)
   - [3.2 Simulator construction](#s3-2) (72)
-  - [3.3 Simulator quality evaluation](#s3-3) (32)
+  - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (18)
   - [3.5 Training and capability improvement](#s3-5) (109)
-  - [3.6 Physical applications and experiments](#s3-6) (52)
-    - [Scientific experiments (AI4Science)](#s3-6-experiments) (27)
+  - [3.6 Physical applications and experiments](#s3-6) (54)
+    - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
   - [3.7 Efficiency and real-time execution](#s3-7) (9)
   - [Simulation engines at a glance](#s3-engines)
 - [Surveys and related collections](#related)
@@ -762,6 +762,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[Project page]](https://coda-davinci.github.io/) [[Code]](https://github.com/FrankYang-17/Coda)
   > Builds and renders Blender scenes to guide video synthesis, then uses visual comparisons to revise the scene code or synthesis inputs.
 
+<!-- mmac-record: {"id": "2611.22967", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22967"></a>`2026.11` **[CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling](https://arxiv.org/abs/2611.22967)**
+  > Speeds up agents’ video editing loops by reusing exact frames and scheduling checks alongside renders.
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[Project page]](https://liang-zhengyang.github.io/manimcode/)
@@ -993,6 +998,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[Project page]](https://spatialagentlab.github.io/DailyBrick.github.io/)
   > Writes brick assembly programs and repairs invalid placements after replaying the construction steps.
+
+<!-- mmac-record: {"id": "2611.22307", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22307"></a>`2026.11` **[Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing Agents](https://arxiv.org/abs/2611.22307)** [[Code]](https://github.com/wbw520/ifcgym) [[Dataset]](https://huggingface.co/datasets/wbw520wbw520/ifceditbench)
+  > Trains agents to edit building models with executable code and check intent, dependencies, validity and preservation.
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2274,6 +2284,11 @@ The agent **calls other models through code** — image, video and world generat
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > Composes perception tools into executable programs and checks rendered hypotheses or geometric consistency before revising estimates of pose, motion, or structure.
 
+<!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
+  > Renders source-linked physics premises for a visual reasoner and invalidates dependent steps after revisions.
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[Code]](https://github.com/allenai/robotrack) [[Model]](https://huggingface.co/allenai/RoboTracker) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[Dataset]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2305,6 +2320,11 @@ The agent **calls other models through code** — image, video and world generat
 
 - <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[Code]](https://github.com/pkucs-Ltf/Reviso) [[Model]](https://huggingface.co/TengfeiLiuCoder/Reviso)
   > Previews video at low frame rate, revisits key moments with targeted visual tools, and updates its inspection plan before writing a caption.
+
+<!-- mmac-record: {"id": "2611.23144", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-23144"></a>`2026.11` **[π⁴: A Foundation Model for 4D Scene Geometry and Motion](https://arxiv.org/abs/2611.23144)** [[Code]](https://github.com/yyfz/Pi4) [[Project page]](https://yyfz.github.io/pi4/)
+  > Recovers metric geometry, camera poses, moving-object masks and point tracks from uncalibrated RGB observations.
 
 <!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -3777,6 +3797,12 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
 - <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
   > Tests whether robotic world models reproduce manipulation failures using references built by an agentic program-and-review loop.
 
+<!-- mmac-record: {"id": "2611.23118", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23118"></a>`2026.11` **[Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118)** [[Code]](https://github.com/joyjeet-singh/rwm)
+  > Audits a learned legged-robot simulator and shows why one-step prediction scores can misrank models for long rollouts.<br>
+  > 🖥️ **Sim** MuJoCo (ANYmal D)
+
 <!-- mmac-record: {"id": "2611.15020", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-15020"></a>`2026.11` **[Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation](https://arxiv.org/abs/2611.15020)** [[Code]](https://github.com/AgibotTech/genie_sim)
@@ -4850,6 +4876,11 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 
 #### Scientific experiments (AI4Science)
 
+<!-- mmac-record: {"id": "2611.22136", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22136"></a>`2026.11` **[Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions](https://arxiv.org/abs/2611.22136)** [[Code]](https://github.com/grassyhilltop/pupavision)
+  > Uses a coding agent to maintain a live imaging instrument while an independent capture service records the experiment.
+
 <!-- mmac-record: {"id": "2610.41383", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-41383"></a>`2026.10` **[BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols](https://arxiv.org/abs/2610.41383)**
@@ -5008,6 +5039,11 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
   > Builds and tests a circuit board, then revises its KiCad design and digital twin from measurements in a single-board demonstration.<br>
   > 🖥️ **Sim** OPAL-RT
+
+<!-- mmac-record: {"id": "2611.22565", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[Code]](https://github.com/kulibinai/millbill)
+  > Pairs an agent's machining plan with a CAM harness that simulates the cut and returns geometric deviations for revision.
 
 <!-- mmac-record: {"id": "2611.08175", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 

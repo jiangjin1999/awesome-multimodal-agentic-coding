@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-864-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--13-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-871-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--14-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -54,8 +54,8 @@
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (40)
-  - [1.5 3D と CAD](#s1-5) (104)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (41)
+  - [1.5 3D と CAD](#s1-5) (105)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -63,16 +63,16 @@
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (21)
-  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (15)
+  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
   - [2.6 行動モデル × ロボット操作](#s2-6) (26)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (131)
   - [3.2 シミュレータ構築](#s3-2) (72)
-  - [3.3 シミュレータ品質評価](#s3-3) (32)
+  - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (18)
   - [3.5 学習と能力向上](#s3-5) (109)
-  - [3.6 物理応用と実験](#s3-6) (52)
-    - [科学実験（AI4Science）](#s3-6-experiments) (27)
+  - [3.6 物理応用と実験](#s3-6) (54)
+    - [科学実験（AI4Science）](#s3-6-experiments) (28)
   - [3.7 効率とリアルタイム実行](#s3-7) (9)
   - [シミュレーションエンジン一覧](#s3-engines)
 - [サーベイと関連コレクション](#related)
@@ -765,6 +765,11 @@
 - <a id="paper-2611-26595"></a>`2026.11` **[Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595)** [[プロジェクトページ]](https://coda-davinci.github.io/) [[コード]](https://github.com/FrankYang-17/Coda)
   > Blender シーンをコードで構築・描画して映像生成を誘導し、画面の比較からシーンコードや生成条件を修正する。
 
+<!-- mmac-record: {"id": "2611.22967", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22967"></a>`2026.11` **[CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling](https://arxiv.org/abs/2611.22967)**
+  > 変わらないフレームを正確に再利用し、チェックとレンダリングを並行させて、動画編集エージェントの待ち時間を減らす。
+
 <!-- mmac-record: {"id": "2611.08294", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-08294"></a>`2026.11` **[ManimCode: Learning Visual Self-Correction for Educational Animation](https://arxiv.org/abs/2611.08294)** [[プロジェクトページ]](https://liang-zhengyang.github.io/manimcode/)
@@ -996,6 +1001,11 @@
 
 - <a id="paper-2611-22132"></a>`2026.11` **[DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions](https://arxiv.org/abs/2611.22132)** [[プロジェクトページ]](https://spatialagentlab.github.io/DailyBrick.github.io/)
   > ブロックの組み立てプログラムを書き、手順を再生して不正な配置を修正する。
+
+<!-- mmac-record: {"id": "2611.22307", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-22307"></a>`2026.11` **[Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing Agents](https://arxiv.org/abs/2611.22307)** [[コード]](https://github.com/wbw520/ifcgym) [[データセット]](https://huggingface.co/datasets/wbw520wbw520/ifceditbench)
+  > コードで建物モデルを編集するエージェントを訓練し、指示、依存関係、妥当性、既存要素の保持を検査する。
 
 <!-- mmac-record: {"id": "2611.20533", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2277,6 +2287,11 @@
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > 知覚ツールを実行可能なプログラムとして組み合わせ、仮説の描画結果や幾何学的な整合性を確認し、姿勢・動き・構造の推定を更新する。
 
+<!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
+  > 根拠に結びついた物理の前提を図にし、修正後は古い前提に依存する推論を無効にする。
+
 <!-- mmac-record: {"id": "2611.35306", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-35306"></a>`2026.11` **[RoboTrack: Point Tracking for Real-World Robotic Manipulation](https://arxiv.org/abs/2611.35306)** [[コード]](https://github.com/allenai/robotrack) [[モデル]](https://huggingface.co/allenai/RoboTracker) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-Bench) [[データセット]](https://huggingface.co/datasets/allenai/RoboTrack-15M)
@@ -2308,6 +2323,11 @@
 
 - <a id="paper-2611-03602"></a>`2026.11` **[Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning](https://arxiv.org/abs/2611.03602)** [[コード]](https://github.com/pkucs-Ltf/Reviso) [[モデル]](https://huggingface.co/TengfeiLiuCoder/Reviso)
   > 動画を低フレームレートで概観し、視覚ツールで重要な場面を見直して、観察計画を更新しながら動画の説明文を作る。
+
+<!-- mmac-record: {"id": "2611.23144", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-23144"></a>`2026.11` **[π⁴: A Foundation Model for 4D Scene Geometry and Motion](https://arxiv.org/abs/2611.23144)** [[コード]](https://github.com/yyfz/Pi4) [[プロジェクトページ]](https://yyfz.github.io/pi4/)
+  > キャリブレーションなしの RGB 画像や動画から、実寸スケールの形状、カメラ姿勢、動体マスク、点の軌跡を復元する。
 
 <!-- mmac-record: {"id": "2610.30866", "scope": "Resource", "primary": "2.5", "stage": 2, "type": "resource"} -->
 
@@ -3780,6 +3800,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
   > エージェントがプログラムを作成・レビューして得た参照軌跡を使い、ロボット世界モデルが操作の失敗を忠実に再現できるかを測る。
 
+<!-- mmac-record: {"id": "2611.23118", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23118"></a>`2026.11` **[Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118)** [[コード]](https://github.com/joyjeet-singh/rwm)
+  > 四足ロボットの学習型シミュレータを監査し、一歩先の予測精度だけでは長い軌道での性能を見誤ることを示す。<br>
+  > 🖥️ **シミュレーション** MuJoCo（ANYmal D）
+
 <!-- mmac-record: {"id": "2611.15020", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-15020"></a>`2026.11` **[Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation](https://arxiv.org/abs/2611.15020)** [[コード]](https://github.com/AgibotTech/genie_sim)
@@ -4853,6 +4879,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### 科学実験（AI4Science）
 
+<!-- mmac-record: {"id": "2611.22136", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22136"></a>`2026.11` **[Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions](https://arxiv.org/abs/2611.22136)** [[コード]](https://github.com/grassyhilltop/pupavision)
+  > コーディングエージェントが撮影装置を保守し、独立した撮影サービスが実験を記録し続ける。
+
 <!-- mmac-record: {"id": "2610.41383", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-41383"></a>`2026.10` **[BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols](https://arxiv.org/abs/2610.41383)**
@@ -5011,6 +5042,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
   > 単一基板の実験で設計・製造・試験を自動実行し、実測結果からデジタルツインを校正して KiCad の設計を改める。<br>
   > 🖥️ **シミュレーション** OPAL-RT
+
+<!-- mmac-record: {"id": "2611.22565", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[コード]](https://github.com/kulibinai/millbill)
+  > エージェントの加工計画を CAM でシミュレーションし、形状のずれを返して計画を見直す。
 
 <!-- mmac-record: {"id": "2611.08175", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 

@@ -439,6 +439,17 @@ runs:
   note: Added six research papers and one survey from the historical queue; deferred RFW-S and queued 10 leads. FailureGen
     is relevant to the data guide. Latest arXiv listing still dated December 11; December 12 and 13 HF batches could
     not be verified. Some watched official pages, author posts and previous archive intervals remain incomplete.
+- date: '2026-12-14'
+  trigger: sweep
+  covered: Completed nine-category OAI pagination for the November 15–December 14 Monday metadata backfill (24,931 unique
+    records); ran title/abstract screening, compared all 150 titles in the latest cs.RO announcement (December 11),
+    and checked Hugging Face dates through the accessible December 11 list. Ran six task queries, four themes, two capability
+    queries, and method, evaluation and data queries for software recreation and GUI training environments. Checked
+    issues, curated repositories, benchmark pages and PEAR derivatives.
+  note: Added six research papers and one reusable perception resource from the historical queue, excluded one text/test-only
+    environment paper and queued 10 leads. The ANYmal D audit is relevant to the simulator-fidelity guide. Actual HF
+    batches for December 12–14 remain unverified, as do some official posts and older exact dates. Backfill coverage
+    refers to the metadata snapshot; candidate full-text review continues.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1582,36 +1593,62 @@ candidates:
   url: https://arxiv.org/abs/2611.23118
   found: '2026-11-19'
   via: cs.LG-recent, cs.RO-new, cs.LG-new, cs.RO-recent; saved listing abstract screened
-  decision: pending
-  note: Check the learned-simulator audit and the simulator-to-MuJoCo comparison, separately from hardware transfer.
+  decision: added
+  note: Audits horizon-dependent simulator errors and calibration. New policy checks are performed in a separate MuJoCo
+    model.
+  decided: '2026-12-14'
+  precedent:
+  - '2612.11851'
+  - '2609.13194'
 - id: '2611.22565'
   title: 'MillBill: A Machining Agent with Geometric Feedback'
   url: https://arxiv.org/abs/2611.22565
   found: '2026-11-19'
   via: cs.AI-recent, cs.CV-recent, cs.AI-new, cs.CV-new; saved listing abstract screened
-  decision: pending
-  note: Check the machining agent, geometric toolpath execution and feedback, and any manufactured-part validation.
+  decision: added
+  note: A model proposes structured machining operations and revises the plan after feature-level geometric feedback.
+    The CAM harness generates G-code and runs simulated verification.
+  decided: '2026-12-14'
+  precedent:
+  - '2610.31651'
+  - '2605.17448'
 - id: '2611.22307'
-  title: 'Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing Agents'
+  title: 'Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing
+    Agents'
   url: https://arxiv.org/abs/2611.22307
   found: '2026-11-19'
   via: cs.AI-recent, cs.AI-new; saved listing abstract screened
-  decision: pending
-  note: Check the IFC CodeAct editing environment, checker feedback and any visual feedback and released tasks.
+  decision: added
+  note: The agent writes executable IFC edits, with structured checks for dependencies, intent, validity and preservation.
+    A rendered observation driving a later edit is not established.
+  decided: '2026-12-14'
+  precedent:
+  - '2609.34494'
+  - '2608.05714'
 - id: '2611.22967'
   title: 'CodeReel: Accelerating Code-to-Video Agents with Exact Frame Reuse and Blocking-Aware Scheduling'
   url: https://arxiv.org/abs/2611.22967
   found: '2026-11-19'
   via: cs.AI-recent, cs.CV-recent, cs.AI-new, cs.CV-new, cs.MM-recent, cs.MM-new; saved listing abstract screened
-  decision: pending
-  note: Check frame reuse and scheduling as a code-to-video execution resource, separately from the agent feedback mechanism.
+  decision: added
+  note: The execution layer returns a movie or a verdict to the video coding agent. The paper documents real agents
+    revising source between builds and compares final renders with fresh renders.
+  decided: '2026-12-14'
+  precedent:
+  - '2611.26595'
+  - '2611.08294'
 - id: '2611.23010'
   title: 'PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory'
   url: https://arxiv.org/abs/2611.23010
   found: '2026-11-19'
   via: cs.AI-recent, cs.AI-new; saved listing abstract screened
-  decision: pending
-  note: Check grounded physics-diagram reasoning, constructed views, and evidence for subsequent code or tool actions.
+  decision: added
+  note: The VLM receives rendered views of premise records and proposes revisions to them. The harness renders the views
+    and checks reference integrity.
+  decided: '2026-12-14'
+  precedent:
+  - '2610.28354'
+  - '2612.06322'
 - id: '2611.22563'
   title: 'CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference'
   url: https://arxiv.org/abs/2611.22563
@@ -1626,27 +1663,41 @@ candidates:
   note: '§1.5 method; core. §§3.3–3.5: feature commands compile to executable CadQuery code. The driver returns rendered
     evidence of mismatched geometry; the model can add or remove geometry, or revert the current program.'
 - id: '2611.23144'
-  title: '$π^4$: A Foundation Model for 4D Scene Geometry and Motion'
+  title: 'π⁴: A Foundation Model for 4D Scene Geometry and Motion'
   url: https://arxiv.org/abs/2611.23144
   found: '2026-11-19'
   via: cs.CV-recent, cs.CV-new; saved listing abstract screened
-  decision: pending
-  note: Check image/video inputs, dense geometry and motion outputs, implementation and weights as a model capability resource.
+  decision: added
+  note: Open inference implementation returns dense metric geometry and motion cues from uncalibrated RGB, a reusable
+    perceptual capability.
+  decided: '2026-12-14'
+  precedent:
+  - '2503.11651'
+  - '2511.10647'
 - id: '2611.21152'
-  title: 'From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop'
+  title: 'From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution
+    Loop'
   url: https://arxiv.org/abs/2611.21152
   found: '2026-11-19'
   via: cs.CL-new, cs.CL-recent; saved listing abstract screened
-  decision: pending
+  decision: excluded
   note: Check repository-to-environment synthesis, feedback contracts, and the role of visual artifact tasks.
+  decided: '2026-12-14'
+  reason: The full-repository generation environments use source-code analysis, execution and test or proxy feedback.
+    A visual interface, multimodal environment feedback or physical execution evaluation is not established.
 - id: '2611.22136'
-  title: 'Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and
-    Lifecycle Transitions'
+  title: 'Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation
+    and Lifecycle Transitions'
   url: https://arxiv.org/abs/2611.22136
   found: '2026-11-19'
   via: cs.AI-recent, cs.AI-new, cs.HC-recent, cs.HC-new; saved listing abstract screened
-  decision: pending
-  note: Check the on-device instrument harness, code repair after capture failures and real experiment evidence.
+  decision: added
+  note: An on-device coding agent assists camera diagnosis and capture code maintenance. The deterministic capture process
+    and researcher-led annotation are separate.
+  decided: '2026-12-14'
+  precedent:
+  - '2602.15294'
+  - '2505.17985'
 - id: '2608.11739'
   title: 'G0.5: One Autoregressive Stream for Robot Reasoning and Action'
   url: https://arxiv.org/abs/2608.11739
@@ -9550,3 +9601,74 @@ candidates:
   via: Citation of 2611.22294
   decision: pending
   note: Check whether world-model memory is updated during execution and affects later actions.
+- id: '2611.26311'
+  title: 'SWE-Recreation: Benchmarking Coding Agents for Software Recreation'
+  url: https://arxiv.org/abs/2611.26311
+  found: '2026-12-13'
+  via: Monday software recreation search
+  decision: pending
+  note: Verify the agent’s pixel-only exploration, hidden behavioral grading and standalone artifacts.
+- id: '2612.11706'
+  title: 'Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation'
+  url: https://arxiv.org/abs/2612.11706
+  found: '2026-12-13'
+  via: Independent physical-consistency search
+  decision: pending
+  note: Check the learned reward and whether a verified implementation can be composed into video workflows.
+- id: '2612.09653'
+  title: 'TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models'
+  url: https://arxiv.org/abs/2612.09653
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Verify tactile observations, world-action interfaces and data/model availability.
+- id: '2611.38908'
+  title: Can Code Carry Artistic Style? Executable Programs as Transferable Art
+  url: https://arxiv.org/abs/2611.38908
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Verify what is executable, rendered, assessed and revised.
+- id: '2612.10899'
+  title: 'Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction'
+  url: https://arxiv.org/abs/2612.10899
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Verify model-tool boundaries and what each visual observation changes.
+- id: '2612.10888'
+  title: 'ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies'
+  url: https://arxiv.org/abs/2612.10888
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Check the editable 3D proxy representation, renderer, verifier and revision evidence.
+- id: '2612.13239'
+  title: 'PhysGuide: Steering Robotic Actions through Active Physical Perception'
+  url: https://arxiv.org/abs/2612.13239
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Check observation streams, control decisions and separate physical outcomes.
+- id: '2612.17324'
+  title: 'PhysHow: Grounding Procedural Knowledge into Physical Experience'
+  url: https://arxiv.org/abs/2612.17324
+  found: '2026-12-13'
+  via: Monday arXiv metadata backfill
+  decision: pending
+  note: Check grounding in physical trajectories and reusability of procedural data.
+- id: '2610.14495'
+  title: 'Reels-RSI: Program-Level Self-Improvement for Code-Rendered Explainer Videos'
+  url: https://arxiv.org/abs/2610.14495
+  found: '2026-12-13'
+  via: Citation of 2611.22967
+  decision: pending
+  note: Trace rendered feedback and which source edits affect the next program.
+- id: '2611.02699'
+  title: 'Right Ranking, Wrong Scale: Reproducing the Robotic World Model’s Dynamics Model and Testing the Uncertainty
+    of Its Follow-up'
+  url: https://arxiv.org/abs/2611.02699
+  found: '2026-12-13'
+  via: Citation of 2611.23118
+  decision: pending
+  note: Check overlap with the expanded audit before deciding whether to treat the preprint as a separate entry.

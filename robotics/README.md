@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-452-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--14-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-463-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--15-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,7 +45,7 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (131)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (49) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (47) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (9)<br>**[2.6 Action models × robot manipulation](#s2-6)** (26) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (131)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (49) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (47) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (12)<br>**[2.6 Action models × robot manipulation](#s2-6)** (34) <sub>⤴ cherry-picked from Stage 2</sub> |
 | **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (72)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
 | **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (109)<br>[Program and policy development](#s3-5-program-policy) (29) · [Experience, memory and skill learning](#s3-5-experience-skill) (61) · [Post-training the coding agent](#s3-5-post-training) (19) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (54)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (14) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (12) |
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "452 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "463 works here"
   checkout main
-  commit id: "…" tag: "871 works upstream"
+  commit id: "…" tag: "884 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -2676,11 +2676,29 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Post-trains a VLM robot policy for shorter reasoning and speeds up its decoding.<br>
   > 🖥️ **Sim** MuJoCo + Isaac Sim + Isaac Lab (Franka, ARX X5)
 
+<!-- mmac-record: {"id": "2612.18627", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-18627"></a>`2026.12` **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** [[Documentation]](https://github.com/RLinf/RPent/blob/main/docs/source-en/rst_source/resources/lento.rst)
+  > Pairs compact Python action cells with fresh visual feedback and cloud-edge serving for low-latency robot control.<br>
+  > 🦾 **Real** Franka, ARX X5, YAM
+
+<!-- mmac-record: {"id": "2612.19034", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-19034"></a>`2026.12` **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)**
+  > Delegates subtasks to a frozen VLA and intervenes only when visual summaries or execution reports identify a problem.<br>
+  > 🦾 **Real** UR5
+
 <!-- mmac-record: {"id": "2612.17172", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-17172"></a>`2026.12` **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** [[Project page]](https://dagroup-pku.github.io/PyRUA-Lean/coder/)
   > Reduces robot-agent reasoning tokens by putting task context in executable Python actions that adapt to visual feedback.<br>
   > 🦾 **Real** Franka FR3
+
+<!-- mmac-record: {"id": "2612.17848", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-17848"></a>`2026.12` **[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848)**
+  > Runs compiled robot programs under monitors and uses an on-demand recovery agent to repair failures and resume execution.<br>
+  > 🦾 **Real** xArm7
 
 <!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
@@ -2816,6 +2834,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
   > Uses target boxes and skill tokens to let an interchangeable agent direct a world action model and recover from failures.<br>
   > 🖥️ **Sim** SAPIEN · 🦾 **Real** Astribot S1
 
+<!-- mmac-record: {"id": "2608.11739", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-11739"></a>`2026.08` **[G0.5: One Autoregressive Stream for Robot Reasoning and Action](https://arxiv.org/abs/2608.11739)**
+  > Interleaves language reasoning and robot action tokens in one autoregressive model with visual memory.
+
 <!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
@@ -2826,9 +2849,24 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[Code]](https://github.com/montrealrobotics/agentic-scene-policies) [[Project page]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
   > Composes scene grounding, spatial queries, and vision-based affordance tools with existing motion-planning skills, refreshing object maps and retrying tool actions after failures.
 
+<!-- mmac-record: {"id": "2307.15818", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2307-15818"></a>`2023.07` **[RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/abs/2307.15818)** [[Project page]](https://robotics-transformer2.github.io/)
+  > Co-trains a vision-language model on web tasks and tokenized robot actions to transfer semantic knowledge to manipulation.
+
 <a id="s2-6-models"></a>
 
 #### Callable models
+
+<!-- mmac-record: {"id": "web:awomo-0-5", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-awomo-0-5"></a>`2026.10` **[Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741)** [[Code]](https://github.com/Awomo-WestlakeDI/Awomo-0.5) [[Collection]](https://huggingface.co/collections/Auwomo/awomo-05)
+  > Turns camera observations and task instructions into paired predictions of future images or video and robot action chunks.
+
+<!-- mmac-record: {"id": "web:rex-m1-preview", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[Code]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
+  > Provides an evaluation checkpoint and adapter for issuing end-effector actions on simulated dual-arm ARX X5 robots.
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2840,10 +2878,25 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 - <a id="paper-2608-26103"></a>`2026.08` **[Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization](https://arxiv.org/abs/2608.26103)** [[Project page]](https://robbyant-research.github.io/Zero-WAM/) [[Code]](https://github.com/robbyant-research/Zero-WAM) [[Model]](https://huggingface.co/Robbyant-Research/zero-wam-posttrain-robotwin) [[Dataset]](https://huggingface.co/datasets/Robbyant-Research/HumanGen)
   > Uses a human demonstration video and live robot observations to predict future robot views and executable action chunks for unseen tasks.
 
+<!-- mmac-record: {"id": "web:dm0-5", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-dm0-5"></a>`2026.07` **[DM0.5: Designed for the open world, where generalization emerges](https://github.com/dexmal/opendm)** [[Collection]](https://huggingface.co/collections/Dexmal/dm05)
+  > Provides vision-language-action checkpoints and a reusable inference stack for cross-embodiment manipulation with visual history.
+
 <!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[Project page]](https://research.nvidia.com/labs/gear/robottt/)
   > Uses a long visuomotor interaction history to condition a robot action policy at inference time.
+
+<!-- mmac-record: {"id": "2607.15330", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-15330"></a>`2026.07` **[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330)** [[Code]](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) [[Collection]](https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-1)
+  > Provides a language-conditioned mobile manipulation policy pretrained on real trajectories and adapted to multiple robot embodiments.
+
+<!-- mmac-record: {"id": "2606.14409", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-14409"></a>`2026.06` **[Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack](https://arxiv.org/abs/2606.14409)** [[Code]](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA) [[Model]](https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI) [[Dataset]](https://huggingface.co/datasets/tencent/Hy-Embodied-0.5-VLA-Data)
+  > Provides flow-matching action policies with compact visual memory, plus released manipulation data and fine-tuning code.
 
 <!-- mmac-record: {"id": "2606.30457", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2864,6 +2917,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 
 - <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[Article]](https://www.physicalintelligence.company/blog/pi05) [[Code]](https://github.com/Physical-Intelligence/openpi)
   > Maps images, language, and robot state to continuous manipulation actions using heterogeneous co-training.
+
+<!-- mmac-record: {"id": "2410.24164", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2410-24164"></a>`2024.10` **[π₀: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164)** [[Article]](https://www.pi.website/blog/pi0) [[Code]](https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/models/pi0.py)
+  > Uses a vision-language backbone and flow matching to generate continuous action chunks across robot platforms.
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2938,4 +2996,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-14</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-15</sub></p>

@@ -20634,3 +20634,243 @@
   sources:
   - https://arxiv.org/abs/2611.22136
   - https://github.com/grassyhilltop/pupavision
+- id: '2607.15330'
+  title: 'Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories'
+  url: https://arxiv.org/abs/2607.15330
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides a language-conditioned mobile manipulation policy pretrained on real trajectories and adapted to multiple
+      robot embodiments.
+    zh: 提供语言指令驱动的移动操作策略，在真实轨迹上预训练，并适配多种机器人本体。
+    ja: 実環境の軌跡で事前学習し、複数のロボットに適応させた、言語指示で動く移動マニピュレーション方策を公開する。
+  sources:
+  - https://arxiv.org/abs/2607.15330
+  - https://github.com/XiaomiRobotics/Xiaomi-Robotics-1
+  - https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-1
+- id: '2606.14409'
+  title: 'Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack'
+  url: https://arxiv.org/abs/2606.14409
+  date: '2026.06'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides flow-matching action policies with compact visual memory, plus released manipulation data and fine-tuning
+      code.
+    zh: 提供带紧凑视觉记忆的流匹配动作策略，并公开操作数据和微调代码。
+    ja: コンパクトな視覚記憶を持つフローマッチング型の動作方策を、操作データと微調整コードとともに公開する。
+  sources:
+  - https://arxiv.org/abs/2606.14409
+  - https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA
+  - https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI
+  - https://huggingface.co/datasets/tencent/Hy-Embodied-0.5-VLA-Data
+- id: web:1human-reels
+  title: 1human — shared human-agent motion references and preference library
+  url: https://github.com/mdagnolops/1human-reels
+  date: '2026.10'
+  section: '1.4'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Helps video and animation agents consult credited motion references and a preference library shared with their
+      human collaborators.
+    zh: 帮助视频与动画 Agent 查看注明出处的动态参考，并读取与创作者共享的偏好库。
+    ja: 動画・アニメーションのエージェントが、出典付きの動きの参考例と制作者と共有する好みのライブラリを参照できる。
+  sources:
+  - https://github.com/mdagnolops/1human-reels
+  - https://github.com/mdagnolops/1human-reels/blob/main/skills/agent-reels/SKILL.md
+- id: web:awomo-0-5
+  title: Awomo-0.5 Technical Report
+  url: https://arxiv.org/abs/2612.11741
+  aliases:
+  - '2612.11741'
+  date: '2026.10'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Turns camera observations and task instructions into paired predictions of future images or video and robot
+      action chunks.
+    zh: 根据相机观测和任务指令，联合预测未来图像或视频与对应的机器人动作片段。
+    ja: カメラ観測とタスク指示から、将来の画像または動画とロボットの動作チャンクを対応づけて予測する。
+  sources:
+  - https://arxiv.org/abs/2612.11741
+  - https://github.com/Awomo-WestlakeDI/Awomo-0.5
+  - https://huggingface.co/collections/Auwomo/awomo-05
+- id: '2410.24164'
+  title: 'π₀: A Vision-Language-Action Flow Model for General Robot Control'
+  url: https://arxiv.org/abs/2410.24164
+  date: '2024.10'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Uses a vision-language backbone and flow matching to generate continuous action chunks across robot platforms.
+    zh: 用视觉语言骨干和流匹配生成连续动作片段，支持多种机器人平台。
+    ja: 視覚言語バックボーンとフローマッチングで連続動作のチャンクを生成し、複数のロボットに対応する。
+  sources:
+  - https://arxiv.org/abs/2410.24164
+  - https://www.pi.website/blog/pi0
+  - https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/models/pi0.py
+- id: '2307.15818'
+  title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
+  url: https://arxiv.org/abs/2307.15818
+  date: '2023.07'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Co-trains a vision-language model on web tasks and tokenized robot actions to transfer semantic knowledge to
+      manipulation.
+    zh: 用网页任务和标记化的机器人动作联合训练视觉语言模型，将语义知识迁移到机器人操作。
+    ja: ウェブ由来のタスクとトークン化したロボット動作で視覚言語モデルを共同学習し、意味知識をマニピュレーションに転移する。
+  verification:
+    en: '§§3–4: the model encodes observations and instructions and predicts discretized actions as text tokens. The
+      authors evaluate manipulation and generalization on physical robots.'
+    zh: 第 3–4 节中，模型以观测和指令为输入，以文本标记预测离散动作。论文在实机上测试操作与泛化能力。
+  sources:
+  - https://arxiv.org/abs/2307.15818
+  - https://robotics-transformer2.github.io/
+- id: web:dm0-5
+  title: 'DM0.5: Designed for the open world, where generalization emerges'
+  url: https://github.com/dexmal/opendm
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides vision-language-action checkpoints and a reusable inference stack for cross-embodiment manipulation
+      with visual history.
+    zh: 提供支持多种机器人本体的视觉语言动作权重和推理工具，可利用历史画面辅助操作。
+    ja: 過去の視覚観測を使った操作を複数のロボットで行うための視覚言語動作モデルの重みと推論基盤を公開する。
+  sources:
+  - https://github.com/dexmal/opendm
+  - https://huggingface.co/collections/Dexmal/dm05
+- id: '2612.11499'
+  title: 'HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation'
+  url: https://arxiv.org/abs/2612.11499
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Builds editable Blender scenes from images with separate agents for layout, asset binding and render-guided
+      code repair.
+    zh: 由多个 Agent 分工布局、绑定资产并根据渲染修订代码，从图像构建可编辑 Blender 场景。
+    ja: 配置、アセットの割り当て、レンダリングに基づくコード修正を分担し、画像から編集可能な Blender シーンを作る。
+  verification:
+    en: '§3.1, §4.3 and Appendix D.2: layout code runs in Blender. The Refiner receives actual multi-view renders and
+      revises object placement in executable Python.'
+    zh: 第 3.1 节、第 4.3 节和附录 D.2 中，布局代码在 Blender 中执行，精修 Agent 查看实际渲染并用 Python 修改物体摆放。
+  sources:
+  - https://arxiv.org/abs/2612.11499
+- id: '2612.17848'
+  title: 'ReCaP: Resumable Code as Policy with On-Demand LLM Recovery'
+  url: https://arxiv.org/abs/2612.17848
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: core
+  tldr:
+    en: Runs compiled robot programs under monitors and uses an on-demand recovery agent to repair failures and resume
+      execution.
+    zh: 监控已编译的机器人程序，出现故障时调用 Agent 修复，并从可恢复阶段继续执行。
+    ja: コンパイル済みのロボットプログラムを監視し、障害時だけエージェントで復旧して再開可能な段階から実行を続ける。
+  verification:
+    en: 'Method and experiments: compiled policy and monitor programs call sensors and controls. After an observed fault,
+      recovery can correct the scene or shared policy parameters and hand back; simulation and xArm7 recovery are reported
+      separately.'
+    zh: 方法与实验部分分别展示编译后的策略和监控程序如何调用感知与控制工具。发现故障后，恢复 Agent 可校正现场或共享参数，再交还控制；仿真与 xArm7 试验分别报告。
+  setup:
+    real_robots:
+    - xArm7
+  sources:
+  - https://arxiv.org/abs/2612.17848
+- id: '2612.18627'
+  title: 'Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces'
+  url: https://arxiv.org/abs/2612.18627
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: core
+  tldr:
+    en: Pairs compact Python action cells with fresh visual feedback and cloud-edge serving for low-latency robot control.
+    zh: 结合紧凑的 Python 动作单元、实时视觉反馈与云边协同，降低机器人控制延迟。
+    ja: 短い Python の動作セル、最新の視覚フィードバック、クラウドとエッジの協調処理を組み合わせ、ロボット制御の遅延を抑える。
+  verification:
+    en: 'Fig. 4 and interface, deployment and experiments sections: the policy executes a Python cell per turn, receives
+      visual observations and structured receipts, and adjusts the next cell. Network-excluded hardware latency is separate
+      from simulation timing.'
+    zh: 图 4 及接口、部署与实验部分中，模型每轮执行一个 Python 单元，读取图像和结构化执行回执，再调整下一轮动作。剔除网络时间的实机延迟与仿真时延分别报告。
+  setup:
+    real_robots:
+    - Franka
+    - ARX X5
+    - YAM
+  sources:
+  - https://arxiv.org/abs/2612.18627
+  - https://github.com/RLinf/RPent/blob/main/docs/source-en/rst_source/resources/lento.rst
+- id: '2612.19034'
+  title: 'PLAMI: Efficient Robot Agents for Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2612.19034
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Delegates subtasks to a frozen VLA and intervenes only when visual summaries or execution reports identify a
+      problem.
+    zh: 把子任务交给冻结的 VLA，只有在视觉摘要或执行回执显示异常时才介入。
+    ja: サブタスクを固定した VLA に任せ、視覚要約や実行報告が問題を示したときに介入する。
+  verification:
+    en: 'Method and evaluation: the agent reads images and execution reports, issues structured retries or direct-control
+      tool calls, and is evaluated for success and inference cost in RoboCasa365 and RoboVoLo; UR5 tests are separate.'
+    zh: 方法与评测部分中，Agent 读取图像和执行回执，发出结构化重试或直接控制调用。论文在 RoboCasa365、RoboVoLo 测试成功率和推理开销，并单独报告 UR5 实机测试。
+  setup:
+    real_robots:
+    - UR5
+  sources:
+  - https://arxiv.org/abs/2612.19034
+- id: '2608.11739'
+  title: 'G0.5: One Autoregressive Stream for Robot Reasoning and Action'
+  url: https://arxiv.org/abs/2608.11739
+  date: '2026.08'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Interleaves language reasoning and robot action tokens in one autoregressive model with visual memory.
+    zh: 在同一个带视觉记忆的自回归模型中交替生成语言推理和机器人动作标记。
+    ja: 視覚記憶を備えた一つの自己回帰モデルで、言語推論とロボット動作のトークンを交互に生成する。
+  verification:
+    en: '§§3 and 5: the model combines a shared action tokenizer and visual history, generating reasoning and action
+      tokens. The report separates simulation and physical-robot evaluations.'
+    zh: 第 3 节和第 5 节中，模型结合共享动作标记器与历史图像，生成推理和动作标记；仿真与实机评测分别报告。
+  sources:
+  - https://arxiv.org/abs/2608.11739
+- id: web:rex-m1-preview
+  title: Rex-M1 Preview
+  url: https://www.modelscope.cn/models/gzx2019/Rex-M1-preview
+  date: '2026.09'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides an evaluation checkpoint and adapter for issuing end-effector actions on simulated dual-arm ARX X5
+      robots.
+    zh: 提供评测权重与适配器，可在仿真中输出双臂 ARX X5 的末端动作。
+    ja: シミュレーション内の双腕 ARX X5 に手先の動作指令を出す評価用チェックポイントとアダプターを提供する。
+  sources:
+  - https://www.modelscope.cn/models/gzx2019/Rex-M1-preview
+  - https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview

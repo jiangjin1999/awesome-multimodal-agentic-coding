@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-871-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--14-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-884-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--15-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -54,8 +54,8 @@
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (41)
-  - [1.5 3D と CAD](#s1-5) (105)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
+  - [1.5 3D と CAD](#s1-5) (106)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -64,7 +64,7 @@
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (21)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (26)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (34)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (131)
   - [3.2 シミュレータ構築](#s3-2) (72)
@@ -73,7 +73,7 @@
   - [3.5 学習と能力向上](#s3-5) (109)
   - [3.6 物理応用と実験](#s3-6) (54)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
-  - [3.7 効率とリアルタイム実行](#s3-7) (9)
+  - [3.7 効率とリアルタイム実行](#s3-7) (12)
   - [シミュレーションエンジン一覧](#s3-engines)
 - [サーベイと関連コレクション](#related)
 - [連絡とコントリビュート](#contact) · [引用](#citation)
@@ -929,6 +929,11 @@
 
 #### ツールとリソース
 
+<!-- mmac-record: {"id": "web:1human-reels", "scope": "Resource", "primary": "1.4", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-web-1human-reels"></a>`2026.10` **[1human — shared human-agent motion references and preference library](https://github.com/mdagnolops/1human-reels)** [[ドキュメント]](https://github.com/mdagnolops/1human-reels/blob/main/skills/agent-reels/SKILL.md)
+  > 動画・アニメーションのエージェントが、出典付きの動きの参考例と制作者と共有する好みのライブラリを参照できる。
+
 <!-- mmac-record: {"id": "res:diffusion-studio", "scope": "Resource", "primary": "1.4", "stage": 1, "type": "resource"} -->
 
 - <a id="paper-res-diffusion-studio"></a>**[Diffusion Studio](https://github.com/diffusionstudio/editor)** [[コード]](https://github.com/diffusionstudio/skills)
@@ -986,6 +991,11 @@
 
 - <a id="paper-2612-11712"></a>`2026.12` **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)** [[プロジェクトページ]](https://dyfcalid.github.io/code-any-shape/) [[コード]](https://github.com/dyfcalid/code-any-shape) [[データセット]](https://huggingface.co/datasets/Dyfcalid/CAS-600K)
   > プログラムの実行結果を学習に使い、画像1枚から編集可能な Blender の形状プログラムを一度で生成する。
+
+<!-- mmac-record: {"id": "2612.11499", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-11499"></a>`2026.12` **[HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499)**
+  > 配置、アセットの割り当て、レンダリングに基づくコード修正を分担し、画像から編集可能な Blender シーンを作る。
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2430,6 +2440,11 @@
   > 対象のバウンディングボックスとスキルトークンで世界行動モデルを呼び出し、エージェントが実行結果に応じて失敗から立て直す。<br>
   > 🖥️ **シミュレーション** SAPIEN · 🦾 **実機** Astribot S1
 
+<!-- mmac-record: {"id": "2608.11739", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-11739"></a>`2026.08` **[G0.5: One Autoregressive Stream for Robot Reasoning and Action](https://arxiv.org/abs/2608.11739)**
+  > 視覚記憶を備えた一つの自己回帰モデルで、言語推論とロボット動作のトークンを交互に生成する。
+
 <!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
@@ -2440,7 +2455,22 @@
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[コード]](https://github.com/montrealrobotics/agentic-scene-policies) [[プロジェクトページ]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
   > 場面の接地、空間質問、視覚的アフォーダンスのツールを既存の運動計画スキルと組み合わせ、失敗後に物体地図を更新してツール操作を再試行する。
 
+<!-- mmac-record: {"id": "2307.15818", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2307-15818"></a>`2023.07` **[RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/abs/2307.15818)** [[プロジェクトページ]](https://robotics-transformer2.github.io/)
+  > ウェブ由来のタスクとトークン化したロボット動作で視覚言語モデルを共同学習し、意味知識をマニピュレーションに転移する。
+
 #### 呼び出し可能なモデル
+
+<!-- mmac-record: {"id": "web:awomo-0-5", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-awomo-0-5"></a>`2026.10` **[Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741)** [[コード]](https://github.com/Awomo-WestlakeDI/Awomo-0.5) [[コレクション]](https://huggingface.co/collections/Auwomo/awomo-05)
+  > カメラ観測とタスク指示から、将来の画像または動画とロボットの動作チャンクを対応づけて予測する。
+
+<!-- mmac-record: {"id": "web:rex-m1-preview", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[コード]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
+  > シミュレーション内の双腕 ARX X5 に手先の動作指令を出す評価用チェックポイントとアダプターを提供する。
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2452,10 +2482,25 @@
 - <a id="paper-2608-26103"></a>`2026.08` **[Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization](https://arxiv.org/abs/2608.26103)** [[プロジェクトページ]](https://robbyant-research.github.io/Zero-WAM/) [[コード]](https://github.com/robbyant-research/Zero-WAM) [[モデル]](https://huggingface.co/Robbyant-Research/zero-wam-posttrain-robotwin) [[データセット]](https://huggingface.co/datasets/Robbyant-Research/HumanGen)
   > 人の実演動画とロボットの現在の観測から、未経験の課題での将来画像と実行可能な一連の動作を予測する。
 
+<!-- mmac-record: {"id": "web:dm0-5", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-dm0-5"></a>`2026.07` **[DM0.5: Designed for the open world, where generalization emerges](https://github.com/dexmal/opendm)** [[コレクション]](https://huggingface.co/collections/Dexmal/dm05)
+  > 過去の視覚観測を使った操作を複数のロボットで行うための視覚言語動作モデルの重みと推論基盤を公開する。
+
 <!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[プロジェクトページ]](https://research.nvidia.com/labs/gear/robottt/)
   > 長い視覚運動の履歴を条件として、推論時にロボットの動作を生成する。
+
+<!-- mmac-record: {"id": "2607.15330", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-15330"></a>`2026.07` **[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330)** [[コード]](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) [[コレクション]](https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-1)
+  > 実環境の軌跡で事前学習し、複数のロボットに適応させた、言語指示で動く移動マニピュレーション方策を公開する。
+
+<!-- mmac-record: {"id": "2606.14409", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-14409"></a>`2026.06` **[Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack](https://arxiv.org/abs/2606.14409)** [[コード]](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA) [[モデル]](https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI) [[データセット]](https://huggingface.co/datasets/tencent/Hy-Embodied-0.5-VLA-Data)
+  > コンパクトな視覚記憶を持つフローマッチング型の動作方策を、操作データと微調整コードとともに公開する。
 
 <!-- mmac-record: {"id": "2606.30457", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2476,6 +2521,11 @@
 
 - <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[記事]](https://www.physicalintelligence.company/blog/pi05) [[コード]](https://github.com/Physical-Intelligence/openpi)
   > 異種データでの共同学習により、画像・言語・ロボット状態を連続的な操作行動に変換する。
+
+<!-- mmac-record: {"id": "2410.24164", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2410-24164"></a>`2024.10` **[π₀: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164)** [[記事]](https://www.pi.website/blog/pi0) [[コード]](https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/models/pi0.py)
+  > 視覚言語バックボーンとフローマッチングで連続動作のチャンクを生成し、複数のロボットに対応する。
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -5118,11 +5168,29 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 視覚言語モデルのロボット方策を事後学習して推論を短くし、デコードも高速化する。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
 
+<!-- mmac-record: {"id": "2612.18627", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-18627"></a>`2026.12` **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** [[ドキュメント]](https://github.com/RLinf/RPent/blob/main/docs/source-en/rst_source/resources/lento.rst)
+  > 短い Python の動作セル、最新の視覚フィードバック、クラウドとエッジの協調処理を組み合わせ、ロボット制御の遅延を抑える。<br>
+  > 🦾 **実機** Franka、ARX X5、YAM
+
+<!-- mmac-record: {"id": "2612.19034", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-19034"></a>`2026.12` **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)**
+  > サブタスクを固定した VLA に任せ、視覚要約や実行報告が問題を示したときに介入する。<br>
+  > 🦾 **実機** UR5
+
 <!-- mmac-record: {"id": "2612.17172", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-17172"></a>`2026.12` **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** [[プロジェクトページ]](https://dagroup-pku.github.io/PyRUA-Lean/coder/)
   > 視覚フィードバックに応じて更新できる Python の動作コードにタスクの文脈を織り込み、推論トークンを削減する。<br>
   > 🦾 **実機** Franka FR3
+
+<!-- mmac-record: {"id": "2612.17848", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-17848"></a>`2026.12` **[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848)**
+  > コンパイル済みのロボットプログラムを監視し、障害時だけエージェントで復旧して再開可能な段階から実行を続ける。<br>
+  > 🦾 **実機** xArm7
 
 <!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 

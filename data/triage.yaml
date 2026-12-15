@@ -450,6 +450,15 @@ runs:
     environment paper and queued 10 leads. The ANYmal D audit is relevant to the simulator-fidelity guide. Actual HF
     batches for December 12–14 remain unverified, as do some official posts and older exact dates. Backfill coverage
     refers to the metadata snapshot; candidate full-text review continues.
+- date: '2026-12-15'
+  trigger: sweep
+  covered: Screened December 2–15 using the rolling OAI snapshot and nine-category metadata delta (1,080 unique records),
+    current arXiv listings and saved versions. Read the latest cs.RO announcement’s 147 titles, and the December 14
+    Hugging Face list’s 46 titles. Ran six task searches, four themes, two capability searches and focused method, evaluation
+    and data queries for CAD/Blender and physical assets. Checked issues, benchmarks, official releases and PEAR derivatives.
+  note: Added six research papers and seven resources; queued 17 plausible new items. Awomo-0.5 keeps its established
+    project ID with its arXiv alias. Lento, ReCaP and PLAMI are relevant to the latency guide. December 12, 13 and 15
+    HF exact dates and part of the author/official-source sweep remain unverified; older gaps continue.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1703,33 +1712,49 @@ candidates:
   url: https://arxiv.org/abs/2608.11739
   found: '2026-11-19'
   via: cited by 2609.22966v1; official abstract reviewed
-  decision: pending
-  note: Check image/language-to-action input/output, public checkpoints and an independently reusable model capability role
-    in 2.6. Citation as a baseline does not establish an agent loop.
+  decision: added
+  note: The technical report verifies a unified action tokenizer, image-history input and autoregressive reasoning/action
+    output. An independently released checkpoint was not verified.
+  decided: '2026-12-15'
+  precedent:
+  - '2610.12832'
+  - '2610.34186'
 - id: '2607.15330'
   title: 'Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories'
   url: https://arxiv.org/abs/2607.15330
   found: '2026-11-19'
   via: cited by 2609.22966v1; official abstract reviewed
-  decision: pending
-  note: Check image/language-to-action input/output, public checkpoints and an independently reusable model capability role
-    in 2.6. Citation as a baseline does not establish an agent loop.
+  decision: added
+  note: The model processes visual observations and language to generate manipulation actions. Official deployment code
+    and released checkpoints were verified.
+  decided: '2026-12-15'
+  precedent:
+  - '2504.16054'
+  - '2601.16163'
 - id: '2606.14409'
   title: 'Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack'
   url: https://arxiv.org/abs/2606.14409
   found: '2026-11-19'
   via: cited by 2609.22966v1; official abstract reviewed
-  decision: pending
-  note: Check image/language-to-action input/output, public checkpoints and an independently reusable model capability role
-    in 2.6. Citation as a baseline does not establish an agent loop.
+  decision: added
+  note: The report and official artifacts verify an image and language conditioned flow-matching policy with memory,
+    code, and UMI data.
+  decided: '2026-12-15'
+  precedent:
+  - '2504.16054'
+  - '2608.10860'
 - id: web:1human-reels
   title: 1human — shared human-agent motion references and preference library
   url: https://github.com/mdagnolops/1human-reels
   found: '2026-11-19'
   via: 'open suggestion issue #2'
-  decision: pending
-  note: Check the original motion-reference workflow, skill implementation, demonstration provenance and Resource role in
-    visual creation.
+  decision: added
+  note: The original repository and skill document a reusable motion-reference and preference workflow, supported by
+    rendering examples.
+  decided: '2026-12-15'
+  precedent:
+  - res:rendley-video-editing-skill
+  - res:remotion
 - id: res:genie-4
   title: Genie 4
   url: https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/
@@ -1808,45 +1833,65 @@ candidates:
   - '2607.08448'
   - '2608.11246'
 - id: web:awomo-0-5
-  title: 'Awomo-0.5: World action model pre-trained at scale'
-  url: https://github.com/Awomo-WestlakeDI/Awomo-0.5
+  title: Awomo-0.5 Technical Report
+  url: https://arxiv.org/abs/2612.11741
   found: '2026-11-19'
   via: cited by 2610.12369v1 [3]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: added
+  note: The official technical report and implementation pair future visual predictions with actions; the later arXiv
+    identifier is an alias of the same project.
+  decided: '2026-12-15'
+  precedent:
+  - '2602.15922'
+  - '2601.16163'
 - id: '2410.24164'
-  title: '$\pi_0$: A Vision-Language-Action Flow Model for General Robot Control'
+  title: 'π₀: A Vision-Language-Action Flow Model for General Robot Control'
   url: https://arxiv.org/abs/2410.24164
   found: '2026-11-19'
   via: cited by 2610.12369v1 [4]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The base vision-language-action model has continuous action-chunk inference and its own documented model configuration
+    in the shared openpi implementation.
+  decided: '2026-12-15'
+  precedent:
+  - '2504.16054'
+  - '2601.16163'
 - id: '2307.15818'
   title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
   url: https://arxiv.org/abs/2307.15818
   found: '2026-11-19'
   via: cited by 2610.12369v1 [5]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Co-fine-tuning visual and language tasks with discretized robot-action tokens enables vision-conditioned robot
+    control. No independently usable RT-2 weights were verified.
+  decided: '2026-12-15'
+  precedent:
+  - '2610.12832'
+  - '2611.08577'
 - id: web:dm0-5
   title: 'DM0.5: Designed for the open world, where generalization emerges'
-  url: https://www.dexmal.com/blog/dm0.5/index_en.html
+  url: https://github.com/dexmal/opendm
   found: '2026-11-19'
   via: cited by 2610.12369v1 [10]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The OpenDM repository and official checkpoint collection verify a reusable action-policy interface with visual
+    history and multiple embodiments.
+  decided: '2026-12-15'
+  precedent:
+  - '2504.16054'
+  - '2608.10860'
 - id: web:rex-m1-preview
   title: Rex-M1 Preview
-  url: https://github.com/XPolicyLab/XPolicyLab/pull/131
+  url: https://www.modelscope.cn/models/gzx2019/Rex-M1-preview
   found: '2026-11-19'
   via: cited by 2610.12369v1 [13]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: added
+  note: The ModelScope registry lists the checkpoint files and the merged adapter exposes simulation-only evaluation
+    for end-effector control on dual ARX X5.
+  decided: '2026-12-15'
+  precedent:
+  - '2504.16054'
+  - '2607.15275'
 - id: '2609.24271'
   title: 'ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence'
   url: https://arxiv.org/abs/2609.24271
@@ -9672,3 +9717,171 @@ candidates:
   via: Citation of 2611.23118
   decision: pending
   note: Check overlap with the expanded audit before deciding whether to treat the preprint as a separate entry.
+- id: '2612.11499'
+  title: 'HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation'
+  url: https://arxiv.org/abs/2612.11499
+  found: '2026-12-15'
+  via: Tuesday independent image-to-3D and editable Blender search; full-text review
+  decision: added
+  decided: '2026-12-15'
+  precedent:
+  - '2609.26793'
+  - '2609.36380'
+  note: A coding arranger supplies the Blender Python layout. The refiner receives actual execution renders and revises
+    the same scene program.
+- id: '2612.17848'
+  title: 'ReCaP: Resumable Code as Policy with On-Demand LLM Recovery'
+  url: https://arxiv.org/abs/2612.17848
+  found: '2026-12-15'
+  via: December 14 arXiv or Hugging Face announcement; full-text review
+  decision: added
+  decided: '2026-12-15'
+  precedent:
+  - '2610.25114'
+  - '2611.31205'
+  note: The runtime executes reusable policy and monitor programs, routes observed faults to recovery and resumes the
+    compiled policy. Token costs and outcomes are compared under disturbance.
+- id: '2612.18627'
+  title: 'Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces'
+  url: https://arxiv.org/abs/2612.18627
+  found: '2026-12-15'
+  via: December 14 arXiv or Hugging Face announcement; full-text review
+  decision: added
+  decided: '2026-12-15'
+  precedent:
+  - '2612.17172'
+  - '2611.31205'
+  note: Canonical Python cells are executed and revised from visual observations and receipts. The paper measures control
+    latency and success, including separate hardware trials.
+- id: '2612.19034'
+  title: 'PLAMI: Efficient Robot Agents for Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2612.19034
+  found: '2026-12-15'
+  via: December 14 arXiv or Hugging Face announcement; full-text review
+  decision: added
+  decided: '2026-12-15'
+  precedent:
+  - '2610.18874'
+  - '2610.42053'
+  note: Reports and visual summaries trigger targeted tool calls or retries around a frozen VLA. Measures inference
+    cost and manipulation success across simulation and hardware.
+- id: '2612.18731'
+  title: Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing
+  url: https://arxiv.org/abs/2612.18731
+  found: '2026-12-15'
+  via: Capability search and December 14 arXiv
+  decision: pending
+  note: Check reusability of the reconstruction model and benchmark artifacts.
+- id: '2612.10413'
+  title: 'SuperArt: Articulated Object Decomposition with Consistent Superquadrics'
+  url: https://arxiv.org/abs/2612.10413
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Verify articulated decomposition output, test protocol and any public implementation.
+- id: '2612.12662'
+  title: 'Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines'
+  url: https://arxiv.org/abs/2612.12662
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Trace which video evidence is used to revise the pipeline.
+- id: '2612.18043'
+  title: 'Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim
+    Practice'
+  url: https://arxiv.org/abs/2612.18043
+  found: '2026-12-15'
+  via: December 14 cs.RO and HF Daily Papers
+  decision: pending
+  note: Check which failures transfer into simulation and how the agent changes behavior.
+- id: '2612.17342'
+  title: 'MAGE: Metric Agentic Geometry Estimation using Accidental Rulers'
+  url: https://arxiv.org/abs/2612.17342
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Verify perception-tool interface and visual grounding during execution.
+- id: '2612.18985'
+  title: Action-Conditioned Video World Model as a Generalist Robotic Data Platform
+  url: https://arxiv.org/abs/2612.18985
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Distinguish generated data, public assets and validated downstream outcomes.
+- id: '2612.18343'
+  title: 'RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures'
+  url: https://arxiv.org/abs/2612.18343
+  found: '2026-12-15'
+  via: December 14 cs.RO
+  decision: pending
+  note: Check interactive assets, physical execution and validation evidence.
+- id: '2612.18100'
+  title: 'EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation'
+  url: https://arxiv.org/abs/2612.18100
+  found: '2026-12-15'
+  via: December 14 cs.RO cross-list
+  decision: pending
+  note: Trace physics validation and iterative changes to simulated scenes.
+- id: '2612.18668'
+  title: 'Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot'
+  url: https://arxiv.org/abs/2612.18668
+  found: '2026-12-15'
+  via: December 14 cs.RO cross-list
+  decision: pending
+  note: Verify how execution evidence changes skills, parameters or programs.
+- id: '2612.18403'
+  title: 'WorldMemory: Unifying Recall and Prediction in World Action Models'
+  url: https://arxiv.org/abs/2612.18403
+  found: '2026-12-15'
+  via: December 14 cs.RO
+  decision: pending
+  note: Review memory inputs, predicted outcomes and reusable capabilities.
+- id: '2612.18226'
+  title: 'CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information'
+  url: https://arxiv.org/abs/2612.18226
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Verify the boundary between the world model and the executing agent.
+- id: '2612.18943'
+  title: 'Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model'
+  url: https://arxiv.org/abs/2612.18943
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Confirm released image generation or editing model files and tool interface.
+- id: '2612.17806'
+  title: Sim-to-Real Policy Repair using Weight-Space Programming
+  url: https://arxiv.org/abs/2612.17806
+  found: '2026-12-15'
+  via: December 14 cs.RO
+  decision: pending
+  note: Check what the agent changes and which observations support later repair in simulation and on hardware.
+- id: '2612.17541'
+  title: Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
+  url: https://arxiv.org/abs/2612.17541
+  found: '2026-12-15'
+  via: December 14 cs.RO and HF Daily Papers
+  decision: pending
+  note: Check timing benchmark contract, replay and evidence on physical execution.
+- id: '2612.18685'
+  title: 'Mosaic4D: Ray-Anchored 4D Mesh Generation'
+  url: https://arxiv.org/abs/2612.18685
+  found: '2026-12-15'
+  via: December 14 HF Daily Papers
+  decision: pending
+  note: Check editable dynamic mesh outputs and public artifacts.
+- id: '2606.22136'
+  title: 'Wh0: Generative World Models as Scalable Sources of Egocentric Human Hand Manipulation Data'
+  url: https://arxiv.org/abs/2606.22136
+  found: '2026-12-15'
+  via: Citation of 2607.15330
+  decision: pending
+  note: Verify whether generated videos have released action or hand trajectory annotations.
+- id: '2607.06559'
+  title: 'RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation'
+  url: https://arxiv.org/abs/2607.06559
+  found: '2026-12-15'
+  via: Citation of 2607.15330
+  decision: pending
+  note: Check what long-horizon interactive predictions and model artifacts are reusable.

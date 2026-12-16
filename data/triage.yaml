@@ -459,6 +459,15 @@ runs:
   note: Added six research papers and seven resources; queued 17 plausible new items. Awomo-0.5 keeps its established
     project ID with its arXiv alias. Lento, ReCaP and PLAMI are relevant to the latency guide. December 12, 13 and 15
     HF exact dates and part of the author/official-source sweep remain unverified; older gaps continue.
+- date: '2026-12-16'
+  trigger: sweep
+  covered: Screened December 3–16 using archived OAI snapshots, the current arXiv announcements and saved abstracts.
+    Read all 273 cs.RO titles from December 15 and both December 14 and 15 HF lists. Ran six task searches, four themes,
+    two capability searches, and method, evaluation and data queries for games and executable world models. Checked
+    suggestion issues, benchmarks, curated releases and PEAR derivatives.
+  note: Added four papers and seven resources. Queued 18 new leads and deferred two preview model entries pending artifact
+    identity checks. AGenCode is relevant to the program-policy guide. Eight OAI category requests timed out; December
+    12, 13 and 16 HF exact dates and some official author posts remain unverified.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -1897,9 +1906,13 @@ candidates:
   url: https://arxiv.org/abs/2609.24271
   found: '2026-11-19'
   via: cited by 2610.12369v1 [14]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The cognitive core uses new observations and execution outcomes to update memory and revise subgoals. The action
+    model executes those subgoals.
+  decided: '2026-12-16'
+  precedent:
+  - '2610.39446'
+  - '2611.11509'
 - id: '2207.05608'
   title: 'Inner Monologue: Embodied Reasoning through Planning with Language Models'
   url: https://arxiv.org/abs/2207.05608
@@ -1921,48 +1934,70 @@ candidates:
   url: https://arxiv.org/abs/2605.03269
   found: '2026-11-19'
   via: cited by 2610.12369v1 [18]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Official code and checkpoints expose learned manipulation actions from multimodal context.
+  decided: '2026-12-16'
+  precedent:
+  - '2504.16054'
+  - '2601.16163'
 - id: '2406.09246'
   title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
   url: https://arxiv.org/abs/2406.09246
   found: '2026-11-19'
   via: cited by 2610.12369v1 [19]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The policy maps camera observations and language to robot control. Official implementation and base weights
+    are publicly available.
+  decided: '2026-12-16'
+  precedent:
+  - '2504.16054'
+  - '2606.14409'
 - id: '2510.12276'
-  title: 'Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model'
+  title: 'Spatial Forcing: Implicit Spatial Representation Alignment for Vision-Language-Action Model'
   url: https://arxiv.org/abs/2510.12276
   found: '2026-11-19'
   via: cited by 2610.12369v1 [20]
-  decision: pending
-  note: Review spatial representation alignment and whether a reusable perception/action capability is released.
+  decision: added
+  note: The report documents training-only geometric alignment. Official training code and model collection are verified.
+  decided: '2026-12-16'
+  precedent:
+  - '2504.16054'
+  - '2608.10860'
 - id: web:liber-0-lite
   title: Liber-0 Lite
-  url: https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/liber_0_lite
+  url: https://huggingface.co/LiberAI/Liber0-Lite-Robodojo
   found: '2026-11-19'
   via: cited by 2610.12369v1 [22]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: added
+  note: Verified the RoboDojo checkpoint manifest and the implementation in the original policy directory. The published
+    configuration uses joint actions.
+  decided: '2026-12-16'
+  precedent:
+  - web:rex-m1-preview
+  - web:dm0-5
 - id: web:liber-0-preview
   title: Liber-0 Preview
   url: https://robodojo-benchmark.com/LeaderBoard
   found: '2026-11-19'
   via: cited by 2610.12369v1 [23]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: deferred
+  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared
+    benchmark URL is not a model identity.
+  decided: '2026-12-16'
+  reason: The leaderboard documents the preview submission. An independently identified checkpoint or author documentation
+    distinguishing it from Liber-0 Lite has not been verified.
 - id: '2607.04988'
   title: 'InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization'
   url: https://arxiv.org/abs/2607.04988
   found: '2026-11-19'
   via: cited by 2610.12369v1 [27]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Video supervision trains latent foresight and the published action expert supports deployment. The video branch
+    is used during training.
+  decided: '2026-12-16'
+  precedent:
+  - '2608.10860'
+  - '2602.15922'
 - id: web:meituan-robotics-0
   title: Meituan-Robotics-0
   url: https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Meituan_Robotics_0
@@ -1979,21 +2014,29 @@ candidates:
     Adjacent in 2.6. Visual events and keyframes change subtask instructions; the VLA generates the actions.
     The orchestration demonstrations are qualitative, separate from the matched policy trials.
 - id: '2609.31394'
-  title: 'InternW0-$\Delta$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data'
+  title: 'InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data'
   url: https://arxiv.org/abs/2609.31394
   found: '2026-11-19'
   via: cited by 2610.12369v1 [29]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The technical report and implementation verify a world-action policy with geometric supervision in training
+    and an action-only deployment path.
+  decided: '2026-12-16'
+  precedent:
+  - '2601.16163'
+  - '2602.15922'
 - id: '2603.04356'
   title: 'RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots'
   url: https://arxiv.org/abs/2603.04356
   found: '2026-11-19'
   via: cited by 2610.12369v1 [31]
-  decision: pending
-  note: Check the released kitchen simulator and evaluation/data interfaces, against 3.1 capability-eval and 3.2 construction
-    resources.
+  decision: added
+  note: The simulator, task suite and policy evaluation protocol are separately documented; official scene and benchmark
+    implementation verified.
+  decided: '2026-12-16'
+  precedent:
+  - '2607.04434'
+  - '2306.03310'
 - id: '2504.16054'
   title: '$\pi_{0.5}$: a Vision-Language-Action Model with Open-World Generalization'
   url: https://arxiv.org/abs/2504.16054
@@ -2012,9 +2055,12 @@ candidates:
   url: https://robodojo-benchmark.com/LeaderBoard
   found: '2026-11-19'
   via: cited by 2610.12369v1 [37]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: deferred
+  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared
+    benchmark URL is not a model identity.
+  decided: '2026-12-16'
+  reason: The authors release VPP2 and a RoboDojo checkpoint. Confirm whether the leaderboard preview and the later
+    report refer to the same artifact before assigning a stable entry.
 - id: web:simate-beta
   title: Simate-beta
   url: https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta
@@ -9885,3 +9931,168 @@ candidates:
   via: Citation of 2607.15330
   decision: pending
   note: Check what long-horizon interactive predictions and model artifacts are reusable.
+- id: '2612.19785'
+  title: 'BlenderArena: A Professional-Pipeline Benchmark for 3D Agents'
+  url: https://arxiv.org/abs/2612.19785
+  found: '2026-12-16'
+  via: Wednesday independent Blender benchmark query; full-text review
+  decision: added
+  decided: '2026-12-16'
+  precedent:
+  - '2610.38231'
+  - system:blenderworld
+  note: The benchmark provides editable task packages and rubric files. Trajectory analysis and controlled ablations
+    document execution, visual observation and revision.
+- id: '2612.20951'
+  title: 'AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid
+    Control'
+  url: https://arxiv.org/abs/2612.20951
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO; full-text review
+  decision: added
+  decided: '2026-12-16'
+  precedent:
+  - '2612.01225'
+  - '2604.05484'
+  note: The development agent runs candidate control scripts, observes simulated task and geometric failures, edits
+    policy logic and reruns the revised program.
+- id: '2612.19475'
+  title: 'Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering'
+  url: https://arxiv.org/abs/2612.19475
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO; full-text review
+  decision: added
+  decided: '2026-12-16'
+  precedent:
+  - '2611.22584'
+  - '2611.32245'
+  note: The agent edits point trajectories after inspecting a predicted future. The hardware experiment separately evaluates
+    the action decoder without agent steering.
+- id: '2612.13258'
+  title: 'WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis'
+  url: https://arxiv.org/abs/2612.13258
+  found: '2026-12-16'
+  via: Wednesday executable world models query
+  decision: pending
+  note: Check model-to-benchmark protocol, traceability and reproducibility.
+- id: '2606.15032'
+  title: How Should World Models Be Evaluated? A Decision-Making-Centric Position
+  url: https://arxiv.org/abs/2606.15032
+  found: '2026-12-16'
+  via: Wednesday world-model evaluation query
+  decision: pending
+  note: Check proposed evaluation contract and whether an independently reusable benchmark is present.
+- id: '2609.36413'
+  title: 'One from Infinity: Actualizing Futures from Pretrained World Models into Robot Actions'
+  url: https://arxiv.org/abs/2609.36413
+  found: '2026-12-16'
+  via: Wednesday world-model planning query
+  decision: pending
+  note: Trace predictions, actions and released interfaces.
+- id: '2612.22108'
+  title: 'Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation'
+  url: https://arxiv.org/abs/2612.22108
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Check development observations and revisions separately from fixed policy evaluation.
+- id: '2612.20074'
+  title: Self-Shot In-Context Learning for Robot-Use Agents
+  url: https://arxiv.org/abs/2612.20074
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO and HF Daily Papers
+  decision: pending
+  note: Check actual demonstrations, policy observations and later actions.
+- id: '2612.21012'
+  title: Agentic Real-to-Sim Mapping for Robot Localisation
+  url: https://arxiv.org/abs/2612.21012
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Examine executable map refinement and verification.
+- id: '2612.21930'
+  title: 'InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation'
+  url: https://arxiv.org/abs/2612.21930
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Verify code, calibration and feedback flow between simulation and hardware.
+- id: '2612.22959'
+  title: 'AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots'
+  url: https://arxiv.org/abs/2612.22959
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Check interface, action representation and success-versus-cost measures.
+- id: '2612.19550'
+  title: 'DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills'
+  url: https://arxiv.org/abs/2612.19550
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Review evidence used in skill evolution and deployment results.
+- id: '2612.20788'
+  title: 'APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to
+    Execution'
+  url: https://arxiv.org/abs/2612.20788
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Check runtime routing and measured inference cost and task outcomes.
+- id: '2612.21440'
+  title: 'WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them'
+  url: https://arxiv.org/abs/2612.21440
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO cross-list
+  decision: pending
+  note: Distinguish agent changes, simulated checks and real-world evaluation.
+- id: '2612.20174'
+  title: 'MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing'
+  url: https://arxiv.org/abs/2612.20174
+  found: '2026-12-16'
+  via: December 15 HF Daily Papers
+  decision: pending
+  note: Check turn-level visual and audio feedback and released evaluation artifacts.
+- id: '2612.22396'
+  title: 'HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable,
+    and Interactive Worlds'
+  url: https://arxiv.org/abs/2612.22396
+  found: '2026-12-16'
+  via: December 15 HF Daily Papers
+  decision: pending
+  note: Check what generation and interaction capabilities are released.
+- id: '2612.22650'
+  title: 'WindowWorld0: The Interface Between Video Prediction and Robot Control'
+  url: https://arxiv.org/abs/2612.22650
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Check runtime interface and predictive versus executed observations.
+- id: '2612.20995'
+  title: 'When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization'
+  url: https://arxiv.org/abs/2612.20995
+  found: '2026-12-16'
+  via: December 15 arXiv cs.RO
+  decision: pending
+  note: Check retained policy capability and whether the released artifacts are reusable.
+- id: '2610.25410'
+  title: 'T(R,O) Grasp++: Cross-Embodiment Dexterous Grasping in Cluttered Environments at Scale'
+  url: https://arxiv.org/abs/2610.25410
+  found: '2026-12-16'
+  via: Citation of 2612.20951
+  decision: pending
+  note: Check cross-embodiment data and whether the grasping policy is reusable.
+- id: '2610.22360'
+  title: Grounding Generative Verification in 3D Content
+  url: https://arxiv.org/abs/2610.22360
+  found: '2026-12-16'
+  via: Citation of 2612.19785
+  decision: pending
+  note: Review the scene verifier interface and validation data.
+- id: '2610.24981'
+  title: 'Dream What I Can: Sparse Visual Planning for Long-Horizon Robot Manipulation'
+  url: https://arxiv.org/abs/2610.24981
+  found: '2026-12-16'
+  via: Citation of 2612.19475
+  decision: pending
+  note: Check plan representation, executing policy and evaluations.

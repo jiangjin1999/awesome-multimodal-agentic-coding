@@ -20874,3 +20874,213 @@
   sources:
   - https://www.modelscope.cn/models/gzx2019/Rex-M1-preview
   - https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview
+- id: '2609.24271'
+  title: 'ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence'
+  url: https://arxiv.org/abs/2609.24271
+  date: '2026.09'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uses execution history to refine robot memories and skills.
+    zh: 利用执行历史改善机器人的记忆与技能。
+    ja: 実行履歴からロボットの記憶とスキルを改善する。
+  verification:
+    en: '§§3–6: action outcomes and new observations update memory. The cognitive core diagnoses deviations and injects
+      revised subgoals for action execution. §7 separates benchmark and robot evaluations.'
+    zh: 第 3–6 节中，执行结果和新观测写回记忆，认知模块诊断偏差并调整后续子目标。第 7 节分别报告基准指标与机器人实验。
+  sources:
+  - https://arxiv.org/abs/2609.24271
+- id: '2605.03269'
+  title: RLDX-1 Technical Report
+  url: https://arxiv.org/abs/2605.03269
+  date: '2026.05'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Fuses visual, language and robot signals through specialized attention streams to produce dexterous manipulation
+      actions.
+    zh: 通过各模态的专用注意力通路融合视觉、语言和机器人信号，生成灵巧操作动作。
+    ja: モダリティ別の注意経路で視覚、言語、ロボットの信号を融合し、器用な操作の動作を生成する。
+  sources:
+  - https://arxiv.org/abs/2605.03269
+  - https://github.com/RLWRLD/RLDX-1
+  - https://huggingface.co/collections/RLWRLD/rldx-1
+- id: '2406.09246'
+  title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
+  url: https://arxiv.org/abs/2406.09246
+  date: '2024.06'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Releases a vision-language model that turns camera images and task instructions into robot actions, with code
+      for adaptation.
+    zh: 开放从相机图像和任务指令生成机器人动作的视觉语言模型，并提供适配代码。
+    ja: カメラ画像とタスク指示をロボット動作に変換する視覚言語モデルを、適応用コードとともに公開する。
+  sources:
+  - https://arxiv.org/abs/2406.09246
+  - https://openvla.github.io/
+  - https://github.com/openvla/openvla
+  - https://huggingface.co/openvla/openvla-7b
+- id: '2510.12276'
+  title: 'Spatial Forcing: Implicit Spatial Representation Alignment for Vision-Language-Action Model'
+  url: https://arxiv.org/abs/2510.12276
+  date: '2025.10'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Uses a 3D teacher to align internal features during training, then infers manipulation actions from ordinary
+      RGB and task inputs.
+    zh: 训练时用 3D 教师对齐内部特征，部署时从普通 RGB 图像和任务输入预测操作动作。
+    ja: 学習時に 3D 教師で内部特徴をそろえ、実行時は通常の RGB 画像とタスク入力から操作動作を予測する。
+  sources:
+  - https://arxiv.org/abs/2510.12276
+  - https://spatial-forcing.github.io/
+  - https://github.com/OpenHelix-Team/Spatial-Forcing
+  - https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa
+- id: web:liber-0-lite
+  title: Liber-0 Lite
+  url: https://huggingface.co/LiberAI/Liber0-Lite-Robodojo
+  date: '2026.10'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides a RoboDojo policy checkpoint and inference adapter that generate joint actions for simulated ARX X5
+      manipulation.
+    zh: 提供 RoboDojo 策略权重与推理适配器，为仿真中的 ARX X5 生成关节动作。
+    ja: シミュレーション内の ARX X5 の関節動作を生成する RoboDojo 用チェックポイントと推論アダプターを公開する。
+  sources:
+  - https://huggingface.co/LiberAI/Liber0-Lite-Robodojo
+  - https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Liber_0_lite
+- id: '2607.04988'
+  title: 'InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization'
+  url: https://arxiv.org/abs/2607.04988
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Learns latent foresight from a video teacher during training and uses a compact action expert for manipulation
+      at inference.
+    zh: 训练时用视频教师学习潜在预测，推理时由紧凑的动作模块执行操作。
+    ja: 学習時に動画教師から潜在的な先読み表現を学び、推論時は小型の動作エキスパートで操作を行う。
+  verification:
+    en: §§2–3 describe the latent queries and training-only video branch. §5 evaluates compositional task instructions
+      on hardware separately from simulation.
+    zh: 第 2–3 节描述潜在查询和仅在训练中使用的视频分支。第 5 节分别报告实机组合指令评测与仿真结果。
+  sources:
+  - https://arxiv.org/abs/2607.04988
+  - https://github.com/InternRobotics/InternVLA-A-series
+  - https://huggingface.co/collections/InternRobotics/internvla-a15
+- id: '2609.31394'
+  title: 'InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data'
+  url: https://arxiv.org/abs/2609.31394
+  date: '2026.09'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Distills video dynamics and 4D geometry into an action expert that predicts robot moves from visual history
+      and task context.
+    zh: 将视频动态和 4D 几何蒸馏到动作模块，用视觉历史和任务上下文预测机器人动作。
+    ja: 動画の動態と 4D 幾何を動作エキスパートに蒸留し、視覚履歴とタスクの文脈からロボット動作を予測する。
+  verification:
+    en: '§§3.3–3.8: sparse visual memory and future supervision train the model. Deployment uses an action-only denoising
+      path.'
+    zh: 第 3.3–3.8 节中，模型利用稀疏视觉记忆和未来状态监督训练，部署时使用动作去噪路径。
+  sources:
+  - https://arxiv.org/abs/2609.31394
+  - https://github.com/InternRobotics/InternW0-Delta
+- id: '2603.04356'
+  title: 'RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots'
+  url: https://arxiv.org/abs/2603.04356
+  date: '2026.03'
+  section: '3.1'
+  sub: capability-eval
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides simulated kitchen scenes, atomic and composite household tasks, and demonstrations for training and
+      evaluating robot policies.
+    zh: 提供仿真厨房场景、原子及复合家务任务，以及用于机器人策略训练和评测的示范。
+    ja: ロボット方策の学習と評価に使えるキッチンのシミュレーション、単一・複合の家事タスク、実演データを提供する。
+  verification:
+    en: '§3 and Appendices B, E and G: task definitions, demonstrations, simulator actions and benchmark protocols are
+      documented separately.'
+    zh: 第 3 节及附录 B、E、G 分别说明任务、示范、仿真动作接口和评测协议。
+  setup:
+    engines:
+    - MuJoCo
+  sources:
+  - https://arxiv.org/abs/2603.04356
+  - https://robocasa.ai/docs/introduction/overview.html
+  - https://github.com/robocasa/robocasa
+- id: '2612.19785'
+  title: 'BlenderArena: A Professional-Pipeline Benchmark for 3D Agents'
+  url: https://arxiv.org/abs/2612.19785
+  date: '2026.12'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Evaluates Blender agents on editable production handoffs and tracks how inspecting actual renders affects later
+      edits.
+    zh: 评测 Blender Agent 的可编辑制作交付，并跟踪检查实际渲染如何影响后续修改。
+    ja: Blender エージェントが編集可能な制作成果を引き渡せるかを評価し、実際のレンダー確認が後の編集にどう反映されるかを追う。
+  verification:
+    en: '§§2–3 and §5.1–5.2: models execute Blender Python, inspect their own rendered outputs and revise deliverables.
+      Tests of visual feedback and final technical-art rubrics are reported separately.'
+    zh: 第 2–3 节及第 5.1–5.2 节中，模型执行 Blender Python、查看自己生成的渲染图并修改交付文件。视觉反馈消融与最终制作规范评分分别报告。
+  sources:
+  - https://arxiv.org/abs/2612.19785
+  - https://github.com/SeeleAI/BlenderArena
+  - https://huggingface.co/datasets/SEELE-AI/BlenderArena
+- id: '2612.20951'
+  title: 'AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid
+    Control'
+  url: https://arxiv.org/abs/2612.20951
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  type: paper
+  scope: core
+  tldr:
+    en: Develops low-level robot code policies by diagnosing simulated failures.
+    zh: 根据仿真失败诊断迭代低层机器人控制程序。
+    ja: シミュレーションでの失敗を診断し、低レベルのロボット制御コードを改善する。
+  verification:
+    en: '§IV-B and Fig. 2: the agent executes candidate code, inspects geometric and task outcomes from grasp failures,
+      then rewrites the planner and reruns simulation. §V separates held-out simulation and hardware tests.'
+    zh: 第 IV-B 节和图 2 中，Agent 运行候选代码，检查抓取失败的几何与任务结果，再重写规划器并重新仿真。第 V 节分别报告留出仿真与实机测试。
+  sources:
+  - https://arxiv.org/abs/2612.20951
+- id: '2612.19475'
+  title: 'Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering'
+  url: https://arxiv.org/abs/2612.19475
+  date: '2026.12'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Lets a vision-language agent steer predicted point trajectories so a world model can regenerate the plan and
+      corresponding actions.
+    zh: 让视觉语言 Agent 调整预测点轨迹，再由世界模型重新生成计划与对应动作。
+    ja: 視覚言語エージェントが予測された点の軌跡を調整し、世界モデルが計画と対応する動作を再生成する。
+  verification:
+    en: '§3.5, §4 and Appendix I: the agent edits geometric plans using predicted futures in simulator experiments.
+      The separate hardware experiment tests the action decoder without agent steering.'
+    zh: 第 3.5 节、第 4 节和附录 I 中，Agent 根据预测画面修改几何计划的实验在仿真中开展。实机实验单独测试动作解码器。
+  sources:
+  - https://arxiv.org/abs/2612.19475

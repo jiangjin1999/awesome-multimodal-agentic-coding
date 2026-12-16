@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-463-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--15-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-473-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--16-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (131)<br>[工具与控制接口](#s3-1-tools-interfaces) (49) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (47) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (12)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (34) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (132)<br>[工具与控制接口](#s3-1-tools-interfaces) (49) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (48) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (12)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (41) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (72)<br>**[3.3 仿真器质量评估](#s3-3)** (33) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (109)<br>[程序与策略研发](#s3-5-program-policy) (29) · [经验、记忆与技能学习](#s3-5-experience-skill) (61) · [Coding Agent 后训练](#s3-5-post-training) (19) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (111)<br>[程序与策略研发](#s3-5-program-policy) (30) · [经验、记忆与技能学习](#s3-5-experience-skill) (62) · [Coding Agent 后训练](#s3-5-post-training) (19) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (54)<br>[机器人交互与操作](#s3-6-robot-interaction) (14) · [科学实验（AI4Science）](#s3-6-experiments) (28) · [物理设计、制造与验证](#s3-6-physical-design) (12) |
 
 🧭 [仿真引擎一览](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
   commit id: "3.7 效率与实时执行"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 463 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 473 项"
   checkout main
-  commit id: "…" tag: "上游 884 项"
+  commit id: "…" tag: "上游 895 项"
 ```
 
 <a id="stage-3"></a>
@@ -742,6 +742,12 @@ gitGraph
 - <a id="paper-2603-22435"></a>`2026.03` **[CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435)**
   > 评测并改进编写操作代码、执行、观察结果和修复失败行为的 Agent。<br>
   > 🖥️ **仿真** MuJoCo + Isaac Sim（Franka Panda） · 🦾 **真机** Franka Panda、AgiBot G1
+
+<!-- mmac-record: {"id": "2603.04356", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-2603-04356"></a>`2026.03` **[RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://arxiv.org/abs/2603.04356)** [[文档]](https://robocasa.ai/docs/introduction/overview.html) [[代码]](https://github.com/robocasa/robocasa)
+  > 提供仿真厨房场景、原子及复合家务任务，以及用于机器人策略训练和评测的示范。<br>
+  > 🖥️ **仿真** MuJoCo
 
 <!-- mmac-record: {"id": "2601.19510", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1691,6 +1697,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 程序与策略研发
 
+<!-- mmac-record: {"id": "2612.20951", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-20951"></a>`2026.12` **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951)**
+  > 根据仿真失败诊断迭代低层机器人控制程序。
+
 <!-- mmac-record: {"id": "2612.07934", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[项目页]](https://cleo.blog/)
@@ -2086,6 +2097,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2609-39018"></a>`2026.09` **[Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools](https://arxiv.org/abs/2609.39018)**
   > 让 Agent 编写并演化自己的执行工具。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5） · 🦾 **真机** AgileX PiPER-X
+
+<!-- mmac-record: {"id": "2609.24271", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2609-24271"></a>`2026.09` **[ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence](https://arxiv.org/abs/2609.24271)**
+  > 利用执行历史改善机器人的记忆与技能。
 
 <!-- mmac-record: {"id": "2609.29394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2782,6 +2798,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 ### 2.6 动作模型 × 机器人操作
 
+<!-- mmac-record: {"id": "2612.19475", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
+  > 让视觉语言 Agent 调整预测点轨迹，再由世界模型重新生成计划与对应动作。
+
 <!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
@@ -2863,6 +2884,16 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-web-awomo-0-5"></a>`2026.10` **[Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741)** [[代码]](https://github.com/Awomo-WestlakeDI/Awomo-0.5) [[合集]](https://huggingface.co/collections/Auwomo/awomo-05)
   > 根据相机观测和任务指令，联合预测未来图像或视频与对应的机器人动作片段。
 
+<!-- mmac-record: {"id": "web:liber-0-lite", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-liber-0-lite"></a>`2026.10` **[Liber-0 Lite](https://huggingface.co/LiberAI/Liber0-Lite-Robodojo)** [[代码]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Liber_0_lite)
+  > 提供 RoboDojo 策略权重与推理适配器，为仿真中的 ARX X5 生成关节动作。
+
+<!-- mmac-record: {"id": "2609.31394", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2609-31394"></a>`2026.09` **[InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394)** [[代码]](https://github.com/InternRobotics/InternW0-Delta)
+  > 将视频动态和 4D 几何蒸馏到动作模块，用视觉历史和任务上下文预测机器人动作。
+
 <!-- mmac-record: {"id": "web:rex-m1-preview", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[代码]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
@@ -2882,6 +2913,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-web-dm0-5"></a>`2026.07` **[DM0.5: Designed for the open world, where generalization emerges](https://github.com/dexmal/opendm)** [[合集]](https://huggingface.co/collections/Dexmal/dm05)
   > 提供支持多种机器人本体的视觉语言动作权重和推理工具，可利用历史画面辅助操作。
+
+<!-- mmac-record: {"id": "2607.04988", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-04988"></a>`2026.07` **[InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization](https://arxiv.org/abs/2607.04988)** [[代码]](https://github.com/InternRobotics/InternVLA-A-series) [[合集]](https://huggingface.co/collections/InternRobotics/internvla-a15)
+  > 训练时用视频教师学习潜在预测，推理时由紧凑的动作模块执行操作。
 
 <!-- mmac-record: {"id": "2607.15275", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2903,6 +2939,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2606-30457"></a>`2026.06` **[What Enables In-Context Behavior Prompting for Manipulation?](https://arxiv.org/abs/2606.30457)** [[项目页]](https://behavior-prompting.github.io/) [[代码]](https://github.com/real-stanford/behavior_prompting) [[代码]](https://github.com/real-stanford/iPhUMI)
   > 将一段感知与动作示范及当前观测输入机器人策略，使其适应未见过的绘图和操作任务。
 
+<!-- mmac-record: {"id": "2605.03269", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2605-03269"></a>`2026.05` **[RLDX-1 Technical Report](https://arxiv.org/abs/2605.03269)** [[代码]](https://github.com/RLWRLD/RLDX-1) [[合集]](https://huggingface.co/collections/RLWRLD/rldx-1)
+  > 通过各模态的专用注意力通路融合视觉、语言和机器人信号，生成灵巧操作动作。
+
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[项目页]](https://dreamzero0.github.io/) [[代码]](https://github.com/dreamzero0/dreamzero) [[模型]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
@@ -2913,6 +2954,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2601-16163"></a>`2026.01` **[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163)** [[项目页]](https://research.nvidia.com/labs/dir/cosmos-policy/) [[代码]](https://github.com/NVlabs/cosmos-policy)
   > 将视频扩散模型适配为可调用策略，预测动作、未来观测和价值。
 
+<!-- mmac-record: {"id": "2510.12276", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2510-12276"></a>`2025.10` **[Spatial Forcing: Implicit Spatial Representation Alignment for Vision-Language-Action Model](https://arxiv.org/abs/2510.12276)** [[项目页]](https://spatial-forcing.github.io/) [[代码]](https://github.com/OpenHelix-Team/Spatial-Forcing) [[合集]](https://huggingface.co/collections/haofuly/spatial-forcing-68ea1bf0f1ac2c60e2ec6caa)
+  > 训练时用 3D 教师对齐内部特征，部署时从普通 RGB 图像和任务输入预测操作动作。
+
 <!-- mmac-record: {"id": "2504.16054", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2504-16054"></a>`2025.04` **[π0.5: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054)** [[文章]](https://www.physicalintelligence.company/blog/pi05) [[代码]](https://github.com/Physical-Intelligence/openpi)
@@ -2922,6 +2968,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2410-24164"></a>`2024.10` **[π₀: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164)** [[文章]](https://www.pi.website/blog/pi0) [[代码]](https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/models/pi0.py)
   > 用视觉语言骨干和流匹配生成连续动作片段，支持多种机器人平台。
+
+<!-- mmac-record: {"id": "2406.09246", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2406-09246"></a>`2024.06` **[OpenVLA: An Open-Source Vision-Language-Action Model](https://arxiv.org/abs/2406.09246)** [[项目页]](https://openvla.github.io/) [[代码]](https://github.com/openvla/openvla) [[模型]](https://huggingface.co/openvla/openvla-7b)
+  > 开放从相机图像和任务指令生成机器人动作的视觉语言模型，并提供适配代码。
 
 <!-- mmac-record: {"id": "res:alpajudge", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2996,4 +3047,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-15</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-16</sub></p>

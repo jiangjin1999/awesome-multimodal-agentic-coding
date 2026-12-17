@@ -21084,3 +21084,149 @@
     zh: 第 3.5 节、第 4 节和附录 I 中，Agent 根据预测画面修改几何计划的实验在仿真中开展。实机实验单独测试动作解码器。
   sources:
   - https://arxiv.org/abs/2612.19475
+- id: web:simate-beta
+  title: Simate-beta
+  url: https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta
+  date: '2026.10'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides a memory-based policy with training and inference support for joint-space RoboDojo control.
+    zh: 提供带记忆的策略，支持 RoboDojo 关节空间控制的训练和推理。
+    ja: 記憶を使う方策を提供し、RoboDojo の関節空間制御向けに学習と推論を支援する。
+  sources:
+  - https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta
+- id: '2604.05014'
+  title: 'StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing'
+  url: https://arxiv.org/abs/2604.05014
+  date: '2026.04'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Provides interchangeable vision-language or world-model backbones and action heads with shared robot policy
+      training and evaluation.
+    zh: 提供可互换的视觉语言或世界模型主干与动作头，并共享机器人策略训练和评测接口。
+    ja: 視覚言語モデルや世界モデルのバックボーンと行動ヘッドを交換でき、ロボット方策の学習・評価基盤を共用できる。
+  sources:
+  - https://arxiv.org/abs/2604.05014
+  - https://github.com/starVLA/starVLA
+- id: '2601.18692'
+  title: A Pragmatic VLA Foundation Model
+  url: https://arxiv.org/abs/2601.18692
+  date: '2026.01'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Releases LingBot-VLA, a transferable policy that maps visual observations and language instructions to manipulation
+      actions.
+    zh: 开放 LingBot-VLA，可将视觉观测和语言指令转为操作动作，并适配不同机器人。
+    ja: 視覚観測と指示文から操作動作を生成し、異なるロボットへ適応できる LingBot-VLA を公開する。
+  sources:
+  - https://arxiv.org/abs/2601.18692
+  - https://github.com/robbyant/lingbot-vla
+  - https://huggingface.co/collections/robbyant/lingbot-vla
+- id: '2609.05533'
+  title: 'SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2609.05533
+  date: '2026.09'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Uses a vision-language backbone’s timestamped video context as memory for predicting manipulation actions.
+    zh: 利用视觉语言主干原生的带时间戳视频上下文作为记忆，预测机器人操作动作。
+    ja: 視覚言語モデルが標準で扱うタイムスタンプ付き動画を記憶として使い、操作動作を予測する。
+  sources:
+  - https://arxiv.org/abs/2609.05533
+  - https://github.com/OpenBMB/SimpleMemVLA
+- id: '2612.20801'
+  title: 'Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs'
+  url: https://arxiv.org/abs/2612.20801
+  date: '2026.12'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Measures which visual diagnostics help coding agents repair structure and motion in editable Three.js programs.
+    zh: 评测哪些视觉诊断能帮助编码 Agent 修复可编辑 Three.js 程序的结构和运动问题。
+    ja: 編集可能な Three.js プログラムの構造と動作を修正する際、どの視覚診断がコーディングエージェントに役立つかを測る。
+  verification:
+    en: '§4 and Fig. 2: executes paired Three.js programs, exposes faults by moving joints, passes diagnostic feedback
+      to the coding model, and renders its revised program again.'
+    zh: 第 4 节及图 2 执行成对的 Three.js 程序，通过关节运动暴露缺陷，把诊断反馈交给编码模型，并重新渲染它修改后的程序。
+  setup:
+    engines:
+    - Three.js
+  sources:
+  - https://arxiv.org/abs/2612.20801
+  - https://github.com/jwj1342/SeeFixBench
+- id: '2612.13621'
+  title: 'SimNet++: From Real Captures to Physically Interactive Worlds'
+  url: https://arxiv.org/abs/2612.13621
+  date: '2026.12'
+  section: '3.2'
+  type: paper
+  scope: core
+  tldr:
+    en: Reconstructs editable indoor digital twins with agent-authored object programs refined through visual, geometric
+      and simulated physical checks.
+    zh: 用 Agent 编写的物体程序重建可编辑室内数字孪生，并根据视觉、几何及仿真物理检查持续修正。
+    ja: エージェントが作成した物体プログラムを視覚・幾何・物理シミュレーションで検証し、編集可能な屋内デジタルツインを構築する。
+  verification:
+    en: '§3: object agents author Blender programs, the assembly renders in Blender and runs in MuJoCo, and the orchestrator
+      routes visual and physical findings for revision. §4 evaluates reconstructed scenes.'
+    zh: 第 3 节中，物体 Agent 编写 Blender 程序，在 Blender 渲染并在 MuJoCo 执行，由编排 Agent 将视觉和物理检查结果回传用于修订。第 4 节评估重建场景。
+  setup:
+    engines:
+    - Blender
+    - MuJoCo
+  sources:
+  - https://arxiv.org/abs/2612.13621
+  - https://kaldir.vc.cit.tum.de/simnetpp/
+- id: '2612.23648'
+  title: 'SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies'
+  url: https://arxiv.org/abs/2612.23648
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  see_also: ['3.7']
+  type: paper
+  scope: core
+  tldr:
+    en: Patches failed actions and verifies their handoffs with targeted simulation.
+    zh: 对失败动作局部打补丁，并用定向仿真验证动作交接。
+    ja: 失敗した動作を局所修正し、対象を絞ったシミュレーションで次の動作への引き継ぎを検証する。
+  verification:
+    en: '§3 and Appendix B: the coder revises the failed action using execution evidence and tests the revised handoff.
+      §4.2, Table 1 reports 12.0–58.1% lower iteration time across nine paired simulated settings and higher success
+      in eight.'
+    zh: 第 3 节和附录 B 说明编码器依据执行反馈修改失败动作，再验证修改后的交接。第 4.2 节表 1 的九组仿真对照均缩短迭代用时，降幅为 12.0–58.1%，其中八组提高成功率。
+  sources:
+  - https://arxiv.org/abs/2612.23648
+- id: '2612.23116'
+  title: 'AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing'
+  url: https://arxiv.org/abs/2612.23116
+  date: '2026.12'
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: core
+  tldr:
+    en: Co-designs a gripper and its controller by tracing and repairing simulated failures.
+    zh: 追踪并修复仿真中的失败，联合设计抓手及其控制器。
+    ja: シミュレーション内の失敗原因をたどって修正し、グリッパーと制御器を同時設計する。
+  verification:
+    en: '§§III–IV and Fig. 1: the agent inspects simulator states, contact and mechanism traces, then revises executable
+      controller code or the mechanical design. The paper reports a separate hardware demonstration.'
+    zh: 第 III–IV 节及图 1 中，Agent 查看仿真状态、接触和机构轨迹，再修改可执行控制代码或结构设计。论文另报告实机演示。
+  sources:
+  - https://arxiv.org/abs/2612.23116
+  - https://agentic-design.github.io/

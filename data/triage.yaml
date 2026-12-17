@@ -468,6 +468,16 @@ runs:
   note: Added four papers and seven resources. Queued 18 new leads and deferred two preview model entries pending artifact
     identity checks. AGenCode is relevant to the program-policy guide. Eight OAI category requests timed out; December
     12, 13 and 16 HF exact dates and some official author posts remain unverified.
+- date: '2026-12-17'
+  trigger: sweep
+  covered: Screened December 4–17 using archived and recovered dated arXiv OAI inventories across all nine categories,
+    current arXiv announcements and exact-date HF Daily Papers. Read all 149 titles in the December 16 cs.RO announcement.
+    Ran six task searches, four themes, two capability searches and method, evaluation and data searches for chart/SVG
+    and real-to-sim. Checked the suggestion queue, benchmark, project and curated-source snapshots.
+  note: Added four papers and four resources. Queued 19 new leads and deferred one pending report for full-text verification.
+    SCALPEL and AGCCD are relevant to the Stage 3 guides. Recovered the eight timed-out OAI sets and December 16 HF.
+    The December 17 announcement/HF batch, some older exact-date HF responses, one benchmark endpoint and direct author
+    or blog checks remain unconfirmed.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2066,17 +2076,23 @@ candidates:
   url: https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta
   found: '2026-11-19'
   via: cited by 2610.12369v1 [40]
-  decision: pending
-  note: Follow the cited model release or policy adapter to its own documentation, weights and input/output. The shared benchmark
-    URL is not a model identity.
+  decision: added
+  note: Verified the original contributor’s policy directory, training instructions and joint-action inference adapter.
+  decided: '2026-12-17'
+  precedent:
+  - web:liber-0-lite
+  - web:rex-m1-preview
 - id: '2604.05014'
   title: 'StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing'
   url: https://arxiv.org/abs/2604.05014
   found: '2026-11-19'
   via: cited by 2610.12369v1 [42]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Verified the released action-head and backbone adapters, plus configurable training and evaluation.
+  decided: '2026-12-17'
+  precedent:
+  - '2510.12276'
+  - '2406.09246'
 - id: web:gpt6-astra-embodied-policy
   title: GPT 6 Astra as an embodied policy
   url: https://anonymous-report-421.github.io/public-website/
@@ -2110,17 +2126,23 @@ candidates:
   url: https://arxiv.org/abs/2609.07398
   found: '2026-11-19'
   via: cited by 2610.12369v1 [47]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: deferred
+  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline
+    does not establish a code/feedback agent.
+  decided: '2026-12-17'
+  reason: The official code and arXiv abstract were accessible. The full report and its released training and inference
+    settings still need to be verified; the Stanford OpenWAM has a separate paper and repository.
 - id: '2601.18692'
   title: A Pragmatic VLA Foundation Model
   url: https://arxiv.org/abs/2601.18692
   found: '2026-11-19'
   via: cited by 2610.12369v1 [48]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Verified project implementation and model collection for its visual and language-conditioned action policy.
+  decided: '2026-12-17'
+  precedent:
+  - '2406.09246'
+  - '2605.03269'
 - id: '2608.27550'
   title: 'Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models'
   url: https://arxiv.org/abs/2608.27550
@@ -2142,9 +2164,13 @@ candidates:
   url: https://arxiv.org/abs/2609.05533
   found: '2026-11-19'
   via: cited by 2610.12369v1 [54]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: The method routes native video history into action prediction; verified the official training and evaluation
+    implementation.
+  decided: '2026-12-17'
+  precedent:
+  - '2406.09246'
+  - '2607.04988'
 - id: '2605.26820'
   title: Can Vision-Language-Action Models Learn from Real-World Data Continually without Forgetting?
   url: https://arxiv.org/abs/2605.26820
@@ -9077,8 +9103,13 @@ candidates:
   url: https://arxiv.org/abs/2612.13621
   found: '2026-12-10'
   via: December 9 arXiv cs.RO new/cross-list/replacement
-  decision: pending
-  note: Check what 3D assets are recovered from captures and which checks establish physical interactivity.
+  decision: added
+  note: Object agents author executable scene programs; the orchestrator sends render, geometry and physical findings
+    back for revision.
+  decided: '2026-12-17'
+  precedent:
+  - '2609.33208'
+  - system:plumb
 - id: '2612.13637'
   title: 'FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation'
   url: https://arxiv.org/abs/2612.13637
@@ -10096,3 +10127,172 @@ candidates:
   via: Citation of 2612.19475
   decision: pending
   note: Check plan representation, executing policy and evaluations.
+- id: '2612.20801'
+  title: 'Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs'
+  url: https://arxiv.org/abs/2612.20801
+  found: '2026-12-17'
+  via: 3D program repair query; full-text and official code review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2612.19785'
+  - '2504.01786'
+  note: Controlled comparisons use the same observations while varying verifier feedback. The coder edits Three.js programs
+    and the benchmark rerenders the result.
+- id: '2612.23648'
+  title: 'SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies'
+  url: https://arxiv.org/abs/2612.23648
+  found: '2026-12-17'
+  via: December 16 arXiv cs.RO; full-text review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2612.01225'
+  - '2603.04466'
+  note: Development-time code patches consume failure observations; action-scoped simulation tests quantify comparison
+    time and success.
+- id: '2612.23116'
+  title: 'AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing'
+  url: https://arxiv.org/abs/2612.23116
+  found: '2026-12-17'
+  via: December 16 arXiv cs.RO; full-text review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2611.23855'
+  - '2611.26503'
+  note: Simulated traces of contact, motion and mechanism conditions identify which design or controller must change.
+    Hardware is demonstrated separately.
+- id: '2612.23203'
+  title: 'CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities'
+  url: https://arxiv.org/abs/2612.23203
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Verify the persistent environment contract and released evaluation code.
+- id: '2612.23210'
+  title: 'RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation'
+  url: https://arxiv.org/abs/2612.23210
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check model-to-policy interfaces and paired simulated and hardware timing.
+- id: '2612.23627'
+  title: 'Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering'
+  url: https://arxiv.org/abs/2612.23627
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check whether progress scores drive specific subsequent actions and which artifacts are released.
+- id: '2612.23639'
+  title: 'GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images'
+  url: https://arxiv.org/abs/2612.23639
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Trace which scene representations are revised after multi-view comparisons.
+- id: '2612.23840'
+  title: 'SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents'
+  url: https://arxiv.org/abs/2612.23840
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Separate GUI observation and testing artifacts from source edits. Check the benchmark package.
+- id: '2612.24235'
+  title: 'ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree'
+  url: https://arxiv.org/abs/2612.24235
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Trace rehearsal observations, skill updates and transfer evidence.
+- id: '2612.24268'
+  title: 'When to Observe Again: Adaptive Execution Horizons for World Action Models'
+  url: https://arxiv.org/abs/2612.24268
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check the action-horizon control rule and comparative execution cost.
+- id: '2612.24575'
+  title: 'RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures'
+  url: https://arxiv.org/abs/2612.24575
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Verify tactile perturbation protocol and model access to observations.
+- id: '2612.24607'
+  title: 'Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents'
+  url: https://arxiv.org/abs/2612.24607
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Verify the visual judge interface and whether outputs change subsequent actions.
+- id: '2612.24688'
+  title: 'Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time'
+  url: https://arxiv.org/abs/2612.24688
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Verify real-time decisions and execution evidence.
+- id: '2612.24780'
+  title: 'Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything'
+  url: https://arxiv.org/abs/2612.24780
+  found: '2026-12-17'
+  via: December 16 Hugging Face Daily Papers and arXiv metadata
+  decision: pending
+  note: Check reusable image-to-SVG interface and release status of weights and data.
+- id: '2612.24820'
+  title: 'Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention'
+  url: https://arxiv.org/abs/2612.24820
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check intervention evidence, controller responsibilities and policy state inputs.
+- id: '2612.24836'
+  title: 'Mind the Cache: Agentic KV Memory Control for World Action Models'
+  url: https://arxiv.org/abs/2612.24836
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Verify what the memory controller changes and when.
+- id: '2612.24933'
+  title: 'HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling'
+  url: https://arxiv.org/abs/2612.24933
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check callable world model, action interface and release artifacts.
+- id: '2612.24939'
+  title: 'RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation'
+  url: https://arxiv.org/abs/2612.24939
+  found: '2026-12-17'
+  via: December 16 Hugging Face Daily Papers and arXiv metadata
+  decision: pending
+  note: Trace rehearsal evidence and distinguish sandbox evaluation from hardware.
+- id: '2612.25122'
+  title: 'RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents'
+  url: https://arxiv.org/abs/2612.25122
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check improvement mechanism and separate benchmark protocol from training data.
+- id: '2612.25144'
+  title: 'PokeBot: Physics-Ready Digital Twins from a Phone and a Poke'
+  url: https://arxiv.org/abs/2612.25144
+  found: '2026-12-17'
+  via: December 16 arXiv announcements and dated OAI overlap
+  decision: pending
+  note: Check how physical observations constrain editable simulation and released artifacts.
+- id: '2612.09104'
+  title: 'JEV-WAM: In-Context Learning from Human Ego Demonstrations'
+  url: https://arxiv.org/abs/2612.09104
+  found: '2026-12-17'
+  via: December 14 Hugging Face late listing, recovered December 17
+  decision: pending
+  note: Review the demonstration-to-action interface and separate simulator and hardware results.
+- id: '2608.09516'
+  title: 'HarnessWAM: Bridging Prediction and Deliberation in World Action Models'
+  url: https://arxiv.org/abs/2608.09516
+  found: '2026-12-17'
+  via: Reference of SCALPEL (2612.23648); verified original identifier
+  decision: pending
+  note: Check the use of world-model predictions within the harness and whether rollout observations change code.

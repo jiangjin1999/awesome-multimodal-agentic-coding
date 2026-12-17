@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-473-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--16-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-480-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,10 +45,10 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (132)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (49) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (48) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (12)<br>**[2.6 Action models × robot manipulation](#s2-6)** (41) <sub>⤴ cherry-picked from Stage 2</sub> |
-| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (72)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
-| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (111)<br>[Program and policy development](#s3-5-program-policy) (30) · [Experience, memory and skill learning](#s3-5-experience-skill) (62) · [Post-training the coding agent](#s3-5-post-training) (19) |
-| **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (54)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (14) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (12) |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (132)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (49) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (48) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (12)<br>**[2.6 Action models × robot manipulation](#s2-6)** (45) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (73)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
+| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (112)<br>[Program and policy development](#s3-5-program-policy) (31) · [Experience, memory and skill learning](#s3-5-experience-skill) (62) · [Post-training the coding agent](#s3-5-post-training) (19) |
+| **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (55)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (14) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (13) |
 
 🧭 [Simulation engines at a glance](#s3-engines)
 
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "473 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "480 works here"
   checkout main
-  commit id: "…" tag: "895 works upstream"
+  commit id: "…" tag: "903 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -902,6 +902,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 All 68 works, step by step, including verification & revision and variant expansion: [Simulator construction: every work, step by step](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/stage3/simulator-construction.md).
 
+<!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-13621"></a>`2026.12` **[SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621)** [[Project page]](https://kaldir.vc.cit.tum.de/simnetpp/)
+  > Reconstructs editable indoor digital twins with agent-authored object programs refined through visual, geometric and simulated physical checks.<br>
+  > 🖥️ **Sim** Blender + MuJoCo
+
 <!-- mmac-record: {"id": "2611.10602", "scope": "Adjacent", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-10602"></a>`2026.11` **[Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case](https://arxiv.org/abs/2611.10602)** [[Code]](https://github.com/simulean/SimuLean)
@@ -1706,6 +1712,11 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[Project page]](https://cleo.blog/)
   > Builds simulators and trains robot policies, refining both from rollouts.
+
+<!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23648"></a>`2026.12` **[SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](https://arxiv.org/abs/2612.23648)**
+  > Patches failed actions and verifies their handoffs with targeted simulation.
 
 <!-- mmac-record: {"id": "2612.01225", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2611,6 +2622,11 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 
 #### Physical design, fabrication and validation
 
+<!-- mmac-record: {"id": "2612.23116", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23116"></a>`2026.12` **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)** [[Project page]](https://agentic-design.github.io/)
+  > Co-designs a gripper and its controller by tracing and repairing simulated failures.
+
 <!-- mmac-record: {"id": "2611.26503", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
@@ -2757,7 +2773,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -2889,6 +2905,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 - <a id="paper-web-liber-0-lite"></a>`2026.10` **[Liber-0 Lite](https://huggingface.co/LiberAI/Liber0-Lite-Robodojo)** [[Code]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Liber_0_lite)
   > Provides a RoboDojo policy checkpoint and inference adapter that generate joint actions for simulated ARX X5 manipulation.
 
+<!-- mmac-record: {"id": "web:simate-beta", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-simate-beta"></a>`2026.10` **[Simate-beta](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta)**
+  > Provides a memory-based policy with training and inference support for joint-space RoboDojo control.
+
 <!-- mmac-record: {"id": "2609.31394", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2609-31394"></a>`2026.09` **[InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394)** [[Code]](https://github.com/InternRobotics/InternW0-Delta)
@@ -2898,6 +2919,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 
 - <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[Code]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
   > Provides an evaluation checkpoint and adapter for issuing end-effector actions on simulated dual-arm ARX X5 robots.
+
+<!-- mmac-record: {"id": "2609.05533", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2609-05533"></a>`2026.09` **[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533)** [[Code]](https://github.com/OpenBMB/SimpleMemVLA)
+  > Uses a vision-language backbone’s timestamped video context as memory for predicting manipulation actions.
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2944,10 +2970,20 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 - <a id="paper-2605-03269"></a>`2026.05` **[RLDX-1 Technical Report](https://arxiv.org/abs/2605.03269)** [[Code]](https://github.com/RLWRLD/RLDX-1) [[Collection]](https://huggingface.co/collections/RLWRLD/rldx-1)
   > Fuses visual, language and robot signals through specialized attention streams to produce dexterous manipulation actions.
 
+<!-- mmac-record: {"id": "2604.05014", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2604-05014"></a>`2026.04` **[StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing](https://arxiv.org/abs/2604.05014)** [[Code]](https://github.com/starVLA/starVLA)
+  > Provides interchangeable vision-language or world-model backbones and action heads with shared robot policy training and evaluation.
+
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[Project page]](https://dreamzero0.github.io/) [[Code]](https://github.com/dreamzero0/dreamzero) [[Model]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
   > DreamZero jointly predicts future video and robot action chunks for zero-shot visuomotor control.
+
+<!-- mmac-record: {"id": "2601.18692", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-18692"></a>`2026.01` **[A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692)** [[Code]](https://github.com/robbyant/lingbot-vla) [[Collection]](https://huggingface.co/collections/robbyant/lingbot-vla)
+  > Releases LingBot-VLA, a transferable policy that maps visual observations and language instructions to manipulation actions.
 
 <!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3047,4 +3083,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-16</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-17</sub></p>

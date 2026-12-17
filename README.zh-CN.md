@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-895-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--16-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-903-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -52,7 +52,7 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (50)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (42)
-  - [1.5 3D 与 CAD](#s1-5) (107)
+  - [1.5 3D 与 CAD](#s1-5) (108)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -61,14 +61,14 @@
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (21)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (41)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (45)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (132)
-  - [3.2 仿真器构建](#s3-2) (72)
+  - [3.2 仿真器构建](#s3-2) (73)
   - [3.3 仿真器质量评估](#s3-3) (33)
   - [3.4 数据](#s3-4) (18)
-  - [3.5 训练与能力提升](#s3-5) (111)
-  - [3.6 物理应用与实验](#s3-6) (54)
+  - [3.5 训练与能力提升](#s3-5) (112)
+  - [3.6 物理应用与实验](#s3-6) (55)
     - [科学实验（AI4Science）](#s3-6-experiments) (28)
   - [3.7 效率与实时执行](#s3-7) (12)
   - [仿真引擎一览](#s3-engines)
@@ -1247,6 +1247,12 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2612-19785"></a>`2026.12` **[BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://arxiv.org/abs/2612.19785)** [[代码]](https://github.com/SeeleAI/BlenderArena) [[数据集]](https://huggingface.co/datasets/SEELE-AI/BlenderArena)
   > 评测 Blender Agent 的可编辑制作交付，并跟踪检查实际渲染如何影响后续修改。
+
+<!-- mmac-record: {"id": "2612.20801", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-20801"></a>`2026.12` **[Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs](https://arxiv.org/abs/2612.20801)** [[代码]](https://github.com/jwj1342/SeeFixBench)
+  > 评测哪些视觉诊断能帮助编码 Agent 修复可编辑 Three.js 程序的结构和运动问题。<br>
+  > 🖥️ **仿真** Three.js
 
 <!-- mmac-record: {"id": "2611.10063", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2479,6 +2485,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-web-liber-0-lite"></a>`2026.10` **[Liber-0 Lite](https://huggingface.co/LiberAI/Liber0-Lite-Robodojo)** [[代码]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Liber_0_lite)
   > 提供 RoboDojo 策略权重与推理适配器，为仿真中的 ARX X5 生成关节动作。
 
+<!-- mmac-record: {"id": "web:simate-beta", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-simate-beta"></a>`2026.10` **[Simate-beta](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta)**
+  > 提供带记忆的策略，支持 RoboDojo 关节空间控制的训练和推理。
+
 <!-- mmac-record: {"id": "2609.31394", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2609-31394"></a>`2026.09` **[InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394)** [[代码]](https://github.com/InternRobotics/InternW0-Delta)
@@ -2488,6 +2499,11 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 - <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[代码]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
   > 提供评测权重与适配器，可在仿真中输出双臂 ARX X5 的末端动作。
+
+<!-- mmac-record: {"id": "2609.05533", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2609-05533"></a>`2026.09` **[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533)** [[代码]](https://github.com/OpenBMB/SimpleMemVLA)
+  > 利用视觉语言主干原生的带时间戳视频上下文作为记忆，预测机器人操作动作。
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2534,10 +2550,20 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 - <a id="paper-2605-03269"></a>`2026.05` **[RLDX-1 Technical Report](https://arxiv.org/abs/2605.03269)** [[代码]](https://github.com/RLWRLD/RLDX-1) [[合集]](https://huggingface.co/collections/RLWRLD/rldx-1)
   > 通过各模态的专用注意力通路融合视觉、语言和机器人信号，生成灵巧操作动作。
 
+<!-- mmac-record: {"id": "2604.05014", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2604-05014"></a>`2026.04` **[StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing](https://arxiv.org/abs/2604.05014)** [[代码]](https://github.com/starVLA/starVLA)
+  > 提供可互换的视觉语言或世界模型主干与动作头，并共享机器人策略训练和评测接口。
+
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[项目页]](https://dreamzero0.github.io/) [[代码]](https://github.com/dreamzero0/dreamzero) [[模型]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
   > DreamZero 联合预测未来视频和机器人动作块，用于零样本视觉运动控制。
+
+<!-- mmac-record: {"id": "2601.18692", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-18692"></a>`2026.01` **[A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692)** [[代码]](https://github.com/robbyant/lingbot-vla) [[合集]](https://huggingface.co/collections/robbyant/lingbot-vla)
+  > 开放 LingBot-VLA，可将视觉观测和语言指令转为操作动作，并适配不同机器人。
 
 <!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3427,6 +3453,12 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
 
 全部 68 项的逐步对照（含检查与修订、变体扩增）见 [仿真器构建：全部工作逐步对照](stage3/simulator-construction.zh-CN.md)。
 
+<!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-13621"></a>`2026.12` **[SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621)** [[项目页]](https://kaldir.vc.cit.tum.de/simnetpp/)
+  > 用 Agent 编写的物体程序重建可编辑室内数字孪生，并根据视觉、几何及仿真物理检查持续修正。<br>
+  > 🖥️ **仿真** Blender + MuJoCo
+
 <!-- mmac-record: {"id": "2611.10602", "scope": "Adjacent", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-10602"></a>`2026.11` **[Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case](https://arxiv.org/abs/2611.10602)** [[代码]](https://github.com/simulean/SimuLean)
@@ -4240,6 +4272,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[项目页]](https://cleo.blog/)
   > 构建仿真环境并训练机器人策略，再根据执行结果迭代两者。
+
+<!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23648"></a>`2026.12` **[SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](https://arxiv.org/abs/2612.23648)**
+  > 对失败动作局部打补丁，并用定向仿真验证动作交接。
 
 <!-- mmac-record: {"id": "2612.01225", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5140,6 +5177,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 物理设计、制造与验证
 
+<!-- mmac-record: {"id": "2612.23116", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23116"></a>`2026.12` **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)** [[项目页]](https://agentic-design.github.io/)
+  > 追踪并修复仿真中的失败，联合设计抓手及其控制器。
+
 <!-- mmac-record: {"id": "2611.26503", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
@@ -5286,7 +5328,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*另见:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

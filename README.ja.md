@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-895-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--16-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-903-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,7 +55,7 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
-  - [1.5 3D と CAD](#s1-5) (107)
+  - [1.5 3D と CAD](#s1-5) (108)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -64,14 +64,14 @@
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (21)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (41)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (45)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (132)
-  - [3.2 シミュレータ構築](#s3-2) (72)
+  - [3.2 シミュレータ構築](#s3-2) (73)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (18)
-  - [3.5 学習と能力向上](#s3-5) (111)
-  - [3.6 物理応用と実験](#s3-6) (54)
+  - [3.5 学習と能力向上](#s3-5) (112)
+  - [3.6 物理応用と実験](#s3-6) (55)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
   - [3.7 効率とリアルタイム実行](#s3-7) (12)
   - [シミュレーションエンジン一覧](#s3-engines)
@@ -1250,6 +1250,12 @@
 
 - <a id="paper-2612-19785"></a>`2026.12` **[BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://arxiv.org/abs/2612.19785)** [[コード]](https://github.com/SeeleAI/BlenderArena) [[データセット]](https://huggingface.co/datasets/SEELE-AI/BlenderArena)
   > Blender エージェントが編集可能な制作成果を引き渡せるかを評価し、実際のレンダー確認が後の編集にどう反映されるかを追う。
+
+<!-- mmac-record: {"id": "2612.20801", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-20801"></a>`2026.12` **[Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs](https://arxiv.org/abs/2612.20801)** [[コード]](https://github.com/jwj1342/SeeFixBench)
+  > 編集可能な Three.js プログラムの構造と動作を修正する際、どの視覚診断がコーディングエージェントに役立つかを測る。<br>
+  > 🖥️ **シミュレーション** Three.js
 
 <!-- mmac-record: {"id": "2611.10063", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2482,6 +2488,11 @@
 - <a id="paper-web-liber-0-lite"></a>`2026.10` **[Liber-0 Lite](https://huggingface.co/LiberAI/Liber0-Lite-Robodojo)** [[コード]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Liber_0_lite)
   > シミュレーション内の ARX X5 の関節動作を生成する RoboDojo 用チェックポイントと推論アダプターを公開する。
 
+<!-- mmac-record: {"id": "web:simate-beta", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-web-simate-beta"></a>`2026.10` **[Simate-beta](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta)**
+  > 記憶を使う方策を提供し、RoboDojo の関節空間制御向けに学習と推論を支援する。
+
 <!-- mmac-record: {"id": "2609.31394", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2609-31394"></a>`2026.09` **[InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394)** [[コード]](https://github.com/InternRobotics/InternW0-Delta)
@@ -2491,6 +2502,11 @@
 
 - <a id="paper-web-rex-m1-preview"></a>`2026.09` **[Rex-M1 Preview](https://www.modelscope.cn/models/gzx2019/Rex-M1-preview)** [[コード]](https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Rex_M1_preview)
   > シミュレーション内の双腕 ARX X5 に手先の動作指令を出す評価用チェックポイントとアダプターを提供する。
+
+<!-- mmac-record: {"id": "2609.05533", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2609-05533"></a>`2026.09` **[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533)** [[コード]](https://github.com/OpenBMB/SimpleMemVLA)
+  > 視覚言語モデルが標準で扱うタイムスタンプ付き動画を記憶として使い、操作動作を予測する。
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -2537,10 +2553,20 @@
 - <a id="paper-2605-03269"></a>`2026.05` **[RLDX-1 Technical Report](https://arxiv.org/abs/2605.03269)** [[コード]](https://github.com/RLWRLD/RLDX-1) [[コレクション]](https://huggingface.co/collections/RLWRLD/rldx-1)
   > モダリティ別の注意経路で視覚、言語、ロボットの信号を融合し、器用な操作の動作を生成する。
 
+<!-- mmac-record: {"id": "2604.05014", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2604-05014"></a>`2026.04` **[StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing](https://arxiv.org/abs/2604.05014)** [[コード]](https://github.com/starVLA/starVLA)
+  > 視覚言語モデルや世界モデルのバックボーンと行動ヘッドを交換でき、ロボット方策の学習・評価基盤を共用できる。
+
 <!-- mmac-record: {"id": "2602.15922", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2602-15922"></a>`2026.02` **[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)** [[プロジェクトページ]](https://dreamzero0.github.io/) [[コード]](https://github.com/dreamzero0/dreamzero) [[モデル]](https://huggingface.co/GEAR-Dreams/DreamZero-DROID)
   > DreamZero は将来の映像とロボットの行動チャンクを同時に予測し、ゼロショットの視覚運動制御に使う。
+
+<!-- mmac-record: {"id": "2601.18692", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2601-18692"></a>`2026.01` **[A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692)** [[コード]](https://github.com/robbyant/lingbot-vla) [[コレクション]](https://huggingface.co/collections/robbyant/lingbot-vla)
+  > 視覚観測と指示文から操作動作を生成し、異なるロボットへ適応できる LingBot-VLA を公開する。
 
 <!-- mmac-record: {"id": "2601.16163", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3430,6 +3456,12 @@
 
 全 68 件をステップごとに対応させた完全版（検査と修正、バリエーション拡張を含む）は [Simulator construction: every work, step by step](stage3/simulator-construction.md)（英語・中国語）にあります。
 
+<!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-13621"></a>`2026.12` **[SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621)** [[プロジェクトページ]](https://kaldir.vc.cit.tum.de/simnetpp/)
+  > エージェントが作成した物体プログラムを視覚・幾何・物理シミュレーションで検証し、編集可能な屋内デジタルツインを構築する。<br>
+  > 🖥️ **シミュレーション** Blender + MuJoCo
+
 <!-- mmac-record: {"id": "2611.10602", "scope": "Adjacent", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-10602"></a>`2026.11` **[Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case](https://arxiv.org/abs/2611.10602)** [[コード]](https://github.com/simulean/SimuLean)
@@ -4243,6 +4275,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[プロジェクトページ]](https://cleo.blog/)
   > シミュレーターを構築してロボット方策を訓練し、実行結果をもとに両方を改善する。
+
+<!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23648"></a>`2026.12` **[SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](https://arxiv.org/abs/2612.23648)**
+  > 失敗した動作を局所修正し、対象を絞ったシミュレーションで次の動作への引き継ぎを検証する。
 
 <!-- mmac-record: {"id": "2612.01225", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5143,6 +5180,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### 物理設計・製造・検証
 
+<!-- mmac-record: {"id": "2612.23116", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-23116"></a>`2026.12` **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)** [[プロジェクトページ]](https://agentic-design.github.io/)
+  > シミュレーション内の失敗原因をたどって修正し、グリッパーと制御器を同時設計する。
+
 <!-- mmac-record: {"id": "2611.26503", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-26503"></a>`2026.11` **[JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own](https://arxiv.org/abs/2611.26503)**
@@ -5289,7 +5331,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-903-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-931-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -62,6 +62,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.4 Generative world models × interactive environments](#s2-4) (21)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
   - [2.6 Action models × robot manipulation](#s2-6) (45)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (28)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (132)
   - [3.2 Simulator construction](#s3-2) (73)
@@ -484,7 +485,7 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 <!-- mmac-record: {"id": "2612.15631", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
-- <a id="paper-2612-15631"></a>`2026.12` **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)**
+- <a id="paper-2612-15631"></a>`2026.12` **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)** [[Article]](https://qwen.ai/blog?id=qwen-svg) [[Repository]](https://github.com/QwenLM/Qwen-SVG)
   > Encodes typography, images, motion and audio as editable code that renders to their respective media.
 
 <!-- mmac-record: {"id": "2611.10840", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
@@ -1917,7 +1918,7 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 ## Stage 2 · Orchestrating Models as Tools
 
-The agent **calls other models through code** — image, video and world generators, perception and action models — composes them into workflows, and revises those workflows from feedback. A work is placed here when its main contribution is how models are chosen and combined. Works are organized by model type × task.
+The agent **calls other models through code** — image, video, 3D, audio and world generators, perception and action models — composes them into workflows, and revises those workflows from feedback. A work is placed here when its main contribution is how models are chosen and combined. Works are organized by model type × task.
 
 **Start with:** [VideoGen-Agent](#paper-2609-24997) · [Any Time, Any Space](#paper-2610-20571) · [State World Models](#paper-2610-26811) · [Route Anything](#paper-2611-05275)
 
@@ -2626,6 +2627,166 @@ The agent **calls other models through code** — image, video and world generat
   > Sensor streams + frozen-policy actions + healthy gait references → fault diagnosis and repaired policy inputs. MBD/PRR uses an additive surrogate to diagnose sensor faults and repair inputs without policy gradients; evaluated on simulated quadrupeds, with no demonstrated LLM orchestration or hardware deployment.
 
 *See also:* [REA](#paper-2610-42053) · [Harness VLA](#paper-2607-08448) · [The Harness](#paper-system-the-harness-corl2026) · [CarryOn](#paper-2610-21453) · [Seeing Through the Illusion](#paper-2611-03585)
+
+<p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
+
+<a id="s2-7"></a>
+
+### 2.7 Audio models × programmable sound and music
+
+Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesizer in [Hush, Winter Wind](#paper-demo-hush-winter-wind) with [Qwen-SVG’s CodeAudio](#paper-2612-15631), which encodes sound as coefficients for a JavaScript renderer. Then follow [Audio-Oscar](#paper-2606-07397) to see how listening to a clip can change the next model call. Try composing in Python with [Audio as Code](#paper-res-audio-as-code).
+
+#### Sound as code
+
+<!-- mmac-record: {"id": "demo:hush-winter-wind", "scope": "Demo", "primary": "2.7", "stage": 2, "type": "demo"} -->
+
+- <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
+  > Alex Getman reports that Astra wrote a speech synthesizer and gave each of the three characters a distinct voice.
+
+<!-- mmac-record: {"id": "2610.10774", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-10774"></a>`2026.10` **[AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text](https://arxiv.org/abs/2610.10774)** [[Project page]](https://auto-synth.github.io/) [[Code]](https://github.com/DDSynth-RL/AutoSynth)
+  > Turns a recording or a text-generated sound into an editable Helm program with MIDI notes, synthesizer settings and modulation routes.
+
+<!-- mmac-record: {"id": "2610.03405", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-03405"></a>`2026.10` **[PEACE: Joint Embeddings of DSP Effects Code and Audio](https://arxiv.org/abs/2610.03405)** [[Code]](https://github.com/DBraun/PEACE) [[Model]](https://huggingface.co/davidbraun/peace) [[Demo]](https://dbraun.github.io/PEACE-map/)
+  > Retrieves Faust effects code from processed audio by learning how the order and settings of effects shape the sound.
+
+<!-- mmac-record: {"id": "2608.03032", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-03032"></a>`2026.08` **[DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning](https://arxiv.org/abs/2608.03032)** [[Code]](https://github.com/DDSynth-RL/DDSynthRL) [[Model]](https://huggingface.co/MINNE-WU/DDSynth-RL)
+  > Infers Dexed synthesizer settings from a reference sound and trains on how closely the rendered patch matches that sound.
+
+<!-- mmac-record: {"id": "2508.05473", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2508-05473"></a>`2025.08` **[Embedding Alignment in Code Generation for Audio](https://arxiv.org/abs/2508.05473)**
+  > Learns from Sonic Pi programs and their recordings to predict how similar two snippets will sound from code alone.
+
+#### Voices, Foley and soundscapes
+
+<!-- mmac-record: {"id": "2612.12604", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-12604"></a>`2026.12` **[FoleyStream: Real-Time Streaming Audio Generation for Long Videos](https://arxiv.org/abs/2612.12604)** [[Demo]](https://foleystream.github.io/)
+  > Generates sound effects as video arrives, keeping each new sound in sync without waiting for the entire clip.
+
+<!-- mmac-record: {"id": "2612.09564", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-09564"></a>`2026.12` **[RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems](https://arxiv.org/abs/2612.09564)**
+  > Groups shots by location and applies a matching room response to separately generated sounds so editors can change the room or the source independently.
+
+<!-- mmac-record: {"id": "2612.17710", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-17710"></a>`2026.12` **[StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production](https://arxiv.org/abs/2612.17710)** [[Demo]](https://jiufengsc.github.io/StemCue/)
+  > Lets editors mark when each sound layer should play, stay silent or follow the picture, then generates separate tracks.
+
+<!-- mmac-record: {"id": "2612.03517", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-03517"></a>`2026.12` **[Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design](https://arxiv.org/abs/2612.03517)** [[Project page]](https://ai-sound-design.github.io/) [[Plug-in]](https://github.com/ai-sound-design/ai-protools-aax) [[Services]](https://github.com/ai-sound-design/ai-services) [[Dataset]](https://huggingface.co/datasets/ai-sound-design/bbc-sound-index)
+  > Generates a temporary sound for each film event and uses it to find matching real recordings for editors in Pro Tools.
+
+<!-- mmac-record: {"id": "2607.21857", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-21857"></a>`2026.07` **[SoundscapeAgent: Agentic Soundscape Construction for Controllable Synthesis and Scalable Audio-Language Supervision](https://arxiv.org/abs/2607.21857)** [[Demo]](https://haozhang6720.github.io/SoundscapeAgentDemoPage/) [[Code]](https://github.com/HaoZhang6720/Soundscape_agent)
+  > Plans when sounds occur, retrieves or generates each clip, then mixes the scene and exports time-aligned event labels.
+
+<!-- mmac-record: {"id": "2606.07397", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-07397"></a>`2026.06` **[Audio-Oscar: A Multi-Agent System for Complex Audio Scene Generation, Orchestration, and Refinement](https://arxiv.org/abs/2606.07397)** [[Demo]](https://audiooscar.github.io/) [[Code]](https://github.com/ziye26/Audio-Oscar)
+  > Builds a timeline for speech, effects and music, then listens for problems and retries individual sounds or adjusts the mix.
+
+<!-- mmac-record: {"id": "2605.11866", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2605-11866"></a>`2026.05` **[AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling](https://arxiv.org/abs/2605.11866)** [[Demo]](https://riddae.github.io/AuDirector_demopage/) [[Code]](https://github.com/Riddae/AuDirector)
+  > Casts voices from character profiles and revises emotional cues or sound prompts when individual clips fail an audio check.
+
+<!-- mmac-record: {"id": "2505.22053", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2505-22053"></a>`2025.05` **[AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation](https://arxiv.org/abs/2505.22053)** [[Demo]](https://audiogenie.github.io/) [[Code]](https://github.com/ryysayhi/AudioGenie) [[Dataset]](https://huggingface.co/datasets/ryysayhi/MA-Bench)
+  > Routes sound events to specialist generators and uses an audio supervisor to decide whether to keep, process or regenerate clips.
+
+<!-- mmac-record: {"id": "2504.11002", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2504-11002"></a>`2025.04` **[Dopamine Audiobook: A Training-free MLLM Agent for Emotional and Immersive Audiobook Generation](https://arxiv.org/abs/2504.11002)** [[Demo]](https://dopamine-audiobook.github.io/)
+  > Chooses speech models for expressive narration and aligns the resulting dialogue with background music and sound effects.
+
+<!-- mmac-record: {"id": "2503.10719", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2503-10719"></a>`2025.03` **[Long-Video Audio Synthesis with Multi-Agent Collaboration](https://arxiv.org/abs/2503.10719)** [[Demo]](https://lvas-agent.github.io/) [[Repository]](https://github.com/ZYH-Lightyear/LVAS)
+  > LVAS-Agent segments long videos, writes timed sound scripts and uses retrieved sound labels to guide audio synthesis across scenes.
+
+<!-- mmac-record: {"id": "2503.07217", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2503-07217"></a>`2025.03` **[ReelWave: Multi-Agentic Movie Sound Generation through Multimodal LLM Conversation](https://arxiv.org/abs/2503.07217)**
+  > Plans dialogue, music and on- and off-screen effects for movie scenes, then schedules and balances the tracks.
+
+#### Composition and mixing
+
+<!-- mmac-record: {"id": "2612.09442", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-09442"></a>`2026.12` **[Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs](https://arxiv.org/abs/2612.09442)**
+  > Helps a REAPER agent vary a melody by comparing proposed phrases with earlier motifs and predictions about what might come next.
+
+<!-- mmac-record: {"id": "2610.29093", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-29093"></a>`2026.10` **[Agentic Music Post-Production](https://arxiv.org/abs/2610.29093)** [[Demo]](https://sonyresearch.github.io/Agentic_Music_Post-Production/) [[Code]](https://github.com/SonyResearch/Agentic_Music_Post-Production) [[Model]](https://huggingface.co/Jaywon17/MixAgent)
+  > MixAgent builds editable effects chains, listens against a reference song and corrects the mix one track, group and master bus at a time.
+
+<!-- mmac-record: {"id": "2610.10355", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-10355"></a>`2026.10` **[MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent](https://arxiv.org/abs/2610.10355)** [[Demo]](https://mirareview.github.io/)
+  > Checks generated music against individual requirements such as instrumentation and rhythm, then searches for a prompt that fixes the missed details.
+
+<!-- mmac-record: {"id": "2607.19605", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-19605"></a>`2026.07` **[RIME: Enabling Large-Scale Agentic Post-Production](https://arxiv.org/abs/2607.19605)** [[Demo]](https://www.sahaslab.com/rime) [[Code]](https://github.com/sahaslab/RIME)
+  > Creates paired music edits and instructions, then tests whether agents can isolate a track, process it, listen and choose the next tool.
+
+<!-- mmac-record: {"id": "2606.22708", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-22708"></a>`2026.06` **[Libretto: Giving LLM Agents a Sense of Musical Structure](https://arxiv.org/abs/2606.22708)** [[Project page]](https://libretto.site/) [[Code]](https://github.com/Xyc-arch/Libretto)
+  > Gives agents a bar-by-bar notation and measures rhythm, harmony and form to guide revisions to the score.
+
+<!-- mmac-record: {"id": "2310.11954", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2310-11954"></a>`2023.10` **[MusicAgent: An AI Agent for Music Understanding and Generation with Large Language Models](https://arxiv.org/abs/2310.11954)** [[Code]](https://github.com/microsoft/muzic/tree/main/musicagent) [[Demo]](https://youtu.be/tpNynjdcBqA)
+  > Breaks music requests into tasks and selects tools that can pass lyrics, scores and audio between them.
+
+#### Evaluation & data
+
+<!-- mmac-record: {"id": "2612.04530", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-04530"></a>`2026.12` **[GASA: A Structured Alignment Benchmark for Text-to-Audio Generation](https://arxiv.org/abs/2612.04530)** [[Demo]](https://sinc-lab.com/gasa-demo/) [[Code]](https://github.com/sinc-laboratory/gasa-benchmark)
+  > Tests which details of a prompt survive audio generation by scoring properties such as sound source, pitch and timbre separately.
+
+#### Callable models
+
+<!-- mmac-record: {"id": "2612.10648", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[Demo]](https://inseong00.github.io/ACMAudio/) [[Code]](https://github.com/inseong00/ACMAudio) [[Model]](https://huggingface.co/inseong00/ACMAudio)
+  > Generates effects from video and a reference recording, balancing resemblance to the example with timing on screen.
+
+<!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2604-01929"></a>`2026.04` **[Woosh: A Sound Effects Foundation Model](https://arxiv.org/abs/2604.01929)** [[Demo]](https://sonyresearch.github.io/Woosh/) [[Code]](https://github.com/SonyResearch/Woosh)
+  > Generates standalone sound effects from text or synchronizes them to a video clip.
+
+#### Tools & resources
+
+<!-- mmac-record: {"id": "2606.21277", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-21277"></a>`2026.06` **[Compiling Differentiable Audio Graphs to Real-Time DSP](https://arxiv.org/abs/2606.21277)** [[Code]](https://github.com/cucuwritescode/adac) [[Project page]](https://adac.readthedocs.io/)
+  > ADAC compiles trained audio processing graphs into Faust code that runs as a real-time effect.
+
+<!-- mmac-record: {"id": "2111.09931", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2111-09931"></a>`2021.11` **[DawDreamer: Bridging the Gap Between Digital Audio Workstations and Python Interfaces](https://arxiv.org/abs/2111.09931)** [[Code]](https://github.com/DBraun/DawDreamer)
+  > Builds audio processing graphs in Python, runs Faust code and renders instruments and effects offline.
+
+<!-- mmac-record: {"id": "res:audio-as-code", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
+  > Lets coding agents compose in Python or JSON, synthesize instruments and export the same score as WAV or MIDI.
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

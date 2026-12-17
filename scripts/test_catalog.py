@@ -32,6 +32,17 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(records[0]), len(self.works))
         self.assertEqual(check_local_links(ROOT), [])
 
+    def test_audio_cross_link_and_robotics_boundary(self):
+        for lang in self.site['languages']:
+            main = render(self.site, self.works, lang)
+            audio = main.split('<a id="s2-7"></a>', 1)[1].split('<a id="stage-3"></a>', 1)[0]
+            self.assertIn('(#paper-2612-15631)', audio)
+            self.assertEqual(main.count('id="paper-2612-15631"'), 1)
+            self.assertIn('id="paper-2606-07397"', audio)
+            branch = render_robotics(self.site, self.works, lang)
+            self.assertNotIn('id="paper-2606-07397"', branch)
+            self.assertIn('id="s2-6"', branch)
+
     def test_missing_or_fallback_japanese_cannot_publish(self):
         for summary in ('', 'TODO', 'An English fallback is not a translation.'):
             with self.subTest(summary=summary):

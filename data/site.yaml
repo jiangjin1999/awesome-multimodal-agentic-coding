@@ -112,6 +112,18 @@ text:
       en: Callable models
       zh: 可调用模型
       ja: 呼び出し可能なモデル
+    sound-code:
+      en: Sound as code
+      zh: 用代码发声
+      ja: コードで音をつくる
+    sound-scenes:
+      en: Voices, Foley and soundscapes
+      zh: 配音、拟音与声音场景
+      ja: 声の演出・フォーリー・サウンドスケープ
+    music-production:
+      en: Composition and mixing
+      zh: 作曲与混音
+      ja: 作曲とミキシング
     tools-interfaces:
       en: Tools and control interfaces
       zh: 工具与控制接口
@@ -269,6 +281,14 @@ source_labels:
     en: Examples
     zh: 示例
     ja: サンプル
+  plugin_code:
+    en: Plug-in
+    zh: 插件代码
+    ja: プラグイン
+  service_code:
+    en: Services
+    zh: 服务端代码
+    ja: サーバーコード
   repository:
     en: Repository
     zh: 仓库
@@ -294,6 +314,13 @@ source_labels:
     zh: 策略训练代码
     ja: 方策学習コード
 source_kind_overrides:
+  https://github.com/ai-sound-design/ai-protools-aax: plugin_code
+  https://github.com/ai-sound-design/ai-services: service_code
+  https://adac.readthedocs.io: docs
+  https://github.com/ZYH-Lightyear/LVAS: repository
+  https://github.com/QwenLM/Qwen-SVG: repository
+  https://qwen.ai/blog?id=qwen-svg: article
+  https://dbraun.github.io/PEACE-map/: demo
   https://raw.githubusercontent.com/cookiegg/llm-as-policies/main/site/downloads/trial-results.csv: dataset
   https://skill2real.github.io/assets/tasks/programs/two_cans_recovery.py: code
   https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation: project
@@ -395,11 +422,11 @@ stages:
     zh: 把模型当作工具来编排
     ja: モデルをツールとして編成する
   intro:
-    en: The agent **calls other models through code** — image, video and world generators, perception and action models —
+    en: The agent **calls other models through code** — image, video, 3D, audio and world generators, perception and action models —
       composes them into workflows, and revises those workflows from feedback. A work is placed here when its main contribution
       is how models are chosen and combined. Works are organized by model type × task.
-    zh: Agent **通过代码调用其他模型**——图像、视频和世界生成模型，以及感知和动作模型——把它们组合成工作流，并根据反馈修改工作流。主要贡献在于「怎样选择和组合模型」的工作放在这里。本阶段按「模型类型 × 任务」组织。
-    ja: エージェントは**コードを通じて他のモデルを呼び出し**（画像・動画・世界の生成モデル、知覚モデル、行動モデル）、それらをワークフローに組み合わせ、フィードバックに基づいてワークフローを修正します。主な貢献が「モデルの選び方と組み合わせ方」にある研究をここに置きます。本段階は「モデルの種類
+    zh: Agent **通过代码调用其他模型**——图像、视频、3D、音频和世界生成模型，以及感知和动作模型——把它们组合成工作流，并根据反馈修改工作流。主要贡献在于「怎样选择和组合模型」的工作放在这里。本阶段按「模型类型 × 任务」组织。
+    ja: エージェントは**コードを通じて他のモデルを呼び出し**（画像・動画・3D・音声・世界の生成モデル、知覚モデル、行動モデル）、それらをワークフローに組み合わせ、フィードバックに基づいてワークフローを修正します。主な貢献が「モデルの選び方と組み合わせ方」にある研究をここに置きます。本段階は「モデルの種類
       × タスク」で整理しています。
   start_with:
   - '2609.24997'
@@ -413,6 +440,7 @@ stages:
   - '2.4'
   - '2.5'
   - '2.6'
+  - '2.7'
 - id: 3
   name:
     en: Bridging Digital & Physical Worlds
@@ -2045,6 +2073,24 @@ sections:
     subs:
     - null
     - models
+  '2.7':
+    en: Audio models × programmable sound and music
+    zh: 音频模型 × 可编程声音与音乐
+    ja: 音響モデル × プログラムでつくる音と音楽
+    guide:
+      en: |
+        Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesizer in [Hush, Winter Wind](#paper-demo-hush-winter-wind) with [Qwen-SVG’s CodeAudio](#paper-2612-15631), which encodes sound as coefficients for a JavaScript renderer. Then follow [Audio-Oscar](#paper-2606-07397) to see how listening to a clip can change the next model call. Try composing in Python with [Audio as Code](#paper-res-audio-as-code).
+      zh: |
+        代码既能**直接合成声音**，也能**编排多条音轨**。[《Hush, Winter Wind》](#paper-demo-hush-winter-wind) 用代码写出语音合成器，[Qwen-SVG 的 CodeAudio](#paper-2612-15631) 则把声音写成一组系数，交给 JavaScript 还原。再看 [Audio-Oscar](#paper-2606-07397) 如何根据回听结果调整下一次模型调用。想动手试试，可以用 [Audio as Code](#paper-res-audio-as-code) 在 Python 里作曲。
+      ja: |
+        コードで**音そのものを合成**することも、**複数のトラックを組み合わせる**こともできます。[『Hush, Winter Wind』](#paper-demo-hush-winter-wind)では音声合成器を実装し、[Qwen-SVG の CodeAudio](#paper-2612-15631) では音を係数で表し、JavaScript で波形に戻します。[Audio-Oscar](#paper-2606-07397) では生成した音を聴いて次のモデル呼び出しを調整します。[Audio as Code](#paper-res-audio-as-code) で Python による作曲も試せます。
+    subs:
+    - sound-code
+    - sound-scenes
+    - music-production
+    - eval
+    - models
+    - tools
   '3.1':
     en: Embodied harnesses
     zh: 具身框架（Harness）

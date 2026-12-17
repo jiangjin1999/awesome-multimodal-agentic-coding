@@ -77,7 +77,7 @@ gitGraph
   commit id: "3.7 效率与实时执行"
   commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 480 项"
   checkout main
-  commit id: "…" tag: "上游 903 项"
+  commit id: "…" tag: "上游 931 项"
 ```
 
 <a id="stage-3"></a>

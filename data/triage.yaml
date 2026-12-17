@@ -478,6 +478,14 @@ runs:
     SCALPEL and AGCCD are relevant to the Stage 3 guides. Recovered the eight timed-out OAI sets and December 16 HF.
     The December 17 announcement/HF batch, some older exact-date HF responses, one benchmark endpoint and direct author
     or blog checks remain unconfirmed.
+- date: '2026-12-17'
+  trigger: report
+  covered: Maintainer-requested Stage 2 audio review. Searched code-to-audio, synthesizer programs, music agents, audio
+    feedback, Foley, speech and mixing. Screened December cs.SD and eess.AS listings through Dec 17, the Dec 4–17 archived
+    nine-category arXiv inventory, current cs.RO titles, HF Daily Papers, original projects, full texts and references.
+  note: Added section 2.7 by request, including 22 papers, 5 resources and one attributed demo. Linked Qwen-SVG from
+    1.3 without duplicating it. HF Dec 5–6 and 12–13 returned empty lists. This focused review does not close other sweep
+    gaps or the non-audio queue.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -9434,13 +9442,13 @@ candidates:
   url: https://arxiv.org/abs/2612.15631
   found: '2026-12-12'
   via: December 11 arXiv announcement or HF Daily Papers; full-text review
-  decision: added
-  decided: '2026-12-12'
+  decision: updated
+  decided: '2026-12-17'
   precedent:
   - '2612.11037'
   - '2604.20730'
   note: Executable vector and audio representations are rendered and assessed. The paper does not show an image-driven
-    revision loop.
+    revision loop. Added on December 12. Linked the official demo and report repository for the 2.7 cross-reference on December 17.
 - id: '2612.15836'
   title: 'FoosBench: A Real-Robot Adversarial Benchmark'
   url: https://arxiv.org/abs/2612.15836
@@ -10296,3 +10304,481 @@ candidates:
   via: Reference of SCALPEL (2612.23648); verified original identifier
   decision: pending
   note: Check the use of world-model predictions within the harness and whether rollout observations change code.
+- id: demo:hush-winter-wind
+  title: Hush, Winter Wind — Alex Getman
+  url: https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/
+  found: '2026-12-17'
+  via: Maintainer suggestion, original creator post
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - demo:gpt-6-astra-playco-playbot
+  - demo:autoclaw-design
+  note: Creator account, December 12 · speech synthesis in code · no independent test of automatic listening or revision.
+- id: '2610.10774'
+  title: 'AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text'
+  url: https://arxiv.org/abs/2610.10774
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2612.15631'
+  - '2611.16217'
+  note: §§3–4 · text goes through an audio generator first · rendered sound supplies training rewards, with no inference-time
+    repair established.
+- id: '2610.03405'
+  title: 'PEACE: Joint Embeddings of DSP Effects Code and Audio'
+  url: https://arxiv.org/abs/2610.03405
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2610.10774'
+  - '2612.15631'
+  note: §§3–5 · source and graph encoders · audio-to-code retrieval tested with and without control values.
+- id: '2608.03032'
+  title: 'DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning'
+  url: https://arxiv.org/abs/2608.03032
+  found: '2026-12-17'
+  via: AutoSynth references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2610.10774'
+  - '2610.03405'
+  note: Method and Dexed experiments · discrete diffusion predicts controls · audio reward during training.
+- id: '2508.05473'
+  title: Embedding Alignment in Code Generation for Audio
+  url: https://arxiv.org/abs/2508.05473
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2610.03405'
+  - '2612.15631'
+  note: Paired Sonic Pi renders and code embeddings · similarity prediction, no online listening loop.
+- id: '2612.12604'
+  title: 'FoleyStream: Real-Time Streaming Audio Generation for Long Videos'
+  url: https://arxiv.org/abs/2612.12604
+  found: '2026-12-17'
+  via: December arXiv OAI title and abstract rescreen
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2609.24997'
+  - '2606.07636'
+  note: §§3–4 · causal video conditioning and audiovisual alignment · streaming synthesis evaluated on long videos.
+- id: '2607.21857'
+  title: 'SoundscapeAgent: Agentic Soundscape Construction for Controllable Synthesis and Scalable Audio-Language Supervision'
+  url: https://arxiv.org/abs/2607.21857
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2609.24997'
+  - '2606.07636'
+  note: §III–IV · executable scene plan, asset selection and rendering · users can edit plans · listener studies and
+    downstream reasoning tests.
+- id: '2606.07397'
+  title: 'Audio-Oscar: A Multi-Agent System for Complex Audio Scene Generation, Orchestration, and Refinement'
+  url: https://arxiv.org/abs/2606.07397
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2610.38352'
+  - '2612.07890'
+  note: §§4.3–4.5 · executable audio timeline → rendered clips → critic hears quality and alignment problems → prompt,
+    model or parameter change and regeneration · final mix patches address masking.
+- id: '2605.11866'
+  title: 'AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling'
+  url: https://arxiv.org/abs/2605.11866
+  found: '2026-12-17'
+  via: Audio-Oscar references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2606.07397'
+  - '2610.38352'
+  note: §§2.2–2.3 and 3.1 · timed production plan drives synthesis · MiMo-Audio judges speech and CLAP checks other tracks
+    · failures change instructions or seed before resynthesis · human requests are separate.
+- id: '2505.22053'
+  title: 'AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation'
+  url: https://arxiv.org/abs/2505.22053
+  found: '2026-12-17'
+  via: Audio-Oscar references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2606.07397'
+  - '2605.11866'
+  note: Generation and supervisor teams · executable JSON event plans · Audio-Reasoner evaluates generated audio · trial-and-error
+    search branches into processing or new generation.
+- id: '2504.11002'
+  title: 'Dopamine Audiobook: A Training-free MLLM Agent for Emotional and Immersive Audiobook Generation'
+  url: https://arxiv.org/abs/2504.11002
+  found: '2026-12-17'
+  via: Audio-Oscar references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2607.21857'
+  - '2605.11866'
+  note: Revised paper · adaptive model selection and timed mixing · automatic evaluation distinguished from generation.
+- id: '2503.10719'
+  title: Long-Video Audio Synthesis with Multi-Agent Collaboration
+  url: https://arxiv.org/abs/2503.10719
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2607.21857'
+  - '2612.12604'
+  note: §3 · script refinement and label retrieval before synthesis · LVAS-Bench assesses alignment · linked repository
+    contains documentation only.
+- id: '2503.07217'
+  title: 'ReelWave: Multi-Agentic Movie Sound Generation through Multimodal LLM Conversation'
+  url: https://arxiv.org/abs/2503.07217
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2503.10719'
+  - '2607.21857'
+  note: §3 · video and plot guide separate production roles · the mixer controls timing and levels.
+- id: '2612.17710'
+  title: 'StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production'
+  url: https://arxiv.org/abs/2612.17710
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2612.12604'
+  - '2503.10719'
+  note: Per-stem frame timelines · editor-provided constraints guide generation · no autonomous repair inferred.
+- id: '2612.09564'
+  title: 'RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems'
+  url: https://arxiv.org/abs/2612.09564
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2612.17710'
+  - '2607.21857'
+  note: Visual descriptions guide room impulse response retrieval · per-source binaural rendering and convolution · evaluated
+    on FoleyBench and FoleyBench-2S.
+- id: '2612.09442'
+  title: 'Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs'
+  url: https://arxiv.org/abs/2612.09442
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2606.22708'
+  - '2310.11954'
+  note: REAPER MCP, scripts and MIDI analysis · thematic memory guides decisions · post hoc harmonic measures are evaluation.
+- id: '2610.29093'
+  title: Agentic Music Post-Production
+  url: https://arxiv.org/abs/2610.29093
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2606.07397'
+  - '2610.38352'
+  note: §§3.1–3.3 and critic inputs appendix · render effect chains · critic receives processed element, mix and reference
+    audio · applies numerical corrections and re-renders before the next stage.
+- id: '2610.10355'
+  title: 'MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent'
+  url: https://arxiv.org/abs/2610.10355
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2310.11954'
+  - '2606.22708'
+  note: MuRA-Bench and test-time search · audio judgments guide prompt revisions to a black-box generator · prompts alone
+    do not establish an executable program.
+- id: '2607.19605'
+  title: 'RIME: Enabling Large-Scale Agentic Post-Production'
+  url: https://arxiv.org/abs/2607.19605
+  found: '2026-12-17'
+  via: MixAgent references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2310.11954'
+  - '2610.29093'
+  note: §§3–5 · rule-generated editing graphs produce training pairs · POEMS baselines listen between tool calls · the
+    evaluation agent is not credited with authoring the data generator.
+- id: '2606.22708'
+  title: 'Libretto: Giving LLM Agents a Sense of Musical Structure'
+  url: https://arxiv.org/abs/2606.22708
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2310.11954'
+  - '2508.05473'
+  note: §§3–4 · corpus-based diagnostics on symbolic scores · structural feedback is distinct from hearing rendered sound.
+- id: '2310.11954'
+  title: 'MusicAgent: An AI Agent for Music Understanding and Generation with Large Language Models'
+  url: https://arxiv.org/abs/2310.11954
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2609.24997'
+  - '2606.07636'
+  note: §§3–4 · task planner, tool selector and plug-ins · tool outputs feed later tasks without a demonstrated audio
+    repair loop.
+- id: '2612.04530'
+  title: 'GASA: A Structured Alignment Benchmark for Text-to-Audio Generation'
+  url: https://arxiv.org/abs/2612.04530
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2610.10355'
+  - '2607.19605'
+  note: Structured prompt fields and controlled judge validation · per-field evaluation of generated clips, outside the
+    generator loop.
+- id: '2612.10648'
+  title: 'ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation'
+  url: https://arxiv.org/abs/2612.10648
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2604.01929'
+  - res:ltx-2-3
+  note: Reference token budget and synchronization tests on FoleyBench and VGGSound · video and reference audio in, generated
+    soundtrack out.
+- id: '2604.01929'
+  title: 'Woosh: A Sound Effects Foundation Model'
+  url: https://arxiv.org/abs/2604.01929
+  found: '2026-12-17'
+  via: AutoSynth references
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - res:ltx-2-3
+  - '2611.37359'
+  note: §§4–5 · Woosh-Flow and DFlow accept text · VFlow uses video · public inference scripts.
+- id: res:audio-as-code
+  title: Audio as Code
+  url: https://github.com/joaoCarvalho1000/audio-as-code
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2111.09931'
+  - res:manim-video-lab
+  note: Project examples, agent skill and source package · editable scores and rendering reports · report checks do not
+    establish listening.
+- id: '2111.09931'
+  title: 'DawDreamer: Bridging the Gap Between Digital Audio Workstations and Python Interfaces'
+  url: https://arxiv.org/abs/2111.09931
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - res:remotion
+  - res:manim-video-lab
+  note: §2 · Python processor graph, VST hosting and Faust compilation · rendering engine.
+- id: '2612.03517'
+  title: 'Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound
+    Design'
+  url: https://arxiv.org/abs/2612.03517
+  found: '2026-12-17'
+  via: December cs.SD and eess.AS listings
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2607.21857'
+  - '2612.17710'
+  note: Synthetic reference workflow · generated audio is a search query · a sound editor selects recordings · the published
+    index is distinct from the recordings.
+- id: '2606.21277'
+  title: Compiling Differentiable Audio Graphs to Real-Time DSP
+  url: https://arxiv.org/abs/2606.21277
+  found: '2026-12-17'
+  via: Programmable audio review
+  decision: added
+  decided: '2026-12-17'
+  precedent:
+  - '2111.09931'
+  - res:manim-video-lab
+  note: §§2–5 · intermediate graph, Faust emission, impulse response checks and live plug-in demonstration.
+- id: '2512.03289'
+  title: 'DAWZY: A New Addition to AI powered "Human in the Loop" Music Co-creation'
+  url: https://arxiv.org/abs/2512.03289
+  found: '2026-12-17'
+  via: Mnemotif reference 2
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.00629'
+  title: 'Quality Audio Prototyping: a prototype system for unified sound retrieval and procedural generation'
+  url: https://arxiv.org/abs/2606.00629
+  found: '2026-12-17'
+  via: Cited by 2612.03517
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.03116'
+  title: 'AnyAudio-Judge: A Dynamic Rubric-Based Benchmark and Evaluator for Audio Instruction Following'
+  url: https://arxiv.org/abs/2606.03116
+  found: '2026-12-17'
+  via: Cited by 2610.10355
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.03672'
+  title: 'Foley-Omni: A Unified Multimodal Generation Model from Task-Level Audio Synthesis to Complete Video Soundtrack
+    Generation'
+  url: https://arxiv.org/abs/2606.03672
+  found: '2026-12-17'
+  via: Cited by 2612.17710, 2612.03517
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.17006'
+  title: 'TuneJury: An Open Metric for Improving Music Generation Preference Alignment'
+  url: https://arxiv.org/abs/2606.17006
+  found: '2026-12-17'
+  via: Cited by 2610.29093
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.17404'
+  title: 'ELSA: Acoustic Event-Level Semantic Alignment for Fine-Grained Reference-Free Text-to-Audio Evaluation'
+  url: https://arxiv.org/abs/2606.17404
+  found: '2026-12-17'
+  via: Cited by 2612.04530
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2606.30642'
+  title: 'LeVo 2: Stable and Melodious Song Generation via Hierarchical Representation Modeling and Progressive Post-Training'
+  url: https://arxiv.org/abs/2606.30642
+  found: '2026-12-17'
+  via: Cited by 2610.10355
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2607.04337'
+  title: 'Doppelganger: Sound Effects and Their Synthetic Twins'
+  url: https://arxiv.org/abs/2607.04337
+  found: '2026-12-17'
+  via: Cited by 2612.03517
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2607.15634'
+  title: 'StemFX: Learning Mixing Style Representations via Autoregressive FX Chain Prediction on Source-Separated Stems'
+  url: https://arxiv.org/abs/2607.15634
+  found: '2026-12-17'
+  via: Cited by 2610.29093
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2608.04378'
+  title: 'Helping Music Co-Creation Agents ''Listen'' Well: Hierarchical Self-Supervised World Models for Understanding
+    and Generation'
+  url: https://arxiv.org/abs/2608.04378
+  found: '2026-12-17'
+  via: Music co-creation search
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2608.05442'
+  title: 'Diff2Mix: Controllable Music Mixing via Diffusion Models and Differentiable Audio Effects'
+  url: https://arxiv.org/abs/2608.05442
+  found: '2026-12-17'
+  via: Cited by 2610.29093
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2608.05506'
+  title: Rethinking Automatic Music Mixing as Sequential Stem Blending
+  url: https://arxiv.org/abs/2608.05506
+  found: '2026-12-17'
+  via: Cited by 2610.29093
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2608.28127'
+  title: Exploring the Design Space of Representation Learning for Audio Transformations
+  url: https://arxiv.org/abs/2608.28127
+  found: '2026-12-17'
+  via: Cited by 2610.29093
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2609.02367'
+  title: 'The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation'
+  url: https://arxiv.org/abs/2609.02367
+  found: '2026-12-17'
+  via: Cited by 2612.17710
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2609.16034'
+  title: StepAudio 3 Music Technical Report
+  url: https://arxiv.org/abs/2609.16034
+  found: '2026-12-17'
+  via: Cited by 2610.10355
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2610.00691'
+  title: 'Soundwich: Video Generation with Layered and Controllable Audio'
+  url: https://arxiv.org/abs/2610.00691
+  found: '2026-12-17'
+  via: Cited by 2612.03517
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2610.11361'
+  title: 'SepGen: Multi-Stem Audio-Video Separation and Generation in a Single Model'
+  url: https://arxiv.org/abs/2610.11361
+  found: '2026-12-17'
+  via: Cited by 2612.03517
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2612.21802'
+  title: 'Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling'
+  url: https://arxiv.org/abs/2612.21802
+  found: '2026-12-17'
+  via: December audiovisual title rescreen
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.
+- id: '2612.27220'
+  title: 'DeFormer: Latent-Based Music Source Separation Beyond Four Stems'
+  url: https://arxiv.org/abs/2612.27220
+  found: '2026-12-17'
+  via: HF Daily Papers, December 17
+  decision: pending
+  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
+    placement.

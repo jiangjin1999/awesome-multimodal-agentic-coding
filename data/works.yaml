@@ -20361,6 +20361,8 @@
     zh: 第 3–4 节以 SVG 路径和动画描述视觉媒体，并由 JavaScript 渲染器解码音频系数。论文中的生成任务未建立反馈驱动的代码修订闭环。
   sources:
   - https://arxiv.org/abs/2612.15631
+  - https://qwen.ai/blog?id=qwen-svg
+  - https://github.com/QwenLM/Qwen-SVG
 - id: '2611.22132'
   title: 'DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions'
   url: https://arxiv.org/abs/2611.22132
@@ -21230,3 +21232,572 @@
   sources:
   - https://arxiv.org/abs/2612.23116
   - https://agentic-design.github.io/
+- id: demo:hush-winter-wind
+  title: Hush, Winter Wind — Alex Getman
+  url: https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-code
+  type: demo
+  scope: demo
+  tldr:
+    en: Alex Getman reports that Astra wrote a speech synthesizer and gave each of the three characters a distinct voice.
+    zh: 据创作者 Alex Getman 介绍，Astra 编写了语音合成器，让童话里的三个角色各有自己的声音。
+    ja: 作者の Alex Getman によると、Astra は音声合成器を実装し、童話の登場人物三人の声を作り分けた。
+  verification:
+    en: Creator account, December 12 · speech synthesis in code · no independent test of automatic listening or revision.
+    zh: 12 月 12 日创作者自述 · 代码合成语音 · 未独立验证自动回听或修订。
+  sources:
+  - https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/
+- id: '2610.10774'
+  title: 'AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text'
+  url: https://arxiv.org/abs/2610.10774
+  date: '2026.10'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Turns a recording or a text-generated sound into an editable Helm program with MIDI notes, synthesizer settings
+      and modulation routes.
+    zh: 从录音或按文字生成的声音还原出可编辑的 Helm 合成器程序，音符、音色参数和调制路径都能单独修改。
+    ja: 録音や文章から生成した音を、MIDI ノート、音色設定、変調経路を個別に編集できる Helm のプログラムに変換する。
+  verification:
+    en: §§3–4 · text goes through an audio generator first · rendered sound supplies training rewards, with no inference-time
+      repair established.
+    zh: 第 3–4 节 · 文本先经音频模型生成声音 · 渲染结果用于训练奖励，未显示推理时自动修订。
+  sources:
+  - https://arxiv.org/abs/2610.10774
+  - https://auto-synth.github.io/
+  - https://github.com/DDSynth-RL/AutoSynth
+- id: '2610.03405'
+  title: 'PEACE: Joint Embeddings of DSP Effects Code and Audio'
+  url: https://arxiv.org/abs/2610.03405
+  date: '2026.10'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Retrieves Faust effects code from processed audio by learning how the order and settings of effects shape the
+      sound.
+    zh: 把处理后的声音和 Faust 代码映射到同一空间，按听到的效果检索对应的处理链及参数。
+    ja: 処理後の音と Faust コードを共通の空間に埋め込み、音からエフェクトの順序や設定に合うコードを検索する。
+  verification:
+    en: §§3–5 · source and graph encoders · audio-to-code retrieval tested with and without control values.
+    zh: 第 3–5 节 · 源码与计算图编码 · 比较保留或遮蔽参数值时的音频检索代码效果。
+  sources:
+  - https://arxiv.org/abs/2610.03405
+  - https://github.com/DBraun/PEACE
+  - https://huggingface.co/davidbraun/peace
+  - https://dbraun.github.io/PEACE-map/
+- id: '2608.03032'
+  title: 'DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning'
+  url: https://arxiv.org/abs/2608.03032
+  date: '2026.08'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Infers Dexed synthesizer settings from a reference sound and trains on how closely the rendered patch matches
+      that sound.
+    zh: 从参考声音推断 Dexed 合成器参数，再用实际合成声与参考声的相似度训练模型。
+    ja: 手本の音から Dexed の音色設定を推定し、実際に合成した音が手本にどれだけ近いかを報酬にして学習する。
+  verification:
+    en: Method and Dexed experiments · discrete diffusion predicts controls · audio reward during training.
+    zh: 方法与 Dexed 实验 · 离散扩散预测控制参数 · 合成声音参与训练奖励。
+  sources:
+  - https://arxiv.org/abs/2608.03032
+  - https://github.com/DDSynth-RL/DDSynthRL
+  - https://huggingface.co/MINNE-WU/DDSynth-RL
+- id: '2508.05473'
+  title: Embedding Alignment in Code Generation for Audio
+  url: https://arxiv.org/abs/2508.05473
+  date: '2025.08'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Learns from Sonic Pi programs and their recordings to predict how similar two snippets will sound from code alone.
+    zh: 用 Sonic Pi 程序和对应录音学习代码与声音的关系，让模型只看代码就能估计两段音乐听起来有多像。
+    ja: Sonic Pi のコードとその録音から対応関係を学び、コードだけで二つの演奏がどれほど似て聞こえるかを推定する。
+  verification:
+    en: Paired Sonic Pi renders and code embeddings · similarity prediction, no online listening loop.
+    zh: Sonic Pi 程序与录音配对 · 预测声音相似度，未展示在线回听闭环。
+  sources:
+  - https://arxiv.org/abs/2508.05473
+- id: '2612.12604'
+  title: 'FoleyStream: Real-Time Streaming Audio Generation for Long Videos'
+  url: https://arxiv.org/abs/2612.12604
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Generates sound effects as video arrives, keeping each new sound in sync without waiting for the entire clip.
+    zh: 视频边播放边生成与画面同步的音效，无需等到整段视频输入完毕。
+    ja: 映像全体の入力を待たず、届いた映像に合わせて効果音を順次生成する。
+  verification:
+    en: §§3–4 · causal video conditioning and audiovisual alignment · streaming synthesis evaluated on long videos.
+    zh: 第 3–4 节 · 因果视频条件与视听对齐 · 在长视频上评估流式合成。
+  sources:
+  - https://arxiv.org/abs/2612.12604
+  - https://foleystream.github.io/
+  demo: https://foleystream.github.io/
+- id: '2607.21857'
+  title: 'SoundscapeAgent: Agentic Soundscape Construction for Controllable Synthesis and Scalable Audio-Language Supervision'
+  url: https://arxiv.org/abs/2607.21857
+  date: '2026.07'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Plans when sounds occur, retrieves or generates each clip, then mixes the scene and exports time-aligned event
+      labels.
+    zh: 先安排每种声音何时出现，再检索或生成素材，混音时同步导出标有时间的事件标签。
+    ja: 音を鳴らす時刻を決め、素材を検索または生成してミックスし、各音の時刻を記したラベルも出力する。
+  verification:
+    en: §III–IV · executable scene plan, asset selection and rendering · users can edit plans · listener studies and
+      downstream reasoning tests.
+    zh: 第 III–IV 节 · 执行场景计划、选择素材并渲染 · 用户可修改计划 · 听评与下游推理实验。
+  sources:
+  - https://arxiv.org/abs/2607.21857
+  - https://haozhang6720.github.io/SoundscapeAgentDemoPage/
+  - https://github.com/HaoZhang6720/Soundscape_agent
+  demo: https://haozhang6720.github.io/SoundscapeAgentDemoPage/
+- id: '2606.07397'
+  title: 'Audio-Oscar: A Multi-Agent System for Complex Audio Scene Generation, Orchestration, and Refinement'
+  url: https://arxiv.org/abs/2606.07397
+  date: '2026.06'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: core
+  tldr:
+    en: Builds a timeline for speech, effects and music, then listens for problems and retries individual sounds or adjusts
+      the mix.
+    zh: 按时间线安排对白、音效与音乐，回听后只重做有问题的声音，或调整混音。
+    ja: 台詞、効果音、音楽を時間軸に並べ、試聴で問題を見つけた箇所だけを生成し直したり、ミックスを調整したりする。
+  verification:
+    en: §§4.3–4.5 · executable audio timeline → rendered clips → critic hears quality and alignment problems → prompt,
+      model or parameter change and regeneration · final mix patches address masking.
+    zh: 第 4.3–4.5 节 · 执行时间线生成片段 · 评审模型回听音质与语义匹配度 · 改提示词、模型或参数后重新生成 · 混音回听还可修正遮蔽。
+  sources:
+  - https://arxiv.org/abs/2606.07397
+  - https://audiooscar.github.io/
+  - https://github.com/ziye26/Audio-Oscar
+  demo: https://audiooscar.github.io/
+- id: '2605.11866'
+  title: 'AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling'
+  url: https://arxiv.org/abs/2605.11866
+  date: '2026.05'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: core
+  tldr:
+    en: Casts voices from character profiles and revises emotional cues or sound prompts when individual clips fail an
+      audio check.
+    zh: 按人物设定挑选声音，回听发现片段不合适时，修改表演情绪或音效提示词后重做。
+    ja: 登場人物の設定に合わせて声を選び、音声の評価が低い箇所は感情の指示や効果音の記述を変えて作り直す。
+  verification:
+    en: §§2.2–2.3 and 3.1 · timed production plan drives synthesis · MiMo-Audio judges speech and CLAP checks other tracks
+      · failures change instructions or seed before resynthesis · human requests are separate.
+    zh: 第 2.2–2.3、3.1 节 · 按时间安排合成 · MiMo-Audio 评语音，CLAP 检查其他轨道 · 不达标时调整指令或随机种子重做 · 用户另可指定修改。
+  sources:
+  - https://arxiv.org/abs/2605.11866
+  - https://riddae.github.io/AuDirector_demopage/
+  - https://github.com/Riddae/AuDirector
+  demo: https://riddae.github.io/AuDirector_demopage/
+- id: '2505.22053'
+  title: 'AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation'
+  url: https://arxiv.org/abs/2505.22053
+  date: '2025.05'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: core
+  tldr:
+    en: Routes sound events to specialist generators and uses an audio supervisor to decide whether to keep, process
+      or regenerate clips.
+    zh: 把不同声音事件分给专门的生成模型，再由音频评审决定保留、后期处理还是重新生成。
+    ja: 音の種類に応じて生成モデルを選び、音声の評価を基に各素材をそのまま使うか、加工するか、作り直すかを決める。
+  verification:
+    en: Generation and supervisor teams · executable JSON event plans · Audio-Reasoner evaluates generated audio · trial-and-error
+      search branches into processing or new generation.
+    zh: 生成组执行 JSON 事件计划 · Audio-Reasoner 评估合成声音 · 试错搜索依据反馈选择后期处理或重新生成。
+  sources:
+  - https://arxiv.org/abs/2505.22053
+  - https://audiogenie.github.io/
+  - https://github.com/ryysayhi/AudioGenie
+  - https://huggingface.co/datasets/ryysayhi/MA-Bench
+  demo: https://audiogenie.github.io/
+- id: '2504.11002'
+  title: 'Dopamine Audiobook: A Training-free MLLM Agent for Emotional and Immersive Audiobook Generation'
+  url: https://arxiv.org/abs/2504.11002
+  date: '2025.04'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Chooses speech models for expressive narration and aligns the resulting dialogue with background music and sound
+      effects.
+    zh: 为有声书按表演需要选择语音模型，再把对白与配乐、音效对齐。
+    ja: 朗読の表現に合う音声合成モデルを選び、生成した台詞に音楽や効果音を合わせる。
+  verification:
+    en: Revised paper · adaptive model selection and timed mixing · automatic evaluation distinguished from generation.
+    zh: 修订稿 · 自适应模型选择与定时混音 · 自动评价与合成阶段分开。
+  sources:
+  - https://arxiv.org/abs/2504.11002
+  - https://dopamine-audiobook.github.io/
+  demo: https://dopamine-audiobook.github.io/
+- id: '2503.10719'
+  title: Long-Video Audio Synthesis with Multi-Agent Collaboration
+  url: https://arxiv.org/abs/2503.10719
+  date: '2025.03'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: LVAS-Agent segments long videos, writes timed sound scripts and uses retrieved sound labels to guide audio synthesis
+      across scenes.
+    zh: LVAS-Agent 将长视频切分成场景，编写带时间标记的声音脚本，再检索音效标签指导跨场景合成。
+    ja: LVAS-Agent は長い映像をシーンに分け、時刻付きの台本を作り、検索した音のラベルを使って各場面の音を合成する。
+  verification:
+    en: §3 · script refinement and label retrieval before synthesis · LVAS-Bench assesses alignment · linked repository
+      contains documentation only.
+    zh: 第 3 节 · 先修订脚本并检索标签，再进行合成 · LVAS-Bench 检查对齐 · 所链接仓库仅有说明与素材。
+  sources:
+  - https://arxiv.org/abs/2503.10719
+  - https://lvas-agent.github.io/
+  - https://github.com/ZYH-Lightyear/LVAS
+  demo: https://lvas-agent.github.io/
+- id: '2503.07217'
+  title: 'ReelWave: Multi-Agentic Movie Sound Generation through Multimodal LLM Conversation'
+  url: https://arxiv.org/abs/2503.07217
+  date: '2025.03'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Plans dialogue, music and on- and off-screen effects for movie scenes, then schedules and balances the tracks.
+    zh: 按电影场景分别设计对白、配乐、画内和画外音效，再安排各轨的起止时间与音量。
+    ja: 映画の場面ごとに台詞、音楽、画面内外の効果音を設計し、各トラックの開始・終了時刻と音量を決める。
+  verification:
+    en: §3 · video and plot guide separate production roles · the mixer controls timing and levels.
+    zh: 第 3 节 · 画面与情节指导各制作角色 · 混音模块控制时间与电平。
+  sources:
+  - https://arxiv.org/abs/2503.07217
+- id: '2612.17710'
+  title: 'StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production'
+  url: https://arxiv.org/abs/2612.17710
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Lets editors mark when each sound layer should play, stay silent or follow the picture, then generates separate
+      tracks.
+    zh: 剪辑师可以逐轨标出哪些时段要发声、要静音，哪些交给模型判断，再分别生成各条音轨。
+    ja: 編集者がトラックごとに発音、無音、指定なしの区間を描き、各トラックを別々に生成できる。
+  verification:
+    en: Per-stem frame timelines · editor-provided constraints guide generation · no autonomous repair inferred.
+    zh: 逐帧分轨时间线 · 编辑者给定约束 · 未据此推断自主修复。
+  sources:
+  - https://arxiv.org/abs/2612.17710
+  - https://jiufengsc.github.io/StemCue/
+  demo: https://jiufengsc.github.io/StemCue/
+- id: '2612.09564'
+  title: 'RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems'
+  url: https://arxiv.org/abs/2612.09564
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Groups shots by location and applies a matching room response to separately generated sounds so editors can change
+      the room or the source independently.
+    zh: 把同一空间的镜头归在一起，为独立生成的音源匹配房间声学响应，方便分别修改声源和空间感。
+    ja: 同じ空間のショットをまとめ、個別に生成した音に部屋の響きを加えることで、音源と残響を別々に編集できる。
+  verification:
+    en: Visual descriptions guide room impulse response retrieval · per-source binaural rendering and convolution · evaluated
+      on FoleyBench and FoleyBench-2S.
+    zh: 视觉描述指导房间脉冲响应检索 · 分声源双耳渲染与卷积 · 在 FoleyBench 与 FoleyBench-2S 上评估。
+  sources:
+  - https://arxiv.org/abs/2612.09564
+- id: '2612.09442'
+  title: 'Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs'
+  url: https://arxiv.org/abs/2612.09442
+  date: '2026.12'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Helps a REAPER agent vary a melody by comparing proposed phrases with earlier motifs and predictions about what
+      might come next.
+    zh: 在 REAPER 中把候选乐句与前文动机和旋律走向预测放在一起，辅助 Agent 决定何时重复、变奏或对比。
+    ja: REAPER 上で候補のフレーズを既出のモチーフや次の音の予測と照らし合わせ、反復や変奏の判断を支援する。
+  verification:
+    en: REAPER MCP, scripts and MIDI analysis · thematic memory guides decisions · post hoc harmonic measures are evaluation.
+    zh: REAPER MCP、脚本与 MIDI 分析 · 主题记忆辅助决策 · 事后和声指标属于评测。
+  sources:
+  - https://arxiv.org/abs/2612.09442
+- id: '2610.29093'
+  title: Agentic Music Post-Production
+  url: https://arxiv.org/abs/2610.29093
+  date: '2026.10'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: core
+  tldr:
+    en: MixAgent builds editable effects chains, listens against a reference song and corrects the mix one track, group
+      and master bus at a time.
+    zh: MixAgent 搭建可编辑的效果器链，对照参考曲回听，从单轨到分组、再到总线逐级调整参数。
+    ja: MixAgent は編集可能なエフェクトチェーンを組み、参考曲と聴き比べながらトラック、グループ、マスターの順に設定を直す。
+  verification:
+    en: §§3.1–3.3 and critic inputs appendix · render effect chains · critic receives processed element, mix and reference
+      audio · applies numerical corrections and re-renders before the next stage.
+    zh: 第 3.1–3.3 节与评审输入附录 · 渲染效果链 · 评审接收当前处理对象、混音和参考音频 · 更新参数后重新渲染供下一级使用。
+  sources:
+  - https://arxiv.org/abs/2610.29093
+  - https://sonyresearch.github.io/Agentic_Music_Post-Production/
+  - https://github.com/SonyResearch/Agentic_Music_Post-Production
+  - https://huggingface.co/Jaywon17/MixAgent
+  demo: https://sonyresearch.github.io/Agentic_Music_Post-Production/
+- id: '2610.10355'
+  title: 'MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent'
+  url: https://arxiv.org/abs/2610.10355
+  date: '2026.10'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Checks generated music against individual requirements such as instrumentation and rhythm, then searches for
+      a prompt that fixes the missed details.
+    zh: 逐项核对生成音乐的配器、节奏等要求，根据遗漏的细节搜索更合适的生成提示词。
+    ja: 生成した曲の楽器編成やリズムを項目ごとに確認し、満たせなかった条件を補うプロンプトを探索する。
+  verification:
+    en: MuRA-Bench and test-time search · audio judgments guide prompt revisions to a black-box generator · prompts alone
+      do not establish an executable program.
+    zh: MuRA-Bench 与测试时搜索 · 音乐听评指导黑盒生成器的提示词修订 · 未以提示词本身认定可执行程序。
+  sources:
+  - https://arxiv.org/abs/2610.10355
+  - https://mirareview.github.io/
+  demo: https://mirareview.github.io/
+- id: '2607.19605'
+  title: 'RIME: Enabling Large-Scale Agentic Post-Production'
+  url: https://arxiv.org/abs/2607.19605
+  date: '2026.07'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Creates paired music edits and instructions, then tests whether agents can isolate a track, process it, listen
+      and choose the next tool.
+    zh: 用录音室处理流程构造编辑前后的音频与指令，测试 Agent 能否分离音轨、处理后回听，再选择下一步工具。
+    ja: 編集前後の音源と指示文を組にし、エージェントが音を分離して加工し、結果を聴いて次のツールを選べるかを調べる。
+  verification:
+    en: §§3–5 · rule-generated editing graphs produce training pairs · POEMS baselines listen between tool calls · the
+      evaluation agent is not credited with authoring the data generator.
+    zh: 第 3–5 节 · 规则生成处理图构造样本 · POEMS 基线在工具调用间回听 · 数据生成程序与受测 Agent 分开。
+  sources:
+  - https://arxiv.org/abs/2607.19605
+  - https://www.sahaslab.com/rime
+  - https://github.com/sahaslab/RIME
+  demo: https://www.sahaslab.com/rime
+- id: '2606.22708'
+  title: 'Libretto: Giving LLM Agents a Sense of Musical Structure'
+  url: https://arxiv.org/abs/2606.22708
+  date: '2026.06'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Gives agents a bar-by-bar notation and measures rhythm, harmony and form to guide revisions to the score.
+    zh: 让 Agent 逐小节写谱，再根据节奏、和声与曲式的统计特征修改乐谱。
+    ja: 小節単位の記法で曲を書き、リズム、和声、形式の分析を手掛かりに楽譜を推敲する。
+  verification:
+    en: §§3–4 · corpus-based diagnostics on symbolic scores · structural feedback is distinct from hearing rendered sound.
+    zh: 第 3–4 节 · 基于语料统计分析符号乐谱 · 修改依据为结构指标，未据此推断回听。
+  sources:
+  - https://arxiv.org/abs/2606.22708
+  - https://libretto.site/
+  - https://github.com/Xyc-arch/Libretto
+- id: '2310.11954'
+  title: 'MusicAgent: An AI Agent for Music Understanding and Generation with Large Language Models'
+  url: https://arxiv.org/abs/2310.11954
+  date: '2023.10'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Breaks music requests into tasks and selects tools that can pass lyrics, scores and audio between them.
+    zh: 把音乐需求拆成子任务，选择能衔接歌词、乐谱和音频的工具，依次完成处理。
+    ja: 音楽に関する依頼を作業に分け、歌詞、楽譜、音声を受け渡せるツールを選んで順に実行する。
+  verification:
+    en: §§3–4 · task planner, tool selector and plug-ins · tool outputs feed later tasks without a demonstrated audio
+      repair loop.
+    zh: 第 3–4 节 · 任务规划、工具选择与插件执行 · 输出传给后续任务，未据此推断回听修订。
+  sources:
+  - https://arxiv.org/abs/2310.11954
+  - https://github.com/microsoft/muzic/tree/main/musicagent
+  - https://youtu.be/tpNynjdcBqA
+- id: '2612.04530'
+  title: 'GASA: A Structured Alignment Benchmark for Text-to-Audio Generation'
+  url: https://arxiv.org/abs/2612.04530
+  date: '2026.12'
+  section: '2.7'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Tests which details of a prompt survive audio generation by scoring properties such as sound source, pitch and
+      timbre separately.
+    zh: 分别评价声源、音高和音色等属性，定位文本生成音频时遗漏了哪些要求。
+    ja: 音源、音高、音色などを個別に採点し、生成音に反映されなかった指示を特定する。
+  verification:
+    en: Structured prompt fields and controlled judge validation · per-field evaluation of generated clips, outside the
+      generator loop.
+    zh: 按提示属性分项并设置对照验证评审 · 评估生成的片段，评审结果未回写生成过程。
+  sources:
+  - https://arxiv.org/abs/2612.04530
+  - https://sinc-lab.com/gasa-demo/
+  - https://github.com/sinc-laboratory/gasa-benchmark
+  demo: https://sinc-lab.com/gasa-demo/
+- id: '2612.10648'
+  title: 'ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation'
+  url: https://arxiv.org/abs/2612.10648
+  date: '2026.12'
+  section: '2.7'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Generates effects from video and a reference recording, balancing resemblance to the example with timing on screen.
+    zh: 根据视频和参考录音生成音效，兼顾样音的音色和画面动作的时机。
+    ja: 映像と手本の録音から効果音を生成し、音の似方と映像との同期を両立させる。
+  verification:
+    en: Reference token budget and synchronization tests on FoleyBench and VGGSound · video and reference audio in, generated
+      soundtrack out.
+    zh: 在 FoleyBench 和 VGGSound 上比较参考信号占用与同步程度 · 输入视频和参考录音，输出生成音轨。
+  sources:
+  - https://arxiv.org/abs/2612.10648
+  - https://inseong00.github.io/ACMAudio/
+  - https://github.com/inseong00/ACMAudio
+  - https://huggingface.co/inseong00/ACMAudio
+  demo: https://inseong00.github.io/ACMAudio/
+- id: '2604.01929'
+  title: 'Woosh: A Sound Effects Foundation Model'
+  url: https://arxiv.org/abs/2604.01929
+  date: '2026.04'
+  section: '2.7'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Generates standalone sound effects from text or synchronizes them to a video clip.
+    zh: 既能按文字描述生成独立音效，也能根据视频生成与画面同步的声音。
+    ja: 文章から単独の効果音を作るほか、映像に同期した音も生成できる。
+  verification:
+    en: §§4–5 · Woosh-Flow and DFlow accept text · VFlow uses video · public inference scripts.
+    zh: 第 4–5 节 · Flow 与 DFlow 接收文本，VFlow 使用视频 · 提供推理脚本。
+  sources:
+  - https://arxiv.org/abs/2604.01929
+  - https://sonyresearch.github.io/Woosh/
+  - https://github.com/SonyResearch/Woosh
+  demo: https://sonyresearch.github.io/Woosh/
+- id: res:audio-as-code
+  title: Audio as Code
+  url: https://github.com/joaoCarvalho1000/audio-as-code
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Lets coding agents compose in Python or JSON, synthesize instruments and export the same score as WAV or MIDI.
+    zh: 让编程 Agent 用 Python 或 JSON 写乐谱、合成乐器声，并从同一份乐谱导出 WAV 或 MIDI。
+    ja: エージェントが Python や JSON で楽譜を書き、楽器の音を合成して同じ楽譜から WAV や MIDI を出力できる。
+  verification:
+    en: Project examples, agent skill and source package · editable scores and rendering reports · report checks do not
+      establish listening.
+    zh: 项目示例、技能与源码包 · 可编辑乐谱和渲染报告 · 检查报告不同于回听。
+  sources:
+  - https://github.com/joaoCarvalho1000/audio-as-code
+  - https://audioascode.com/
+  demo: https://audioascode.com/
+- id: '2111.09931'
+  title: 'DawDreamer: Bridging the Gap Between Digital Audio Workstations and Python Interfaces'
+  url: https://arxiv.org/abs/2111.09931
+  date: '2021.11'
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Builds audio processing graphs in Python, runs Faust code and renders instruments and effects offline.
+    zh: 在 Python 中连接音频处理模块、运行 Faust 代码，离线渲染乐器声音和效果。
+    ja: Python で音声処理のグラフを組み、Faust コードを実行して楽器音やエフェクトをオフラインでレンダリングする。
+  verification:
+    en: §2 · Python processor graph, VST hosting and Faust compilation · rendering engine.
+    zh: 第 2 节 · Python 处理图、VST 宿主与 Faust 编译 · 音频渲染引擎。
+  sources:
+  - https://arxiv.org/abs/2111.09931
+  - https://github.com/DBraun/DawDreamer
+- id: '2612.03517'
+  title: 'Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound
+    Design'
+  url: https://arxiv.org/abs/2612.03517
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Generates a temporary sound for each film event and uses it to find matching real recordings for editors in Pro
+      Tools.
+    zh: 先为影片中的事件生成临时音效，再用样音检索相似的实地录音，供剪辑师在 Pro Tools 中选用。
+    ja: 映像内の出来事ごとに仮の効果音を作り、それに近い実録音を検索して Pro Tools での選定に使う。
+  verification:
+    en: Synthetic reference workflow · generated audio is a search query · a sound editor selects recordings · the published
+      index is distinct from the recordings.
+    zh: 合成参考音流程 · 样音用作查询 · 录音由剪辑师选择 · 公开的是检索索引。
+  sources:
+  - https://arxiv.org/abs/2612.03517
+  - https://ai-sound-design.github.io/
+  - https://github.com/ai-sound-design/ai-protools-aax
+  - https://github.com/ai-sound-design/ai-services
+  - https://huggingface.co/datasets/ai-sound-design/bbc-sound-index
+- id: '2606.21277'
+  title: Compiling Differentiable Audio Graphs to Real-Time DSP
+  url: https://arxiv.org/abs/2606.21277
+  date: '2026.06'
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: ADAC compiles trained audio processing graphs into Faust code that runs as a real-time effect.
+    zh: ADAC 把训练好的音频处理图编译成 Faust 代码，让模型可以作为实时效果器运行。
+    ja: ADAC は学習済みの音声処理グラフを Faust コードに変換し、リアルタイムのエフェクトとして動かす。
+  verification:
+    en: §§2–5 · intermediate graph, Faust emission, impulse response checks and live plug-in demonstration.
+    zh: 第 2–5 节 · 中间图、Faust 代码生成、脉冲响应检查和实时插件演示。
+  sources:
+  - https://arxiv.org/abs/2606.21277
+  - https://github.com/cucuwritescode/adac
+  - https://adac.readthedocs.io/

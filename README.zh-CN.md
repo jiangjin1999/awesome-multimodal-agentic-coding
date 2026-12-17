@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-903-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-931-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -62,6 +62,7 @@
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (21)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
   - [2.6 动作模型 × 机器人操作](#s2-6) (45)
+  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (28)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (132)
   - [3.2 仿真器构建](#s3-2) (73)
@@ -484,7 +485,7 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 <!-- mmac-record: {"id": "2612.15631", "scope": "Adjacent", "primary": "1.3", "stage": 1, "type": "paper"} -->
 
-- <a id="paper-2612-15631"></a>`2026.12` **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)**
+- <a id="paper-2612-15631"></a>`2026.12` **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)** [[文章]](https://qwen.ai/blog?id=qwen-svg) [[仓库]](https://github.com/QwenLM/Qwen-SVG)
   > 把文字排版、图像、运动和声音统一为可编辑代码，并分别渲染成对应媒体。
 
 <!-- mmac-record: {"id": "2611.10840", "scope": "Core", "primary": "1.3", "stage": 1, "type": "paper"} -->
@@ -1917,7 +1918,7 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 ## Stage 2 · 把模型当作工具来编排
 
-Agent **通过代码调用其他模型**——图像、视频和世界生成模型，以及感知和动作模型——把它们组合成工作流，并根据反馈修改工作流。主要贡献在于「怎样选择和组合模型」的工作放在这里。本阶段按「模型类型 × 任务」组织。
+Agent **通过代码调用其他模型**——图像、视频、3D、音频和世界生成模型，以及感知和动作模型——把它们组合成工作流，并根据反馈修改工作流。主要贡献在于「怎样选择和组合模型」的工作放在这里。本阶段按「模型类型 × 任务」组织。
 
 **入门必读:** [VideoGen-Agent](#paper-2609-24997) · [Any Time, Any Space](#paper-2610-20571) · [State World Models](#paper-2610-26811) · [Route Anything](#paper-2611-05275)
 
@@ -2626,6 +2627,166 @@ Agent **通过代码调用其他模型**——图像、视频和世界生成模�
   > 传感器流 + 冻结策略动作 + 健康步态参考 → 故障诊断与修复后的策略输入。MBD／PRR通过可加性代理诊断传感器故障并修复输入，无需策略梯度；验证限于仿真四足机器人，未展示LLM编排或硬件部署。
 
 *另见:* [REA](#paper-2610-42053) · [Harness VLA](#paper-2607-08448) · [The Harness](#paper-system-the-harness-corl2026) · [CarryOn](#paper-2610-21453) · [Seeing Through the Illusion](#paper-2611-03585)
+
+<p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
+
+<a id="s2-7"></a>
+
+### 2.7 音频模型 × 可编程声音与音乐
+
+代码既能**直接合成声音**，也能**编排多条音轨**。[《Hush, Winter Wind》](#paper-demo-hush-winter-wind) 用代码写出语音合成器，[Qwen-SVG 的 CodeAudio](#paper-2612-15631) 则把声音写成一组系数，交给 JavaScript 还原。再看 [Audio-Oscar](#paper-2606-07397) 如何根据回听结果调整下一次模型调用。想动手试试，可以用 [Audio as Code](#paper-res-audio-as-code) 在 Python 里作曲。
+
+#### 用代码发声
+
+<!-- mmac-record: {"id": "demo:hush-winter-wind", "scope": "Demo", "primary": "2.7", "stage": 2, "type": "demo"} -->
+
+- <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
+  > 据创作者 Alex Getman 介绍，Astra 编写了语音合成器，让童话里的三个角色各有自己的声音。
+
+<!-- mmac-record: {"id": "2610.10774", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-10774"></a>`2026.10` **[AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text](https://arxiv.org/abs/2610.10774)** [[项目页]](https://auto-synth.github.io/) [[代码]](https://github.com/DDSynth-RL/AutoSynth)
+  > 从录音或按文字生成的声音还原出可编辑的 Helm 合成器程序，音符、音色参数和调制路径都能单独修改。
+
+<!-- mmac-record: {"id": "2610.03405", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-03405"></a>`2026.10` **[PEACE: Joint Embeddings of DSP Effects Code and Audio](https://arxiv.org/abs/2610.03405)** [[代码]](https://github.com/DBraun/PEACE) [[模型]](https://huggingface.co/davidbraun/peace) [[Demo]](https://dbraun.github.io/PEACE-map/)
+  > 把处理后的声音和 Faust 代码映射到同一空间，按听到的效果检索对应的处理链及参数。
+
+<!-- mmac-record: {"id": "2608.03032", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2608-03032"></a>`2026.08` **[DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning](https://arxiv.org/abs/2608.03032)** [[代码]](https://github.com/DDSynth-RL/DDSynthRL) [[模型]](https://huggingface.co/MINNE-WU/DDSynth-RL)
+  > 从参考声音推断 Dexed 合成器参数，再用实际合成声与参考声的相似度训练模型。
+
+<!-- mmac-record: {"id": "2508.05473", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2508-05473"></a>`2025.08` **[Embedding Alignment in Code Generation for Audio](https://arxiv.org/abs/2508.05473)**
+  > 用 Sonic Pi 程序和对应录音学习代码与声音的关系，让模型只看代码就能估计两段音乐听起来有多像。
+
+#### 配音、拟音与声音场景
+
+<!-- mmac-record: {"id": "2612.12604", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-12604"></a>`2026.12` **[FoleyStream: Real-Time Streaming Audio Generation for Long Videos](https://arxiv.org/abs/2612.12604)** [[Demo]](https://foleystream.github.io/)
+  > 视频边播放边生成与画面同步的音效，无需等到整段视频输入完毕。
+
+<!-- mmac-record: {"id": "2612.09564", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-09564"></a>`2026.12` **[RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems](https://arxiv.org/abs/2612.09564)**
+  > 把同一空间的镜头归在一起，为独立生成的音源匹配房间声学响应，方便分别修改声源和空间感。
+
+<!-- mmac-record: {"id": "2612.17710", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-17710"></a>`2026.12` **[StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production](https://arxiv.org/abs/2612.17710)** [[Demo]](https://jiufengsc.github.io/StemCue/)
+  > 剪辑师可以逐轨标出哪些时段要发声、要静音，哪些交给模型判断，再分别生成各条音轨。
+
+<!-- mmac-record: {"id": "2612.03517", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-03517"></a>`2026.12` **[Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design](https://arxiv.org/abs/2612.03517)** [[项目页]](https://ai-sound-design.github.io/) [[插件代码]](https://github.com/ai-sound-design/ai-protools-aax) [[服务端代码]](https://github.com/ai-sound-design/ai-services) [[数据集]](https://huggingface.co/datasets/ai-sound-design/bbc-sound-index)
+  > 先为影片中的事件生成临时音效，再用样音检索相似的实地录音，供剪辑师在 Pro Tools 中选用。
+
+<!-- mmac-record: {"id": "2607.21857", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-21857"></a>`2026.07` **[SoundscapeAgent: Agentic Soundscape Construction for Controllable Synthesis and Scalable Audio-Language Supervision](https://arxiv.org/abs/2607.21857)** [[Demo]](https://haozhang6720.github.io/SoundscapeAgentDemoPage/) [[代码]](https://github.com/HaoZhang6720/Soundscape_agent)
+  > 先安排每种声音何时出现，再检索或生成素材，混音时同步导出标有时间的事件标签。
+
+<!-- mmac-record: {"id": "2606.07397", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-07397"></a>`2026.06` **[Audio-Oscar: A Multi-Agent System for Complex Audio Scene Generation, Orchestration, and Refinement](https://arxiv.org/abs/2606.07397)** [[Demo]](https://audiooscar.github.io/) [[代码]](https://github.com/ziye26/Audio-Oscar)
+  > 按时间线安排对白、音效与音乐，回听后只重做有问题的声音，或调整混音。
+
+<!-- mmac-record: {"id": "2605.11866", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2605-11866"></a>`2026.05` **[AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling](https://arxiv.org/abs/2605.11866)** [[Demo]](https://riddae.github.io/AuDirector_demopage/) [[代码]](https://github.com/Riddae/AuDirector)
+  > 按人物设定挑选声音，回听发现片段不合适时，修改表演情绪或音效提示词后重做。
+
+<!-- mmac-record: {"id": "2505.22053", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2505-22053"></a>`2025.05` **[AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation](https://arxiv.org/abs/2505.22053)** [[Demo]](https://audiogenie.github.io/) [[代码]](https://github.com/ryysayhi/AudioGenie) [[数据集]](https://huggingface.co/datasets/ryysayhi/MA-Bench)
+  > 把不同声音事件分给专门的生成模型，再由音频评审决定保留、后期处理还是重新生成。
+
+<!-- mmac-record: {"id": "2504.11002", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2504-11002"></a>`2025.04` **[Dopamine Audiobook: A Training-free MLLM Agent for Emotional and Immersive Audiobook Generation](https://arxiv.org/abs/2504.11002)** [[Demo]](https://dopamine-audiobook.github.io/)
+  > 为有声书按表演需要选择语音模型，再把对白与配乐、音效对齐。
+
+<!-- mmac-record: {"id": "2503.10719", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2503-10719"></a>`2025.03` **[Long-Video Audio Synthesis with Multi-Agent Collaboration](https://arxiv.org/abs/2503.10719)** [[Demo]](https://lvas-agent.github.io/) [[仓库]](https://github.com/ZYH-Lightyear/LVAS)
+  > LVAS-Agent 将长视频切分成场景，编写带时间标记的声音脚本，再检索音效标签指导跨场景合成。
+
+<!-- mmac-record: {"id": "2503.07217", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2503-07217"></a>`2025.03` **[ReelWave: Multi-Agentic Movie Sound Generation through Multimodal LLM Conversation](https://arxiv.org/abs/2503.07217)**
+  > 按电影场景分别设计对白、配乐、画内和画外音效，再安排各轨的起止时间与音量。
+
+#### 作曲与混音
+
+<!-- mmac-record: {"id": "2612.09442", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-09442"></a>`2026.12` **[Mnemotif: Theme-Centric Cognitive Augmentation for Agentic Melody Development in DAWs](https://arxiv.org/abs/2612.09442)**
+  > 在 REAPER 中把候选乐句与前文动机和旋律走向预测放在一起，辅助 Agent 决定何时重复、变奏或对比。
+
+<!-- mmac-record: {"id": "2610.29093", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-29093"></a>`2026.10` **[Agentic Music Post-Production](https://arxiv.org/abs/2610.29093)** [[Demo]](https://sonyresearch.github.io/Agentic_Music_Post-Production/) [[代码]](https://github.com/SonyResearch/Agentic_Music_Post-Production) [[模型]](https://huggingface.co/Jaywon17/MixAgent)
+  > MixAgent 搭建可编辑的效果器链，对照参考曲回听，从单轨到分组、再到总线逐级调整参数。
+
+<!-- mmac-record: {"id": "2610.10355", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2610-10355"></a>`2026.10` **[MIRA: A Musical Intent Refinement Agent for Aligning Text-to-Music Generation with User Intent](https://arxiv.org/abs/2610.10355)** [[Demo]](https://mirareview.github.io/)
+  > 逐项核对生成音乐的配器、节奏等要求，根据遗漏的细节搜索更合适的生成提示词。
+
+<!-- mmac-record: {"id": "2607.19605", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-19605"></a>`2026.07` **[RIME: Enabling Large-Scale Agentic Post-Production](https://arxiv.org/abs/2607.19605)** [[Demo]](https://www.sahaslab.com/rime) [[代码]](https://github.com/sahaslab/RIME)
+  > 用录音室处理流程构造编辑前后的音频与指令，测试 Agent 能否分离音轨、处理后回听，再选择下一步工具。
+
+<!-- mmac-record: {"id": "2606.22708", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-22708"></a>`2026.06` **[Libretto: Giving LLM Agents a Sense of Musical Structure](https://arxiv.org/abs/2606.22708)** [[项目页]](https://libretto.site/) [[代码]](https://github.com/Xyc-arch/Libretto)
+  > 让 Agent 逐小节写谱，再根据节奏、和声与曲式的统计特征修改乐谱。
+
+<!-- mmac-record: {"id": "2310.11954", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2310-11954"></a>`2023.10` **[MusicAgent: An AI Agent for Music Understanding and Generation with Large Language Models](https://arxiv.org/abs/2310.11954)** [[代码]](https://github.com/microsoft/muzic/tree/main/musicagent) [[Demo]](https://youtu.be/tpNynjdcBqA)
+  > 把音乐需求拆成子任务，选择能衔接歌词、乐谱和音频的工具，依次完成处理。
+
+#### 评测与数据
+
+<!-- mmac-record: {"id": "2612.04530", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-04530"></a>`2026.12` **[GASA: A Structured Alignment Benchmark for Text-to-Audio Generation](https://arxiv.org/abs/2612.04530)** [[Demo]](https://sinc-lab.com/gasa-demo/) [[代码]](https://github.com/sinc-laboratory/gasa-benchmark)
+  > 分别评价声源、音高和音色等属性，定位文本生成音频时遗漏了哪些要求。
+
+#### 可调用模型
+
+<!-- mmac-record: {"id": "2612.10648", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[Demo]](https://inseong00.github.io/ACMAudio/) [[代码]](https://github.com/inseong00/ACMAudio) [[模型]](https://huggingface.co/inseong00/ACMAudio)
+  > 根据视频和参考录音生成音效，兼顾样音的音色和画面动作的时机。
+
+<!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2604-01929"></a>`2026.04` **[Woosh: A Sound Effects Foundation Model](https://arxiv.org/abs/2604.01929)** [[Demo]](https://sonyresearch.github.io/Woosh/) [[代码]](https://github.com/SonyResearch/Woosh)
+  > 既能按文字描述生成独立音效，也能根据视频生成与画面同步的声音。
+
+#### 工具与资源
+
+<!-- mmac-record: {"id": "2606.21277", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-21277"></a>`2026.06` **[Compiling Differentiable Audio Graphs to Real-Time DSP](https://arxiv.org/abs/2606.21277)** [[代码]](https://github.com/cucuwritescode/adac) [[项目页]](https://adac.readthedocs.io/)
+  > ADAC 把训练好的音频处理图编译成 Faust 代码，让模型可以作为实时效果器运行。
+
+<!-- mmac-record: {"id": "2111.09931", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2111-09931"></a>`2021.11` **[DawDreamer: Bridging the Gap Between Digital Audio Workstations and Python Interfaces](https://arxiv.org/abs/2111.09931)** [[代码]](https://github.com/DBraun/DawDreamer)
+  > 在 Python 中连接音频处理模块、运行 Faust 代码，离线渲染乐器声音和效果。
+
+<!-- mmac-record: {"id": "res:audio-as-code", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
+  > 让编程 Agent 用 Python 或 JSON 写乐谱、合成乐器声，并从同一份乐谱导出 WAV 或 MIDI。
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

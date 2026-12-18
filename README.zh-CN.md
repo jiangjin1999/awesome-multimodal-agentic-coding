@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-931-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-935-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--18-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -59,16 +59,16 @@
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (11)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (21)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (22)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (45)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (46)
   - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (28)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (132)
+  - [3.1 具身框架（Harness）](#s3-1) (133)
   - [3.2 仿真器构建](#s3-2) (73)
   - [3.3 仿真器质量评估](#s3-3) (33)
   - [3.4 数据](#s3-4) (18)
-  - [3.5 训练与能力提升](#s3-5) (112)
+  - [3.5 训练与能力提升](#s3-5) (113)
   - [3.6 物理应用与实验](#s3-6) (55)
     - [科学实验（AI4Science）](#s3-6-experiments) (28)
   - [3.7 效率与实时执行](#s3-7) (12)
@@ -2185,6 +2185,12 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 ### 2.4 生成式世界模型 × 可交互环境
 
+<!-- mmac-record: {"id": "2612.26709", "scope": "Core", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-26709"></a>`2026.12` **[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709)** [[项目页]](https://auraworld-project.github.io/) [[代码]](https://github.com/NoizAI/AuraWorld)
+  > Agent 根据渲染预览修正可执行的 Three.js 世界，再用审核过的视频为每个世界训练专用渲染器。<br>
+  > 🖥️ **仿真** Three.js
+
 <!-- mmac-record: {"id": "2612.06486", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2612-06486"></a>`2026.12` **[MemCWM: Memory for Revisits in Code World Models](https://arxiv.org/abs/2612.06486)** [[项目页]](https://leduy99.github.io/MemCWM/)
@@ -2505,6 +2511,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-2609-05533"></a>`2026.09` **[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533)** [[代码]](https://github.com/OpenBMB/SimpleMemVLA)
   > 利用视觉语言主干原生的带时间戳视频上下文作为记忆，预测机器人操作动作。
+
+<!-- mmac-record: {"id": "2608.27550", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2608-27550"></a>`2026.08` **[Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models](https://arxiv.org/abs/2608.27550)** [[项目页]](https://starvla.github.io/VLAct/) [[代码]](https://github.com/starVLA/VLAct) [[模型]](https://huggingface.co/StarVLA/VLAct_Qwen3_Pretrain)
+  > VLAct 用多个动作头共同训练视觉语言主干，让不同机器人能接入各自的控制器。
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3233,6 +3244,12 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2612-15352"></a>`2026.12` **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** [[代码]](https://github.com/tapeo-ai/robot-daily-exam)
   > 在连续的仿真工作日评测机器人 Agent，保留控制脚本，并用独立的物理状态核查评分。<br>
   > 🖥️ **仿真** MuJoCo
+
+<!-- mmac-record: {"id": "2612.25287", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-25287"></a>`2026.12` **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** [[项目页]](https://ruabench.github.io/) [[代码]](https://github.com/RLinf/RUABench)
+  > 让物体在 Agent 编写和运行 Python 时继续运动，测量推理延迟对机器人操作的影响。<br>
+  > 🖥️ **仿真** Isaac Sim + Isaac Lab（Franka Panda、ARX5、Franka Research 3）
 
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4605,6 +4622,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 提供社区机器人 RL 研发实例。
 
 #### 经验、记忆与技能学习
+
+<!-- mmac-record: {"id": "2612.26742", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-26742"></a>`2026.12` **[Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742)**
+  > Astra 根据过往任务经验调整介入 VLA 执行的时机。<br>
+  > 🖥️ **仿真** SAPIEN
 
 <!-- mmac-record: {"id": "2612.02290", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

@@ -21801,3 +21801,95 @@
   - https://arxiv.org/abs/2606.21277
   - https://github.com/cucuwritescode/adac
   - https://adac.readthedocs.io/
+- id: '2608.27550'
+  title: 'Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2608.27550
+  date: '2026.08'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: VLAct trains a shared vision-language backbone with multiple action heads so downstream robots can use different
+      controllers.
+    zh: VLAct 用多个动作头共同训练视觉语言主干，让不同机器人能接入各自的控制器。
+    ja: VLAct は複数の行動ヘッドで視覚言語の基盤を共同学習し、ロボットごとに異なる制御器を接続できるようにする。
+  sources:
+  - https://arxiv.org/abs/2608.27550
+  - https://starvla.github.io/VLAct/
+  - https://github.com/starVLA/VLAct
+  - https://huggingface.co/StarVLA/VLAct_Qwen3_Pretrain
+- id: '2612.25287'
+  title: 'RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.25287
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: core
+  tldr:
+    en: Measures how inference delays affect robot agents when objects keep moving while the agents write and run Python.
+    zh: 让物体在 Agent 编写和运行 Python 时继续运动，测量推理延迟对机器人操作的影响。
+    ja: エージェントが Python を記述・実行する間も物体が動き続ける環境で、推論の遅れが操作に及ぼす影響を測る。
+  verification:
+    en: §4.3 and Appendix C.1 describe a persistent Python session where agents use fresh RGB-D views and robot state
+      to adjust subsequent movements. Table 2 compares success and subtask scores across four timing modes on 73 simulated
+      task configurations.
+    zh: 第 4.3 节和附录 C.1 中，Agent 在持续运行的 Python 会话里读取新的 RGB-D 图像与机器人状态，调整后续动作。表 2 对比了 73 种仿真任务配置在四种计时模式下的成功率和子任务得分。
+  setup:
+    engines:
+    - Isaac Sim
+    - Isaac Lab
+    sim_robots:
+    - Franka Panda
+    - ARX5
+    - Franka Research 3
+  sources:
+  - https://arxiv.org/abs/2612.25287
+  - https://ruabench.github.io/
+  - https://github.com/RLinf/RUABench
+- id: '2612.26742'
+  title: Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
+  url: https://arxiv.org/abs/2612.26742
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Astra learns from past episodes when to intervene in VLA execution.
+    zh: Astra 根据过往任务经验调整介入 VLA 执行的时机。
+    ja: 過去の試行をもとに、Astra が VLA の動作に介入するタイミングを調整する。
+  verification:
+    en: Figure 1 and Table 1 show how Astra uses past frames and state monitors to supervise GroundSG in RoboMME simulation.
+      Experience updates carry over between episodes with fixed VLA weights. The reported 777 successes in 800 episodes
+      include the adaptation trials.
+    zh: 图 1 和表 1 展示了 Astra 如何借助历史画面和状态监控在 RoboMME 仿真中监督 GroundSG。VLA 权重固定，经验跨回合更新。报告的 800 回合中成功 777 次，统计包含适应阶段。
+  setup:
+    engines:
+    - SAPIEN
+  sources:
+  - https://arxiv.org/abs/2612.26742
+- id: '2612.26709'
+  title: 'AuraWorld: An Agent Harness for Self-Evolving Code to World'
+  url: https://arxiv.org/abs/2612.26709
+  date: '2026.12'
+  section: '2.4'
+  type: paper
+  scope: core
+  tldr:
+    en: Agents repair executable Three.js worlds from rendered previews and use reviewed videos to train a dedicated
+      renderer for each world.
+    zh: Agent 根据渲染预览修正可执行的 Three.js 世界，再用审核过的视频为每个世界训练专用渲染器。
+    ja: エージェントがプレビューを見て Three.js の世界を修正し、検証済みの動画を使って世界ごとに専用のレンダラーを学習する。
+  verification:
+    en: §3 and Appendices A.5 and B.3 trace two repairs. Preview geometry guides a tabletop support fix, while a missing
+      sink in generated footage prompts a visual correction before renderer training.
+    zh: 第 3 节及附录 A.5、B.3 分别展示两次修复。预览暴露了桌面支撑问题，促使 Agent 修改场景几何。生成视频漏掉水槽时，系统先修正画面再用于渲染器训练。
+  setup:
+    engines:
+    - Three.js
+  sources:
+  - https://arxiv.org/abs/2612.26709
+  - https://auraworld-project.github.io/
+  - https://github.com/NoizAI/AuraWorld

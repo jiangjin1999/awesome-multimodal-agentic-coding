@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-931-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-935-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--18-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -59,16 +59,16 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.1 Image generation models × image and visual design](#s2-1) (11)
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
-  - [2.4 Generative world models × interactive environments](#s2-4) (21)
+  - [2.4 Generative world models × interactive environments](#s2-4) (22)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
-  - [2.6 Action models × robot manipulation](#s2-6) (45)
+  - [2.6 Action models × robot manipulation](#s2-6) (46)
   - [2.7 Audio models × programmable sound and music](#s2-7) (28)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (132)
+  - [3.1 Embodied harnesses](#s3-1) (133)
   - [3.2 Simulator construction](#s3-2) (73)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (18)
-  - [3.5 Training and capability improvement](#s3-5) (112)
+  - [3.5 Training and capability improvement](#s3-5) (113)
   - [3.6 Physical applications and experiments](#s3-6) (55)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
   - [3.7 Efficiency and real-time execution](#s3-7) (12)
@@ -2185,6 +2185,12 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 
 ### 2.4 Generative world models × interactive environments
 
+<!-- mmac-record: {"id": "2612.26709", "scope": "Core", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-26709"></a>`2026.12` **[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709)** [[Project page]](https://auraworld-project.github.io/) [[Code]](https://github.com/NoizAI/AuraWorld)
+  > Agents repair executable Three.js worlds from rendered previews and use reviewed videos to train a dedicated renderer for each world.<br>
+  > 🖥️ **Sim** Three.js
+
 <!-- mmac-record: {"id": "2612.06486", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2612-06486"></a>`2026.12` **[MemCWM: Memory for Revisits in Code World Models](https://arxiv.org/abs/2612.06486)** [[Project page]](https://leduy99.github.io/MemCWM/)
@@ -2505,6 +2511,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 
 - <a id="paper-2609-05533"></a>`2026.09` **[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533)** [[Code]](https://github.com/OpenBMB/SimpleMemVLA)
   > Uses a vision-language backbone’s timestamped video context as memory for predicting manipulation actions.
+
+<!-- mmac-record: {"id": "2608.27550", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2608-27550"></a>`2026.08` **[Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models](https://arxiv.org/abs/2608.27550)** [[Project page]](https://starvla.github.io/VLAct/) [[Code]](https://github.com/starVLA/VLAct) [[Model]](https://huggingface.co/StarVLA/VLAct_Qwen3_Pretrain)
+  > VLAct trains a shared vision-language backbone with multiple action heads so downstream robots can use different controllers.
 
 <!-- mmac-record: {"id": "2608.10860", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3233,6 +3244,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2612-15352"></a>`2026.12` **[Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352)** [[Code]](https://github.com/tapeo-ai/robot-daily-exam)
   > Benchmarks robot-use agents across simulated workdays with persistent control scripts and independent physical-state scoring.<br>
   > 🖥️ **Sim** MuJoCo
+
+<!-- mmac-record: {"id": "2612.25287", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-25287"></a>`2026.12` **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** [[Project page]](https://ruabench.github.io/) [[Code]](https://github.com/RLinf/RUABench)
+  > Measures how inference delays affect robot agents when objects keep moving while the agents write and run Python.<br>
+  > 🖥️ **Sim** Isaac Sim + Isaac Lab (Franka Panda, ARX5, Franka Research 3)
 
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4605,6 +4622,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Provides a community robot-RL development example.
 
 #### Experience, memory and skill learning
+
+<!-- mmac-record: {"id": "2612.26742", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-26742"></a>`2026.12` **[Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742)**
+  > Astra learns from past episodes when to intervene in VLA execution.<br>
+  > 🖥️ **Sim** SAPIEN
 
 <!-- mmac-record: {"id": "2612.02290", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

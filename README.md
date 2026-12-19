@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-935-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--18-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-943-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--19-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,7 +52,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (42)
-  - [1.5 3D and CAD](#s1-5) (108)
+  - [1.5 3D and CAD](#s1-5) (109)
   - [1.6 Games and executable game worlds](#s1-6) (49)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
@@ -61,17 +61,17 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
   - [2.4 Generative world models × interactive environments](#s2-4) (22)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
-  - [2.6 Action models × robot manipulation](#s2-6) (46)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (28)
+  - [2.6 Action models × robot manipulation](#s2-6) (47)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (30)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (133)
+  - [3.1 Embodied harnesses](#s3-1) (135)
   - [3.2 Simulator construction](#s3-2) (73)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (18)
-  - [3.5 Training and capability improvement](#s3-5) (113)
+  - [3.5 Training and capability improvement](#s3-5) (114)
   - [3.6 Physical applications and experiments](#s3-6) (55)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
-  - [3.7 Efficiency and real-time execution](#s3-7) (12)
+  - [3.7 Efficiency and real-time execution](#s3-7) (13)
   - [Simulation engines at a glance](#s3-engines)
 - [Surveys and related collections](#related)
 - [Contact and contributing](#contact) · [Citation](#citation)
@@ -994,6 +994,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2612-11499"></a>`2026.12` **[HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499)**
   > Builds editable Blender scenes from images with separate agents for layout, asset binding and render-guided code repair.
+
+<!-- mmac-record: {"id": "2612.27210", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[Code]](https://github.com/Jiacheng8/CEVR)
+  > A coding agent rewrites Blender scenes using camera previews, object visibility reports and a visual judge’s suggestions to produce more realistic images.
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2542,6 +2547,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[Project page]](https://research.nvidia.com/labs/gear/robottt/)
   > Uses a long visuomotor interaction history to condition a robot action policy at inference time.
 
+<!-- mmac-record: {"id": "2607.26807", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-26807"></a>`2026.07` **[Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA](https://arxiv.org/abs/2607.26807)** [[Project page]](https://gleeacast.github.io/KinRT/) [[Code]](https://github.com/gleeacast/KinRT)
+  > KinRT learns to route robot actions to experts from clustered trajectories, then selects experts from images and instructions alone.
+
 <!-- mmac-record: {"id": "2607.15330", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2607-15330"></a>`2026.07` **[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330)** [[Code]](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) [[Collection]](https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-1)
@@ -2765,10 +2775,20 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 #### Evaluation & data
 
+<!-- mmac-record: {"id": "2612.22854", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-22854"></a>`2026.12` **[Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](https://arxiv.org/abs/2612.22854)** [[Code]](https://github.com/MM-Speech/AudioGram) [[Project page]](https://david-pigeon.github.io/audiogram_proj_page/) [[Dataset]](https://huggingface.co/datasets/DavidPigeon/AudioGram)
+  > AudioGram tests whether language models can read numerical spectrograms and write Python that synthesizes speech, sound effects and music.
+
 <!-- mmac-record: {"id": "2612.04530", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2612-04530"></a>`2026.12` **[GASA: A Structured Alignment Benchmark for Text-to-Audio Generation](https://arxiv.org/abs/2612.04530)** [[Demo]](https://sinc-lab.com/gasa-demo/) [[Code]](https://github.com/sinc-laboratory/gasa-benchmark)
   > Tests which details of a prompt survive audio generation by scoring properties such as sound source, pitch and timbre separately.
+
+<!-- mmac-record: {"id": "2612.15377", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-15377"></a>`2026.12` **[SpectroBench: Can Vision-Language Models Read and Draw Voice?](https://arxiv.org/abs/2612.15377)** [[Code]](https://github.com/BXZZcj/SpectroBench)
+  > SpectroBench tests whether vision-language models can read spectrogram images and write Python that draws new ones for speech and music.
 
 #### Callable models
 
@@ -2831,6 +2851,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
   > Drives both arms with short Python programs, actively measures geometry from RGB and distills reusable checks before held-out evaluation.<br>
   > 🖥️ **Sim** Isaac Sim + SAPIEN (ARX X5, AgileX) · 🦾 **Real** AgileX PiPER
+
+<!-- mmac-record: {"id": "2612.28879", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-28879"></a>`2026.12` **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)** [[Code]](https://github.com/WZDTHU/NativeRUA)
+  > Native-RUA writes Python for each manipulation subgoal and uses fresh camera views to realign after contact or a failed grasp.<br>
+  > 🖥️ **Sim** Isaac Sim + SAPIEN + MuJoCo · 🦾 **Real** Tianji Marvin M6
 
 <!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3457,6 +3483,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 - <a id="paper-2607-04434"></a>`2026.07` **[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434)** [[Project page]](http://robodojo-benchmark.com/) [[Code]](https://github.com/RoboDojo-Benchmark/RoboDojo) [[Project page]](https://robodojo-benchmark.com/) [[Leaderboard]](https://robodojo-benchmark.com/leaderboard)
   > Offers paired simulation and real-robot protocols for manipulation across tasks and environments.
+
+<!-- mmac-record: {"id": "2605.26820", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2605-26820"></a>`2026.05` **[Can Vision-Language-Action Models Learn from Real-World Data Continually without Forgetting?](https://arxiv.org/abs/2605.26820)** [[Code]](https://github.com/Agentic-Intelligence-Lab/ContinualVLA)
+  > Tests whether a robot policy retains earlier skills as it learns new single-arm and bimanual tasks on real hardware.<br>
+  > 🦾 **Real** PiPER-X
 
 <!-- mmac-record: {"id": "2604.25788", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4635,6 +4667,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Revises robot controller code from failed rollouts and archives verified skills.<br>
   > 🖥️ **Sim** Isaac Sim + MuJoCo · 🦾 **Real** AgileX Cobot Magic
 
+<!-- mmac-record: {"id": "2612.27471", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-27471"></a>`2026.12` **[Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471)** [[Project page]](https://hydrofoooil.github.io/COHERE/)
+  > COHERE turns failed resets into tools other robots can reuse.<br>
+  > 🦾 **Real** AgileX Piper X, AgileX Piper, ARX X5
+
 <!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[Project page]](https://flyingc2004.github.io/TouchMem/)
@@ -5453,6 +5491,12 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Pairs compact Python action cells with fresh visual feedback and cloud-edge serving for low-latency robot control.<br>
   > 🦾 **Real** Franka, ARX X5, YAM
 
+<!-- mmac-record: {"id": "2612.29072", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29072"></a>`2026.12` **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**
+  > PEAR-Go trains on short manipulation tasks and drops stale images and reasoning after gripper actions to reduce inference cost.<br>
+  > 🖥️ **Sim** MuJoCo + Isaac Lab (Franka)
+
 <!-- mmac-record: {"id": "2612.19034", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-19034"></a>`2026.12` **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)**
@@ -5512,7 +5556,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

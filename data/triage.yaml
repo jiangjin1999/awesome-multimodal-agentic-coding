@@ -497,6 +497,18 @@ runs:
     82 leads. RUABench is relevant to the Stage 3 evaluation guide. Partial coverage: December 18 announcements and
     HF list were unavailable on recheck. OAI revision requests timed out or were rate limited. Earlier HF gaps, RoboDojo
     TLS, some project details, audio venues and direct author checks remain open.'
+- date: '2026-12-19'
+  trigger: sweep
+  covered: December 5–19 rolling review, with overlapping OAI records and new, cross-listed and replacement announcements
+    across the nine standard arXiv categories plus cs.SD and eess.AS. Recovered December 17–19 OAI queries, read all
+    150 December 18 cs.RO titles and all 58 December 18 HF Daily Papers titles, and checked earlier HF additions. Searched
+    frontend and graphics repair, games, CAD, Blender, audio programs, model tools, mesh editing, robot programming,
+    latency, failure recovery and simulation transfer. Checked benchmark submissions, open suggestions, official projects,
+    community sources and recent citations.
+  note: Added seven papers, including ContinualVLA from the queue and SpectroBench via AudioGram, plus KinRT as a source
+    release. Queued 80 additional candidates. Native-RUA and PEAR-Go may inform the Stage 3 guides. Coverage remains
+    partial. The latest visible announcements were dated December 18. December 19 HF was unavailable, some earlier daily
+    responses were empty and some project details, audio venue pages and author posts remain unverified.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2179,9 +2191,13 @@ candidates:
   url: https://arxiv.org/abs/2607.26807
   found: '2026-11-19'
   via: cited by 2610.12369v1 [52]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Official KinRT code includes the training router and evaluation integration. The repository does not yet supply
+    checkpoints.
+  decided: '2026-12-19'
+  precedent:
+  - '2601.18692'
+  - '2609.05533'
 - id: '2609.05533'
   title: 'SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models'
   url: https://arxiv.org/abs/2609.05533
@@ -2199,9 +2215,13 @@ candidates:
   url: https://arxiv.org/abs/2605.26820
   found: '2026-11-19'
   via: cited by 2610.12369v1 [61]
-  decision: pending
-  note: Check reusable model input/output, public release and a 2.6 action-model Resource role. Being a cited baseline does
-    not establish a code/feedback agent.
+  decision: added
+  note: Figures 2 and 6–7 track retention across ten physical tasks. The authors vary how often earlier demonstrations
+    are replayed during training and evaluate the resulting policies on hardware.
+  decided: '2026-12-19'
+  precedent:
+  - '2612.02930'
+  - '2611.29558'
 - id: '2609.17653'
   title: 'Reflect, Revise, Reuse: Training-Free Skill Evolution for GUI Agents'
   url: https://arxiv.org/abs/2609.17653
@@ -11415,3 +11435,657 @@ candidates:
   via: Reference of 2612.26742
   decision: pending
   note: Check preprint aliases and the long-term memory benchmark implementation.
+- id: '2612.22854'
+  title: Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models
+  url: https://arxiv.org/abs/2612.22854
+  found: '2026-12-19'
+  via: December 18 HF Daily Papers
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2612.04530'
+  - '2610.10774'
+  note: §§3.1–3.3 describe 618 cases across 12 tasks. For synthesis, a fixed renderer converts the program’s magnitude
+    spectrogram to audio. Scoring follows a single response with no listening or revision turn.
+- id: '2612.27210'
+  title: 'Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness'
+  url: https://arxiv.org/abs/2612.27210
+  found: '2026-12-19'
+  via: Visual code and rendering search, December overlap
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2611.10768'
+  - '2606.02580'
+  note: Figure 1 shows the agent running a scene script and inspecting each render before rewriting the program. The
+    visual judge sees the preview and description but has no access to the original photograph.
+- id: '2612.27471'
+  title: Scaling Unattended Evolution of Robot-Use Agents in the Real World
+  url: https://arxiv.org/abs/2612.27471
+  found: '2026-12-19'
+  via: December 18 arXiv cs.RO
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2611.40749'
+  - '2612.02290'
+  note: §§III–IV and Figures 4–6 document five real stations. During setup an agent ran image enhancement code repeatedly
+    to inspect a zipper. A background writer packaged the operation for reuse on other robots.
+- id: '2612.28879'
+  title: 'Native-RUA: Learning to Use Robots Beyond Action Policies'
+  url: https://arxiv.org/abs/2612.28879
+  found: '2026-12-19'
+  via: December 18 arXiv cs.RO
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2612.01893'
+  - '2611.21099'
+  note: §3.2 shows how a Python cell stops on unexpected contact so the model can retarget the next movement. Tables
+    2–4 report simulation results. Figure 4 separately shows four qualitative hardware demonstrations.
+- id: '2612.29072'
+  title: 'PEAR-Go: Learning to Use Robots Efficiently'
+  url: https://arxiv.org/abs/2612.29072
+  found: '2026-12-19'
+  via: December 18 arXiv cs.RO and HF Daily Papers
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2611.40946'
+  - '2612.19034'
+  note: §§3.3 and 4.2–4.4 compare generated tokens and task success. The agent reads camera views and state, then sends
+    JSON motion deltas. Figure 8 reports 26.8% success on simulated RoboLab-120 versus 20.4% for PEAR.
+- id: '2612.15377'
+  title: 'SpectroBench: Can Vision-Language Models Read and Draw Voice?'
+  url: https://arxiv.org/abs/2612.15377
+  found: '2026-12-19'
+  via: Cited by AudioGram (2612.22854)
+  decision: added
+  decided: '2026-12-19'
+  precedent:
+  - '2612.04530'
+  - '2610.10774'
+  note: §3.4 restricts the drawing function to NumPy and math. The evaluator converts its output to sound and scores
+    the result separately from the generation step.
+- id: '2612.27334'
+  title: 'ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation'
+  url: https://arxiv.org/abs/2612.27334
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27404'
+  title: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks'
+  url: https://arxiv.org/abs/2612.27404
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27750'
+  title: 'Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting'
+  url: https://arxiv.org/abs/2612.27750
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27774'
+  title: 'Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?'
+  url: https://arxiv.org/abs/2612.27774
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27860'
+  title: 'Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents'
+  url: https://arxiv.org/abs/2612.27860
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27959'
+  title: Language-Guided Manipulation Planning with Implicit and Explicit Specifications
+  url: https://arxiv.org/abs/2612.27959
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.28251'
+  title: 'Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra'
+  url: https://arxiv.org/abs/2612.28251
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.28275'
+  title: 'SuperServo: How Can Precise System 0 Empower System 2 for Robotics?'
+  url: https://arxiv.org/abs/2612.28275
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.28344'
+  title: 'GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?'
+  url: https://arxiv.org/abs/2612.28344
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.29099'
+  title: 'HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks'
+  url: https://arxiv.org/abs/2612.29099
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.29272'
+  title: 'DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training'
+  url: https://arxiv.org/abs/2612.29272
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.29351'
+  title: 'EgoCraft: A Recipe for Turning Human Experience into Robot Skills'
+  url: https://arxiv.org/abs/2612.29351
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.28817'
+  title: 'ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments'
+  url: https://arxiv.org/abs/2612.28817
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.28978'
+  title: 'ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation'
+  url: https://arxiv.org/abs/2612.28978
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.29393'
+  title: Benchmarking Embodied Fluid Intelligence
+  url: https://arxiv.org/abs/2612.29393
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.25628'
+  title: 'FEAL: The First Exam for Agentic Laboratories'
+  url: https://arxiv.org/abs/2612.25628
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.22483'
+  title: 'Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.22483
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.15907'
+  title: 'Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation'
+  url: https://arxiv.org/abs/2612.15907
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check observed inputs, program or tool interface, physical evidence and any feedback affecting later actions.
+- id: '2612.27965'
+  title: Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation
+  url: https://arxiv.org/abs/2612.27965
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28140'
+  title: 'DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio,
+    Low-Stiffness Series Elastic Actuators'
+  url: https://arxiv.org/abs/2612.28140
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28265'
+  title: 'Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation'
+  url: https://arxiv.org/abs/2612.28265
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28983'
+  title: 'Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction'
+  url: https://arxiv.org/abs/2612.28983
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29337'
+  title: 'Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics'
+  url: https://arxiv.org/abs/2612.29337
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28604'
+  title: Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation
+  url: https://arxiv.org/abs/2612.28604
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.27206'
+  title: 'LidarCity: LiDAR Simulation in a Procedurally Generated World'
+  url: https://arxiv.org/abs/2612.27206
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28870'
+  title: 'PhyState: From RGB to Physics-Grounded 4D Latent World Models'
+  url: https://arxiv.org/abs/2612.28870
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29238'
+  title: 'WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence'
+  url: https://arxiv.org/abs/2612.29238
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.17885'
+  title: 'DashWorld: Benchmarking Visual World Modeling on Dashboards'
+  url: https://arxiv.org/abs/2612.17885
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.26210'
+  title: 'SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos'
+  url: https://arxiv.org/abs/2612.26210
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28590'
+  title: 'RoboForcing: Streaming Action-Conditioned World Models across Embodiments'
+  url: https://arxiv.org/abs/2612.28590
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29037'
+  title: 'DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising'
+  url: https://arxiv.org/abs/2612.29037
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28160'
+  title: 'GoWAM: World Action Models with Subgoal Imagination'
+  url: https://arxiv.org/abs/2612.28160
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28177'
+  title: 'Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects'
+  url: https://arxiv.org/abs/2612.28177
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28387'
+  title: 'GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action
+    Models'
+  url: https://arxiv.org/abs/2612.28387
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28804'
+  title: 'SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning'
+  url: https://arxiv.org/abs/2612.28804
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29141'
+  title: 'Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference'
+  url: https://arxiv.org/abs/2612.29141
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29342'
+  title: 'SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation'
+  url: https://arxiv.org/abs/2612.29342
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29375'
+  title: 'WAMology: What Matters in World Action Modeling'
+  url: https://arxiv.org/abs/2612.29375
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29191'
+  title: 'DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network'
+  url: https://arxiv.org/abs/2612.29191
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.06836'
+  title: 'Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation'
+  url: https://arxiv.org/abs/2612.06836
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28200'
+  title: 'ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation'
+  url: https://arxiv.org/abs/2612.28200
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.29411'
+  title: 'What Your Policy Cannot See: Robot Data Curation via Observability Estimation'
+  url: https://arxiv.org/abs/2612.29411
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check simulation and transfer evidence, reusable model interface or benchmark release, and controller responsibilities.
+- id: '2612.28293'
+  title: 'GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements'
+  url: https://arxiv.org/abs/2612.28293
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.27304'
+  title: 'PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture'
+  url: https://arxiv.org/abs/2612.27304
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.27786'
+  title: 'CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture'
+  url: https://arxiv.org/abs/2612.27786
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.28801'
+  title: 'Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams'
+  url: https://arxiv.org/abs/2612.28801
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.29244'
+  title: CAD-Integrated Expert System for Manufacturability Assessment of Sheet Metal Parts
+  url: https://arxiv.org/abs/2612.29244
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.29305'
+  title: 'ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation'
+  url: https://arxiv.org/abs/2612.29305
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.29408'
+  title: 'AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?'
+  url: https://arxiv.org/abs/2612.29408
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.09051'
+  title: 'WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning'
+  url: https://arxiv.org/abs/2612.09051
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.21694'
+  title: 'UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing'
+  url: https://arxiv.org/abs/2612.21694
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.29445'
+  title: 'OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation'
+  url: https://arxiv.org/abs/2612.29445
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.22924'
+  title: 'Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning'
+  url: https://arxiv.org/abs/2612.22924
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.27258'
+  title: 'Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating
+    Repair'
+  url: https://arxiv.org/abs/2612.27258
+  found: '2026-12-19'
+  via: Hugging Face Daily Papers, December overlap
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.27926'
+  title: 'E-SDS: Energy-guided Score Distillation Sampling for Realistic Text-to-3D Synthesis'
+  url: https://arxiv.org/abs/2612.27926
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Check the editable artifact, execution feedback and whether the generator receives evaluation evidence.
+- id: '2612.27650'
+  title: Blind audio effects estimation with parameter-domain flow matching
+  url: https://arxiv.org/abs/2612.27650
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Verify the audio interface and separate programmable editing, evaluation and agent listening feedback.
+- id: '2612.28599'
+  title: What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories
+  url: https://arxiv.org/abs/2612.28599
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Verify the audio interface and separate programmable editing, evaluation and agent listening feedback.
+- id: '2612.28992'
+  title: 'SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors'
+  url: https://arxiv.org/abs/2612.28992
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Verify the audio interface and separate programmable editing, evaluation and agent listening feedback.
+- id: '2612.29252'
+  title: 'Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest'
+  url: https://arxiv.org/abs/2612.29252
+  found: '2026-12-19'
+  via: arXiv rolling title and abstract scan, December 5–19
+  decision: pending
+  note: Verify the audio interface and separate programmable editing, evaluation and agent listening feedback.
+- id: '2607.06403'
+  title: 'From Foundation to Application: Improving VLA Models in Practice'
+  url: https://arxiv.org/abs/2607.06403
+  found: '2026-12-19'
+  via: Cited by 2607.26807
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2610.18010'
+  title: Fish Audio Drama 3 Technical Report
+  url: https://arxiv.org/abs/2610.18010
+  found: '2026-12-19'
+  via: Cited by 2612.22854
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2609.33757'
+  title: 'YuE2: Unifying Symbolic and Audio Music Generation at Frontier Quality'
+  url: https://arxiv.org/abs/2609.33757
+  found: '2026-12-19'
+  via: Cited by 2612.22854
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2610.26853'
+  title: 'InfiniDream: Open-Ended Photorealistic 3D Worlds Through Procedural Generation'
+  url: https://arxiv.org/abs/2610.26853
+  found: '2026-12-19'
+  via: Cited by 2612.27210
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2610.27889'
+  title: Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization
+  url: https://arxiv.org/abs/2610.27889
+  found: '2026-12-19'
+  via: Cited by 2612.27210
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2610.32483'
+  title: 'When Agents Fail: Model or Harness--Who''s to Blame?'
+  url: https://arxiv.org/abs/2610.32483
+  found: '2026-12-19'
+  via: Cited by 2612.27210
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2609.34309'
+  title: 'MaLiang-Harness: A Programmable Path to Image and Video Generation'
+  url: https://arxiv.org/abs/2609.34309
+  found: '2026-12-19'
+  via: Cited by 2612.27210
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2610.19025'
+  title: How Far Can Coding Agents Go in Visual Generation?
+  url: https://arxiv.org/abs/2610.19025
+  found: '2026-12-19'
+  via: Cited by 2612.27210
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2609.18207'
+  title: Reinforcement Learning for Real-Time Vision-Language-Action Policies
+  url: https://arxiv.org/abs/2609.18207
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2608.15875'
+  title: 'GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture'
+  url: https://arxiv.org/abs/2608.15875
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2606.25041'
+  title: 'Wan-Streamer v0.1: End-to-end Real-time Interactive Foundation Models'
+  url: https://arxiv.org/abs/2606.25041
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2607.24591'
+  title: 'CameraAnything: Refilming Videos with Arbitrary Camera Control'
+  url: https://arxiv.org/abs/2607.24591
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2608.27033'
+  title: 'Riemann-1.0: An Embodied World Action Model for Physical AI'
+  url: https://arxiv.org/abs/2608.27033
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2609.01281'
+  title: 'EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent'
+  url: https://arxiv.org/abs/2609.01281
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2609.17372'
+  title: 'XPACE: Joint World and Action Modeling from Heterogeneous Experience'
+  url: https://arxiv.org/abs/2609.17372
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2607.09042'
+  title: Learning from Hindsight for VLA Reinforcement Learning
+  url: https://arxiv.org/abs/2607.09042
+  found: '2026-12-19'
+  via: Cited by 2612.29072
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2611.22820'
+  title: Pixel is All You Need
+  url: https://arxiv.org/abs/2611.22820
+  found: '2026-12-19'
+  via: Cited by 2612.15377
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2606.20781'
+  title: 'World Action Models: A Survey'
+  url: https://arxiv.org/abs/2606.20781
+  found: '2026-12-19'
+  via: Cited by 2612.15377
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: '2611.02540'
+  title: 'PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?'
+  url: https://arxiv.org/abs/2611.02540
+  found: '2026-12-19'
+  via: Cited by 2612.15377
+  decision: pending
+  note: Check the contribution against the closest existing work and verify the released implementation or evaluation
+    protocol.
+- id: web:vista-visual-harness
+  title: 'VISTA: A Visual Harness for Reasoning in an Interactive World'
+  url: https://vista-research.github.io/
+  found: '2026-12-19'
+  via: Cited by 2612.28879
+  decision: pending
+  note: Check the official implementation, supported inputs and outputs, and aliases.
+- id: web:openmixing
+  title: OpenMixing
+  url: https://github.com/CouraLabs/OpenMixing
+  found: '2026-12-19'
+  via: Audio mixing tool search
+  decision: pending
+  note: Check the official implementation, supported inputs and outputs, and aliases.

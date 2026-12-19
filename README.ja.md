@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-935-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--18-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-943-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--19-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,7 +55,7 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
-  - [1.5 3D と CAD](#s1-5) (108)
+  - [1.5 3D と CAD](#s1-5) (109)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (17)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -64,17 +64,17 @@
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (15)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (22)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (46)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (28)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (47)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (30)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (133)
+  - [3.1 身体性ハーネス](#s3-1) (135)
   - [3.2 シミュレータ構築](#s3-2) (73)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (18)
-  - [3.5 学習と能力向上](#s3-5) (113)
+  - [3.5 学習と能力向上](#s3-5) (114)
   - [3.6 物理応用と実験](#s3-6) (55)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
-  - [3.7 効率とリアルタイム実行](#s3-7) (12)
+  - [3.7 効率とリアルタイム実行](#s3-7) (13)
   - [シミュレーションエンジン一覧](#s3-engines)
 - [サーベイと関連コレクション](#related)
 - [連絡とコントリビュート](#contact) · [引用](#citation)
@@ -997,6 +997,11 @@
 
 - <a id="paper-2612-11499"></a>`2026.12` **[HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499)**
   > 配置、アセットの割り当て、レンダリングに基づくコード修正を分担し、画像から編集可能な Blender シーンを作る。
+
+<!-- mmac-record: {"id": "2612.27210", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[コード]](https://github.com/Jiacheng8/CEVR)
+  > コーディングエージェントがカメラのプレビュー、物体の可視性レポート、視覚モデルの助言をもとに Blender のシーンを書き直し、写真らしい画像に近づける。
 
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -2545,6 +2550,11 @@
 - <a id="paper-2607-15275"></a>`2026.07` **[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275)** [[プロジェクトページ]](https://research.nvidia.com/labs/gear/robottt/)
   > 長い視覚運動の履歴を条件として、推論時にロボットの動作を生成する。
 
+<!-- mmac-record: {"id": "2607.26807", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-26807"></a>`2026.07` **[Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA](https://arxiv.org/abs/2607.26807)** [[プロジェクトページ]](https://gleeacast.github.io/KinRT/) [[コード]](https://github.com/gleeacast/KinRT)
+  > KinRT は動作軌跡のクラスタを使ってルーターを学習し、実行時は画像と指示だけで動作の専門モデルを選ぶ。
+
 <!-- mmac-record: {"id": "2607.15330", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2607-15330"></a>`2026.07` **[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330)** [[コード]](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1) [[コレクション]](https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-1)
@@ -2768,10 +2778,20 @@
 
 #### 評価とデータ
 
+<!-- mmac-record: {"id": "2612.22854", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-22854"></a>`2026.12` **[Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](https://arxiv.org/abs/2612.22854)** [[コード]](https://github.com/MM-Speech/AudioGram) [[プロジェクトページ]](https://david-pigeon.github.io/audiogram_proj_page/) [[データセット]](https://huggingface.co/datasets/DavidPigeon/AudioGram)
+  > AudioGram は言語モデルが数値で表したスペクトログラムを読み取り、Python で音声・効果音・音楽を合成できるかを評価する。
+
 <!-- mmac-record: {"id": "2612.04530", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2612-04530"></a>`2026.12` **[GASA: A Structured Alignment Benchmark for Text-to-Audio Generation](https://arxiv.org/abs/2612.04530)** [[デモ]](https://sinc-lab.com/gasa-demo/) [[コード]](https://github.com/sinc-laboratory/gasa-benchmark)
   > 音源、音高、音色などを個別に採点し、生成音に反映されなかった指示を特定する。
+
+<!-- mmac-record: {"id": "2612.15377", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-15377"></a>`2026.12` **[SpectroBench: Can Vision-Language Models Read and Draw Voice?](https://arxiv.org/abs/2612.15377)** [[コード]](https://github.com/BXZZcj/SpectroBench)
+  > SpectroBench は視覚言語モデルがスペクトログラムを読み取り、音声や音楽に変換できるスペクトログラムを Python で描けるかを調べる。
 
 #### 呼び出し可能なモデル
 
@@ -2834,6 +2854,12 @@
 - <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
   > 短い Python プログラムで双腕を動かし、能動的に取得した RGB 画像から形状を測り、未使用の配置で評価する前に再利用できる確認手順を抽出する。<br>
   > 🖥️ **シミュレーション** Isaac Sim + SAPIEN（ARX X5、AgileX） · 🦾 **実機** AgileX PiPER
+
+<!-- mmac-record: {"id": "2612.28879", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-28879"></a>`2026.12` **[Native-RUA: Learning to Use Robots Beyond Action Policies](https://arxiv.org/abs/2612.28879)** [[コード]](https://github.com/WZDTHU/NativeRUA)
+  > Native-RUA は操作の小目標ごとに Python を書き、接触で動きが止まったりつかみ損ねたりすると、新しい画像で位置を合わせ直す。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + SAPIEN + MuJoCo · 🦾 **実機** Tianji Marvin M6
 
 <!-- mmac-record: {"id": "2611.09847", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3460,6 +3486,12 @@
 
 - <a id="paper-2607-04434"></a>`2026.07` **[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434)** [[プロジェクトページ]](http://robodojo-benchmark.com/) [[コード]](https://github.com/RoboDojo-Benchmark/RoboDojo) [[プロジェクトページ]](https://robodojo-benchmark.com/) [[リーダーボード]](https://robodojo-benchmark.com/leaderboard)
   > 統一した仮想・実機操作の評価手順を提供し、CaPtain などのコーディングエージェント研究でタスク・環境をまたぐ性能の検査に使われている。
+
+<!-- mmac-record: {"id": "2605.26820", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2605-26820"></a>`2026.05` **[Can Vision-Language-Action Models Learn from Real-World Data Continually without Forgetting?](https://arxiv.org/abs/2605.26820)** [[コード]](https://github.com/Agentic-Intelligence-Lab/ContinualVLA)
+  > 実機で片腕と両腕の操作を順に学習させ、新しい作業を覚えた後も以前の技能を保てるかを調べる。<br>
+  > 🦾 **実機** PiPER-X
 
 <!-- mmac-record: {"id": "2604.25788", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4638,6 +4670,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 失敗軌跡をもとにロボットの制御コードを直し、検証済みのスキルを蓄積する。<br>
   > 🖥️ **シミュレーション** Isaac Sim + MuJoCo · 🦾 **実機** AgileX Cobot Magic
 
+<!-- mmac-record: {"id": "2612.27471", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-27471"></a>`2026.12` **[Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471)** [[プロジェクトページ]](https://hydrofoooil.github.io/COHERE/)
+  > COHERE は環境のリセットに失敗した経験を、ほかのロボットでも使えるツールに変える。<br>
+  > 🦾 **実機** AgileX Piper X、AgileX Piper、ARX X5
+
 <!-- mmac-record: {"id": "2612.01109", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-01109"></a>`2026.12` **[TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109)** [[プロジェクトページ]](https://flyingc2004.github.io/TouchMem/)
@@ -5456,6 +5494,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 短い Python の動作セル、最新の視覚フィードバック、クラウドとエッジの協調処理を組み合わせ、ロボット制御の遅延を抑える。<br>
   > 🦾 **実機** Franka、ARX X5、YAM
 
+<!-- mmac-record: {"id": "2612.29072", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29072"></a>`2026.12` **[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)**
+  > PEAR-Go は短い操作課題で学習し、グリッパーの動作を基準に古い画像と推論履歴を省いて推論コストを抑える。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Lab（Franka）
+
 <!-- mmac-record: {"id": "2612.19034", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-19034"></a>`2026.12` **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)**
@@ -5515,7 +5559,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

@@ -21893,3 +21893,182 @@
   - https://arxiv.org/abs/2612.26709
   - https://auraworld-project.github.io/
   - https://github.com/NoizAI/AuraWorld
+- id: '2607.26807'
+  title: 'Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA'
+  url: https://arxiv.org/abs/2607.26807
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: KinRT learns to route robot actions to experts from clustered trajectories, then selects experts from images
+      and instructions alone.
+    zh: KinRT 用机器人轨迹聚类结果训练路由器，执行时仅凭画面和指令选择动作专家。
+    ja: KinRT は動作軌跡のクラスタを使ってルーターを学習し、実行時は画像と指示だけで動作の専門モデルを選ぶ。
+  sources:
+  - https://arxiv.org/abs/2607.26807
+  - https://gleeacast.github.io/KinRT/
+  - https://github.com/gleeacast/KinRT
+- id: '2605.26820'
+  title: Can Vision-Language-Action Models Learn from Real-World Data Continually without Forgetting?
+  url: https://arxiv.org/abs/2605.26820
+  date: '2026.05'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Tests whether a robot policy retains earlier skills as it learns new single-arm and bimanual tasks on real hardware.
+    zh: 在实机上依次学习单臂和双臂操作，检验机器人策略还能否完成早先学过的任务。
+    ja: 実機で片腕と両腕の操作を順に学習させ、新しい作業を覚えた後も以前の技能を保てるかを調べる。
+  verification:
+    en: Figures 2 and 6–7 track retention across ten physical tasks. The authors vary how often earlier demonstrations
+      are replayed during training and evaluate the resulting policies on hardware.
+    zh: 图 2、6、7 跟踪十项实机任务中的技能保持情况。作者在训练中调整旧示范的回放频率，再用机械臂检验策略表现。
+  setup:
+    real_robots:
+    - PiPER-X
+  sources:
+  - https://arxiv.org/abs/2605.26820
+  - https://github.com/Agentic-Intelligence-Lab/ContinualVLA
+- id: '2612.22854'
+  title: Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models
+  url: https://arxiv.org/abs/2612.22854
+  date: '2026.12'
+  section: '2.7'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: AudioGram tests whether language models can read numerical spectrograms and write Python that synthesizes speech,
+      sound effects and music.
+    zh: AudioGram 测试语言模型能否读懂数字形式的频谱图，并编写 Python 合成语音、音效和音乐。
+    ja: AudioGram は言語モデルが数値で表したスペクトログラムを読み取り、Python で音声・効果音・音楽を合成できるかを評価する。
+  verification:
+    en: §§3.1–3.3 describe 618 cases across 12 tasks. For synthesis, a fixed renderer converts the program’s magnitude
+      spectrogram to audio. Scoring follows a single response with no listening or revision turn.
+    zh: 第 3.1 至 3.3 节介绍了 12 项任务的 618 个样例。合成时，固定渲染器把程序输出的幅度谱还原为声音。每个样例只作答一次，模型没有回听修订环节。
+  sources:
+  - https://arxiv.org/abs/2612.22854
+  - https://github.com/MM-Speech/AudioGram
+  - https://david-pigeon.github.io/audiogram_proj_page/
+  - https://huggingface.co/datasets/DavidPigeon/AudioGram
+- id: '2612.27210'
+  title: 'Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness'
+  url: https://arxiv.org/abs/2612.27210
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: A coding agent rewrites Blender scenes using camera previews, object visibility reports and a visual judge’s
+      suggestions to produce more realistic images.
+    zh: 编码 Agent 结合相机预览、物体可见性报告和视觉评审意见重写 Blender 场景，让渲染图更接近真实照片。
+    ja: コーディングエージェントがカメラのプレビュー、物体の可視性レポート、視覚モデルの助言をもとに Blender のシーンを書き直し、写真らしい画像に近づける。
+  verification:
+    en: Figure 1 shows the agent running a scene script and inspecting each render before rewriting the program. The
+      visual judge sees the preview and description but has no access to the original photograph.
+    zh: 图 1 展示了 Agent 如何运行场景脚本、检查渲染预览并重写程序。视觉评审可见预览与描述，看不到原始照片。
+  sources:
+  - https://arxiv.org/abs/2612.27210
+  - https://github.com/Jiacheng8/CEVR
+- id: '2612.27471'
+  title: Scaling Unattended Evolution of Robot-Use Agents in the Real World
+  url: https://arxiv.org/abs/2612.27471
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: COHERE turns failed resets into tools other robots can reuse.
+    zh: COHERE 把场景复位失败时积累的经验写成其他机器人也能用的工具。
+    ja: COHERE は環境のリセットに失敗した経験を、ほかのロボットでも使えるツールに変える。
+  verification:
+    en: §§III–IV and Figures 4–6 document five real stations. During setup an agent ran image enhancement code repeatedly
+      to inspect a zipper. A background writer packaged the operation for reuse on other robots.
+    zh: 第 III、IV 节与图 4 至 6 记录了五个实机工位。复位时，Agent 反复运行图像增强代码辨认拉链。后台 Agent 把这段操作封装成其他机器人可复用的工具。
+  setup:
+    real_robots:
+    - AgileX Piper X
+    - AgileX Piper
+    - ARX X5
+  sources:
+  - https://arxiv.org/abs/2612.27471
+  - https://hydrofoooil.github.io/COHERE/
+- id: '2612.28879'
+  title: 'Native-RUA: Learning to Use Robots Beyond Action Policies'
+  url: https://arxiv.org/abs/2612.28879
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Native-RUA writes Python for each manipulation subgoal and uses fresh camera views to realign after contact
+      or a failed grasp.
+    zh: Native-RUA 为每个操作子目标编写 Python，遇到接触阻滞或抓空时用新画面重新定位。
+    ja: Native-RUA は操作の小目標ごとに Python を書き、接触で動きが止まったりつかみ損ねたりすると、新しい画像で位置を合わせ直す。
+  verification:
+    en: §3.2 shows how a Python cell stops on unexpected contact so the model can retarget the next movement. Tables
+      2–4 report simulation results. Figure 4 separately shows four qualitative hardware demonstrations. Figure 3 compares
+      decoding throughput and LIBERO success across inference settings.
+    zh: 第 3.2 节介绍了 Python 程序如何在异常接触时停止，让模型重新选择动作目标。表 2 至 4 报告仿真结果，图 4 另列四个实机定性演示。图 3 对比不同推理设置下的解码吞吐量和 LIBERO 成功率。
+  setup:
+    engines:
+    - Isaac Sim
+    - SAPIEN
+    - MuJoCo
+    real_robots:
+    - Tianji Marvin M6
+  sources:
+  - https://arxiv.org/abs/2612.28879
+  - https://github.com/WZDTHU/NativeRUA
+  see_also:
+  - '3.7'
+- id: '2612.29072'
+  title: 'PEAR-Go: Learning to Use Robots Efficiently'
+  url: https://arxiv.org/abs/2612.29072
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: PEAR-Go trains on short manipulation tasks and drops stale images and reasoning after gripper actions to reduce
+      inference cost.
+    zh: PEAR-Go 用短操作任务训练机器人 Agent，并按夹爪动作清理过时的画面和推理记录，降低推理成本。
+    ja: PEAR-Go は短い操作課題で学習し、グリッパーの動作を基準に古い画像と推論履歴を省いて推論コストを抑える。
+  verification:
+    en: §§3.3 and 4.2–4.4 compare generated tokens and task success. The agent reads camera views and state, then sends
+      JSON motion deltas. Figure 8 reports 26.8% success on simulated RoboLab-120 versus 20.4% for PEAR.
+    zh: 第 3.3 节和第 4.2 至 4.4 节比较生成词元数与任务成功率。Agent 读取画面和状态后输出 JSON 动作增量。图 8 中，RoboLab-120 仿真成功率从 PEAR 的 20.4% 提升到 26.8%。
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Lab
+    sim_robots:
+    - Franka
+  sources:
+  - https://arxiv.org/abs/2612.29072
+- id: '2612.15377'
+  title: 'SpectroBench: Can Vision-Language Models Read and Draw Voice?'
+  url: https://arxiv.org/abs/2612.15377
+  date: '2026.12'
+  section: '2.7'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: SpectroBench tests whether vision-language models can read spectrogram images and write Python that draws new
+      ones for speech and music.
+    zh: SpectroBench 测试视觉语言模型能否看懂频谱图，再用 Python 绘制能还原成语音或音乐的频谱。
+    ja: SpectroBench は視覚言語モデルがスペクトログラムを読み取り、音声や音楽に変換できるスペクトログラムを Python で描けるかを調べる。
+  verification:
+    en: §3.4 restricts the drawing function to NumPy and math. The evaluator converts its output to sound and scores
+      the result separately from the generation step.
+    zh: 第 3.4 节规定绘图函数只能使用 NumPy 和 math。评测器把输出转成声音后独立评分，未将评分反馈给生成模型用于修订。
+  sources:
+  - https://arxiv.org/abs/2612.15377
+  - https://github.com/BXZZcj/SpectroBench

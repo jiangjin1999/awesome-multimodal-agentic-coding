@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-943-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--19-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-948-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -54,11 +54,11 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (42)
   - [1.5 3D and CAD](#s1-5) (109)
   - [1.6 Games and executable game worlds](#s1-6) (49)
-  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (17)
+  - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
-  - [2.1 Image generation models × image and visual design](#s2-1) (11)
+  - [2.1 Image generation models × image and visual design](#s2-1) (13)
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
-  - [2.3 3D generation models × 3D assets and scenes](#s2-3) (15)
+  - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
   - [2.4 Generative world models × interactive environments](#s2-4) (22)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
   - [2.6 Action models × robot manipulation](#s2-6) (47)
@@ -1851,6 +1851,16 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2609-15818"></a>`2026.09` **[Atria Dawn: The Dawn of Agentic Superintelligence](https://arxiv.org/abs/2609.15818)** [[Model]](https://huggingface.co/internlm/Atria-Dawn-Preview) [[Project page]](https://www.atria-asi.ai/)
   > Trains an agentic model through externally verified tool interactions and illustrates interactive applications and CAD generation, offering a foundation for artifact-building workflows alongside a study of human–AI collaboration.
 
+<!-- mmac-record: {"id": "2609.17653", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2609-17653"></a>`2026.09` **[Reflect, Revise, Reuse: Training-Free Skill Evolution for GUI Agents](https://arxiv.org/abs/2609.17653)** [[Project page]](https://zju-real.github.io/EvoSkill-GUI/) [[Code]](https://github.com/ZJU-REAL/EvoSkill-GUI)
+  > After a failed GUI task, EvoSkill-GUI revises the steps and recovery rules that the agent can retrieve on later attempts.
+
+<!-- mmac-record: {"id": "2606.29538", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2606-29538"></a>`2026.06` **[RESOURCE2SKILL: Distilling Executable Agent Skills from Human-Created Multimodal Resources](https://arxiv.org/abs/2606.29538)**
+  > Resource2Skill turns tutorials into searchable skills that combine code, instructions and examples for tasks from building Blender scenes to mixing audio in REAPER.
+
 #### Evaluation & data
 
 <!-- mmac-record: {"id": "2611.21382", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
@@ -1956,10 +1966,20 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2610-07250"></a>`2026.10` **[Internalizing Agent Experience into Diffusion Model Weights via On-Policy Context Distillation](https://arxiv.org/abs/2610.07250)** [[Code]](https://github.com/Yummytanmo/D-OPCD-CoEvolution)
   > Uses image-verification feedback to refine diffusion prompts and evolve textual skills, then distills part of that prompt-mediated experience into the generator before renewing harness adaptation.
 
+<!-- mmac-record: {"id": "2609.16057", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2609-16057"></a>`2026.09` **[OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning](https://arxiv.org/abs/2609.16057)** [[Project page]](https://omniharness.github.io/) [[Code]](https://github.com/OmniHarness/OmniHarness)
+  > OmniHarness compiles programs into ComfyUI workflows, repairs steps that fail visual checks and saves verified workflows for reuse on new tasks.
+
 <!-- mmac-record: {"id": "2608.04436", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2608-04436"></a>`2026.08` **[ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation](https://arxiv.org/abs/2608.04436)** [[Code]](https://github.com/bubble65/EMU-Agentic-PostTrain) [[Dataset]](https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data)
   > Combines search and tool use with native image generation in one trained multimodal policy.
+
+<!-- mmac-record: {"id": "2607.01709", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-01709"></a>`2026.07` **[COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows](https://arxiv.org/abs/2607.01709)** [[Code]](https://github.com/Moms-Organic-Agent-Lab/comfyclaw)
+  > ComfyClaw edits a ComfyUI graph in response to visual critiques and turns recurring fixes into reusable image generation skills.
 
 <!-- mmac-record: {"id": "2603.29602", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
@@ -2111,6 +2131,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
   > Builds editable Blender scenes from a single image by composing object-generation tools and refining the rendered layout.
 
 #### Callable models
+
+<!-- mmac-record: {"id": "2611.24941", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-24941"></a>`2026.11` **[UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation](https://arxiv.org/abs/2611.24941)**
+  > UltraTex uses a reference image and a mesh to generate albedo, metallic and roughness maps for physically based rendering.
 
 <!-- mmac-record: {"id": "res:trellis-2", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
 
@@ -2818,6 +2843,8 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > Lets coding agents compose in Python or JSON, synthesize instruments and export the same score as WAV or MIDI.
+
+*See also:* [RESOURCE2SKILL](#paper-2606-29538)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-943-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--19-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-948-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -54,11 +54,11 @@
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (42)
   - [1.5 3D 与 CAD](#s1-5) (109)
   - [1.6 游戏与可执行游戏世界](#s1-6) (49)
-  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (17)
+  - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (19)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
-  - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (11)
+  - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (13)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
-  - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (15)
+  - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (16)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (22)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
   - [2.6 动作模型 × 机器人操作](#s2-6) (47)
@@ -1851,6 +1851,16 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2609-15818"></a>`2026.09` **[Atria Dawn: The Dawn of Agentic Superintelligence](https://arxiv.org/abs/2609.15818)** [[模型]](https://huggingface.co/internlm/Atria-Dawn-Preview) [[项目页]](https://www.atria-asi.ai/)
   > 通过外部验证的工具交互训练 Agent 模型，展示交互应用与 CAD 生成，为产物构建工作流提供基础，并研究人机协作中的责任分工。
 
+<!-- mmac-record: {"id": "2609.17653", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2609-17653"></a>`2026.09` **[Reflect, Revise, Reuse: Training-Free Skill Evolution for GUI Agents](https://arxiv.org/abs/2609.17653)** [[项目页]](https://zju-real.github.io/EvoSkill-GUI/) [[代码]](https://github.com/ZJU-REAL/EvoSkill-GUI)
+  > EvoSkill-GUI 根据界面操作失败的过程改写步骤和恢复规则，供 Agent 重试或处理相似任务时调用。
+
+<!-- mmac-record: {"id": "2606.29538", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2606-29538"></a>`2026.06` **[RESOURCE2SKILL: Distilling Executable Agent Skills from Human-Created Multimodal Resources](https://arxiv.org/abs/2606.29538)**
+  > Resource2Skill 把教程里的代码、步骤和示例整理成可检索的技能，用于搭建 Blender 场景、在 REAPER 中混音等任务。
+
 #### 评测与数据
 
 <!-- mmac-record: {"id": "2611.21382", "scope": "Adjacent", "primary": "1.7", "stage": 1, "type": "paper"} -->
@@ -1956,10 +1966,20 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2610-07250"></a>`2026.10` **[Internalizing Agent Experience into Diffusion Model Weights via On-Policy Context Distillation](https://arxiv.org/abs/2610.07250)** [[代码]](https://github.com/Yummytanmo/D-OPCD-CoEvolution)
   > 以图像核验反馈修订扩散模型提示词并演化文本技能，再将部分提示词经验蒸馏进生成器，随后重新适配 Agent 工作流。
 
+<!-- mmac-record: {"id": "2609.16057", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2609-16057"></a>`2026.09` **[OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning](https://arxiv.org/abs/2609.16057)** [[项目页]](https://omniharness.github.io/) [[代码]](https://github.com/OmniHarness/OmniHarness)
+  > OmniHarness 把程序编译成 ComfyUI 工作流，根据画面检查结果修复出错的步骤，再把验证过的流程留给新任务复用。
+
 <!-- mmac-record: {"id": "2608.04436", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2608-04436"></a>`2026.08` **[ToolArtist: Tool-Using Unified Multimodal Models for Agentic Image Generation](https://arxiv.org/abs/2608.04436)** [[代码]](https://github.com/bubble65/EMU-Agentic-PostTrain) [[数据集]](https://huggingface.co/datasets/bubble65/EMU-Agentic-PostTrain-Data)
   > 在同一个训练后的多模态策略里组合搜索、工具调用与原生图像生成。
+
+<!-- mmac-record: {"id": "2607.01709", "scope": "Core", "primary": "2.1", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-01709"></a>`2026.07` **[COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows](https://arxiv.org/abs/2607.01709)** [[代码]](https://github.com/Moms-Organic-Agent-Lab/comfyclaw)
+  > ComfyClaw 根据视觉评审指出的问题修改 ComfyUI 节点图，并把反复有效的修复方法整理成可复用的生图技能。
 
 <!-- mmac-record: {"id": "2603.29602", "scope": "Adjacent", "primary": "2.1", "stage": 2, "type": "paper"} -->
 
@@ -2111,6 +2131,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
   > 从单张图片调用物体生成工具拼出可编辑 Blender 场景，并对照渲染结果调整布局。
 
 #### 可调用模型
+
+<!-- mmac-record: {"id": "2611.24941", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-24941"></a>`2026.11` **[UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation](https://arxiv.org/abs/2611.24941)**
+  > UltraTex 根据一张参考图和三维网格生成用于物理渲染的反照率、金属度和粗糙度贴图。
 
 <!-- mmac-record: {"id": "res:trellis-2", "scope": "Resource", "primary": "2.3", "stage": 2, "type": "resource"} -->
 
@@ -2818,6 +2843,8 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > 让编程 Agent 用 Python 或 JSON 写乐谱、合成乐器声，并从同一份乐谱导出 WAV 或 MIDI。
+
+*另见:* [RESOURCE2SKILL](#paper-2606-29538)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

@@ -22072,3 +22072,105 @@
   sources:
   - https://arxiv.org/abs/2612.15377
   - https://github.com/BXZZcj/SpectroBench
+- id: '2609.17653'
+  title: 'Reflect, Revise, Reuse: Training-Free Skill Evolution for GUI Agents'
+  url: https://arxiv.org/abs/2609.17653
+  date: '2026.09'
+  section: '1.7'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: After a failed GUI task, EvoSkill-GUI revises the steps and recovery rules that the agent can retrieve on later
+      attempts.
+    zh: EvoSkill-GUI 根据界面操作失败的过程改写步骤和恢复规则，供 Agent 重试或处理相似任务时调用。
+    ja: EvoSkill-GUI は画面操作でつまずいた箇所を調べ、再試行や類似タスクで使えるように手順と復旧規則を書き直す。
+  verification:
+    en: Section 3.3 · The executor can edit skill files during a rollout and a separate critic reviews the trace afterward
+      · Figure 7 shows the revised plan checking the résumé and attachment before sending.
+    zh: 第 3.3 节 · 执行器在操作中可编辑技能文件，独立评审会话在结束后复盘轨迹 · 图 7 展示修订后的计划如何在发信前核实简历和附件。
+  sources:
+  - https://arxiv.org/abs/2609.17653
+  - https://zju-real.github.io/EvoSkill-GUI/
+  - https://github.com/ZJU-REAL/EvoSkill-GUI
+- id: '2606.29538'
+  title: 'RESOURCE2SKILL: Distilling Executable Agent Skills from Human-Created Multimodal Resources'
+  url: https://arxiv.org/abs/2606.29538
+  date: '2026.06'
+  section: '1.7'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Resource2Skill turns tutorials into searchable skills that combine code, instructions and examples for tasks
+      from building Blender scenes to mixing audio in REAPER.
+    zh: Resource2Skill 把教程里的代码、步骤和示例整理成可检索的技能，用于搭建 Blender 场景、在 REAPER 中混音等任务。
+    ja: Resource2Skill はチュートリアルからコードや手順、作例を抽出し、Blender のシーン制作や REAPER のミックスで検索して使えるようにする。
+  verification:
+    en: Section 4 and Appendix A · The agent applies selected skills through MCP across seven authoring domains · An
+      independent judge listens to the exported REAPER mix. No audio critique is shown returning to the authoring agent.
+    zh: 第 4 节及附录 A · Agent 通过 MCP 在七类创作任务中执行所选技能 · 独立评审模型听取 REAPER 导出的混音，未见听评意见回传创作 Agent。
+  sources:
+  - https://arxiv.org/abs/2606.29538
+  see_also:
+  - '2.7'
+- id: '2609.16057'
+  title: 'OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning'
+  url: https://arxiv.org/abs/2609.16057
+  date: '2026.09'
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: OmniHarness compiles programs into ComfyUI workflows, repairs steps that fail visual checks and saves verified
+      workflows for reuse on new tasks.
+    zh: OmniHarness 把程序编译成 ComfyUI 工作流，根据画面检查结果修复出错的步骤，再把验证过的流程留给新任务复用。
+    ja: OmniHarness はプログラムを ComfyUI のワークフローに変換し、画像の検査で問題が見つかった工程を修正して、検証済みの手順を別の課題に再利用する。
+  verification:
+    en: Algorithm 1 and Tables 25–28 · ComfyUI executes the compiled graph · Verifiers inspect intermediate and final
+      images or videos · The repair agent rewrites the failed step while preserving unrelated graph logic.
+    zh: 算法 1 和表 25 至 28 · ComfyUI 执行编译后的节点图 · 验证器检查中间与最终图像或视频 · 修复 Agent 据此重写失败步骤，保留无关节点的逻辑。
+  sources:
+  - https://arxiv.org/abs/2609.16057
+  - https://omniharness.github.io/
+  - https://github.com/OmniHarness/OmniHarness
+- id: '2611.24941'
+  title: 'UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation'
+  url: https://arxiv.org/abs/2611.24941
+  date: '2026.11'
+  section: '2.3'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: UltraTex uses a reference image and a mesh to generate albedo, metallic and roughness maps for physically based
+      rendering.
+    zh: UltraTex 根据一张参考图和三维网格生成用于物理渲染的反照率、金属度和粗糙度贴图。
+    ja: UltraTex は参照画像とメッシュから、物理ベースレンダリングに使うアルベド、メタリック、ラフネスの各マップを生成する。
+  verification:
+    en: Figure 2 · A first stage predicts albedo and shading normals · The next stage uses material cues to estimate
+      metallic and roughness maps. The paper documents the method, without a verified public checkpoint.
+    zh: 图 2 · 先预测反照率和着色法线，再利用材质信息估计金属度与粗糙度 · 论文说明了方法，未核实公开权重。
+  sources:
+  - https://arxiv.org/abs/2611.24941
+- id: '2607.01709'
+  title: 'COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows'
+  url: https://arxiv.org/abs/2607.01709
+  date: '2026.07'
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: ComfyClaw edits a ComfyUI graph in response to visual critiques and turns recurring fixes into reusable image
+      generation skills.
+    zh: ComfyClaw 根据视觉评审指出的问题修改 ComfyUI 节点图，并把反复有效的修复方法整理成可复用的生图技能。
+    ja: ComfyClaw は生成画像の検査結果に応じて ComfyUI のノード構成を修正し、繰り返し役立った修正を画像生成スキルとして蓄える。
+  verification:
+    en: Section 3.3 and Figure 4a · A visual verifier flags incorrect colors · The agent adds LoRAs and regional attention
+      to the graph and renders again until all four lions are purple.
+    zh: 第 3.3 节及图 4a · 视觉验证器指出颜色错误 · Agent 在节点图中加入 LoRA 和区域注意力并重新渲染，使四只狮子都呈现紫色。
+  sources:
+  - https://arxiv.org/abs/2607.01709
+  - https://github.com/Moms-Organic-Agent-Lab/comfyclaw

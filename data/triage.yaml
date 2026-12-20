@@ -509,6 +509,16 @@ runs:
     release. Queued 80 additional candidates. Native-RUA and PEAR-Go may inform the Stage 3 guides. Coverage remains
     partial. The latest visible announcements were dated December 18. December 19 HF was unavailable, some earlier daily
     responses were empty and some project details, audio venue pages and author posts remain unverified.
+- date: '2026-12-20'
+  trigger: sweep
+  covered: December 6–20 overlap across cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL, cs.SE, cs.HC, cs.MM, cs.SD and eess.AS.
+    Checked new, cross-listed and revised entries against saved snapshots. The latest available December 18 cs.RO and
+    HF Daily Papers lists matched the 150 and 58 titles previously reviewed. Checked visual code repair, CAD, games,
+    media and audio, model orchestration, PBR materials, robot execution and transfer, benchmark submissions, model
+    trees, open issues, official projects and citations.
+  note: Backfilled four papers and one PBR model resource. The Resource2Skill entry links to programmable audio for
+    its REAPER experiments. Queued 7 leads. Coverage is partial. HF December 19 was empty and the December 20 query
+    failed on recheck. Some official project details, audio venue pages, author posts and earlier backlog remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2227,22 +2237,37 @@ candidates:
   url: https://arxiv.org/abs/2609.17653
   found: '2026-11-19'
   via: cited by newly reviewed 2610.12424v1
-  decision: pending
-  note: Review multimodal feedback, executable skill or harness revisions, and the primary contribution before placement.
+  decision: added
+  note: Cross-task skill revision for GUI operation. The attachment example revises instructions across attempts, without
+    establishing a rendered program repair.
+  decided: '2026-12-20'
+  precedent:
+  - '2610.36077'
+  - '2609.15818'
 - id: '2606.29538'
   title: 'RESOURCE2SKILL: Distilling Executable Agent Skills from Human-Created Multimodal Resources'
   url: https://arxiv.org/abs/2606.29538
   found: '2026-11-19'
   via: cited by newly reviewed 2610.12424v1
-  decision: pending
-  note: Review multimodal feedback, executable skill or harness revisions, and the primary contribution before placement.
+  decision: added
+  note: The main contribution is a cross-domain executable skill library. REAPER is an evaluated backend. The title
+    follows the arXiv v4 abstract record.
+  decided: '2026-12-20'
+  precedent:
+  - '2610.36077'
+  - '2609.15818'
 - id: '2609.16057'
   title: 'OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning'
   url: https://arxiv.org/abs/2609.16057
   found: '2026-11-19'
   via: cited by newly reviewed 2610.12424v1
-  decision: pending
-  note: Review multimodal feedback, executable skill or harness revisions, and the primary contribution before placement.
+  decision: added
+  note: ComfyUI executes the compiled graph. Visual verification drives local program repair within a run, distinct
+    from experience reuse across runs.
+  decided: '2026-12-20'
+  precedent:
+  - '2612.17346'
+  - '2611.32462'
 - id: '2611.23855'
   title: 'RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop'
   url: https://arxiv.org/abs/2611.23855
@@ -2262,9 +2287,13 @@ candidates:
   url: https://arxiv.org/abs/2611.24941
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed.
-    Resolve identity against the existing UltraTex resource before adding; a shared short name is not an alias.
+  decision: added
+  note: The Bao et al. PBR method is distinct from the other UltraTex (2609.23169). Paper-documented capability only.
+    No inference endpoint, release or agent feedback claimed.
+  decided: '2026-12-20'
+  precedent:
+  - res:supra-tex
+  - res:tex-zero
 - id: '2611.24925'
   title: 'Render the Robot, Generate the World: One Video World Model Across Embodiments'
   url: https://arxiv.org/abs/2611.24925
@@ -12089,3 +12118,57 @@ candidates:
   via: Audio mixing tool search
   decision: pending
   note: Check the official implementation, supported inputs and outputs, and aliases.
+- id: '2607.01709'
+  title: 'COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows'
+  url: https://arxiv.org/abs/2607.01709
+  found: '2026-12-20'
+  via: OmniHarness (2609.16057), reference 27
+  decision: added
+  decided: '2026-12-20'
+  precedent:
+  - '2612.17346'
+  - '2611.32462'
+  note: Figure 4 traces visual critique to executable graph edits and a new render. Later skill evolution is a separate
+    contribution.
+- id: '2607.12042'
+  title: 'SymbOmni: Evolving Agentic Omni Models via Symbolic Concept Learning'
+  url: https://arxiv.org/abs/2607.12042
+  found: '2026-12-20'
+  via: OmniHarness [30]
+  decision: pending
+- id: '2605.21605'
+  title: 'GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation'
+  url: https://arxiv.org/abs/2605.21605
+  found: '2026-12-20'
+  via: OmniHarness [6], earlier related work
+  decision: pending
+- id: '2603.12829'
+  title: 'coDrawAgents: A Multi-Agent Dialogue Framework for Compositional Image Generation'
+  url: https://arxiv.org/abs/2603.12829
+  found: '2026-12-20'
+  via: OmniHarness [25], earlier related work
+  decision: pending
+- id: '2605.27367'
+  title: 'SpatialBench: Is Your Spatial Foundation Model an All-Round Player?'
+  url: https://arxiv.org/abs/2605.27367
+  found: '2026-12-20'
+  via: Ropedia/SpatialBench release
+  decision: pending
+- id: '2611.41722'
+  title: 'Stable3R: Streaming 3D Reconstruction with Stable Geometric References'
+  url: https://arxiv.org/abs/2611.41722
+  found: '2026-12-20'
+  via: SpatialBench submissions
+  decision: pending
+- id: web:ropedia-ehle
+  title: Ego Hands' Last Exam (EHLE)
+  url: https://github.com/Ropedia/EHLE
+  found: '2026-12-20'
+  via: Ropedia official benchmark release
+  decision: pending
+- id: web:osworld-2-2-tasks
+  title: OSWorld 2.2 Tasks
+  url: https://huggingface.co/datasets/xlangai/osworld_v2_2_tasks_gated
+  found: '2026-12-20'
+  via: xlangai official dataset listing, check version relationship and access
+  decision: pending

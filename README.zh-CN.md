@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-948-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-957-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -52,23 +52,23 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (15)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (50)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (42)
-  - [1.5 3D 与 CAD](#s1-5) (109)
-  - [1.6 游戏与可执行游戏世界](#s1-6) (49)
+  - [1.5 3D 与 CAD](#s1-5) (110)
+  - [1.6 游戏与可执行游戏世界](#s1-6) (51)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (19)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (13)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (20)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (16)
-  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (22)
+  - [2.4 生成式世界模型 × 可交互环境](#s2-4) (25)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
   - [2.6 动作模型 × 机器人操作](#s2-6) (47)
-  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (30)
+  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (32)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
   - [3.1 具身框架（Harness）](#s3-1) (135)
   - [3.2 仿真器构建](#s3-2) (73)
   - [3.3 仿真器质量评估](#s3-3) (33)
   - [3.4 数据](#s3-4) (18)
-  - [3.5 训练与能力提升](#s3-5) (114)
+  - [3.5 训练与能力提升](#s3-5) (115)
   - [3.6 物理应用与实验](#s3-6) (55)
     - [科学实验（AI4Science）](#s3-6-experiments) (28)
   - [3.7 效率与实时执行](#s3-7) (13)
@@ -1000,6 +1000,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[代码]](https://github.com/Jiacheng8/CEVR)
   > 编码 Agent 结合相机预览、物体可见性报告和视觉评审意见重写 Blender 场景，让渲染图更接近真实照片。
 
+<!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[项目页]](https://logic-al-al.github.io/LightHarness/)
+  > LightHarness 对照 Blender 渲染结果、几何和明暗线索修改场景代码，推断镜头外的光源。
+
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[项目页]](https://sensetime-fvg.github.io/BlenderFORGE/)
@@ -1557,6 +1562,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
   > 生成可执行游戏及经验证的脚本示范，用于训练视觉语言动作游戏策略。<br>
   > 🖥️ **仿真** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.24154", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24154"></a>`2026.11` **[Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](https://arxiv.org/abs/2611.24154)** [[项目页]](https://game2player.github.io/) [[代码]](https://github.com/game2player/Game2Player) [[模型]](https://huggingface.co/game2player/Game2Player-4B) [[模型]](https://huggingface.co/game2player/Game2Player-9B)
+  > Game2Player 把网页游戏改造成训练环境，根据玩家报告回看录像和状态轨迹，修复游戏代码与任务判定。
+
 <!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[代码]](https://github.com/AetherLabsAI/GameAnything) [[代码]](https://github.com/AetherLabsAI/GameAnything-Bench) [[Demo]](https://huggingface.co/spaces/GameAnything/GameAnything)
@@ -1566,6 +1576,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[项目页]](https://showlab.github.io/Play2Evolve/) [[代码]](https://github.com/showlab/Play2Evolve)
   > 让 Agent 实际试玩，通过成对比较反馈修复游戏代码与素材，再扩展玩法。
+
+<!-- mmac-record: {"id": "2611.24590", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24590"></a>`2026.11` **[Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code](https://arxiv.org/abs/2611.24590)** [[代码]](https://github.com/TabibitoQZP/SIGame)
+  > SIGame 让程序实时操控游戏，局间再由模型检查截图和按键时序，改写下一局的策略。
 
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2241,10 +2256,25 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[项目页]](https://primebottech.github.io/PrimeSim-website) [[代码]](https://github.com/PrimebotTech/PrimeSim) [[模型]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > 将动作条件多视角视频模型用作闭环策略仿真器，检验策略排序及短预算强化学习收益能否迁回 LIBERO 物理仿真器。
 
+<!-- mmac-record: {"id": "2611.24925", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24925"></a>`2026.11` **[Render the Robot, Generate the World: One Video World Model Across Embodiments](https://arxiv.org/abs/2611.24925)** [[项目页]](https://doppelwm.github.io/) [[代码]](https://github.com/DoppelWM/Doppel)
+  > Doppel 将动作数值和相机视角下的预期身体运动渲染图结合起来，预测不同机器人或人运动时物体如何响应。
+
+<!-- mmac-record: {"id": "2611.24408", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24408"></a>`2026.11` **[StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model](https://arxiv.org/abs/2611.24408)** [[代码]](https://github.com/chuangwang123/strideworld) [[数据集]](https://huggingface.co/datasets/strideworld-release/strideworld)
+  > StrideWorld 检查生成场景是否随镜头移动而变形，并检验组合指令的终点能否由单步位移预测。
+
 <!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[项目页]](https://flip-test.github.io/)
   > 用跨越物理临界条件的对照图像，检验视频世界模型是否随初始状态变化预测不同结果。
+
+<!-- mmac-record: {"id": "2611.24869", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24869"></a>`2026.11` **[WorldRuler: Interactive World Modeling under Configurable Rules](https://arxiv.org/abs/2611.24869)** [[项目页]](https://alaya-lab.github.io/WorldRuler)
+  > WorldRuler 用三维图记录用户设定的规则，检查生成画面是否呈现了应有的变化，再在后续视频中纠偏。
 
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
@@ -2689,6 +2719,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
   > 据创作者 Alex Getman 介绍，Astra 编写了语音合成器，让童话里的三个角色各有自己的声音。
 
+<!-- mmac-record: {"id": "2612.07092", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-07092"></a>`2026.12` **[Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer](https://arxiv.org/abs/2612.07092)**
+  > 从参考录音推断多套效果器链，逐一处理原音，再由冻结的编码器选出最接近参考效果的版本。
+
 <!-- mmac-record: {"id": "2610.10774", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-10774"></a>`2026.10` **[AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text](https://arxiv.org/abs/2610.10774)** [[项目页]](https://auto-synth.github.io/) [[代码]](https://github.com/DDSynth-RL/AutoSynth)
@@ -2792,6 +2827,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-2606-22708"></a>`2026.06` **[Libretto: Giving LLM Agents a Sense of Musical Structure](https://arxiv.org/abs/2606.22708)** [[项目页]](https://libretto.site/) [[代码]](https://github.com/Xyc-arch/Libretto)
   > 让 Agent 逐小节写谱，再根据节奏、和声与曲式的统计特征修改乐谱。
+
+<!-- mmac-record: {"id": "2512.01559", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2512-01559"></a>`2025.12` **[LLM2Fx-Tools: Tool Calling For Music Post-Production](https://arxiv.org/abs/2512.01559)** [[项目页]](https://seungheondoh.github.io/llm2fx-tools-demo/)
+  > LLM2Fx-Tools 从参考录音推断效果器的顺序和参数，再按这套设置处理另一条音轨。
 
 <!-- mmac-record: {"id": "2310.11954", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
@@ -4520,6 +4560,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-01225"></a>`2026.12` **[SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)**
   > 用经验证的阶段交接，从已完成的状态续跑和重规划机器人代码策略。<br>
   > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Cobot Magic
+
+<!-- mmac-record: {"id": "2612.29497", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29497"></a>`2026.12` **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)** [[项目页]](https://jaraxxus-me.github.io/EdgeRunner/)
+  > EdgeRunner 先试跑机器人技能程序，再用强化学习补上程序无法完成的环节。<br>
+  > 🖥️ **仿真** Isaac Lab + MuJoCo（UR、Unitree G1） · 🦾 **真机** Unitree G1
 
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

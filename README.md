@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-948-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-957-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,23 +52,23 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (15)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (42)
-  - [1.5 3D and CAD](#s1-5) (109)
-  - [1.6 Games and executable game worlds](#s1-6) (49)
+  - [1.5 3D and CAD](#s1-5) (110)
+  - [1.6 Games and executable game worlds](#s1-6) (51)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (13)
   - [2.2 Video generation models × video creation and editing](#s2-2) (20)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
-  - [2.4 Generative world models × interactive environments](#s2-4) (22)
+  - [2.4 Generative world models × interactive environments](#s2-4) (25)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
   - [2.6 Action models × robot manipulation](#s2-6) (47)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (30)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (32)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
   - [3.1 Embodied harnesses](#s3-1) (135)
   - [3.2 Simulator construction](#s3-2) (73)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (18)
-  - [3.5 Training and capability improvement](#s3-5) (114)
+  - [3.5 Training and capability improvement](#s3-5) (115)
   - [3.6 Physical applications and experiments](#s3-6) (55)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
   - [3.7 Efficiency and real-time execution](#s3-7) (13)
@@ -1000,6 +1000,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[Code]](https://github.com/Jiacheng8/CEVR)
   > A coding agent rewrites Blender scenes using camera previews, object visibility reports and a visual judge’s suggestions to produce more realistic images.
 
+<!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[Project page]](https://logic-al-al.github.io/LightHarness/)
+  > LightHarness compares Blender renders with geometry and shading cues to revise scene code and infer light sources outside the camera view.
+
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[Project page]](https://sensetime-fvg.github.io/BlenderFORGE/)
@@ -1557,6 +1562,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
   > Generates executable games and validated scripted demonstrations to train a vision-language-action game policy.<br>
   > 🖥️ **Sim** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.24154", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24154"></a>`2026.11` **[Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](https://arxiv.org/abs/2611.24154)** [[Project page]](https://game2player.github.io/) [[Code]](https://github.com/game2player/Game2Player) [[Model]](https://huggingface.co/game2player/Game2Player-4B) [[Model]](https://huggingface.co/game2player/Game2Player-9B)
+  > Game2Player turns web games into training environments and uses player reports, replay video and state traces to repair game code and task checks.
+
 <!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[Code]](https://github.com/AetherLabsAI/GameAnything) [[Code]](https://github.com/AetherLabsAI/GameAnything-Bench) [[Demo]](https://huggingface.co/spaces/GameAnything/GameAnything)
@@ -1566,6 +1576,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[Project page]](https://showlab.github.io/Play2Evolve/) [[Code]](https://github.com/showlab/Play2Evolve)
   > Uses agent playtests and pairwise judgements to repair game code and assets, then evolve the gameplay.
+
+<!-- mmac-record: {"id": "2611.24590", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24590"></a>`2026.11` **[Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code](https://arxiv.org/abs/2611.24590)** [[Code]](https://github.com/TabibitoQZP/SIGame)
+  > SIGame tests game-playing programs, inspects screenshots and input timing between attempts, and rewrites the policy that acts during live play.
 
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2241,10 +2256,25 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[Project page]](https://primebottech.github.io/PrimeSim-website) [[Code]](https://github.com/PrimebotTech/PrimeSim) [[Model]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > Uses an action-conditioned multiview video model as a closed-loop policy simulator and tests whether policy rankings and short-budget RL gains transfer back to the LIBERO physics simulator.
 
+<!-- mmac-record: {"id": "2611.24925", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24925"></a>`2026.11` **[Render the Robot, Generate the World: One Video World Model Across Embodiments](https://arxiv.org/abs/2611.24925)** [[Project page]](https://doppelwm.github.io/) [[Code]](https://github.com/DoppelWM/Doppel)
+  > Doppel combines numerical actions with camera-aligned renders of planned body motion to predict how objects move across robot and human embodiments.
+
+<!-- mmac-record: {"id": "2611.24408", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24408"></a>`2026.11` **[StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model](https://arxiv.org/abs/2611.24408)** [[Code]](https://github.com/chuangwang123/strideworld) [[Dataset]](https://huggingface.co/datasets/strideworld-release/strideworld)
+  > StrideWorld checks whether generated scenes stay rigid and whether combining camera commands moves the viewer as far as individual steps predict.
+
 <!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[Project page]](https://flip-test.github.io/)
   > Tests whether video world models predict different futures when physical initial conditions cross a decisive boundary.
+
+<!-- mmac-record: {"id": "2611.24869", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24869"></a>`2026.11` **[WorldRuler: Interactive World Modeling under Configurable Rules](https://arxiv.org/abs/2611.24869)** [[Project page]](https://alaya-lab.github.io/WorldRuler)
+  > WorldRuler tracks user-defined rules in a 3D graph and checks generated frames for missed effects that later video segments need to correct.
 
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
@@ -2689,6 +2719,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 - <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
   > Alex Getman reports that Astra wrote a speech synthesizer and gave each of the three characters a distinct voice.
 
+<!-- mmac-record: {"id": "2612.07092", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-07092"></a>`2026.12` **[Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer](https://arxiv.org/abs/2612.07092)**
+  > Predicts several executable effects chains, renders each on the source recording and uses a frozen encoder to select the closest match to the reference.
+
 <!-- mmac-record: {"id": "2610.10774", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-10774"></a>`2026.10` **[AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text](https://arxiv.org/abs/2610.10774)** [[Project page]](https://auto-synth.github.io/) [[Code]](https://github.com/DDSynth-RL/AutoSynth)
@@ -2792,6 +2827,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-2606-22708"></a>`2026.06` **[Libretto: Giving LLM Agents a Sense of Musical Structure](https://arxiv.org/abs/2606.22708)** [[Project page]](https://libretto.site/) [[Code]](https://github.com/Xyc-arch/Libretto)
   > Gives agents a bar-by-bar notation and measures rhythm, harmony and form to guide revisions to the score.
+
+<!-- mmac-record: {"id": "2512.01559", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2512-01559"></a>`2025.12` **[LLM2Fx-Tools: Tool Calling For Music Post-Production](https://arxiv.org/abs/2512.01559)** [[Project page]](https://seungheondoh.github.io/llm2fx-tools-demo/)
+  > LLM2Fx-Tools infers the order and settings of audio effects from a reference recording and applies the resulting tool calls to another track.
 
 <!-- mmac-record: {"id": "2310.11954", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
@@ -4520,6 +4560,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-01225"></a>`2026.12` **[SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)**
   > Uses verified stage handoffs to replan robot code policies from partial progress.<br>
   > 🖥️ **Sim** Isaac Sim · 🦾 **Real** Cobot Magic
+
+<!-- mmac-record: {"id": "2612.29497", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29497"></a>`2026.12` **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)** [[Project page]](https://jaraxxus-me.github.io/EdgeRunner/)
+  > EdgeRunner trains policies for gaps that programmed robot skills cannot bridge.<br>
+  > 🖥️ **Sim** Isaac Lab + MuJoCo (UR, Unitree G1) · 🦾 **Real** Unitree G1
 
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

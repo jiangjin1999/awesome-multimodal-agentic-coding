@@ -22174,3 +22174,197 @@
   sources:
   - https://arxiv.org/abs/2607.01709
   - https://github.com/Moms-Organic-Agent-Lab/comfyclaw
+- id: '2611.24925'
+  title: 'Render the Robot, Generate the World: One Video World Model Across Embodiments'
+  url: https://arxiv.org/abs/2611.24925
+  date: '2026.11'
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Doppel combines numerical actions with camera-aligned renders of planned body motion to predict how objects
+      move across robot and human embodiments.
+    zh: Doppel 将动作数值和相机视角下的预期身体运动渲染图结合起来，预测不同机器人或人运动时物体如何响应。
+    ja: Doppel は動作の数値とカメラ視点で描いた身体の動きを組み合わせ、ロボットや人の動作に応じた物体の変化を予測する。
+  verification:
+    en: Section 4 and Figure 8 · The model conditions on rendered motion and actions · Chained predictions start from
+      a real frame and then reuse predicted frames, without further physical observations.
+    zh: 第 4 节及图 8 · 以动作和运动渲染图为条件 · 长序列预测从真实首帧开始，随后使用模型自己的预测帧，未持续获取真实观测。
+  sources:
+  - https://arxiv.org/abs/2611.24925
+  - https://doppelwm.github.io/
+  - https://github.com/DoppelWM/Doppel
+- id: '2611.24869'
+  title: 'WorldRuler: Interactive World Modeling under Configurable Rules'
+  url: https://arxiv.org/abs/2611.24869
+  date: '2026.11'
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: WorldRuler tracks user-defined rules in a 3D graph and checks generated frames for missed effects that later
+      video segments need to correct.
+    zh: WorldRuler 用三维图记录用户设定的规则，检查生成画面是否呈现了应有的变化，再在后续视频中纠偏。
+    ja: WorldRuler はユーザーが定めた規則を 3D グラフで管理し、生成映像に反映されなかった変化を後続の映像で補う。
+  verification:
+    en: Section 3 and Figure 2 · The executor applies user rules · Perception checks object states in generated frames
+      · Accepted discrepancies condition future windows without changing earlier frames.
+    zh: 第 3 节及图 2 · 执行器应用用户规则 · 感知模块检查生成帧中的对象状态 · 经确认的偏差影响后续生成窗口，已输出的视频保持不变。
+  sources:
+  - https://arxiv.org/abs/2611.24869
+  - https://alaya-lab.github.io/WorldRuler
+- id: '2611.24590'
+  title: 'Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code'
+  url: https://arxiv.org/abs/2611.24590
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: SIGame tests game-playing programs, inspects screenshots and input timing between attempts, and rewrites the
+      policy that acts during live play.
+    zh: SIGame 让程序实时操控游戏，局间再由模型检查截图和按键时序，改写下一局的策略。
+    ja: SIGame はゲーム操作をプログラムに任せ、試行の合間にモデルが画面と入力時刻を確認して次のプレイ方策を書き直す。
+  verification:
+    en: Section 3.1 and Table 6 · The code developer reviews screenshots, inputs and errors without private evaluator
+      scores · Revised policies reach 47.80% mean progress versus 30.90% for RTC-2B on 170 GameWorld tasks.
+    zh: 第 3.1 节及表 6 · 开发模型读取截图、输入记录和报错，看不到评测器的内部得分 · 在 170 项 GameWorld 任务上，代码策略平均进度为 47.80%，RTC-2B 为 30.90%。
+  sources:
+  - https://arxiv.org/abs/2611.24590
+  - https://github.com/TabibitoQZP/SIGame
+- id: '2611.24565'
+  title: 'Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning'
+  url: https://arxiv.org/abs/2611.24565
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: LightHarness compares Blender renders with geometry and shading cues to revise scene code and infer light sources
+      outside the camera view.
+    zh: LightHarness 对照 Blender 渲染结果、几何和明暗线索修改场景代码，推断镜头外的光源。
+    ja: LightHarness は Blender の描画結果を形状や陰影の手がかりと照合し、画角外の光源を推定しながらシーンのコードを修正する。
+  verification:
+    en: Section 3 and Figures 3 and 5 · Blender executes candidate scene programs · The verifier compares depth, albedo
+      and shadows · Stored diagnoses guide changes to the next program and lighting hypotheses.
+    zh: 第 3 节及图 3、5 · Blender 执行场景程序 · 验证器对照深度、反照率与阴影 · 保存的诊断结果指导下一轮调整场景代码和光源假设。
+  sources:
+  - https://arxiv.org/abs/2611.24565
+  - https://logic-al-al.github.io/LightHarness/
+- id: '2611.24408'
+  title: 'StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model'
+  url: https://arxiv.org/abs/2611.24408
+  date: '2026.11'
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: StrideWorld checks whether generated scenes stay rigid and whether combining camera commands moves the viewer
+      as far as individual steps predict.
+    zh: StrideWorld 检查生成场景是否随镜头移动而变形，并检验组合指令的终点能否由单步位移预测。
+    ja: StrideWorld はカメラ移動で生成シーンがゆがまないか、複数の操作を組み合わせた到達点が一歩ずつの移動量から予測できるかを調べる。
+  verification:
+    en: Figure 1 and Section 4 · The evaluator estimates camera motion using fixed anchors and tests held-out points
+      and composed routes · The measurements are independent of generation.
+    zh: 图 1 及第 4 节 · 评测器用固定锚点估计相机运动，用留出的点和组合路线检验几何与动作一致性 · 检查由独立评测器完成。
+  sources:
+  - https://arxiv.org/abs/2611.24408
+  - https://github.com/chuangwang123/strideworld
+  - https://huggingface.co/datasets/strideworld-release/strideworld
+- id: '2611.24154'
+  title: 'Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development'
+  url: https://arxiv.org/abs/2611.24154
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: Game2Player turns web games into training environments and uses player reports, replay video and state traces
+      to repair game code and task checks.
+    zh: Game2Player 把网页游戏改造成训练环境，根据玩家报告回看录像和状态轨迹，修复游戏代码与任务判定。
+    ja: Game2Player はウェブゲームを訓練環境に変え、プレイヤーの報告を映像と状態履歴で検証してゲームのコードや達成判定を修正する。
+  verification:
+    en: Section 3.2 and Figure 2 · Players test the instrumented game · The builder checks defect reports against episode
+      video and state traces, repairs confirmed faults and sends the game back for another test.
+    zh: 第 3.2 节及图 2 · 玩家测试接入状态探针的游戏 · 构建者对照录像与状态轨迹核实报告，修复确认的缺陷，再交给玩家复测。
+  sources:
+  - https://arxiv.org/abs/2611.24154
+  - https://game2player.github.io/
+  - https://github.com/game2player/Game2Player
+  - https://huggingface.co/game2player/Game2Player-4B
+  - https://huggingface.co/game2player/Game2Player-9B
+- id: '2612.29497'
+  title: Targeted Reinforcement Learning via Agentic Programmatic Exploration
+  url: https://arxiv.org/abs/2612.29497
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  type: paper
+  scope: core
+  tldr:
+    en: EdgeRunner trains policies for gaps that programmed robot skills cannot bridge.
+    zh: EdgeRunner 先试跑机器人技能程序，再用强化学习补上程序无法完成的环节。
+    ja: EdgeRunner はロボットの技能をプログラムで試し、解けずに残った部分だけを強化学習で補う。
+  verification:
+    en: Sections III–IV · The agent tests skills in Isaac Lab and uses resulting states and failed transitions to revise
+      programs and select RL subtasks · Section V and Table IV · MuJoCo transfer and ten Unitree G1 trials with OptiTrack,
+      averaging 0.90 with partial credit versus 0.80 for manual decomposition. The deployed planner is frozen.
+    zh: 第 III 至 IV 节 · Agent 在 Isaac Lab 试跑技能，根据状态变化和失败记录修改程序、选择强化学习子任务 · 第 V 节与表 IV · 在 MuJoCo 测试迁移，另有十轮使用 OptiTrack
+      的 Unitree G1 实机测试，含部分得分的均分为 0.90，人工拆分为 0.80。部署时规划程序已冻结。
+  sources:
+  - https://arxiv.org/abs/2612.29497
+  - https://jaraxxus-me.github.io/EdgeRunner/
+  setup:
+    engines:
+    - Isaac Lab
+    - MuJoCo
+    sim_robots:
+    - UR
+    - Unitree G1
+    real_robots:
+    - Unitree G1
+- id: '2612.07092'
+  title: Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer
+  url: https://arxiv.org/abs/2612.07092
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Predicts several executable effects chains, renders each on the source recording and uses a frozen encoder to
+      select the closest match to the reference.
+    zh: 从参考录音推断多套效果器链，逐一处理原音，再由冻结的编码器选出最接近参考效果的版本。
+    ja: 手本の録音から複数のエフェクトチェーンを推定し、原音に適用した結果を学習済みの固定エンコーダで比べ、最も近いものを選ぶ。
+  verification:
+    en: Sections 2.3 and 3 · Rendered candidates are ranked against the reference · Section 4.2 · With hidden topology,
+      RelFx Head@512 recovers the exact effects and order in 14.0% of cases.
+    zh: 第 2.3、3 节 · 对候选链的渲染结果排序 · 第 4.2 节 · 在隐藏链结构时，RelFx Head@512 精确还原效果器种类及次序的比例为 14.0%。
+  sources:
+  - https://arxiv.org/abs/2612.07092
+- id: '2512.01559'
+  title: 'LLM2Fx-Tools: Tool Calling For Music Post-Production'
+  url: https://arxiv.org/abs/2512.01559
+  date: '2025.12'
+  section: '2.7'
+  sub: music-production
+  type: paper
+  scope: adjacent
+  tldr:
+    en: LLM2Fx-Tools infers the order and settings of audio effects from a reference recording and applies the resulting
+      tool calls to another track.
+    zh: LLM2Fx-Tools 从参考录音推断效果器的顺序和参数，再按这套设置处理另一条音轨。
+    ja: LLM2Fx-Tools は手本の録音からエフェクトの順序と設定を推定し、同じ処理を別のトラックに適用する。
+  verification:
+    en: Figure 1 and Sections 3.1, 4.2 and 6 · Structured calls control Pedalboard and custom processors · Transfer
+      tests use single-instrument sources and do not establish iterative remixing.
+    zh: 图 1 与第 3.1、4.2、6 节 · 结构化调用控制 Pedalboard 和自定义效果器 · 迁移实验只覆盖单乐器音轨，未展示根据试听结果反复修改混音。
+  sources:
+  - https://arxiv.org/abs/2512.01559
+  - https://seungheondoh.github.io/llm2fx-tools-demo/

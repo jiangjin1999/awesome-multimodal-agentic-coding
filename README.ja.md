@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-948-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-957-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,23 +55,23 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
-  - [1.5 3D と CAD](#s1-5) (109)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (49)
+  - [1.5 3D と CAD](#s1-5) (110)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (51)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (13)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (16)
-  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (22)
+  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (25)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
   - [2.6 行動モデル × ロボット操作](#s2-6) (47)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (30)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (32)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
   - [3.1 身体性ハーネス](#s3-1) (135)
   - [3.2 シミュレータ構築](#s3-2) (73)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (18)
-  - [3.5 学習と能力向上](#s3-5) (114)
+  - [3.5 学習と能力向上](#s3-5) (115)
   - [3.6 物理応用と実験](#s3-6) (55)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
   - [3.7 効率とリアルタイム実行](#s3-7) (13)
@@ -1003,6 +1003,11 @@
 - <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[コード]](https://github.com/Jiacheng8/CEVR)
   > コーディングエージェントがカメラのプレビュー、物体の可視性レポート、視覚モデルの助言をもとに Blender のシーンを書き直し、写真らしい画像に近づける。
 
+<!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[プロジェクトページ]](https://logic-al-al.github.io/LightHarness/)
+  > LightHarness は Blender の描画結果を形状や陰影の手がかりと照合し、画角外の光源を推定しながらシーンのコードを修正する。
+
 <!-- mmac-record: {"id": "2611.10768", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-10768"></a>`2026.11` **[BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768)** [[プロジェクトページ]](https://sensetime-fvg.github.io/BlenderFORGE/)
@@ -1560,6 +1565,11 @@
   > 実行可能なゲームと検証済みのスクリプトによる実演を生成し、視覚言語行動モデルのゲーム方策を訓練する。<br>
   > 🖥️ **シミュレーション** Minecraft + Roblox
 
+<!-- mmac-record: {"id": "2611.24154", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24154"></a>`2026.11` **[Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](https://arxiv.org/abs/2611.24154)** [[プロジェクトページ]](https://game2player.github.io/) [[コード]](https://github.com/game2player/Game2Player) [[モデル]](https://huggingface.co/game2player/Game2Player-4B) [[モデル]](https://huggingface.co/game2player/Game2Player-9B)
+  > Game2Player はウェブゲームを訓練環境に変え、プレイヤーの報告を映像と状態履歴で検証してゲームのコードや達成判定を修正する。
+
 <!-- mmac-record: {"id": "2611.29238", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[コード]](https://github.com/AetherLabsAI/GameAnything) [[コード]](https://github.com/AetherLabsAI/GameAnything-Bench) [[デモ]](https://huggingface.co/spaces/GameAnything/GameAnything)
@@ -1569,6 +1579,11 @@
 
 - <a id="paper-2611-33457"></a>`2026.11` **[Playfulness as Feedback for Agentic Game Development](https://arxiv.org/abs/2611.33457)** [[プロジェクトページ]](https://showlab.github.io/Play2Evolve/) [[コード]](https://github.com/showlab/Play2Evolve)
   > エージェントによる試遊と候補の比較でゲームのコードや素材を修正し、遊び方を発展させる。
+
+<!-- mmac-record: {"id": "2611.24590", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-24590"></a>`2026.11` **[Think Offline, Act in Real Time: Self-Improving Visual Game Agents through Code](https://arxiv.org/abs/2611.24590)** [[コード]](https://github.com/TabibitoQZP/SIGame)
+  > SIGame はゲーム操作をプログラムに任せ、試行の合間にモデルが画面と入力時刻を確認して次のプレイ方策を書き直す。
 
 <!-- mmac-record: {"id": "2610.12374", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2244,10 +2259,25 @@
 - <a id="paper-2611-04870"></a>`2026.11` **[PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](https://arxiv.org/abs/2611.04870)** [[プロジェクトページ]](https://primebottech.github.io/PrimeSim-website) [[コード]](https://github.com/PrimebotTech/PrimeSim) [[モデル]](https://huggingface.co/qiyuan-robot/PrimeSim)
   > 行動条件付き多視点動画モデルを閉ループの方策シミュレータに使い、方策の順位と短い予算での強化学習の利得が LIBERO の物理シミュレータへ移るかを検査する。
 
+<!-- mmac-record: {"id": "2611.24925", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24925"></a>`2026.11` **[Render the Robot, Generate the World: One Video World Model Across Embodiments](https://arxiv.org/abs/2611.24925)** [[プロジェクトページ]](https://doppelwm.github.io/) [[コード]](https://github.com/DoppelWM/Doppel)
+  > Doppel は動作の数値とカメラ視点で描いた身体の動きを組み合わせ、ロボットや人の動作に応じた物体の変化を予測する。
+
+<!-- mmac-record: {"id": "2611.24408", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24408"></a>`2026.11` **[StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model](https://arxiv.org/abs/2611.24408)** [[コード]](https://github.com/chuangwang123/strideworld) [[データセット]](https://huggingface.co/datasets/strideworld-release/strideworld)
+  > StrideWorld はカメラ移動で生成シーンがゆがまないか、複数の操作を組み合わせた到達点が一歩ずつの移動量から予測できるかを調べる。
+
 <!-- mmac-record: {"id": "2611.19822", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-19822"></a>`2026.11` **[The Flip Test: Video World Models Fail to Learn the World State](https://arxiv.org/abs/2611.19822)** [[プロジェクトページ]](https://flip-test.github.io/)
   > 物理的な境界の前後にある初期画像を比べ、動画世界モデルの予測がそれに応じて変わるかを検証する。
+
+<!-- mmac-record: {"id": "2611.24869", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24869"></a>`2026.11` **[WorldRuler: Interactive World Modeling under Configurable Rules](https://arxiv.org/abs/2611.24869)** [[プロジェクトページ]](https://alaya-lab.github.io/WorldRuler)
+  > WorldRuler はユーザーが定めた規則を 3D グラフで管理し、生成映像に反映されなかった変化を後続の映像で補う。
 
 <!-- mmac-record: {"id": "2610.01215", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
@@ -2692,6 +2722,11 @@
 - <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
   > 作者の Alex Getman によると、Astra は音声合成器を実装し、童話の登場人物三人の声を作り分けた。
 
+<!-- mmac-record: {"id": "2612.07092", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-07092"></a>`2026.12` **[Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer](https://arxiv.org/abs/2612.07092)**
+  > 手本の録音から複数のエフェクトチェーンを推定し、原音に適用した結果を学習済みの固定エンコーダで比べ、最も近いものを選ぶ。
+
 <!-- mmac-record: {"id": "2610.10774", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2610-10774"></a>`2026.10` **[AutoSynth: Learning to Generate Editable Synthesizer Programs from Audio and Text](https://arxiv.org/abs/2610.10774)** [[プロジェクトページ]](https://auto-synth.github.io/) [[コード]](https://github.com/DDSynth-RL/AutoSynth)
@@ -2795,6 +2830,11 @@
 
 - <a id="paper-2606-22708"></a>`2026.06` **[Libretto: Giving LLM Agents a Sense of Musical Structure](https://arxiv.org/abs/2606.22708)** [[プロジェクトページ]](https://libretto.site/) [[コード]](https://github.com/Xyc-arch/Libretto)
   > 小節単位の記法で曲を書き、リズム、和声、形式の分析を手掛かりに楽譜を推敲する。
+
+<!-- mmac-record: {"id": "2512.01559", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2512-01559"></a>`2025.12` **[LLM2Fx-Tools: Tool Calling For Music Post-Production](https://arxiv.org/abs/2512.01559)** [[プロジェクトページ]](https://seungheondoh.github.io/llm2fx-tools-demo/)
+  > LLM2Fx-Tools は手本の録音からエフェクトの順序と設定を推定し、同じ処理を別のトラックに適用する。
 
 <!-- mmac-record: {"id": "2310.11954", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
@@ -4523,6 +4563,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-01225"></a>`2026.12` **[SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)**
   > 検証済みの工程引き継ぎを使い、進行済みのロボット作業を再開してコード方策を組み直す。<br>
   > 🖥️ **シミュレーション** Isaac Sim · 🦾 **実機** Cobot Magic
+
+<!-- mmac-record: {"id": "2612.29497", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29497"></a>`2026.12` **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)** [[プロジェクトページ]](https://jaraxxus-me.github.io/EdgeRunner/)
+  > EdgeRunner はロボットの技能をプログラムで試し、解けずに残った部分だけを強化学習で補う。<br>
+  > 🖥️ **シミュレーション** Isaac Lab + MuJoCo（UR、Unitree G1） · 🦾 **実機** Unitree G1
 
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

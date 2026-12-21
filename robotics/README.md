@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-488-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-489-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -47,7 +47,7 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 |---|---|
 | **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (135)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (50) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (50) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (13)<br>**[2.6 Action models × robot manipulation](#s2-6)** (47) <sub>⤴ cherry-picked from Stage 2</sub> |
 | **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (73)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
-| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (114)<br>[Program and policy development](#s3-5-program-policy) (31) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (19) |
+| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (115)<br>[Program and policy development](#s3-5-program-policy) (32) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (19) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (55)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (14) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (13) |
 
 🧭 [Simulation engines at a glance](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "488 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "489 works here"
   checkout main
-  commit id: "…" tag: "948 works upstream"
+  commit id: "…" tag: "957 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -1742,6 +1742,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Uses verified stage handoffs to replan robot code policies from partial progress.<br>
   > 🖥️ **Sim** Isaac Sim · 🦾 **Real** Cobot Magic
 
+<!-- mmac-record: {"id": "2612.29497", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29497"></a>`2026.12` **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)** [[Project page]](https://jaraxxus-me.github.io/EdgeRunner/)
+  > EdgeRunner trains policies for gaps that programmed robot skills cannot bridge.<br>
+  > 🖥️ **Sim** Isaac Lab + MuJoCo (UR, Unitree G1) · 🦾 **Real** Unitree G1
+
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[Project page]](https://berkeleyautomation.github.io/flipanything/)
@@ -3129,4 +3135,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-20</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-21</sub></p>

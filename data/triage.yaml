@@ -519,6 +519,17 @@ runs:
   note: Backfilled four papers and one PBR model resource. The Resource2Skill entry links to programmable audio for
     its REAPER experiments. Queued 7 leads. Coverage is partial. HF December 19 was empty and the December 20 query
     failed on recheck. Some official project details, audio venue pages, author posts and earlier backlog remain open.
+- date: '2026-12-21'
+  trigger: sweep
+  covered: November 21–December 21 Monday backfill across cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL, cs.SE, cs.HC, cs.MM,
+    cs.SD and eess.AS. Compared new, revised and cross-listed records with earlier snapshots, including 3,400 cs.RO
+    titles and manual review of three differences. Searched titles and abstracts for GUI repair, game generation, CAD,
+    rendering, model orchestration, PBR, audio effects, robot skills, world models and transfer. Checked HF Daily Papers,
+    open issues, benchmark submissions, official projects and citations.
+  note: Added nine papers including six queue backfills, EdgeRunner and two audio effects studies. Queued 54 leads.
+    EdgeRunner may inform the Stage 3 guides. Coverage partial. Latest arXiv new listings dated December 18. HF December
+    19–20 returned empty lists and December 21 returned HTTP 400. Some project details, author posts, DAFx and earlier
+    backlog remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2299,15 +2310,25 @@ candidates:
   url: https://arxiv.org/abs/2611.24925
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Action-conditioned prediction across embodiments. Reusing predicted frames does not establish real-world feedback
+    or program repair.
+  decided: '2026-12-21'
+  precedent:
+  - '2611.04870'
+  - '2611.22294'
 - id: '2611.24869'
   title: 'WorldRuler: Interactive World Modeling under Configurable Rules'
   url: https://arxiv.org/abs/2611.24869
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Visual feedback updates subsequent video conditioning. User-defined rules are supplied and the evidence does
+    not establish agent-authored program repair.
+  decided: '2026-12-21'
+  precedent:
+  - '2610.26811'
+  - '2610.36371'
 - id: '2611.24681'
   title: 'DrawScore: Evaluating Generated CAD Models against Engineering Drawings'
   url: https://arxiv.org/abs/2611.24681
@@ -2326,29 +2347,49 @@ candidates:
   url: https://arxiv.org/abs/2611.24590
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: The code-as-policy setting supports program repair across executions in one development session. The live program
+    acts on RGB frames.
+  decided: '2026-12-21'
+  precedent:
+  - '2608.14490'
+  - '2611.11136'
 - id: '2611.24565'
   title: 'Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning'
   url: https://arxiv.org/abs/2611.24565
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Light-source hypotheses are revised alongside the scene program using render evidence in one reconstruction
+    session.
+  decided: '2026-12-21'
+  precedent:
+  - '2606.02580'
+  - '2603.12238'
 - id: '2611.24408'
   title: 'StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model'
   url: https://arxiv.org/abs/2611.24408
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Independent evaluation of generated video motion. The title follows the arXiv abstract listing. The manuscript
+    and code page use the plural Models.
+  decided: '2026-12-21'
+  precedent:
+  - '2604.21686'
+  - '2611.19822'
 - id: '2611.24154'
   title: 'Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development'
   url: https://arxiv.org/abs/2611.24154
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: The builder revises the executable environment after replaying multimodal traces. Model releases do not establish
+    a public gameplay dataset.
+  decided: '2026-12-21'
+  precedent:
+  - '2611.11136'
+  - '2610.12374'
 - id: '2611.24073'
   title: '3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser
     Games'
@@ -12171,4 +12212,367 @@ candidates:
   url: https://huggingface.co/datasets/xlangai/osworld_v2_2_tasks_gated
   found: '2026-12-20'
   via: xlangai official dataset listing, check version relationship and access
+  decision: pending
+- id: '2612.29497'
+  title: Targeted Reinforcement Learning via Agentic Programmatic Exploration
+  url: https://arxiv.org/abs/2612.29497
+  found: '2026-12-21'
+  via: December 21 cs.RO OAI metadata, first submitted December 17
+  decision: added
+  decided: '2026-12-21'
+  precedent:
+  - '2606.08610'
+  - '2609.38982'
+  - '2610.23288'
+  note: The learning agent executes programmatic skills. Observed simulator state transitions and failures guide subsequent
+    code proposals and RL allocation. Hardware uses motion capture and does not drive online rewriting.
+- id: '2612.07092'
+  title: Post-hoc FX Registration and Rendered Verification for Audio Effect Transfer
+  url: https://arxiv.org/abs/2612.07092
+  found: '2026-12-21'
+  via: Monday audio effect and rendered verification search
+  decision: added
+  decided: '2026-12-21'
+  precedent:
+  - '2610.03405'
+  - '2608.03032'
+  - '2610.10774'
+  note: The predicted chain is executable. A frozen encoder ranks rendered candidates without an agent editing the program.
+- id: '2512.01559'
+  title: 'LLM2Fx-Tools: Tool Calling For Music Post-Production'
+  url: https://arxiv.org/abs/2512.01559
+  found: '2026-12-21'
+  via: Cited by 2612.07092, reference 4
+  decision: added
+  decided: '2026-12-21'
+  precedent:
+  - '2607.19605'
+  - '2610.29093'
+  note: The model composes executable effect calls, with no demonstrated revision from the resulting audio.
+- id: '2609.30187'
+  title: 'Ego-Exo4D Human Meshes Dataset: 4D Human Motion Reconstruction for Ego-Exo Captures'
+  url: https://arxiv.org/abs/2609.30187
+  found: '2026-12-21'
+  via: Cited by 2611.24925
+  decision: pending
+- id: '2606.04463'
+  title: 'OSCAR: Omni-Embodiment Action-Conditioned World Model for Robotics'
+  url: https://arxiv.org/abs/2606.04463
+  found: '2026-12-21'
+  via: Cited by 2611.24925
+  decision: pending
+- id: '2609.01560'
+  title: 'H3-World: Turning Language Understanding into World Control'
+  url: https://arxiv.org/abs/2609.01560
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.28630'
+  title: 'SolarRenderer: Few-Step Generative Reference Rendering'
+  url: https://arxiv.org/abs/2610.28630
+  found: '2026-12-21'
+  via: Cited by 2611.24869
+  decision: pending
+- id: '2609.14462'
+  title: 'AlayaVista: Streaming World Modeling from Panoramic States to Perspective Video'
+  url: https://arxiv.org/abs/2609.14462
+  found: '2026-12-21'
+  via: Cited by 2611.24869
+  decision: pending
+- id: '2608.13492'
+  title: 'AlayaWorld: Interactive Long-Horizon World Modeling - Full Technical Report (v1.1)'
+  url: https://arxiv.org/abs/2608.13492
+  found: '2026-12-21'
+  via: Cited by 2611.24869
+  decision: pending
+- id: '2608.13546'
+  title: 'Alaya-EVOKE: From Linear-Scaling Supervision to Endless World'
+  url: https://arxiv.org/abs/2608.13546
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.28698'
+  title: 'Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse Virtual Worlds'
+  url: https://arxiv.org/abs/2610.28698
+  found: '2026-12-21'
+  via: Cited by 2611.24154
+  decision: pending
+- id: '2610.10310'
+  title: 'RSIGym: A Flexible Environment for Recursive Self-Improvement'
+  url: https://arxiv.org/abs/2610.10310
+  found: '2026-12-21'
+  via: Cited by 2611.24590
+  decision: pending
+- id: '2611.18723'
+  title: 'Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents'
+  url: https://arxiv.org/abs/2611.18723
+  found: '2026-12-21'
+  via: Cited by 2611.24590
+  decision: pending
+- id: '2610.20665'
+  title: 'The World Won''t Wait: Evaluating and Teaching Agents Under a Live Clock'
+  url: https://arxiv.org/abs/2610.20665
+  found: '2026-12-21'
+  via: Cited by 2611.24590
+  decision: pending
+- id: '2610.33845'
+  title: 'Build, Don''t Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals
+    Top Players'
+  url: https://arxiv.org/abs/2610.33845
+  found: '2026-12-21'
+  via: Cited by 2611.24590
+  decision: pending
+- id: '2607.20889'
+  title: Engine-Native Editable 3D World Reconstruction with Objects and Lighting
+  url: https://arxiv.org/abs/2607.20889
+  found: '2026-12-21'
+  via: Cited by 2611.24565
+  decision: pending
+- id: '2610.13098'
+  title: 'VETR: Execution-Grounded Self-Improving Agent for Symbolic Graphics Reasoning'
+  url: https://arxiv.org/abs/2610.13098
+  found: '2026-12-21'
+  via: Cited by 2611.24565
+  decision: pending
+- id: '2606.10478'
+  title: '3D-CoS: A New 3D Reconstruction Paradigm Based on VLM Code Synthesis'
+  url: https://arxiv.org/abs/2606.10478
+  found: '2026-12-21'
+  via: Cited by 2611.24565
+  decision: pending
+- id: '2608.13552'
+  title: 'PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives'
+  url: https://arxiv.org/abs/2608.13552
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2608.04964'
+  title: 'WorldCycle: Self-Verifiable Reinforcement Learning for Long-Horizon Video World Models'
+  url: https://arxiv.org/abs/2608.04964
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.33894'
+  title: 'WMEval: Evaluating Interactive World Models Grounded on Physical Simulations'
+  url: https://arxiv.org/abs/2610.33894
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2609.02886'
+  title: 'SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models'
+  url: https://arxiv.org/abs/2609.02886
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.20693'
+  title: 'Orbia: Do Generated Videos Form a Consistent 3D World?'
+  url: https://arxiv.org/abs/2610.20693
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2608.29910'
+  title: 'Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory'
+  url: https://arxiv.org/abs/2608.29910
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.28402'
+  title: 'StreamEval: Evaluating Interactive Streaming Video Generation Models'
+  url: https://arxiv.org/abs/2610.28402
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2610.39721'
+  title: 'WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration'
+  url: https://arxiv.org/abs/2610.39721
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2606.31672'
+  title: 'WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models'
+  url: https://arxiv.org/abs/2606.31672
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2608.02603'
+  title: 'WorldExam: Benchmarking World Models from Apparent Appearance to Inherent Reactivity'
+  url: https://arxiv.org/abs/2608.02603
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2609.24984'
+  title: 'WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory'
+  url: https://arxiv.org/abs/2609.24984
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2606.00793'
+  title: 'MBench: A Comprehensive Benchmark on Memory Capability for Video World Models'
+  url: https://arxiv.org/abs/2606.00793
+  found: '2026-12-21'
+  via: Cited by 2611.24408
+  decision: pending
+- id: '2608.01456'
+  title: Long-Horizon Embodied Decision-Making via Multimodal Memory Compression
+  url: https://arxiv.org/abs/2608.01456
+  found: '2026-12-21'
+  via: Cited by 2611.24154
+  decision: pending
+- id: '2610.20584'
+  title: 'Player-1: Learning to Play from Synthetic Experience'
+  url: https://arxiv.org/abs/2610.20584
+  found: '2026-12-21'
+  via: Cited by 2611.24154
+  decision: pending
+- id: '2610.07127'
+  title: 'PlaySuite: A Large-Scale Benchmark for Interactive Visual Intelligence'
+  url: https://arxiv.org/abs/2610.07127
+  found: '2026-12-21'
+  via: Cited by 2611.24154
+  decision: pending
+- id: '2609.25001'
+  title: 'GameHorizon Suite: Multi-Horizon Data and Evaluation in Gameplay'
+  url: https://arxiv.org/abs/2609.25001
+  found: '2026-12-21'
+  via: Cited by 2611.24154
+  decision: pending
+- id: '2608.10573'
+  title: 'Beyond Dry References: Learning Relative Audio Effects Representations via Contrastive Distance Learning'
+  url: https://arxiv.org/abs/2608.10573
+  found: '2026-12-21'
+  via: Cited by 2612.07092
+  decision: pending
+- id: '2602.09856'
+  title: 'Code2World: A GUI World Model via Renderable Code Generation'
+  url: https://arxiv.org/abs/2602.09856
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2607.11185'
+  title: 'SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL'
+  url: https://arxiv.org/abs/2607.11185
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2610.27645'
+  title: 'Latent Failure, Distant Repair: Benchmarking and Data Synthesis for Error Recovery of Computer-Use Agents
+    in Long-Horizon Cross-Application Workflows'
+  url: https://arxiv.org/abs/2610.27645
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.30962'
+  title: Self-Evolving Evaluation Environments for Computer-Use Agents
+  url: https://arxiv.org/abs/2611.30962
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.36378'
+  title: 'PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics'
+  url: https://arxiv.org/abs/2611.36378
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.39246'
+  title: 'Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks'
+  url: https://arxiv.org/abs/2611.39246
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.39728'
+  title: 'Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents'
+  url: https://arxiv.org/abs/2611.39728
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.02878'
+  title: 'Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical
+    Driving Scenario Generation'
+  url: https://arxiv.org/abs/2612.02878
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.02927'
+  title: 'CUAnything: Turning Programmatic Workflows into Computer-Use Environments'
+  url: https://arxiv.org/abs/2612.02927
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.10323'
+  title: 'UniGameBench: Unified Benchmark for Diverse Game Generation with Fine-Grained Vision-Grounded Verification'
+  url: https://arxiv.org/abs/2612.10323
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.16433'
+  title: Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter
+  url: https://arxiv.org/abs/2612.16433
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.17223'
+  title: 'The Vase Test: When Honest Work Fails the Check in Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.17223
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.20497'
+  title: 'Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks'
+  url: https://arxiv.org/abs/2612.20497
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.21840'
+  title: 'Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.21840
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.22178'
+  title: 'Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System'
+  url: https://arxiv.org/abs/2612.22178
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.22199'
+  title: 'Emerge-ICL: A Unified Interaction Context for Robot Use Agent System'
+  url: https://arxiv.org/abs/2612.22199
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.22791'
+  title: 'Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.22791
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.24260'
+  title: 'WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval'
+  url: https://arxiv.org/abs/2612.24260
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.39516'
+  title: 'GameSWE: Evaluating Coding Agents in Live Game Runtimes'
+  url: https://arxiv.org/abs/2611.39516
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.37246'
+  title: 'ICAD: Search-based Algorithm for CAD Reconstruction'
+  url: https://arxiv.org/abs/2611.37246
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.37932'
+  title: 'Mundo: Towards Customizable World Models'
+  url: https://arxiv.org/abs/2611.37932
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2611.36517'
+  title: 'ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent'
+  url: https://arxiv.org/abs/2611.36517
+  found: '2026-12-21'
+  via: Monday arXiv and HF metadata review
   decision: pending

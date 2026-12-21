@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-488-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--20-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-489-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -50,7 +50,7 @@ Switched to a new branch 'robotics'
 |---|---|
 | **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (135)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (50) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (50) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (13)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (47) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (73)<br>**[3.3 シミュレータ品質評価](#s3-3)** (33) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (114)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (31) · [経験・記憶・スキル学習](#s3-5-experience-skill) (64) · [コーディングエージェントの事後学習](#s3-5-post-training) (19) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (115)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (32) · [経験・記憶・スキル学習](#s3-5-experience-skill) (64) · [コーディングエージェントの事後学習](#s3-5-post-training) (19) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (55)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (14) · [科学実験（AI4Science）](#s3-6-experiments) (28) · [物理設計・製造・検証](#s3-6-physical-design) (13) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
@@ -78,9 +78,9 @@ gitGraph
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
   commit id: "3.7 効率とリアルタイム実行"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 488 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 489 件"
   checkout main
-  commit id: "…" tag: "上流 948 件"
+  commit id: "…" tag: "上流 957 件"
 ```
 
 <a id="stage-3"></a>
@@ -1745,6 +1745,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 検証済みの工程引き継ぎを使い、進行済みのロボット作業を再開してコード方策を組み直す。<br>
   > 🖥️ **シミュレーション** Isaac Sim · 🦾 **実機** Cobot Magic
 
+<!-- mmac-record: {"id": "2612.29497", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29497"></a>`2026.12` **[Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497)** [[プロジェクトページ]](https://jaraxxus-me.github.io/EdgeRunner/)
+  > EdgeRunner はロボットの技能をプログラムで試し、解けずに残った部分だけを強化学習で補う。<br>
+  > 🖥️ **シミュレーション** Isaac Lab + MuJoCo（UR、Unitree G1） · 🦾 **実機** Unitree G1
+
 <!-- mmac-record: {"id": "2611.11941", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-11941"></a>`2026.11` **[Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941)** [[プロジェクトページ]](https://berkeleyautomation.github.io/flipanything/)
@@ -3132,4 +3138,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-20</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-21</sub></p>

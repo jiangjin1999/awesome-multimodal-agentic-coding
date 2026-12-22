@@ -530,6 +530,17 @@ runs:
     EdgeRunner may inform the Stage 3 guides. Coverage partial. Latest arXiv new listings dated December 18. HF December
     19–20 returned empty lists and December 21 returned HTTP 400. Some project details, author posts, DAFx and earlier
     backlog remain open.
+- date: '2026-12-22'
+  trigger: sweep
+  covered: December 8–22 overlap, including new, cross-listed and revised records for cs.RO, cs.CV, cs.GR, cs.AI, cs.LG,
+    cs.CL, cs.SE, cs.HC, cs.MM, cs.SD and eess.AS. Reviewed the December 21 cs.RO listing and HF Daily Papers, compared
+    older titles and searched titles and abstracts for visual repair, GUI tasks, CAD programs, Blender, articulated
+    assets, material and video generation, game testing, audio synthesis, robot skills, latency and real-to-sim transfer.
+    Checked open issues, RoboLab and RoboDojo, model trees, official releases and references.
+  note: Added five earlier candidates and three December 18 preprints. Queued 71 leads. ExecWorld may inform the Video2World
+    discussion. Coverage partial. The latest new listings and populated HF list were dated December 21. The December
+    22 HF request returned HTTP 400. Some official links, model and leaderboard details, audio venues, author posts
+    and full-text reviews remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2409,36 +2420,59 @@ candidates:
   url: https://arxiv.org/abs/2611.23950
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: The executed film program produces clips reviewed by a critic whose feedback changes the next generation call.
+  decided: '2026-12-22'
+  precedent:
+  - '2610.38352'
+  - '2607.16355'
 - id: '2611.23946'
   title: How Complete Must an Environment Be to Train a Capable GUI Agent?
   url: https://arxiv.org/abs/2611.23946
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Tests how environment design changes policy learning. The researchers vary the environment, not a builder revising
+    its code after observing it.
+  decided: '2026-12-22'
+  precedent:
+  - '2611.08286'
+  - '2607.25904'
 - id: '2611.23860'
   title: 'MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents'
   url: https://arxiv.org/abs/2611.23860
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Execution validates task programs. Later screen feedback trains the operator without revising the task program.
+  decided: '2026-12-22'
+  precedent:
+  - '2606.19930'
+  - '2602.14093'
 - id: '2611.23816'
   title: 'RoboDx: Repair and Diagnosis of Faults in Robot Software'
   url: https://arxiv.org/abs/2611.23816
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: The benchmark separates software repair and diagnosis. Hidden simulation tests grade a submitted patch without
+    demonstrating that the agent observed their trajectories and revised it.
+  decided: '2026-12-22'
+  precedent:
+  - '2609.33807'
+  - '2611.08209'
 - id: '2611.24077'
   title: 'AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation'
   url: https://arxiv.org/abs/2611.24077
   found: '2026-11-20'
   via: 2026-11-19 arXiv listing / HF Daily Papers, read during 2026-11-20 sweep
-  decision: pending
-  note: 'Relevant title/abstract lead; full-text scope, actual observation/action path and subgroup remain to be reviewed. '
+  decision: added
+  note: Aerial recovery is selected by rolling out the current policy and updates its weights. The operator emits flight
+    actions, not program edits.
+  decided: '2026-12-22'
+  precedent:
+  - '2611.18176'
+  - '2611.19081'
 - id: '2611.23620'
   title: How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models
   url: https://arxiv.org/abs/2611.23620
@@ -12575,4 +12609,467 @@ candidates:
   url: https://arxiv.org/abs/2611.36517
   found: '2026-12-21'
   via: Monday arXiv and HF metadata review
+  decision: pending
+- id: '2612.31059'
+  title: 'ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback'
+  url: https://arxiv.org/abs/2612.31059
+  found: '2026-12-22'
+  via: December 21 cs.RO listing and HF Daily Papers
+  decision: added
+  decided: '2026-12-22'
+  precedent:
+  - '2609.37089'
+  - '2610.10479'
+  note: The builder revises scene geometry or control code from simulated execution evidence. Source video is distinct
+    from physical validation.
+- id: '2612.30258'
+  title: Code as Policies via Geometry-Conditioned Branching and Evolution
+  url: https://arxiv.org/abs/2612.30258
+  found: '2026-12-22'
+  via: December 21 cs.RO listing
+  decision: added
+  decided: '2026-12-22'
+  precedent:
+  - '2612.07934'
+  - '2612.01225'
+  note: Visual feedback reshapes the next policy program. The RGB-D experiments use simulated benchmarks.
+- id: '2612.29980'
+  title: 'InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation'
+  url: https://arxiv.org/abs/2612.29980
+  found: '2026-12-22'
+  via: December 21 cs.RO listing
+  decision: added
+  decided: '2026-12-22'
+  precedent:
+  - '2610.22362'
+  - '2610.07969'
+  note: The main contribution is simulated motion data generated by task programs. Rendered critique leads to new executable
+    checks and skill edits.
+- id: '2608.14022'
+  title: 'ForgeWM: Progressive Causal Training for Few-Step Action-Conditioned Video World Models'
+  url: https://arxiv.org/abs/2608.14022
+  found: '2026-12-22'
+  via: Cited by 2611.23950
+  decision: pending
+- id: '2608.29621'
+  title: 'CineForge: Self-Improving Agents for Long-Horizon Video Generation'
+  url: https://arxiv.org/abs/2608.29621
+  found: '2026-12-22'
+  via: Cited by 2611.23950
+  decision: pending
+- id: '2609.35052'
+  title: 'OPIS: An Input-Grounded Benchmark for Multi-Object Memory in Video World Models'
+  url: https://arxiv.org/abs/2609.35052
+  found: '2026-12-22'
+  via: Cited by 2611.23950
+  decision: pending
+- id: '2607.19038'
+  title: 'FilmWorld: Agentic Novel-to-Film Generation through Dynamic Cinematic World Modeling'
+  url: https://arxiv.org/abs/2607.19038
+  found: '2026-12-22'
+  via: Cited by 2611.23950
+  decision: pending
+- id: '2606.23049'
+  title: 'PhoneBuddy: Training Open Models for Agentic Phone Use'
+  url: https://arxiv.org/abs/2606.23049
+  found: '2026-12-22'
+  via: Cited by 2611.23946
+  decision: pending
+- id: '2610.20939'
+  title: 'MAI-Gym: An Open All-in-One Platform for GUI Agent Evaluation and RL Training across Mobile and Computer Environments'
+  url: https://arxiv.org/abs/2610.20939
+  found: '2026-12-22'
+  via: Cited by 2611.23946
+  decision: pending
+- id: '2610.26469'
+  title: 'VeriCUA: Learning Proactive Verification for Reliable GUI Agent Rewards'
+  url: https://arxiv.org/abs/2610.26469
+  found: '2026-12-22'
+  via: Cited by 2611.23946
+  decision: pending
+- id: '2610.14157'
+  title: 'OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools'
+  url: https://arxiv.org/abs/2610.14157
+  found: '2026-12-22'
+  via: Cited by 2611.23860
+  decision: pending
+- id: '2610.16369'
+  title: 'RoboBugBench: Benchmarking Automated Repair of Real Robot Software Under an Audited Behavioral Oracle'
+  url: https://arxiv.org/abs/2610.16369
+  found: '2026-12-22'
+  via: Cited by 2611.23816
+  decision: pending
+- id: '2608.07557'
+  title: 'AeroDPO: Unleashing Lightweight UAV Navigation with High-Fidelity Perception and Automated Preference Optimization'
+  url: https://arxiv.org/abs/2608.07557
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2608.09467'
+  title: 'RefineFly: Failure-Aware Post-Training for Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2608.09467
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2610.21450'
+  title: 'X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2610.21450
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2610.15782'
+  title: Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping
+  url: https://arxiv.org/abs/2610.15782
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2610.05151'
+  title: Recursive Self-Improvement of Visuomotor Policies through Local Recovery Supervision
+  url: https://arxiv.org/abs/2610.05151
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2609.33581'
+  title: 'ForeFly: A Dual-Horizon World Action Model for Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2609.33581
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2608.12308'
+  title: 'DreamFly: Causal Memory and Receding-Horizon Diffusion Planning for Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2608.12308
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2606.06147'
+  title: 'WorldFly: A World-Model-Based Vision-Language-Action Model for UAV Navigation'
+  url: https://arxiv.org/abs/2606.06147
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2606.01205'
+  title: 'ImagineUAV: Aerial Vision-Language Navigation via World-Action Modeling and Kinodynamic Planning'
+  url: https://arxiv.org/abs/2606.01205
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2610.18842'
+  title: Who Improves the Robot? Toward Physical Recursive Self-Improvement
+  url: https://arxiv.org/abs/2610.18842
+  found: '2026-12-22'
+  via: Cited by 2611.24077
+  decision: pending
+- id: '2608.24212'
+  title: 'NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation'
+  url: https://arxiv.org/abs/2608.24212
+  found: '2026-12-22'
+  via: Cited by 2612.31059
+  decision: pending
+- id: '2611.41337'
+  title: 'HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation'
+  url: https://arxiv.org/abs/2611.41337
+  found: '2026-12-22'
+  via: Cited by 2612.29980
+  decision: pending
+- id: '2609.34674'
+  title: 'HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction'
+  url: https://arxiv.org/abs/2609.34674
+  found: '2026-12-22'
+  via: Cited by 2612.29980
+  decision: pending
+- id: '2610.33446'
+  title: 'MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation'
+  url: https://arxiv.org/abs/2610.33446
+  found: '2026-12-22'
+  via: Cited by 2612.29980
+  decision: pending
+- id: '2610.06850'
+  title: 'InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation'
+  url: https://arxiv.org/abs/2610.06850
+  found: '2026-12-22'
+  via: Cited by 2612.29980
+  decision: pending
+- id: '2612.01678'
+  title: 'LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation'
+  url: https://arxiv.org/abs/2612.01678
+  found: '2026-12-22'
+  via: Cited by 2612.29980
+  decision: pending
+- id: '2612.30173'
+  title: 'AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles'
+  url: https://arxiv.org/abs/2612.30173
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30328'
+  title: 'Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators'
+  url: https://arxiv.org/abs/2612.30328
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30130'
+  title: 'DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model'
+  url: https://arxiv.org/abs/2612.30130
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31068'
+  title: From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+  url: https://arxiv.org/abs/2612.31068
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31345'
+  title: 'AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning'
+  url: https://arxiv.org/abs/2612.31345
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31359'
+  title: Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+  url: https://arxiv.org/abs/2612.31359
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30215'
+  title: 'WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents'
+  url: https://arxiv.org/abs/2612.30215
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30218'
+  title: 'Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness'
+  url: https://arxiv.org/abs/2612.30218
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30140'
+  title: 'RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications'
+  url: https://arxiv.org/abs/2612.30140
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30279'
+  title: Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
+  url: https://arxiv.org/abs/2612.30279
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30320'
+  title: 'The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models'
+  url: https://arxiv.org/abs/2612.30320
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30334'
+  title: 'ForceWorld: A Force World Simulator with Visual and Force Feedback'
+  url: https://arxiv.org/abs/2612.30334
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30436'
+  title: 'HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control'
+  url: https://arxiv.org/abs/2612.30436
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30630'
+  title: 'Solis: Streaming Unified World Models for Robotic Interaction'
+  url: https://arxiv.org/abs/2612.30630
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30655'
+  title: 'AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2612.30655
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30665'
+  title: 'REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials'
+  url: https://arxiv.org/abs/2612.30665
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30970'
+  title: Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning
+  url: https://arxiv.org/abs/2612.30970
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29539'
+  title: 'STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models'
+  url: https://arxiv.org/abs/2612.29539
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29622'
+  title: 'SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose
+    Estimation'
+  url: https://arxiv.org/abs/2612.29622
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29867'
+  title: 'Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models'
+  url: https://arxiv.org/abs/2612.29867
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29875'
+  title: 'Memento: Separating the Object from the Moment in Deformable Digital Twins'
+  url: https://arxiv.org/abs/2612.29875
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29910'
+  title: 'EventVLA: Where Actions Meet the World'
+  url: https://arxiv.org/abs/2612.29910
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30082'
+  title: 'RoLT: Robot Learning with Text'
+  url: https://arxiv.org/abs/2612.30082
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31402'
+  title: 'AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies'
+  url: https://arxiv.org/abs/2612.31402
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30158'
+  title: Harnessing Frontier Models for Closed-Loop Driving
+  url: https://arxiv.org/abs/2612.30158
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29957'
+  title: 'Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation'
+  url: https://arxiv.org/abs/2612.29957
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30283'
+  title: 'CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2612.30283
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29442'
+  title: 'DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language'
+  url: https://arxiv.org/abs/2612.29442
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30972'
+  title: 'ReFactor: Reflection-Augmented Agentic Video Generation'
+  url: https://arxiv.org/abs/2612.30972
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31455'
+  title: 'DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation'
+  url: https://arxiv.org/abs/2612.31455
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29976'
+  title: 'OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World'
+  url: https://arxiv.org/abs/2612.29976
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30616'
+  title: 'THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules'
+  url: https://arxiv.org/abs/2612.30616
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29558'
+  title: 'ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation'
+  url: https://arxiv.org/abs/2612.29558
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.30758'
+  title: 'WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention'
+  url: https://arxiv.org/abs/2612.30758
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.31262'
+  title: 'PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?'
+  url: https://arxiv.org/abs/2612.31262
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.28863'
+  title: 'TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment
+    Adaptation in Software Agents'
+  url: https://arxiv.org/abs/2612.28863
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.29491'
+  title: 'Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training'
+  url: https://arxiv.org/abs/2612.29491
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.19738'
+  title: 'CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication'
+  url: https://arxiv.org/abs/2612.19738
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.13841'
+  title: 'Cloning Atari Worlds: Learning Games in the Weights'
+  url: https://arxiv.org/abs/2612.13841
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.22925'
+  title: 'GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors'
+  url: https://arxiv.org/abs/2612.22925
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2608.00569'
+  title: Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization
+  url: https://arxiv.org/abs/2608.00569
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2611.04226'
+  title: Diagnosis-Guided Adaptive Recovery for Robot-Use Agents
+  url: https://arxiv.org/abs/2611.04226
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.14455'
+  title: 'PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning'
+  url: https://arxiv.org/abs/2612.14455
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: '2612.13438'
+  title: 'LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models'
+  url: https://arxiv.org/abs/2612.13438
+  found: '2026-12-22'
+  via: December 8–22 arXiv and HF Daily Papers review
+  decision: pending
+- id: web:rubrics4vla
+  title: 'Rubrics4VLA: Shaping Safer and More Reliable VLA Trajectories with Evolving Rubrics'
+  url: https://github.com/ZJU-OmniAI/Rubrics4VLA
+  found: '2026-12-22'
+  via: Official repository discovery
+  decision: pending
+- id: web:camuva-cosmos3-nano
+  title: CamUVA-Cosmos3-Nano
+  url: https://huggingface.co/nvidia/CamUVA-Cosmos3-Nano
+  found: '2026-12-22'
+  via: RoboLab-120 leaderboard, version 138
   decision: pending

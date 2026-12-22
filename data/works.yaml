@@ -22368,3 +22368,183 @@
   sources:
   - https://arxiv.org/abs/2512.01559
   - https://seungheondoh.github.io/llm2fx-tools-demo/
+- id: '2611.23950'
+  title: 'VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System'
+  url: https://arxiv.org/abs/2611.23950
+  date: '2026.11'
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: VOL-Agent programs a film as a graph of shots and assets, then rewrites prompts and regenerates clips after
+      a visual critic reviews them.
+    zh: VOL-Agent 把分镜与素材的依赖关系写成程序，视觉模型审看片段后，系统根据反馈改写提示词并重新生成。
+    ja: VOL-Agent はカットと素材の依存関係をプログラムで表し、映像の講評をもとにプロンプトを書き直してクリップを再生成する。
+  verification:
+    en: Sections 3.1–3.4 · The runtime executes a shot graph. A visual critic inspects clips for continuity and intent,
+      then a prompt rewriter directs another generation pass.
+    zh: 第 3.1 至 3.4 节 · 执行分镜图后，视觉评审检查片段的连贯性及意图表达，改写模块据此调整提示词并再次调用生成模型。
+  sources:
+  - https://arxiv.org/abs/2611.23950
+  - https://github.com/um-lab/vol-agent
+- id: '2611.23946'
+  title: How Complete Must an Environment Be to Train a Capable GUI Agent?
+  url: https://arxiv.org/abs/2611.23946
+  date: '2026.11'
+  section: '1.2'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: MobileGym experiments separate the effects of rewarding alternative solutions, retaining background records
+      and removing unused features on GUI agent training.
+    zh: 在 MobileGym 中分别调整任务的判分方式、背景数据和可用功能，再回到完整环境评估 GUI 智能体。
+    ja: MobileGym で別解への報酬、背景データ、利用可能な機能を個別に変え、完全な環境で GUI エージェントの学習効果を測る。
+  verification:
+    en: Sections 3–5 · Policies trained in controlled variants are evaluated in the full environment. Requiring one
+      reference path penalizes valid ways to reach the same goal.
+    zh: 第 3 至 5 节 · 在不同版本中训练策略，统一回到完整环境评测。只奖励参考路径会漏判通过其他操作达成的目标。
+  sources:
+  - https://arxiv.org/abs/2611.23946
+  - https://github.com/Hydr0pon1c/Mobilegym-lite
+- id: '2611.23860'
+  title: 'MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents'
+  url: https://arxiv.org/abs/2611.23860
+  date: '2026.11'
+  section: '1.2'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: MobileWeave composes app functions into executable tasks and derives both the instructions and the completion
+      checks from each verified program.
+    zh: MobileWeave 把应用功能串成可执行任务，先验证各步骤能否衔接，再从同一程序生成指令和完成条件。
+    ja: MobileWeave はアプリの機能をつないで実行可能なタスクを作り、動作を確かめた同じプログラムから指示文と達成条件を生成する。
+  verification:
+    en: Sections 3.2–3.4 · Native app calls verify dependencies before GUI training. Checks use reference answers and
+      state changes. Screen stalls inform policy training.
+    zh: 第 3.2 至 3.4 节 · 先调用应用函数验证依赖，再用参考答案与状态变化检验任务。屏幕停滞用于训练操作策略。
+  sources:
+  - https://arxiv.org/abs/2611.23860
+  - https://maxxnotmarx.github.io/MobileWeave/
+  - https://github.com/Maxxnotmarx/MobileWeave
+  - https://huggingface.co/datasets/Maxnotmarx/MobileWeave-SFT
+  - https://huggingface.co/Maxnotmarx/MobileWeave-8B
+- id: '2611.23816'
+  title: 'RoboDx: Repair and Diagnosis of Faults in Robot Software'
+  url: https://arxiv.org/abs/2611.23816
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: RoboDx tests whether a navigation patch that passes simulated missions actually removes every injected software
+      fault.
+    zh: RoboDx 检查通过模拟导航测试的补丁是否消除了所有注入的故障。
+    ja: RoboDx は模擬走行に合格した修正でも、注入した不具合がすべて解消されたかを確かめる。
+  verification:
+    en: Sections 2–4.1 · In the two-fault setting, 32 of 49 verified Opus repairs retained a fault. Hidden missions
+      grade patches separately from diagnosis.
+    zh: 第 2 至 4.1 节 · 在双故障任务中，Opus 通过验证的 49 个补丁中有 32 个仍留有故障。隐藏路线用于评分，另设诊断任务。
+  sources:
+  - https://arxiv.org/abs/2611.23816
+- id: '2611.24077'
+  title: 'AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation'
+  url: https://arxiv.org/abs/2611.24077
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: AeroRSI retrains a navigation policy on flight corrections it can complete.
+    zh: AeroRSI 让无人机从失败前的状态重飞，只用当前策略能接着完成任务的纠错动作训练下一轮。
+    ja: AeroRSI は失敗直前から飛行をやり直し、現在の方策で着陸まで続けられた修正動作を次の学習に使う。
+  verification:
+    en: Sections 3.3–3.5 and 4.1 · TravelUAV restores simulated flight states. The current policy tests candidate actions
+      and learns from verified continuations alongside ordinary flight examples.
+    zh: 第 3.3 至 3.5 节及第 4.1 节 · TravelUAV 恢复仿真飞行状态，策略试飞候选动作，把验证过的修正和正常飞行样本一起用于训练。
+  sources:
+  - https://arxiv.org/abs/2611.24077
+  - https://github.com/starsholic/AeroRSI
+  setup:
+    engines:
+    - AirSim
+    - Unreal Engine
+- id: '2612.31059'
+  title: 'ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback'
+  url: https://arxiv.org/abs/2612.31059
+  date: '2026.12'
+  section: '3.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: ExecWorld turns manipulation videos into simulations and uses failed robot rollouts to decide whether to repair
+      the scene or the control policy.
+    zh: ExecWorld 从操作视频构建仿真环境，再根据机器人试跑时的失败判断该改场景还是控制策略。
+    ja: ExecWorld は操作映像からシミュレーション環境を構築し、ロボットの試行が失敗した原因を調べてシーンか制御方策を修正する。
+  verification:
+    en: Sections 3.3–3.4 and 4.3 · The agent compares simulated rollouts with reference video, corrects misaligned openings
+      in a socket collision model and reruns insertion in simulation.
+    zh: 第 3.3、3.4 和 4.3 节 · 对照试跑与参考视频后，Agent 修正插座碰撞模型中错位的开孔，在仿真中重新插入充电器。
+  sources:
+  - https://arxiv.org/abs/2612.31059
+  - https://execworld.github.io/
+  setup:
+    engines:
+    - Isaac Sim
+    - Blender
+- id: '2612.30258'
+  title: Code as Policies via Geometry-Conditioned Branching and Evolution
+  url: https://arxiv.org/abs/2612.30258
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  type: paper
+  scope: core
+  tldr:
+    en: LOGIC revises geometric assumptions and control programs after failed rollouts.
+    zh: LOGIC 根据失败画面修正几何假设，重新生成并测试控制程序。
+    ja: LOGIC は試行に失敗したときの画像をもとに幾何学的な仮定を見直し、制御プログラムを作り直して試す。
+  verification:
+    en: Sections 4.3–4.5 and 5 · The model receives policy code, success rate and a terminal image. It changes hypotheses,
+      logic or parameter bounds before another simulation round.
+    zh: 第 4.3 至 4.5 节及第 5 节 · 模型读取策略代码、成功率和失败时的末帧，修改几何假设、控制逻辑或参数范围后再做仿真。
+  sources:
+  - https://arxiv.org/abs/2612.30258
+  setup:
+    engines:
+    - CoppeliaSim
+    - MuJoCo
+    sim_robots:
+    - Franka Panda
+- id: '2612.29980'
+  title: 'InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation'
+  url: https://arxiv.org/abs/2612.29980
+  date: '2026.12'
+  section: '3.4'
+  sub: sim-data
+  type: paper
+  scope: core
+  tldr:
+    en: InterHarness turns critiques of rendered humanoid motion into reusable checks and repairs the programs that
+      generate manipulation trajectories.
+    zh: InterHarness 将人形机器人动作回放中发现的问题写成可复用的检查，再修正生成操作轨迹的技能或程序。
+    ja: InterHarness はヒューマノイドの動作映像への指摘を再利用できる検査に変え、軌跡を生成するスキルやプログラムを修正する。
+  verification:
+    en: Sections 3.1–3.4 and 4.4 · MuJoCo tests grasps. A visual model or human can review motion. The coding agent
+      calibrates a new check on accepted rollouts and repairs the skill.
+    zh: 第 3.1 至 3.4 节及第 4.4 节 · MuJoCo 检验抓握，视觉模型或人可审查回放。编程智能体用已通过的轨迹校准新检查，并修正技能。
+  sources:
+  - https://arxiv.org/abs/2612.29980
+  - https://zhuyf456.github.io/InterHarness/
+  - https://huggingface.co/datasets/yufeizhu/InterHarness
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - Unitree G1
+    - Unitree H2

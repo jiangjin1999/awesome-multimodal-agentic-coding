@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-489-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-494-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (135)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (50) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (50) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (13)<br>**[2.6 Action models × robot manipulation](#s2-6)** (47) <sub>⤴ cherry-picked from Stage 2</sub> |
-| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (73)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
-| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (18)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (7) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (115)<br>[Program and policy development](#s3-5-program-policy) (32) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (19) |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (136)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (50) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (51) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (13)<br>**[2.6 Action models × robot manipulation](#s2-6)** (47) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (74)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
+| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (117)<br>[Program and policy development](#s3-5-program-policy) (33) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (20) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (55)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (14) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (13) |
 
 🧭 [Simulation engines at a glance](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "489 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "494 works here"
   checkout main
-  commit id: "…" tag: "957 works upstream"
+  commit id: "…" tag: "965 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -590,6 +590,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Compares frozen agents and VLA policies through matched, blinded real-robot trials across sites, with a separate adaptation track and explicit embodiment-dependent ranking analysis.<br>
   > 🦾 **Real** SO-101, I2RT YAM, Franka Panda, Unitree G1
 
+<!-- mmac-record: {"id": "2611.23816", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23816"></a>`2026.11` **[RoboDx: Repair and Diagnosis of Faults in Robot Software](https://arxiv.org/abs/2611.23816)**
+  > RoboDx tests whether a navigation patch that passes simulated missions actually removes every injected software fault.
+
 <!-- mmac-record: {"id": "2611.22138", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[Project page]](https://changxuanfan.github.io/RoboTeam/) [[Code]](https://github.com/changxuanfan/RoboTeam)
@@ -919,6 +924,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 </picture>
 
 All 68 works, step by step, including verification & revision and variant expansion: [Simulator construction: every work, step by step](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/blob/main/stage3/simulator-construction.md).
+
+<!-- mmac-record: {"id": "2612.31059", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-31059"></a>`2026.12` **[ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059)** [[Project page]](https://execworld.github.io/)
+  > ExecWorld turns manipulation videos into simulations and uses failed robot rollouts to decide whether to repair the scene or the control policy.<br>
+  > 🖥️ **Sim** Isaac Sim + Blender
 
 <!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -1635,6 +1646,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 #### Sim
 
+<!-- mmac-record: {"id": "2612.29980", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[Project page]](https://zhuyf456.github.io/InterHarness/) [[Dataset]](https://huggingface.co/datasets/yufeizhu/InterHarness)
+  > InterHarness turns critiques of rendered humanoid motion into reusable checks and repairs the programs that generate manipulation trajectories.<br>
+  > 🖥️ **Sim** MuJoCo (Unitree G1, Unitree H2)
+
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-22362"></a>`2026.10` **[CoDA: Co-Evolution of Data Engines and Action Policies](https://arxiv.org/abs/2610.22362)** [[Project page]](https://plan-lab.github.io/projects/coda/)
@@ -1730,6 +1747,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[Project page]](https://cleo.blog/)
   > Builds simulators and trains robot policies, refining both from rollouts.
+
+<!-- mmac-record: {"id": "2612.30258", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-30258"></a>`2026.12` **[Code as Policies via Geometry-Conditioned Branching and Evolution](https://arxiv.org/abs/2612.30258)**
+  > LOGIC revises geometric assumptions and control programs after failed rollouts.<br>
+  > 🖥️ **Sim** CoppeliaSim + MuJoCo (Franka Panda)
 
 <!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2293,6 +2316,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
   > Revises demonstration code from failed rollouts to train better policies.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN
+
+<!-- mmac-record: {"id": "2611.24077", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-24077"></a>`2026.11` **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077)** [[Code]](https://github.com/starsholic/AeroRSI)
+  > AeroRSI retrains a navigation policy on flight corrections it can complete.<br>
+  > 🖥️ **Sim** AirSim + Unreal Engine
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -3135,4 +3164,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-21</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-22</sub></p>

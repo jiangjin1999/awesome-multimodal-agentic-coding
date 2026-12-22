@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-957-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-965-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -49,7 +49,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
 
 - [Stage 1 · Visual as Feedback](#stage-1)
   - [1.1 Web, UI and applications](#s1-1) (53)
-  - [1.2 GUI and software training environments](#s1-2) (15)
+  - [1.2 GUI and software training environments](#s1-2) (17)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (42)
   - [1.5 3D and CAD](#s1-5) (110)
@@ -57,18 +57,18 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (13)
-  - [2.2 Video generation models × video creation and editing](#s2-2) (20)
+  - [2.2 Video generation models × video creation and editing](#s2-2) (21)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
   - [2.4 Generative world models × interactive environments](#s2-4) (25)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
   - [2.6 Action models × robot manipulation](#s2-6) (47)
   - [2.7 Audio models × programmable sound and music](#s2-7) (32)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (135)
-  - [3.2 Simulator construction](#s3-2) (73)
+  - [3.1 Embodied harnesses](#s3-1) (136)
+  - [3.2 Simulator construction](#s3-2) (74)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
-  - [3.4 Data](#s3-4) (18)
-  - [3.5 Training and capability improvement](#s3-5) (115)
+  - [3.4 Data](#s3-4) (19)
+  - [3.5 Training and capability improvement](#s3-5) (117)
   - [3.6 Physical applications and experiments](#s3-6) (55)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
   - [3.7 Efficiency and real-time execution](#s3-7) (13)
@@ -384,6 +384,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 #### Methods
 
+<!-- mmac-record: {"id": "2611.23860", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-23860"></a>`2026.11` **[MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents](https://arxiv.org/abs/2611.23860)** [[Project page]](https://maxxnotmarx.github.io/MobileWeave/) [[Code]](https://github.com/Maxxnotmarx/MobileWeave) [[Dataset]](https://huggingface.co/datasets/Maxnotmarx/MobileWeave-SFT) [[Model]](https://huggingface.co/Maxnotmarx/MobileWeave-8B)
+  > MobileWeave composes app functions into executable tasks and derives both the instructions and the completion checks from each verified program.
+
 <!-- mmac-record: {"id": "2611.03634", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-03634"></a>`2026.11` **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634)** [[Code]](https://github.com/aiming-lab/WebHarbor) [[Dataset]](https://huggingface.co/datasets/ChilleD/WebHarbor-Tasks)
@@ -445,6 +450,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-35635"></a>`2026.11` **[GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635)**
   > Tests whether screenshot-driven GUI agents can explore a running application and report defects without scripted test cases.
+
+<!-- mmac-record: {"id": "2611.23946", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-23946"></a>`2026.11` **[How Complete Must an Environment Be to Train a Capable GUI Agent?](https://arxiv.org/abs/2611.23946)** [[Code]](https://github.com/Hydr0pon1c/Mobilegym-lite)
+  > MobileGym experiments separate the effects of rewarding alternative solutions, retaining background records and removing unused features on GUI agent training.
 
 <!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
@@ -2067,6 +2077,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2611-20688"></a>`2026.11` **[VIVID: A Visual Harness for Agentic Video Editing](https://arxiv.org/abs/2611.20688)** [[Code]](https://github.com/yuwenhan07/VIVID)
   > Lets coding agents inspect audiovisual evidence, run timeline edits, and revise from checks on the rendered output.
 
+<!-- mmac-record: {"id": "2611.23950", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23950"></a>`2026.11` **[VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System](https://arxiv.org/abs/2611.23950)** [[Code]](https://github.com/um-lab/vol-agent)
+  > VOL-Agent programs a film as a graph of shots and assets, then rewrites prompts and regenerates clips after a visual critic reviews them.
+
 <!-- mmac-record: {"id": "2611.16217", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-16217"></a>`2026.11` **[WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217)** [[Project page]](https://haroldchen19.github.io/WorldDraft-site/) [[Code]](https://github.com/KevinHuge/WorldDraft) [[Dataset]](https://huggingface.co/datasets/KevinHuge/WorldDraft)
@@ -3397,6 +3412,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Compares frozen agents and VLA policies through matched, blinded real-robot trials across sites, with a separate adaptation track and explicit embodiment-dependent ranking analysis.<br>
   > 🦾 **Real** SO-101, I2RT YAM, Franka Panda, Unitree G1
 
+<!-- mmac-record: {"id": "2611.23816", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23816"></a>`2026.11` **[RoboDx: Repair and Diagnosis of Faults in Robot Software](https://arxiv.org/abs/2611.23816)**
+  > RoboDx tests whether a navigation patch that passes simulated missions actually removes every injected software fault.
+
 <!-- mmac-record: {"id": "2611.22138", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[Project page]](https://changxuanfan.github.io/RoboTeam/) [[Code]](https://github.com/changxuanfan/RoboTeam)
@@ -3729,6 +3749,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 </picture>
 
 All 68 works, step by step, including verification & revision and variant expansion: [Simulator construction: every work, step by step](stage3/simulator-construction.md).
+
+<!-- mmac-record: {"id": "2612.31059", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-31059"></a>`2026.12` **[ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059)** [[Project page]](https://execworld.github.io/)
+  > ExecWorld turns manipulation videos into simulations and uses failed robot rollouts to decide whether to repair the scene or the control policy.<br>
+  > 🖥️ **Sim** Isaac Sim + Blender
 
 <!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -4452,6 +4478,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 #### Sim
 
+<!-- mmac-record: {"id": "2612.29980", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[Project page]](https://zhuyf456.github.io/InterHarness/) [[Dataset]](https://huggingface.co/datasets/yufeizhu/InterHarness)
+  > InterHarness turns critiques of rendered humanoid motion into reusable checks and repairs the programs that generate manipulation trajectories.<br>
+  > 🖥️ **Sim** MuJoCo (Unitree G1, Unitree H2)
+
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-22362"></a>`2026.10` **[CoDA: Co-Evolution of Data Engines and Action Policies](https://arxiv.org/abs/2610.22362)** [[Project page]](https://plan-lab.github.io/projects/coda/)
@@ -4549,6 +4581,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[Project page]](https://cleo.blog/)
   > Builds simulators and trains robot policies, refining both from rollouts.
+
+<!-- mmac-record: {"id": "2612.30258", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-30258"></a>`2026.12` **[Code as Policies via Geometry-Conditioned Branching and Evolution](https://arxiv.org/abs/2612.30258)**
+  > LOGIC revises geometric assumptions and control programs after failed rollouts.<br>
+  > 🖥️ **Sim** CoppeliaSim + MuJoCo (Franka Panda)
 
 <!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5108,6 +5146,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
   > Revises demonstration code from failed rollouts to train better policies.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN
+
+<!-- mmac-record: {"id": "2611.24077", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-24077"></a>`2026.11` **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077)** [[Code]](https://github.com/starsholic/AeroRSI)
+  > AeroRSI retrains a navigation policy on flight corrections it can complete.<br>
+  > 🖥️ **Sim** AirSim + Unreal Engine
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

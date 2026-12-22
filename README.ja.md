@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-957-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--21-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-965-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -52,7 +52,7 @@
 
 - [Stage 1 · フィードバックとしての視覚](#stage-1)
   - [1.1 Web・UI・アプリケーション](#s1-1) (53)
-  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (15)
+  - [1.2 GUI・ソフトウェア学習環境](#s1-2) (17)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
   - [1.5 3D と CAD](#s1-5) (110)
@@ -60,18 +60,18 @@
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (13)
-  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (20)
+  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (21)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (16)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (25)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
   - [2.6 行動モデル × ロボット操作](#s2-6) (47)
   - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (32)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (135)
-  - [3.2 シミュレータ構築](#s3-2) (73)
+  - [3.1 身体性ハーネス](#s3-1) (136)
+  - [3.2 シミュレータ構築](#s3-2) (74)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
-  - [3.4 データ](#s3-4) (18)
-  - [3.5 学習と能力向上](#s3-5) (115)
+  - [3.4 データ](#s3-4) (19)
+  - [3.5 学習と能力向上](#s3-5) (117)
   - [3.6 物理応用と実験](#s3-6) (55)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
   - [3.7 効率とリアルタイム実行](#s3-7) (13)
@@ -387,6 +387,11 @@
 
 #### 手法
 
+<!-- mmac-record: {"id": "2611.23860", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-23860"></a>`2026.11` **[MobileWeave: Program-First Synthesis of Dependency-Linked Tasks for Training Mobile GUI Agents](https://arxiv.org/abs/2611.23860)** [[プロジェクトページ]](https://maxxnotmarx.github.io/MobileWeave/) [[コード]](https://github.com/Maxxnotmarx/MobileWeave) [[データセット]](https://huggingface.co/datasets/Maxnotmarx/MobileWeave-SFT) [[モデル]](https://huggingface.co/Maxnotmarx/MobileWeave-8B)
+  > MobileWeave はアプリの機能をつないで実行可能なタスクを作り、動作を確かめた同じプログラムから指示文と達成条件を生成する。
+
 <!-- mmac-record: {"id": "2611.03634", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-03634"></a>`2026.11` **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634)** [[コード]](https://github.com/aiming-lab/WebHarbor) [[データセット]](https://huggingface.co/datasets/ChilleD/WebHarbor-Tasks)
@@ -448,6 +453,11 @@
 
 - <a id="paper-2611-35635"></a>`2026.11` **[GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://arxiv.org/abs/2611.35635)**
   > 画面だけを手掛かりに、GUI エージェントが既定のテストケースなしで実行中のアプリを巡回し、不具合を報告できるかを測る。
+
+<!-- mmac-record: {"id": "2611.23946", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-23946"></a>`2026.11` **[How Complete Must an Environment Be to Train a Capable GUI Agent?](https://arxiv.org/abs/2611.23946)** [[コード]](https://github.com/Hydr0pon1c/Mobilegym-lite)
+  > MobileGym で別解への報酬、背景データ、利用可能な機能を個別に変え、完全な環境で GUI エージェントの学習効果を測る。
 
 <!-- mmac-record: {"id": "2611.08286", "scope": "Adjacent", "primary": "1.2", "stage": 1, "type": "paper"} -->
 
@@ -2070,6 +2080,11 @@
 - <a id="paper-2611-20688"></a>`2026.11` **[VIVID: A Visual Harness for Agentic Video Editing](https://arxiv.org/abs/2611.20688)** [[コード]](https://github.com/yuwenhan07/VIVID)
   > コーディングエージェントが映像・音声の手掛かりを調べ、タイムラインを編集し、書き出し結果を確認して修正する。
 
+<!-- mmac-record: {"id": "2611.23950", "scope": "Core", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23950"></a>`2026.11` **[VOL-Agent: Programming Your Film via Video Orchestration Language Agentic System](https://arxiv.org/abs/2611.23950)** [[コード]](https://github.com/um-lab/vol-agent)
+  > VOL-Agent はカットと素材の依存関係をプログラムで表し、映像の講評をもとにプロンプトを書き直してクリップを再生成する。
+
 <!-- mmac-record: {"id": "2611.16217", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-16217"></a>`2026.11` **[WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217)** [[プロジェクトページ]](https://haroldchen19.github.io/WorldDraft-site/) [[コード]](https://github.com/KevinHuge/WorldDraft) [[データセット]](https://huggingface.co/datasets/KevinHuge/WorldDraft)
@@ -3400,6 +3415,11 @@
   > 拠点をまたぐ条件をそろえた実機の盲検試験で固定エージェントと VLA を比較し、別の適応トラックでロボットごとの順位変化を分析する。<br>
   > 🦾 **実機** SO-101、I2RT YAM、Franka Panda、Unitree G1
 
+<!-- mmac-record: {"id": "2611.23816", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-23816"></a>`2026.11` **[RoboDx: Repair and Diagnosis of Faults in Robot Software](https://arxiv.org/abs/2611.23816)**
+  > RoboDx は模擬走行に合格した修正でも、注入した不具合がすべて解消されたかを確かめる。
+
 <!-- mmac-record: {"id": "2611.22138", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[プロジェクトページ]](https://changxuanfan.github.io/RoboTeam/) [[コード]](https://github.com/changxuanfan/RoboTeam)
@@ -3732,6 +3752,12 @@
 </picture>
 
 全 68 件をステップごとに対応させた完全版（検査と修正、バリエーション拡張を含む）は [Simulator construction: every work, step by step](stage3/simulator-construction.md)（英語・中国語）にあります。
+
+<!-- mmac-record: {"id": "2612.31059", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-31059"></a>`2026.12` **[ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059)** [[プロジェクトページ]](https://execworld.github.io/)
+  > ExecWorld は操作映像からシミュレーション環境を構築し、ロボットの試行が失敗した原因を調べてシーンか制御方策を修正する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + Blender
 
 <!-- mmac-record: {"id": "2612.13621", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -4455,6 +4481,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 #### Sim
 
+<!-- mmac-record: {"id": "2612.29980", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[プロジェクトページ]](https://zhuyf456.github.io/InterHarness/) [[データセット]](https://huggingface.co/datasets/yufeizhu/InterHarness)
+  > InterHarness はヒューマノイドの動作映像への指摘を再利用できる検査に変え、軌跡を生成するスキルやプログラムを修正する。<br>
+  > 🖥️ **シミュレーション** MuJoCo（Unitree G1、Unitree H2）
+
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-22362"></a>`2026.10` **[CoDA: Co-Evolution of Data Engines and Action Policies](https://arxiv.org/abs/2610.22362)** [[プロジェクトページ]](https://plan-lab.github.io/projects/coda/)
@@ -4552,6 +4584,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2612-07934"></a>`2026.12` **[Cléo: From Robot-Use To Robot-Dev Agents](https://arxiv.org/abs/2612.07934)** [[プロジェクトページ]](https://cleo.blog/)
   > シミュレーターを構築してロボット方策を訓練し、実行結果をもとに両方を改善する。
+
+<!-- mmac-record: {"id": "2612.30258", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-30258"></a>`2026.12` **[Code as Policies via Geometry-Conditioned Branching and Evolution](https://arxiv.org/abs/2612.30258)**
+  > LOGIC は試行に失敗したときの画像をもとに幾何学的な仮定を見直し、制御プログラムを作り直して試す。<br>
+  > 🖥️ **シミュレーション** CoppeliaSim + MuJoCo（Franka Panda）
 
 <!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5111,6 +5149,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-06252"></a>`2026.12` **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
   > 失敗したロールアウトを手がかりに実演生成コードを書き直し、ロボット方策の学習を改善する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN
+
+<!-- mmac-record: {"id": "2611.24077", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-24077"></a>`2026.11` **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077)** [[コード]](https://github.com/starsholic/AeroRSI)
+  > AeroRSI は失敗直前から飛行をやり直し、現在の方策で着陸まで続けられた修正動作を次の学習に使う。<br>
+  > 🖥️ **シミュレーション** AirSim + Unreal Engine
 
 <!-- mmac-record: {"id": "2611.17394", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 

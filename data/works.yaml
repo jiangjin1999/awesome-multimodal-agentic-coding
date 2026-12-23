@@ -22548,3 +22548,185 @@
     sim_robots:
     - Unitree G1
     - Unitree H2
+- id: '2611.23620'
+  title: How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models
+  url: https://arxiv.org/abs/2611.23620
+  date: '2026.11'
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: ACTUS compares camera observations with a frozen world model’s predictions to correct how a planner commands
+      a robot.
+    zh: ACTUS 对比相机观测和冻结世界模型的预测，估计动作偏差并校正控制指令。
+    ja: ACTUS はカメラの観測と固定した世界モデルの予測を比べ、動作のずれを推定して制御指令を補正する。
+  verification:
+    en: Sections 4–5 and Fig. 6 · The planner compensates for shifts in how actions take effect without changing model
+      weights. The authors measure reaching error on a physical arm.
+    zh: 第 4–5 节及图 6 · 规划器根据动作执行偏差补偿指令，模型权重保持不变。实机实验测量机械臂到达目标时的误差。
+  sources:
+  - https://arxiv.org/abs/2611.23620
+  setup:
+    real_robots:
+    - SO-101
+- id: '2611.23843'
+  title: 'RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2611.23843
+  date: '2026.11'
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: RePlan-VLA checks whether each manipulation step worked and revises the remaining instructions for a frozen
+      policy.
+    zh: RePlan-VLA 逐步检查操作是否完成，在失败处重排后续指令，交给冻结的动作策略执行。
+    ja: RePlan-VLA は操作ごとに成否を確認し、失敗した手順から先の指示を組み直して固定した方策に渡す。
+  verification:
+    en: Fig. 1 and Sections 3–4 · A missed placement prompts a retry on hardware. Tables 1 and 4 report RoboCasa365
+      task success, inference latency and replanning frequency.
+    zh: 图 1 及第 3–4 节 · 实机放置失败后，系统先重试再继续。表 1 和表 4 分别报告 RoboCasa365 上的成功率、推理耗时与重规划频率。
+  sources:
+  - https://arxiv.org/abs/2611.23843
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - MuJoCo
+    - PyBullet
+    real_robots:
+    - Franka FR3
+- id: '2611.24731'
+  title: 'HandWorldBench: A Unified Benchmark for Hand-Centric World Models'
+  url: https://arxiv.org/abs/2611.24731
+  date: '2026.11'
+  section: '2.4'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: HandWorldBench tests whether world models follow hand movements and preserve the changes those movements make
+      to objects.
+    zh: HandWorldBench 检验世界模型能否跟随手部动作，并在后续画面中保持物体被操作后的状态。
+    ja: HandWorldBench は世界モデルが手の動きに追従し、操作によって変わった物体の状態を後の映像でも保てるかを測る。
+  verification:
+    en: Section 3 · The evaluation separates hand control, object-state changes and interaction memory in generated
+      video. The evaluation set and source corpus are distributed separately.
+    zh: 第 3 节 · 分别评估生成视频中的手部控制、物体状态变化与交互记忆。评测集和素材语料分别发布。
+  sources:
+  - https://arxiv.org/abs/2611.24731
+  - https://embodiedcity.github.io/HandWorldBench/
+  - https://github.com/EmbodiedCity/HandWorldBench.code
+  - https://huggingface.co/datasets/EmbodiedCity/HandWorldBench
+  - https://huggingface.co/datasets/EmbodiedCity/HandWorldBench-Corpus
+- id: '2612.31544'
+  title: 'GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation'
+  url: https://arxiv.org/abs/2612.31544
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: GameCrafter builds exploration and combat in one Unreal Engine world, then uses rendered views and playtests
+      to repair the assets responsible for failures.
+    zh: GameCrafter 在同一个虚幻引擎世界里搭建探索与战斗玩法，再根据渲染画面和试玩结果定位并修复出错的资产。
+    ja: GameCrafter は Unreal Engine で探索と戦闘を同じ世界に組み込み、描画結果とプレイテストから不具合の原因となったアセットを修正する。
+  verification:
+    en: Sections 3.3–3.4 · Visual reviewers and runtime checks flag defects such as distorted armor and blocked routes.
+      The coding agent edits the responsible artifact and reruns dependent steps.
+    zh: 第 3.3–3.4 节 · 视觉评审和运行检查发现盔甲变形或道路堵塞后，编程智能体修改对应资产，只重跑受影响的步骤。
+  sources:
+  - https://arxiv.org/abs/2612.31544
+  - https://teawhite.cn/GameCrafter/
+- id: '2612.33569'
+  title: 'Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation'
+  url: https://arxiv.org/abs/2612.33569
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: core
+  tldr:
+    en: Embodied Studio writes and revises simulation tasks before testing robot agents on RoboCha-40.
+    zh: Embodied Studio 编写仿真任务，按评审反馈修正场景和评分逻辑，再用 RoboCha-40 测试机器人智能体。
+    ja: Embodied Studio は評価者の指摘をもとにシミュレーション課題と採点処理を修正し、RoboCha-40 でロボットエージェントを評価する。
+  verification:
+    en: Sections 3.1–3.3 and 4.1 · Independent critics inspect renders and simulation behavior. The authoring agent
+      revises code and reruns checks before a separate scorer evaluates the robot policy.
+    zh: 第 3.1–3.3 节及第 4.1 节 · 独立评审检查渲染图和仿真行为，出题智能体据此改代码并复测。被测机器人的成绩另由评分函数计算。
+  sources:
+  - https://arxiv.org/abs/2612.33569
+  - https://ys-imtech.github.io/projects/EmbodiedStudio/
+  - https://github.com/YS-IMTech/EmbodiedStudio
+  - https://huggingface.co/datasets/ysmikey/RoboCha-40
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - ARX X5
+    - Galaxea R1 Pro
+- id: '2612.34071'
+  title: 'CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation'
+  url: https://arxiv.org/abs/2612.34071
+  date: '2026.12'
+  section: '3.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: CoSiT tunes coded scenes against recorded robot motion and gives the real robot a record of simulated trials.
+    zh: CoSiT 对照真实录像调整场景代码中的物体位姿和物理参数，再把仿真试错记录交给实机策略。
+    ja: CoSiT は実機の映像に合わせてシーンの物体配置や物理パラメータを調整し、シミュレーションでの試行記録を実機の方策に渡す。
+  verification:
+    en: Sections 4.1–4.3 and 5.3 · With recorded trajectories the agent compares simulated and filmed interactions and
+      revises scene parameters. Table 2 reports action segments and active time for one deployment per task and condition.
+    zh: 第 4.1–4.3 节及第 5.3 节 · 有轨迹记录时，智能体对比仿真回放与实拍交互并修改场景参数。表 2 每项任务在每个条件下仅部署一次，记录动作段数和执行时间。
+  sources:
+  - https://arxiv.org/abs/2612.34071
+  - https://cyw-3d.github.io/projects/CoSiT/
+  see_also:
+  - '3.7'
+- id: '2612.34577'
+  title: 'LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans'
+  url: https://arxiv.org/abs/2612.34577
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: LLScenes pairs real photographs with editable Blender scenes that coding agents refine by comparing rendered
+      views with the originals.
+    zh: LLScenes 将实拍照片与可编辑的 Blender 场景配对，编程智能体对照同一视角的渲染图和原片反复修改脚本。
+    ja: LLScenes ではエージェントが同じ視点の写真と描画結果を見比べてスクリプトを修正し、編集可能な Blender シーンを構築する。
+  verification:
+    en: Sections 3.2–3.4 · A coding agent runs Python in Blender and revises the scene from camera-matched previews.
+      Human reviewers check the resulting assets before release.
+    zh: 第 3.2–3.4 节 · 编程智能体在 Blender 中执行 Python，按对应机位的预览图修正场景。资产发布前还经过人工检查。
+  sources:
+  - https://arxiv.org/abs/2612.34577
+  - https://lllab.org/project/llscenes
+  - https://huggingface.co/datasets/lllab/LLScenes
+- id: '2611.07423'
+  title: 'ProCraft: Instruction-Driven Music Production from Free-Form Text'
+  url: https://arxiv.org/abs/2611.07423
+  date: '2026.11'
+  section: '2.7'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: ProCraft edits a music mix from one written request, combining instrument changes with audio effects.
+    zh: ProCraft 根据一条文字指令编辑混音，能同时调整指定乐器并添加音效。
+    ja: ProCraft は文章による一度の指示でミックス音源を編集し、楽器ごとの調整とエフェクト処理を組み合わせる。
+  verification:
+    en: Sections 2, 3 and 5.3–5.4 · The model takes mixed audio and text and returns edited audio. The authors test
+      compound edits and conduct a listening study.
+    zh: 第 2、3 节及第 5.3–5.4 节 · 模型输入混音和文字，输出编辑后的音频。作者测试组合编辑并组织听评。
+  sources:
+  - https://arxiv.org/abs/2611.07423
+  - https://barry-mir.github.io/procraft-demo/
+  - https://github.com/barry-mir/procraft
+  - https://huggingface.co/barry-mir/procraft

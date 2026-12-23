@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-965-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-973-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--23-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,20 +52,20 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (17)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (42)
-  - [1.5 3D and CAD](#s1-5) (110)
-  - [1.6 Games and executable game worlds](#s1-6) (51)
+  - [1.5 3D and CAD](#s1-5) (111)
+  - [1.6 Games and executable game worlds](#s1-6) (52)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (13)
   - [2.2 Video generation models × video creation and editing](#s2-2) (21)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
-  - [2.4 Generative world models × interactive environments](#s2-4) (25)
+  - [2.4 Generative world models × interactive environments](#s2-4) (27)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
-  - [2.6 Action models × robot manipulation](#s2-6) (47)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (32)
+  - [2.6 Action models × robot manipulation](#s2-6) (48)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (33)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (136)
-  - [3.2 Simulator construction](#s3-2) (74)
+  - [3.1 Embodied harnesses](#s3-1) (137)
+  - [3.2 Simulator construction](#s3-2) (75)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (19)
   - [3.5 Training and capability improvement](#s3-5) (117)
@@ -1010,6 +1010,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[Code]](https://github.com/Jiacheng8/CEVR)
   > A coding agent rewrites Blender scenes using camera previews, object visibility reports and a visual judge’s suggestions to produce more realistic images.
 
+<!-- mmac-record: {"id": "2612.34577", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[Project page]](https://lllab.org/project/llscenes) [[Dataset]](https://huggingface.co/datasets/lllab/LLScenes)
+  > LLScenes pairs real photographs with editable Blender scenes that coding agents refine by comparing rendered views with the originals.
+
 <!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[Project page]](https://logic-al-al.github.io/LightHarness/)
@@ -1581,6 +1586,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[Code]](https://github.com/AetherLabsAI/GameAnything) [[Code]](https://github.com/AetherLabsAI/GameAnything-Bench) [[Demo]](https://huggingface.co/spaces/GameAnything/GameAnything)
   > Turns visual and textual references into playable extensions of existing games and returns critic playtest findings for further patches.
+
+<!-- mmac-record: {"id": "2612.31544", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-31544"></a>`2026.11` **[GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](https://arxiv.org/abs/2612.31544)** [[Project page]](https://teawhite.cn/GameCrafter/)
+  > GameCrafter builds exploration and combat in one Unreal Engine world, then uses rendered views and playtests to repair the assets responsible for failures.
 
 <!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2261,6 +2271,17 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2611-02341"></a>`2026.11` **[AgiWorld: An Agentic Video World Model for Building Persistent Worlds](https://arxiv.org/abs/2611.02341)** [[Project page]](https://bshfang.github.io/agiworld/)
   > Directs a video world model with metric camera paths and structured prompts, then reviews sampled frames and geometry to revise the layout, replan a route, or regenerate a chunk.
 
+<!-- mmac-record: {"id": "2611.24731", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24731"></a>`2026.11` **[HandWorldBench: A Unified Benchmark for Hand-Centric World Models](https://arxiv.org/abs/2611.24731)** [[Project page]](https://embodiedcity.github.io/HandWorldBench/) [[Code]](https://github.com/EmbodiedCity/HandWorldBench.code) [[Dataset]](https://huggingface.co/datasets/EmbodiedCity/HandWorldBench) [[Dataset]](https://huggingface.co/datasets/EmbodiedCity/HandWorldBench-Corpus)
+  > HandWorldBench tests whether world models follow hand movements and preserve the changes those movements make to objects.
+
+<!-- mmac-record: {"id": "2611.23620", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23620"></a>`2026.11` **[How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models](https://arxiv.org/abs/2611.23620)**
+  > ACTUS compares camera observations with a frozen world model’s predictions to correct how a planner commands a robot.<br>
+  > 🦾 **Real** SO-101
+
 <!-- mmac-record: {"id": "2611.22294", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-22294"></a>`2026.11` **[Perception into Imagination: Executable Memory for World Models](https://arxiv.org/abs/2611.22294)**
@@ -2492,6 +2513,12 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 
 - <a id="paper-2611-08577"></a>`2026.11` **[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577)** [[Project page]](https://meituan-robotics.github.io/Meituan-Robotics-0/) [[Code]](https://github.com/Meituan-Robotics/Meituan-Robotics-0) [[Model]](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0) [[Dataset]](https://huggingface.co/datasets/MeituanRobotics/RoboDesk)
   > Trains a desktop manipulation VLA across robot embodiments and uses visual event memory to pause, resume, or replan its subtasks.
+
+<!-- mmac-record: {"id": "2611.23843", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23843"></a>`2026.11` **[RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2611.23843)**
+  > RePlan-VLA checks whether each manipulation step worked and revises the remaining instructions for a frozen policy.<br>
+  > 🖥️ **Sim** MuJoCo + PyBullet · 🦾 **Real** Franka FR3
 
 <!-- mmac-record: {"id": "2611.05275", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -2876,6 +2903,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[Demo]](https://inseong00.github.io/ACMAudio/) [[Code]](https://github.com/inseong00/ACMAudio) [[Model]](https://huggingface.co/inseong00/ACMAudio)
   > Generates effects from video and a reference recording, balancing resemblance to the example with timing on screen.
+
+<!-- mmac-record: {"id": "2611.07423", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-07423"></a>`2026.11` **[ProCraft: Instruction-Driven Music Production from Free-Form Text](https://arxiv.org/abs/2611.07423)** [[Project page]](https://barry-mir.github.io/procraft-demo/) [[Code]](https://github.com/barry-mir/procraft) [[Model]](https://huggingface.co/barry-mir/procraft)
+  > ProCraft edits a music mix from one written request, combining instrument changes with audio effects.
 
 <!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3335,6 +3367,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 #### Agent capability evaluation
 
+<!-- mmac-record: {"id": "2612.33569", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-33569"></a>`2026.12` **[Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation](https://arxiv.org/abs/2612.33569)** [[Project page]](https://ys-imtech.github.io/projects/EmbodiedStudio/) [[Code]](https://github.com/YS-IMTech/EmbodiedStudio) [[Dataset]](https://huggingface.co/datasets/ysmikey/RoboCha-40)
+  > Embodied Studio writes and revises simulation tasks before testing robot agents on RoboCha-40.<br>
+  > 🖥️ **Sim** Isaac Sim (ARX X5, Galaxea R1 Pro)
+
 <!-- mmac-record: {"id": "2612.11989", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-11989"></a>`2026.12` **[HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989)** [[Project page]](https://humanoiddojo.github.io/)
@@ -3749,6 +3787,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 </picture>
 
 All 68 works, step by step, including verification & revision and variant expansion: [Simulator construction: every work, step by step](stage3/simulator-construction.md).
+
+<!-- mmac-record: {"id": "2612.34071", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-34071"></a>`2026.12` **[CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071)** [[Project page]](https://cyw-3d.github.io/projects/CoSiT/)
+  > CoSiT tunes coded scenes against recorded robot motion and gives the real robot a record of simulated trials.
 
 <!-- mmac-record: {"id": "2612.31059", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -5673,7 +5716,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

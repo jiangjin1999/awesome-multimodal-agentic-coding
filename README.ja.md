@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-965-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--22-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-973-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--23-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,20 +55,20 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (17)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (42)
-  - [1.5 3D と CAD](#s1-5) (110)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (51)
+  - [1.5 3D と CAD](#s1-5) (111)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (52)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (13)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (21)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (16)
-  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (25)
+  - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (27)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (47)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (32)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (48)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (33)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (136)
-  - [3.2 シミュレータ構築](#s3-2) (74)
+  - [3.1 身体性ハーネス](#s3-1) (137)
+  - [3.2 シミュレータ構築](#s3-2) (75)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (19)
   - [3.5 学習と能力向上](#s3-5) (117)
@@ -1013,6 +1013,11 @@
 - <a id="paper-2612-27210"></a>`2026.12` **[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210)** [[コード]](https://github.com/Jiacheng8/CEVR)
   > コーディングエージェントがカメラのプレビュー、物体の可視性レポート、視覚モデルの助言をもとに Blender のシーンを書き直し、写真らしい画像に近づける。
 
+<!-- mmac-record: {"id": "2612.34577", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[プロジェクトページ]](https://lllab.org/project/llscenes) [[データセット]](https://huggingface.co/datasets/lllab/LLScenes)
+  > LLScenes ではエージェントが同じ視点の写真と描画結果を見比べてスクリプトを修正し、編集可能な Blender シーンを構築する。
+
 <!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[プロジェクトページ]](https://logic-al-al.github.io/LightHarness/)
@@ -1584,6 +1589,11 @@
 
 - <a id="paper-2611-29238"></a>`2026.11` **[GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238)** [[コード]](https://github.com/AetherLabsAI/GameAnything) [[コード]](https://github.com/AetherLabsAI/GameAnything-Bench) [[デモ]](https://huggingface.co/spaces/GameAnything/GameAnything)
   > 画像と文章の参考資料から既存ゲームの遊べる拡張を作り、試遊で見つかった問題をコーディングエージェントに戻して修正する。
+
+<!-- mmac-record: {"id": "2612.31544", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-31544"></a>`2026.11` **[GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](https://arxiv.org/abs/2612.31544)** [[プロジェクトページ]](https://teawhite.cn/GameCrafter/)
+  > GameCrafter は Unreal Engine で探索と戦闘を同じ世界に組み込み、描画結果とプレイテストから不具合の原因となったアセットを修正する。
 
 <!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2264,6 +2274,17 @@
 - <a id="paper-2611-02341"></a>`2026.11` **[AgiWorld: An Agentic Video World Model for Building Persistent Worlds](https://arxiv.org/abs/2611.02341)** [[プロジェクトページ]](https://bshfang.github.io/agiworld/)
   > 実寸尺度のカメラ軌道と構造化プロンプトで動画世界モデルを動かし、抽出フレームと形状を検査して配置修正、経路の再計画、部分動画の再生成を行う。
 
+<!-- mmac-record: {"id": "2611.24731", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-24731"></a>`2026.11` **[HandWorldBench: A Unified Benchmark for Hand-Centric World Models](https://arxiv.org/abs/2611.24731)** [[プロジェクトページ]](https://embodiedcity.github.io/HandWorldBench/) [[コード]](https://github.com/EmbodiedCity/HandWorldBench.code) [[データセット]](https://huggingface.co/datasets/EmbodiedCity/HandWorldBench) [[データセット]](https://huggingface.co/datasets/EmbodiedCity/HandWorldBench-Corpus)
+  > HandWorldBench は世界モデルが手の動きに追従し、操作によって変わった物体の状態を後の映像でも保てるかを測る。
+
+<!-- mmac-record: {"id": "2611.23620", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23620"></a>`2026.11` **[How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models](https://arxiv.org/abs/2611.23620)**
+  > ACTUS はカメラの観測と固定した世界モデルの予測を比べ、動作のずれを推定して制御指令を補正する。<br>
+  > 🦾 **実機** SO-101
+
 <!-- mmac-record: {"id": "2611.22294", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-22294"></a>`2026.11` **[Perception into Imagination: Executable Memory for World Models](https://arxiv.org/abs/2611.22294)**
@@ -2495,6 +2516,12 @@
 
 - <a id="paper-2611-08577"></a>`2026.11` **[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577)** [[プロジェクトページ]](https://meituan-robotics.github.io/Meituan-Robotics-0/) [[コード]](https://github.com/Meituan-Robotics/Meituan-Robotics-0) [[モデル]](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0) [[データセット]](https://huggingface.co/datasets/MeituanRobotics/RoboDesk)
   > 複数のロボット構成で卓上操作向け VLA を学習し、視覚イベントの記憶を使ってサブタスクを一時停止・再開・再計画する。
+
+<!-- mmac-record: {"id": "2611.23843", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-23843"></a>`2026.11` **[RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2611.23843)**
+  > RePlan-VLA は操作ごとに成否を確認し、失敗した手順から先の指示を組み直して固定した方策に渡す。<br>
+  > 🖥️ **シミュレーション** MuJoCo + PyBullet · 🦾 **実機** Franka FR3
 
 <!-- mmac-record: {"id": "2611.05275", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -2879,6 +2906,11 @@
 
 - <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[デモ]](https://inseong00.github.io/ACMAudio/) [[コード]](https://github.com/inseong00/ACMAudio) [[モデル]](https://huggingface.co/inseong00/ACMAudio)
   > 映像と手本の録音から効果音を生成し、音の似方と映像との同期を両立させる。
+
+<!-- mmac-record: {"id": "2611.07423", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2611-07423"></a>`2026.11` **[ProCraft: Instruction-Driven Music Production from Free-Form Text](https://arxiv.org/abs/2611.07423)** [[プロジェクトページ]](https://barry-mir.github.io/procraft-demo/) [[コード]](https://github.com/barry-mir/procraft) [[モデル]](https://huggingface.co/barry-mir/procraft)
+  > ProCraft は文章による一度の指示でミックス音源を編集し、楽器ごとの調整とエフェクト処理を組み合わせる。
 
 <!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3338,6 +3370,12 @@
 
 #### エージェント能力の評価
 
+<!-- mmac-record: {"id": "2612.33569", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-33569"></a>`2026.12` **[Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation](https://arxiv.org/abs/2612.33569)** [[プロジェクトページ]](https://ys-imtech.github.io/projects/EmbodiedStudio/) [[コード]](https://github.com/YS-IMTech/EmbodiedStudio) [[データセット]](https://huggingface.co/datasets/ysmikey/RoboCha-40)
+  > Embodied Studio は評価者の指摘をもとにシミュレーション課題と採点処理を修正し、RoboCha-40 でロボットエージェントを評価する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim（ARX X5、Galaxea R1 Pro）
+
 <!-- mmac-record: {"id": "2612.11989", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-11989"></a>`2026.12` **[HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989)** [[プロジェクトページ]](https://humanoiddojo.github.io/)
@@ -3752,6 +3790,11 @@
 </picture>
 
 全 68 件をステップごとに対応させた完全版（検査と修正、バリエーション拡張を含む）は [Simulator construction: every work, step by step](stage3/simulator-construction.md)（英語・中国語）にあります。
+
+<!-- mmac-record: {"id": "2612.34071", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-34071"></a>`2026.12` **[CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071)** [[プロジェクトページ]](https://cyw-3d.github.io/projects/CoSiT/)
+  > CoSiT は実機の映像に合わせてシーンの物体配置や物理パラメータを調整し、シミュレーションでの試行記録を実機の方策に渡す。
 
 <!-- mmac-record: {"id": "2612.31059", "scope": "Core", "primary": "3.2", "stage": 3, "type": "paper"} -->
 
@@ -5676,7 +5719,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

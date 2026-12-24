@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-497-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--23-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-504-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--24-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,10 +45,10 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (137)<br>[工具与控制接口](#s3-1-tools-interfaces) (50) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (52) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (13)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (48) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (140)<br>[工具与控制接口](#s3-1-tools-interfaces) (51) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (54) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (16)<br>**[3.7 效率与实时执行](#s3-7)** (13)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (50) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
 | **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (75)<br>**[3.3 仿真器质量评估](#s3-3)** (33) |
 | **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (117)<br>[程序与策略研发](#s3-5-program-policy) (33) · [经验、记忆与技能学习](#s3-5-experience-skill) (64) · [Coding Agent 后训练](#s3-5-post-training) (20) |
-| **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (55)<br>[机器人交互与操作](#s3-6-robot-interaction) (14) · [科学实验（AI4Science）](#s3-6-experiments) (28) · [物理设计、制造与验证](#s3-6-physical-design) (13) |
+| **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (57)<br>[机器人交互与操作](#s3-6-robot-interaction) (15) · [科学实验（AI4Science）](#s3-6-experiments) (28) · [物理设计、制造与验证](#s3-6-physical-design) (14) |
 
 🧭 [仿真引擎一览](#s3-engines)
 
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
   commit id: "3.7 效率与实时执行"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 497 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 504 项"
   checkout main
-  commit id: "…" tag: "上游 973 项"
+  commit id: "…" tag: "上游 986 项"
 ```
 
 <a id="stage-3"></a>
@@ -107,6 +107,12 @@ gitGraph
 - <a id="paper-2612-01893"></a>`2026.12` **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
   > 用短 Python 程序控制双臂，从主动获取的 RGB 视角估计几何，并在留出评测前提炼可复用的检查步骤。<br>
   > 🖥️ **仿真** Isaac Sim + SAPIEN（ARX X5、AgileX） · 🦾 **真机** AgileX PiPER
+
+<!-- mmac-record: {"id": "2612.36158", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-36158"></a>`2026.12` **[LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents](https://arxiv.org/abs/2612.36158)** [[代码]](https://github.com/LongShine-AI-Research/LongRua-Mech)
+  > LongRua-Mech 让智能体用 Python 编排动作，由运行时检查是否抓牢、能否松手。<br>
+  > 🖥️ **仿真** Isaac Sim（ARX X5）
 
 <!-- mmac-record: {"id": "2612.28879", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -537,6 +543,12 @@ gitGraph
   > 在连续的仿真工作日评测机器人 Agent，保留控制脚本，并用独立的物理状态核查评分。<br>
   > 🖥️ **仿真** MuJoCo
 
+<!-- mmac-record: {"id": "2612.37516", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-37516"></a>`2026.12` **[RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](https://arxiv.org/abs/2612.37516)** [[项目页]](https://xwzhang221.github.io/RUA-Arena/) [[代码]](https://github.com/xwzhang221/RUA-Arena)
+  > RUA-Arena 在练习结束后冻结智能体积累的经验，测试换场景、换物体或换机器人后还能否奏效。<br>
+  > 🖥️ **仿真** Isaac Sim（Franka Panda、UR5e、ARX X5、I2RT YAM）
+
 <!-- mmac-record: {"id": "2612.25287", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-25287"></a>`2026.12` **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** [[项目页]](https://ruabench.github.io/) [[代码]](https://github.com/RLinf/RUABench)
@@ -577,6 +589,12 @@ gitGraph
 - <a id="paper-2611-16009"></a>`2026.11` **[JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009)** [[项目页]](https://zefanw.github.io/JustRUA/) [[代码]](https://github.com/ZefanW/JustRUA) [[Demo]](https://huggingface.co/spaces/ZefanW/robodojo-replay-explorer)
   > 在 RoboDojo 仿真中比较完整回合历史、短动作、深度与坐标求解代码对通用 Agent 操控的影响。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5）
+
+<!-- mmac-record: {"id": "2611.24100", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
+  > TARS 对照机器人对请求的理解和实际动作，检查从语言理解到执行的偏差。<br>
+  > 🦾 **真机** AgiBot X2、Unitree G1、Unitree Go2、Booster K1
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2453,6 +2471,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 #### 机器人交互与操作
 
+<!-- mmac-record: {"id": "2612.36946", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-36946"></a>`2026.12` **[VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation](https://arxiv.org/abs/2612.36946)** [[项目页]](https://vsap-robot.github.io/)
+  > VSAP 让智能体先在数字孪生中调试视觉目标，再由控制器在实机上实时跟踪。<br>
+  > 🖥️ **仿真** MuJoCo + Isaac Gym · 🦾 **真机** Astribot S1
+
 <!-- mmac-record: {"id": "2611.08321", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-08321"></a>`2026.11` **[ControlAnything: Generative UI and On-Demand Device Integration for Mixed-Reality Hand Interaction by a Coding Agent](https://arxiv.org/abs/2611.08321)** [[代码]](https://github.com/Apolotary/controlanything)
@@ -2709,6 +2733,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 在单块电路板实验中自动设计、制造和测试，并根据实测结果校准数字孪生、修订 KiCad 设计。<br>
   > 🖥️ **仿真** OPAL-RT
 
+<!-- mmac-record: {"id": "2611.24880", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-24880"></a>`2026.11` **[Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs](https://arxiv.org/abs/2611.24880)**
+  > 本地智能体修改变流器模型、测试电网，独立计量每道成功完成任务的推理成本。<br>
+  > 🖥️ **仿真** Simulink + PSCAD
+
 <!-- mmac-record: {"id": "2611.22565", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[代码]](https://github.com/kulibinai/millbill)
@@ -2780,7 +2810,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 <!-- mmac-record: {"id": "system:flashrobo", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
-- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf)** [[项目页]](https://xiyuanyang45.github.io/FlashRobo/) [[代码]](https://github.com/xiyuanyang45/FlashRobo) [[模型]](https://huggingface.co/DCTR/FlashRobo-27B) [[合集]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
+- <a id="paper-system-flashrobo"></a>`2026.12` **[FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](https://arxiv.org/abs/2612.36461)** [[论文]](https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf) [[项目页]](https://xiyuanyang45.github.io/FlashRobo/) [[代码]](https://github.com/xiyuanyang45/FlashRobo) [[模型]](https://huggingface.co/DCTR/FlashRobo-27B) [[合集]](https://huggingface.co/collections/DCTR/flashrobo-6b1224b4b49760f678db3fc1)
   > 通过后训练缩短视觉语言模型机器人策略的推理，并加快其解码。<br>
   > 🖥️ **仿真** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
 
@@ -2855,7 +2885,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -2901,10 +2931,20 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > 让视觉语言 Agent 调整预测点轨迹，再由世界模型重新生成计划与对应动作。
 
+<!-- mmac-record: {"id": "2611.25005", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25005"></a>`2026.11` **[Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback](https://arxiv.org/abs/2611.25005)** [[项目页]](https://ryenhails.github.io/Inhabitant/)
+  > Inhabitant 尝试一段动作后，查询仿真中的接触和距离，按误差修改动作或确认这一段。
+
 <!-- mmac-record: {"id": "2611.22584", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   > 让视觉语言 Agent 指定目标位姿、查看 VLA 建议的动作，再调整请求或局部轨迹。
+
+<!-- mmac-record: {"id": "2611.25105", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25105"></a>`2026.11` **[MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation](https://arxiv.org/abs/2611.25105)** [[项目页]](https://research.nvidia.com/labs/lpr/mawam)
+  > MAWAM 联合预测多台机器人的协作动作和各自将看到的画面。
 
 <!-- mmac-record: {"id": "2611.08577", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3181,4 +3221,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-23</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-24</sub></p>

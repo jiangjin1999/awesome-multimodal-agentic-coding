@@ -15994,7 +15994,7 @@
       megakernel，模型在单块 GB300 上解码 747 tokens/s，xhigh 推理每轮约 4.3 秒（§4.6）。
 - id: system:flashrobo
   title: 'FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning'
-  url: https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf
+  url: https://arxiv.org/abs/2612.36461
   date: '2026.12'
   section: '3.7'
   type: paper
@@ -16013,7 +16013,10 @@
     sim_robots:
     - Franka
     - ARX X5
+  aliases:
+  - '2612.36461'
   sources:
+  - https://arxiv.org/abs/2612.36461
   - https://xiyuanyang45.github.io/FlashRobo/paper/FlashRobo.pdf
   - https://xiyuanyang45.github.io/FlashRobo/
   - https://github.com/xiyuanyang45/FlashRobo
@@ -22730,3 +22733,285 @@
   - https://barry-mir.github.io/procraft-demo/
   - https://github.com/barry-mir/procraft
   - https://huggingface.co/barry-mir/procraft
+- id: '2611.24100'
+  title: 'Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment
+    in Commercial Robots'
+  url: https://arxiv.org/abs/2611.24100
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: TARS compares how commercial robots interpret requests with what they physically do.
+    zh: TARS 对照机器人对请求的理解和实际动作，检查从语言理解到执行的偏差。
+    ja: TARS は市販ロボットが指示をどう解釈したかと実際の動きを照合し、両者のずれを調べる。
+  verification:
+    en: Section 6 · The evaluation compares intent and observed behavior on four commercial robots. The tested systems
+      expose no agent-authored control program.
+    zh: 第 6 节 · 在四款商用机器人上对照请求意图与实际行为，评测未展示被测智能体自行编写的控制程序。
+  sources:
+  - https://arxiv.org/abs/2611.24100
+  setup:
+    real_robots:
+    - AgiBot X2
+    - Unitree G1
+    - Unitree Go2
+    - Booster K1
+- id: '2611.24880'
+  title: 'Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs'
+  url: https://arxiv.org/abs/2611.24880
+  date: '2026.11'
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Local agents revise converter models and test power networks while a separate meter records the cost per solved
+      task.
+    zh: 本地智能体修改变流器模型、测试电网，独立计量每道成功完成任务的推理成本。
+    ja: ローカルで動くエージェントが変換器のモデルを修正し、電力系統を試験する。別の計測系で解決した課題あたりの推論コストを測る。
+  verification:
+    en: Section IV and Figs. 5–6 · Agents edit live models or request simulations of fixed networks. Hidden operating
+      points test the result. Device power measurements are separate from simulator feedback.
+    zh: 第 IV 节及图 5–6 · 智能体编辑在线模型或请求固定电网模型的仿真，评测在未公开的工况下检验结果。推理设备的功耗由另一套系统测量。
+  sources:
+  - https://arxiv.org/abs/2611.24880
+  setup:
+    engines:
+    - Simulink
+    - PSCAD
+- id: '2611.24915'
+  title: 'PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration'
+  url: https://arxiv.org/abs/2611.24915
+  date: '2026.11'
+  section: '2.1'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: PrismRestore selects image repairs from one frozen model and reverts the last edit when quality stops improving.
+    zh: PrismRestore 从同一个冻结模型中选择修复操作，画质不再提升时就撤销最后一步。
+    ja: PrismRestore は固定した一つのモデルから修復操作を選び、画質が改善しなければ直前の画像に戻す。
+  verification:
+    en: Section 3.1 and Fig. 2 · The policy reads the current image and selects a modulation preset. A quality comparison
+      determines whether to continue or keep the previous image.
+    zh: 第 3.1 节及图 2 · 策略读取当前图像并选择调制参数，比较处理前后的质量后决定继续修复还是保留原图。
+  sources:
+  - https://arxiv.org/abs/2611.24915
+- id: '2611.24098'
+  title: 'RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models'
+  url: https://arxiv.org/abs/2611.24098
+  date: '2026.11'
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: RoughCut-Bench compares edit plans with professional annotations and uses a separate evaluator to judge rendered
+      cuts.
+    zh: RoughCut-Bench 对照专业标注检查剪辑方案，再由独立评审查看视觉粗剪成片。
+    ja: RoughCut-Bench は編集案をプロの注釈と照合し、映像中心の課題では書き出したラフカットも別の評価者が審査する。
+  verification:
+    en: Sections 3.3–3.4 and Fig. 2 · Visual tasks test highlight selection and ordering. Speech tasks test transcript
+      cleanup. The rendered-cut judge scores the visual branch separately.
+    zh: 第 3.3–3.4 节及图 2 · 视觉任务检查精彩片段的取舍和排序，语音任务检查转录文本的清理。成片评审单独为视觉任务打分。
+  sources:
+  - https://arxiv.org/abs/2611.24098
+  - https://whalesong-zrs.github.io/RoughCut-Bench-Project-Page/
+  - https://github.com/Whalesong-zrs/RoughCut-Bench
+  - https://huggingface.co/datasets/zhaors00/RoughCut-Bench
+- id: '2611.25005'
+  title: 'Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative
+    Feedback'
+  url: https://arxiv.org/abs/2611.25005
+  date: '2026.11'
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Inhabitant queries simulated contacts and distances to revise a motion before committing the next segment.
+    zh: Inhabitant 尝试一段动作后，查询仿真中的接触和距离，按误差修改动作或确认这一段。
+    ja: Inhabitant は動作を試して接触や距離をシミュレータに問い合わせ、その区間を修正するか確定するかを決める。
+  verification:
+    en: Sections 3.2–3.4 and 5.4 · A language agent calls a motion generator, measures the simulated result and can
+      retry or roll back. The interaction is simulated.
+    zh: 第 3.2–3.4 节及第 5.4 节 · 语言智能体调用动作生成器，测量模拟人体与场景的交互结果，再决定重试或回退。验证在仿真中进行。
+  sources:
+  - https://arxiv.org/abs/2611.25005
+  - https://ryenhails.github.io/Inhabitant/
+- id: '2611.25105'
+  title: 'MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation'
+  url: https://arxiv.org/abs/2611.25105
+  date: '2026.11'
+  section: '2.6'
+  sub: null
+  type: paper
+  scope: adjacent
+  tldr:
+    en: MAWAM predicts coordinated robot actions and the future view from each robot together.
+    zh: MAWAM 联合预测多台机器人的协作动作和各自将看到的画面。
+    ja: MAWAM は複数のロボットが協調して取る動作と、それぞれの視点から見た次の映像を同時に予測する。
+  verification:
+    en: Sections 3.4 and 4 and Table 1 · Each robot executes its own action chunk. Fresh observations inform the next
+      joint prediction. Two Galaxea R1 Pro robots perform physical handovers and fabric tasks.
+    zh: 第 3.4 节、第 4 节和表 1 · 各机器人执行自己的动作片段，更新观测后再联合预测。实机试验由两台 Galaxea R1 Pro 协同完成物品交接与织物操作。
+  sources:
+  - https://arxiv.org/abs/2611.25105
+  - https://research.nvidia.com/labs/lpr/mawam
+- id: '2612.36158'
+  title: 'LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.36158
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: LongRua-Mech lets agents compose Python actions while the runtime checks grasp and release conditions.
+    zh: LongRua-Mech 让智能体用 Python 编排动作，由运行时检查是否抓牢、能否松手。
+    ja: LongRua-Mech はエージェントが Python で動作を組み立て、実行時に把持の成否や解放条件を確認する。
+  verification:
+    en: Sections 2–4 and Table 2 · RGB views, joint state and action receipts inform subsequent Python cells. The runtime
+      invalidates old views after motion and blocks unsafe releases in RoboDojo-Sim.
+    zh: 第 2–4 节及表 2 · 智能体根据相机画面、关节状态和动作回执编写后续 Python 指令。RoboDojo-Sim 中，移动前的旧视图不能单独作为松手依据。
+  sources:
+  - https://arxiv.org/abs/2612.36158
+  - https://github.com/LongShine-AI-Research/LongRua-Mech
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - ARX X5
+- id: '2612.36946'
+  title: 'VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation'
+  url: https://arxiv.org/abs/2612.36946
+  date: '2026.12'
+  section: '3.6'
+  sub: robot-interaction
+  type: paper
+  scope: core
+  tldr:
+    en: VSAP tests visual targets in a digital twin before a controller tracks them on hardware.
+    zh: VSAP 让智能体先在数字孪生中调试视觉目标，再由控制器在实机上实时跟踪。
+    ja: VSAP はデジタルツインで視覚目標を調整し、実機では制御器がその目標をリアルタイムに追跡する。
+  verification:
+    en: Sections 3.1–3.5 and 4.3 · The offline agent revises the task specification after failed checks. A feedback
+      controller runs the fixed phases on Astribot S1. Figure 5 describes its control rate.
+    zh: 第 3.1–3.5 节及第 4.3 节 · 离线智能体根据试验失败修改任务规格。Astribot S1 实机由反馈控制器执行固定阶段，图 5 给出控制频率。
+  sources:
+  - https://arxiv.org/abs/2612.36946
+  - https://vsap-robot.github.io/
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Gym
+    real_robots:
+    - Astribot S1
+- id: '2612.37516'
+  title: 'RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.37516
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: core
+  tldr:
+    en: RUA-Arena freezes what robot agents learn during practice and tests transfer to unfamiliar conditions.
+    zh: RUA-Arena 在练习结束后冻结智能体积累的经验，测试换场景、换物体或换机器人后还能否奏效。
+    ja: RUA-Arena は練習で蓄積した経験を固定し、環境や物体、ロボットを替えてもその経験が役立つかを測る。
+  verification:
+    en: Sections 3–4 and Appendix B · Harnesses run Python with front and wrist camera views and joint readings. Practice
+      can change saved code and memory. Held-out trials freeze them and measure success under time budgets.
+    zh: 第 3–4 节及附录 B · 各系统可执行 Python，读取正面及腕部画面和关节状态。练习时可更新代码与记忆，迁移时冻结积累的经验，按时间预算统计成功率。
+  sources:
+  - https://arxiv.org/abs/2612.37516
+  - https://xwzhang221.github.io/RUA-Arena/
+  - https://github.com/xwzhang221/RUA-Arena
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - Franka Panda
+    - UR5e
+    - ARX X5
+    - I2RT YAM
+- id: '2612.36125'
+  title: 'VE-Coder: Harnessing Coding Agents for Video Editing'
+  url: https://arxiv.org/abs/2612.36125
+  date: '2026.12'
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: VE-Coder checks edited video against the source and revises code or generation requests to preserve untouched
+      footage.
+    zh: VE-Coder 把剪辑结果与原片逐段对照，再修改代码或生成请求，保护不应改动的画面。
+    ja: VE-Coder は編集結果を元の映像と照合し、変更対象外の部分を保つためにコードや生成指示を修正する。
+  verification:
+    en: Sections 2.1–2.3 and Fig. 2 · A coding agent combines programs with video tools. Frame inspection, protected-interval
+      checks and execution errors guide its next edit.
+    zh: 第 2.1–2.3 节及图 2 · 编程智能体组合自编程序和视频工具，根据抽帧检查、受保护时段的比对结果及执行错误决定下一步修改。
+  sources:
+  - https://arxiv.org/abs/2612.36125
+- id: '2612.37228'
+  title: 'World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis'
+  url: https://arxiv.org/abs/2612.37228
+  date: '2026.12'
+  section: '2.2'
+  sub: null
+  type: paper
+  scope: core
+  tldr:
+    en: World Before Pixels revises a physical scene from simulated frames, then guides video generation with the accepted
+      motion.
+    zh: World Before Pixels 先根据仿真画面修正物理场景，再用通过检查的运动过程引导视频生成。
+    ja: World Before Pixels はシミュレーション映像を見て物理シーンを修正し、確認した動きに沿って動画を生成する。
+  verification:
+    en: Sections 3.2–3.4 · A reviewer checks the cause, interaction and aftermath in rendered frames and can request
+      scene edits or asset repairs. The accepted simulation supplies video controls.
+    zh: 第 3.2–3.4 节 · 评审从仿真帧检查起因、交互和结果，可要求修改场景或修复资产。通过检查后，仿真结果用作视频生成的控制条件。
+  sources:
+  - https://arxiv.org/abs/2612.37228
+  - https://generative-physics.github.io/world-before-pixels/
+- id: '2612.36346'
+  title: 'Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding'
+  url: https://arxiv.org/abs/2612.36346
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-scenes
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Tora-live tracks object motion and contact across video chunks to keep impact sounds in sync.
+    zh: Tora-live 跨视频片段跟踪物体运动和接触时刻，让撞击声与画面同步。
+    ja: Tora-live は映像の区切りをまたいで物体の動きと接触のタイミングを追跡し、衝突音を映像に合わせる。
+  verification:
+    en: Sections 3–4 and Fig. 2 · A shared state conditions the audio and video streams. The authors measure timing
+      errors in generated contact events separately from perceptual quality.
+    zh: 第 3–4 节及图 2 · 音频与视频生成共享物体运动和接触状态。评测将生成片段中接触事件的时间误差与感知质量分开衡量。
+  sources:
+  - https://arxiv.org/abs/2612.36346
+- id: '2612.36288'
+  title: 'See the Deck, Remember What Works: Aesthetic Slide Generation through Experience Accumulation'
+  url: https://arxiv.org/abs/2612.36288
+  date: '2026.12'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: TasteSlides reviews a rendered deck, revises individual HTML slides and saves verified design lessons for later
+      presentations.
+    zh: TasteSlides 审阅整套幻灯片的渲染效果，逐页修改 HTML，并把验证有效的设计经验留给后续任务。
+    ja: TasteSlides はスライド全体の描画結果を見て各ページの HTML を直し、効果を確かめた改善点を次の資料作成に生かす。
+  verification:
+    en: Sections 3.1–3.3 · The agent audits rendered slides for detail, color consistency and layout variety. It checks
+      proposed edits before saving reusable guidance in TasteBank.
+    zh: 第 3.1–3.3 节 · 智能体检查渲染后的视觉细节、配色一致性和版式变化，验证修改效果后才将经验存入 TasteBank。
+  sources:
+  - https://arxiv.org/abs/2612.36288

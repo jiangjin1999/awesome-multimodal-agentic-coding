@@ -2184,7 +2184,8 @@
   - Inference
   - Verification
 - id: '2606.05525'
-  title: 'SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization'
+  title: 'SciVisAgentSkills: Agent Skill Design, Evaluation, and Model Fine-Tuning for Scientific Data Analysis and
+    Visualization'
   url: https://arxiv.org/abs/2606.05525
   date: '2026.06'
   section: '1.3'
@@ -12167,7 +12168,7 @@
       one control mechanism.
     zh: 规划模型权重更新区别于 Harness 改进，不同接口结果不能概括为同一种控制机制。
 - id: '2610.40799'
-  title: 'CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents'
+  title: 'CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic'
   url: https://arxiv.org/abs/2610.40799
   date: '2026.10'
   section: '3.5'
@@ -12200,11 +12201,11 @@
   - https://waltstephen.github.io/captain/
   verification:
     en: Host versus explicit-finish success · privileged critic used only during training · cross-simulator API adaptation
-      · twin-adapted XR1 demonstrations · locally on two consumer GPUs at 1.2 s per request, tasks finish 4–15× faster than
-      with frontier models in the Codex harness (§1); about 52 GPU-seconds, or $0.03–0.06, of policy compute per LIBERO episode
-      (Appendix D.2).
-    zh: 环境判定与显式结束成功率 · 特权 critic 仅用于训练 · 跨仿真接口适配 · 经孪生适配的 XR1 实机演示 · 在两块消费级 GPU 上本地运行，每次请求 1.2 秒，完成任务比 Codex Harness 中的前沿模型快
-      4–15 倍（§1）；每个 LIBERO 回合约耗 52 GPU 秒策略算力，约 0.03–0.06 美元（附录 D.2）。
+      · twin-adapted XR1 demonstrations · locally on two consumer GPUs at 1.2 s per request, tasks finish 4–15× faster
+      than with frontier models in the Codex harness (§1); about 52 GPU-seconds, or $0.03–0.06, of policy compute per
+      LIBERO episode (Appendix D.2).
+    zh: 环境判定与显式结束成功率 · 特权 critic 仅用于训练 · 跨仿真接口适配 · 经孪生适配的 XR1 实机演示 · 在两块消费级 GPU 上本地运行，每次请求 1.2 秒，完成任务比 Codex Harness
+      中的前沿模型快 4–15 倍（§1）；每个 LIBERO 回合约耗 52 GPU 秒策略算力，约 0.03–0.06 美元（附录 D.2）。
   tags:
   - Method
   - Dataset
@@ -18676,7 +18677,7 @@
     - AgileX PiPER
     - AgileX PiPER-X
 - id: '2612.01893'
-  title: KnowinAgent-for-RoboDojo Technical Report
+  title: 'KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks'
   url: https://arxiv.org/abs/2612.01893
   date: '2026.12'
   section: '3.1'
@@ -18691,9 +18692,9 @@
   sources:
   - https://arxiv.org/abs/2612.01893
   verification:
-    en: '§§2–4: the fixed VLM writes Python, reads camera, state and immediate execution feedback, and revises programs
-      or helpers · RoboDojo local evaluation covers 270 episodes; §6 reports separate hardware demonstrations.'
-    zh: §§2–4：固定权重的 VLM 写 Python，读取相机、状态与即时执行反馈，再修订程序或辅助函数 · RoboDojo 本地评测覆盖 270 回合，§6 单独报告实机演示。
+    en: Fig. 1 and Figs. 7–8 · The agent runs Python and revises grasps after visual checks. The RoboDojo simulation
+      study covers 270 episodes (§5). Separate AgileX PiPER demonstrations show recovery after a slip.
+    zh: 图 1 及图 7–8 · 智能体执行 Python 并根据视觉检查修改抓取动作。第 5 节的 RoboDojo 仿真覆盖 270 回合，AgileX PiPER 实机演示另展示了滑脱后的调整。
   setup:
     engines:
     - Isaac Sim
@@ -22501,7 +22502,7 @@
     - Isaac Sim
     - Blender
 - id: '2612.30258'
-  title: Code as Policies via Geometry-Conditioned Branching and Evolution
+  title: Code as Policies via Geometry-Conditioned Evolution
   url: https://arxiv.org/abs/2612.30258
   date: '2026.12'
   section: '3.5'
@@ -23015,3 +23016,208 @@
     zh: 第 3.1–3.3 节 · 智能体检查渲染后的视觉细节、配色一致性和版式变化，验证修改效果后才将经验存入 TasteBank。
   sources:
   - https://arxiv.org/abs/2612.36288
+- id: '2611.25134'
+  title: 'GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning'
+  url: https://arxiv.org/abs/2611.25134
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: GEMS matches proposed visual subgoals to nearby experience frames before a world model plans the next actions.
+    zh: GEMS 为中间目标寻找相近的历史画面，再用世界模型规划下一段动作。
+    ja: GEMS は中間目標に近い画像を過去の経験から探し、世界モデルで次の動作を計画する。
+  verification:
+    en: Sections 3.2–3.4 and 4 · The planner keeps the generated subgoal when memory has no close match. It executes
+      an action sequence in simulation and replans from the next observation.
+    zh: 第 3.2–3.4 节及第 4 节 · 记忆中找不到相近画面时保留生成的中间目标。在仿真中执行一段动作后，根据新观测重新规划。
+  sources:
+  - https://arxiv.org/abs/2611.25134
+- id: '2611.25243'
+  title: 'Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans'
+  url: https://arxiv.org/abs/2611.25243
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Verify2Act predicts the outcomes of candidate manipulation plans and checks whether they satisfy spatial goals
+      before execution.
+    zh: Verify2Act 预演多套操作方案，先检查物体能否摆到指定位置，再让机械臂执行。
+    ja: Verify2Act は複数の操作案の結果を予測し、物体が指定の位置関係になるかを実行前に確かめる。
+  verification:
+    en: Sections III–V · A critic scores predicted feature sequences. The Yahboom DOFBOT completed 50 of 60 trials,
+      compared with 32 for the VLM alone (Table I). Separate simulations use CALVIN and robosuite.
+    zh: 第 III–V 节 · 评判器对预测的特征序列打分。表 I 中 Yahboom DOFBOT 实机完成 60 次试验中的 50 次，单用视觉语言模型完成 32 次。另在 CALVIN 和 robosuite 中进行仿真。
+  sources:
+  - https://arxiv.org/abs/2611.25243
+- id: '2612.38306'
+  title: 'WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model'
+  url: https://arxiv.org/abs/2612.38306
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: WorldRUA rehearses robot programs against a scene model that it updates as the gripper moves and the cameras
+      look closer.
+    zh: WorldRUA 先在场景模型中预演机器人程序，再根据抓取接触和相机近观结果更新模型，复查后续动作。
+    ja: WorldRUA は動作プログラムを場面モデル上で試し、接触や近接撮影でモデルを更新して次の動きを再確認する。
+  verification:
+    en: Sections 3.1–3.5 and 4 · The robot executes only the feasible prefix. New RGB-D views and contacts inform subsequent
+      checks. Table 3 reports four ARX X5 trials per task, separate from RoboTwin and LIBERO-PRO. Fig. 3 · On LIBERO-PRO
+      with DeepSeek, mean episode time fell from 19.2 minutes with ORA to 12.9 minutes with WorldRUA.
+    zh: 第 3.1–3.5 节及第 4 节 · 机器人只执行通过检查的前段指令，用新采集的 RGB-D 画面和接触信息复查余下步骤。表 3 的 ARX X5 实机每项任务测试 4 次，与 RoboTwin 和 LIBERO-PRO
+      仿真分列。 图 3 · 在 LIBERO-PRO 上使用相同的 DeepSeek 模型时，平均每轮用时从 ORA 的 19.2 分钟降至 WorldRUA 的 12.9 分钟。
+  sources:
+  - https://arxiv.org/abs/2612.38306
+  - https://wuro-ai.github.io/WorldRUA/
+  - https://github.com/WURO-AI/WorldRUA
+  setup:
+    engines:
+    - SAPIEN
+    - MuJoCo
+    sim_robots:
+    - AgileX ALOHA
+    - Franka Panda
+    real_robots:
+    - ARX X5
+  see_also:
+  - '3.7'
+- id: '2612.38446'
+  title: 'JevBot: Embodied Decision Models as Efficient Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.38446
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: JevBot selects the next arm keyframe in one forward pass and leaves path planning to a separate controller.
+    zh: JevBot 一次前向计算选出机械臂的下一个关键帧，再交给独立的规划器安排运动路径。
+    ja: JevBot は一度の推論で次の目標姿勢を選び、そこまでの経路は別のプランナーに任せる。
+  verification:
+    en: Sections 4.2, 4.5–4.6 · Median model time was 0.331 s on one A800, excluding planning and simulation (Table
+      6). JevBot achieved 59.1% on RLBench-18 and completed 100 of 120 physical RM75 trials after adapting in simulation.
+    zh: 第 4.2、4.5–4.6 节 · 表 6 的单卡 A800 模型推理中位耗时为 0.331 秒，不含路径规划和仿真。RLBench-18 成功率为 59.1%，经仿真适配后在 RM75 实机上完成 120 次试验中的
+      100 次。
+  sources:
+  - https://arxiv.org/abs/2612.38446
+  - https://aigeeksgroup.github.io/JevBot/
+  - https://github.com/AIGeeksGroup/JevBot
+  - https://huggingface.co/AIGeeksGroup/JevBot
+  setup:
+    engines:
+    - CoppeliaSim
+    real_robots:
+    - RealMan RM75
+- id: '2612.38661'
+  title: What Makes a Good Harness for Robot-Use Agents?
+  url: https://arxiv.org/abs/2612.38661
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Robo-Pi lets Python handle time-sensitive corrections while the model reuses saved observations to plan subsequent
+      actions.
+    zh: Robo-Pi 让 Python 程序及时纠偏，模型则能复用已保存的观测来规划后续动作。
+    ja: Robo-Pi は即時の補正を Python に任せ、保存した観測をモデルが次の動作計画に再利用できるようにする。
+  verification:
+    en: Sections 3–4 and Fig. 3 · Python cells share RGB-D observations and action receipts. On 481 EFE Standard simulation
+      tasks, GPT-6.1 Sol at high reasoning effort solved 33.3% with Robo-Pi and 33.9% with Codex (Fig. 1). Fig. 5 ·
+      On the 109 tasks solved in both, Sol used 42.5% fewer input tokens in Robo-Pi.
+    zh: 第 3–4 节及图 3 · 不同 Python 单元共享 RGB-D 观测和动作回执。图 1 中，GPT-6.1 Sol 在高推理强度下完成 481 项 EFE Standard 仿真任务的比例为 Robo-Pi 33.3%、Codex
+      33.9%。 图 5 · 在两种环境均完成的 109 项任务上，Sol 使用 Robo-Pi 时输入词元减少 42.5%。
+  sources:
+  - https://arxiv.org/abs/2612.38661
+  - https://henryliu0405.github.io/robo-pi/
+  - https://github.com/henryliu0405/robo-pi
+  setup:
+    engines:
+    - Isaac Sim
+    - MuJoCo
+  see_also:
+  - '3.7'
+- id: '2612.39734'
+  title: 'Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation'
+  url: https://arxiv.org/abs/2612.39734
+  date: '2026.12'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: core
+  tldr:
+    en: Code2Object evaluates editable Blender programs and uses matched views and mesh diagnostics to repair individual
+      parts.
+    zh: Code2Object 评测可编辑的 Blender 程序，并让智能体对照同视角渲染图和网格诊断逐个修复部件。
+    ja: Code2Object は編集可能な Blender プログラムを評価し、同じ視点の画像とメッシュの診断結果を基に部品ごとのコードを修正する。
+  verification:
+    en: Sections 3–5 and Fig. 25 · The benchmark separates shape fidelity, mesh quality and code quality. The coding
+      agent receives paired renders and reference views alongside part scores, then rewrites selected builders.
+    zh: 第 3–5 节及图 25 · 基准分别衡量外形还原度、网格质量和代码质量。编程智能体收到配对的渲染图、参考图和部件得分后，改写相应的部件生成函数。
+  sources:
+  - https://arxiv.org/abs/2612.39734
+  - https://larryshaw0079.github.io/code2object/
+- id: '2612.39604'
+  title: 'Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs'
+  url: https://arxiv.org/abs/2612.39604
+  date: '2026.12'
+  section: '2.2'
+  type: paper
+  scope: core
+  tldr:
+    en: A coding agent edits a reconstructed Blender scene, then compares source and rendered frames to catch missed
+      edits and broken motion.
+    zh: 编程智能体修改从视频重建的 Blender 场景，对照原片和渲染帧，找出漏改的内容和异常运动。
+    ja: 動画から復元した Blender シーンをコードで編集し、元の映像とレンダリング結果を見比べて編集漏れや不自然な動きを直す。
+  verification:
+    en: Sections 3.2–3.4 and Table 5 · The agent checks sampled frames for occlusion and motion errors and can revise
+      its script within the render budget. Some appearance changes use image editing alone.
+    zh: 第 3.2–3.4 节及表 5 · 智能体抽帧检查遮挡和运动，在剩余渲染次数内可返回修改脚本。部分外观调整只需调用图像编辑工具。
+  sources:
+  - https://arxiv.org/abs/2612.39604
+  - https://nagara214.github.io/video-editing-as-coding/
+  - https://github.com/nagara214/video-editing-as-coding
+- id: '2612.39766'
+  title: 'WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?'
+  url: https://arxiv.org/abs/2612.39766
+  date: '2026.12'
+  section: '1.1'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: WebsiteBench asks agents to rebuild websites through browser exploration and tests whether workflows and saved
+      state survive a restart.
+    zh: WebsiteBench 要求智能体通过浏览器探索并重建网站，再测试多步操作和重启后的状态保存。
+    ja: WebsiteBench ではブラウザーで調べたサイトを再構築し、複数の操作を伴う機能や再起動後の状態保持を検証する。
+  verification:
+    en: Sections 3 and 6 · Agents can inspect reference screenshots while coding. A separate evaluator runs 46,916 hidden
+      tests across 70 websites after submission, including visual and persistence checks.
+    zh: 第 3、6 节 · 智能体开发时可查看参考网站截图。提交后由独立评测器对 70 个网站运行 46,916 项隐藏测试，检查画面、交互和状态持久化等表现。
+  sources:
+  - https://arxiv.org/abs/2612.39766
+  - https://website-bench.com/
+  - https://github.com/TIGER-AI-Lab/WebsiteBench
+  - https://huggingface.co/datasets/TIGER-Lab/WebsiteBench
+- id: '2612.37753'
+  title: 'UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation'
+  url: https://arxiv.org/abs/2612.37753
+  date: '2026.12'
+  section: '2.2'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: UniVA-Skill links an approved storyboard to video model requests and production records so creators can trace
+      unwanted changes.
+    zh: UniVA-Skill 把人工确认的分镜与视频模型请求、制作记录逐一关联，方便创作者追查意外改动。
+    ja: UniVA-Skill は人が承認した絵コンテと動画モデルへの依頼、制作記録を結び付け、意図しない変更の原因を追えるようにする。
+  verification:
+    en: Section 5.4 and Figs. 9–10 · The team traced an unscheduled cut by comparing the storyboard, request and footage.
+      Paid calls require human approval, and the runner alone checks only part of the delivery contract.
+    zh: 第 5.4 节及图 9–10 · 团队对照分镜、请求和成片，定位了计划外的切镜。付费调用需人工批准，执行程序本身只能检查部分交付要求。
+  sources:
+  - https://arxiv.org/abs/2612.37753
+  - https://github.com/UniVA-Verse/Univa-Skill

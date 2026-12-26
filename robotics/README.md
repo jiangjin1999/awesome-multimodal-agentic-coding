@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-509-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--25-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-513-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (142)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (53) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (54) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (14)<br>**[2.6 Action models × robot manipulation](#s2-6)** (52) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (143)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (53) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (55) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (16)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (14)<br>**[2.6 Action models × robot manipulation](#s2-6)** (54) <sub>⤴ cherry-picked from Stage 2</sub> |
 | **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (75)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
-| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (117)<br>[Program and policy development](#s3-5-program-policy) (33) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (20) |
+| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (118)<br>[Program and policy development](#s3-5-program-policy) (34) · [Experience, memory and skill learning](#s3-5-experience-skill) (64) · [Post-training the coding agent](#s3-5-post-training) (20) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (57)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (15) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (14) |
 
 🧭 [Simulation engines at a glance](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "509 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "513 works here"
   checkout main
-  commit id: "…" tag: "995 works upstream"
+  commit id: "…" tag: "1002 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -566,6 +566,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2612-25287"></a>`2026.12` **[RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents](https://arxiv.org/abs/2612.25287)** [[Project page]](https://ruabench.github.io/) [[Code]](https://github.com/RLinf/RUABench)
   > Measures how inference delays affect robot agents when objects keep moving while the agents write and run Python.<br>
   > 🖥️ **Sim** Isaac Sim + Isaac Lab (Franka Panda, ARX5, Franka Research 3)
+
+<!-- mmac-record: {"id": "2612.40532", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-40532"></a>`2026.12` **[WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532)** [[Project page]](https://worldengine.ai/wedex/) [[Code]](https://github.com/worldEngineDev/WEDex-Harness)
+  > WEDex tests whether frontier models can repeatedly complete real tasks with two dexterous hands using the same camera and motion tools.<br>
+  > 🦾 **Real** Marvin M6-S CCS-696, Wuji Hand 2
 
 <!-- mmac-record: {"id": "2612.02930", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1795,6 +1801,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > LOGIC revises geometric assumptions and control programs after failed rollouts.<br>
   > 🖥️ **Sim** CoppeliaSim + MuJoCo (Franka Panda)
 
+<!-- mmac-record: {"id": "2612.40549", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-40549"></a>`2026.12` **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](https://arxiv.org/abs/2612.40549)**
+  > LoopRUA revises a two-robot dressing program after supervised simulation trials.<br>
+  > 🖥️ **Sim** Isaac Sim (Hello Robot Stretch 4)
+
 <!-- mmac-record: {"id": "2612.23648", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-23648"></a>`2026.12` **[SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies](https://arxiv.org/abs/2612.23648)**
@@ -2903,7 +2915,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 
@@ -2949,6 +2961,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > Lets a vision-language agent steer predicted point trajectories so a world model can regenerate the plan and corresponding actions.
 
+<!-- mmac-record: {"id": "2611.25529", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25529"></a>`2026.11` **[CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529)** [[Project page]](https://tlxhlll.github.io/CoachSI/)
+  > A vision-language coach names the next step during practice so the robot can learn from successful attempts and later work alone.
+
 <!-- mmac-record: {"id": "2611.25134", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-25134"></a>`2026.11` **[GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning](https://arxiv.org/abs/2611.25134)**
@@ -2973,6 +2990,11 @@ Picked with `git cherry-pick` from upstream [Stage 2 · Orchestrating Models as 
 
 - <a id="paper-2611-08577"></a>`2026.11` **[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577)** [[Project page]](https://meituan-robotics.github.io/Meituan-Robotics-0/) [[Code]](https://github.com/Meituan-Robotics/Meituan-Robotics-0) [[Model]](https://huggingface.co/MeituanRobotics/Meituan-Robotics-0) [[Dataset]](https://huggingface.co/datasets/MeituanRobotics/RoboDesk)
   > Trains a desktop manipulation VLA across robot embodiments and uses visual event memory to pause, resume, or replan its subtasks.
+
+<!-- mmac-record: {"id": "2611.25336", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25336"></a>`2026.11` **[MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](https://arxiv.org/abs/2611.25336)** [[Project page]](https://alwaysleepy.github.io/MoRE-WM-site/) [[Code]](https://github.com/MoRE-Robo/MoRE-WM)
+  > MoRE routes point-cloud motion predictions among specialized experts so a robot can plan how to push, deform or grasp objects.
 
 <!-- mmac-record: {"id": "2611.23843", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3249,4 +3271,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-25</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-26</sub></p>

@@ -23221,3 +23221,163 @@
   sources:
   - https://arxiv.org/abs/2612.37753
   - https://github.com/UniVA-Verse/Univa-Skill
+- id: '2611.25336'
+  title: 'MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models'
+  url: https://arxiv.org/abs/2611.25336
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: MoRE routes point-cloud motion predictions among specialized experts so a robot can plan how to push, deform
+      or grasp objects.
+    zh: MoRE 让不同专家预测物体在推、压或抓取时的点云变化，供机器人规划动作。
+    ja: MoRE は押す、変形させる、つかむといった操作に応じて専門モデルを使い分け、点群の動きの予測を動作計画に生かす。
+  verification:
+    en: Sections 3.3–3.5 and 4.5 · The planner compares action sequences using predicted point clouds. Figure 8 shows
+      real robot rollouts with camera observations after training on mixed simulation and real data.
+    zh: 第 3.3–3.5、4.5 节 · 规划器依据预测点云比较候选动作序列。模型用仿真与实采数据混合训练，图 8 展示了利用相机观测的真机实验。
+  sources:
+  - https://arxiv.org/abs/2611.25336
+  - https://alwaysleepy.github.io/MoRE-WM-site/
+  - https://github.com/MoRE-Robo/MoRE-WM
+- id: '2611.25529'
+  title: 'CoachSI: Self-Improvement of Robot Policies with a Language Coach'
+  url: https://arxiv.org/abs/2611.25529
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: A vision-language coach names the next step during practice so the robot can learn from successful attempts
+      and later work alone.
+    zh: 视觉语言教练在练习时提示下一步，机器人用成功轨迹微调后独立执行长任务。
+    ja: 練習中に視覚言語モデルが次の手順を教え、ロボットは成功した軌跡で方策を微調整して長いタスクを単独でこなす。
+  verification:
+    en: Sections 3–4 and Table 1 · On RoboCasa365, the coach supplies language and the policy supplies actions. With
+      camera-only coaching during collection, unassisted success after fine-tuning reaches 56.8% versus 47.4% before
+      training.
+    zh: 第 3–4 节、表 1 · 在 RoboCasa365 仿真中，教练只给语言提示，策略负责动作。采集时教练只看相机图像，微调后独立执行的成功率从 47.4% 升至 56.8%。
+  sources:
+  - https://arxiv.org/abs/2611.25529
+  - https://tlxhlll.github.io/CoachSI/
+- id: '2612.40532'
+  title: 'WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?'
+  url: https://arxiv.org/abs/2612.40532
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: WEDex tests whether frontier models can repeatedly complete real tasks with two dexterous hands using the same
+      camera and motion tools.
+    zh: WEDex 让不同模型通过同一套相机与动作工具操控两只灵巧手，检验真机任务能否稳定复现。
+    ja: WEDex は共通のカメラと操作ツールを使い、各モデルが実機の両手で同じ作業を繰り返し成功させられるかを測る。
+  verification:
+    en: Sections 3–4 · Seven models receive three camera views and a state report, then issue tool calls. Human judges
+      score 4,305 trials on 33 tasks. The leading model solves 22 tasks at least once and five on every attempt. Table
+      7 compares success, reply time and cost across reasoning settings.
+    zh: 第 3–4 节 · 7 个模型读取三路图像与状态报告，再调用动作工具。人工按步骤评判 33 项任务的 4,305 次试验，最佳模型在 22 项上至少成功一次，只有 5 项每次都成功。表 7 对照不同推理设置下的成功率、响应时间和费用。
+  sources:
+  - https://arxiv.org/abs/2612.40532
+  - https://worldengine.ai/wedex/
+  - https://github.com/worldEngineDev/WEDex-Harness
+  see_also:
+  - '3.7'
+  setup:
+    real_robots:
+    - Marvin M6-S CCS-696
+    - Wuji Hand 2
+- id: '2612.40549'
+  title: 'LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1'
+  url: https://arxiv.org/abs/2612.40549
+  date: '2026.12'
+  section: '3.5'
+  sub: program-policy
+  type: paper
+  scope: core
+  tldr:
+    en: LoopRUA revises a two-robot dressing program after supervised simulation trials.
+    zh: LoopRUA 在人工监督下反复仿真，修改两台机器人协作穿衣的程序。
+    ja: LoopRUA は人の監督下でシミュレーションを繰り返し、ロボット 2 台で着衣を補助するプログラムを改善する。
+  verification:
+    en: Sections IV-A–C and V-A–D · Claude Opus 5.5 inspects simulated camera images, logs and scores, edits the program
+      and retests across layouts. The deployed program makes no VLM calls. At full points on hidden layouts it scores
+      0.393 points per second (Section VI).
+    zh: 第 IV-A–C、V-A–D 节 · Claude Opus 5.5 查看仿真相机画面、日志与得分，修改程序后换布局复测。最终程序运行时无需调用视觉语言模型，在隐藏布局上均得满分，得分速率为每秒 0.393 分（第
+      VI 节）。
+  sources:
+  - https://arxiv.org/abs/2612.40549
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - Hello Robot Stretch 4
+- id: '2612.41084'
+  title: 'World2Code: Rethinking the Role of Video Diffusion in Code World Models'
+  url: https://arxiv.org/abs/2612.41084
+  date: '2026.12'
+  section: '2.4'
+  type: paper
+  scope: core
+  tldr:
+    en: World2Code turns video into an executable 3D world and reconstructs new objects and interactions from the video
+      it generates during exploration.
+    zh: World2Code 从视频重建可执行的三维世界，探索时再把生成画面中的新物体和交互写回程序。
+    ja: World2Code は映像から実行可能な 3D 世界を構築し、探索中に生成した映像から新しい物体や相互作用を復元してプログラムに組み込む。
+  verification:
+    en: Sections 3.1–3.3 and Figure 5 · The critic uses simulation checks and playtests to revise and retest rules.
+      Simulated events guide video generation, then newly visible content updates the executable scene. The examples
+      are qualitative.
+    zh: 第 3.1–3.3 节、图 5 · 系统根据仿真检查和试玩反馈修订规则并重测，再用仿真事件引导视频生成，将新画面中的内容写回可执行场景。论文展示的是定性案例。
+  sources:
+  - https://arxiv.org/abs/2612.41084
+  - https://kevinwang363.github.io/World2Code/
+  - https://github.com/Westlake-AGI-Lab/World2Code
+- id: '2612.41291'
+  title: '3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements'
+  url: https://arxiv.org/abs/2612.41291
+  date: '2026.12'
+  section: '1.6'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: 3DGameAgentBench replays successive game builds to distinguish features broken by later edits from requirements
+      the user withdrew or the agent never met.
+    zh: 3DGameAgentBench 回放多轮游戏版本，区分后续修改破坏的功能、用户撤回的需求和从未实现的功能。
+    ja: 3DGameAgentBench は各版のゲームを再生し、後の変更で壊れた機能を、ユーザーが撤回した要件や一度も実装されなかった機能と区別する。
+  verification:
+    en: Sections 3–6 · Agents edit a persistent workspace across 65 games and 464 follow-ups. Independent tests check
+      when a requirement applied and whether it still worked at delivery.
+    zh: 第 3–6 节 · 智能体在原工作区持续修改 65 款游戏，处理 464 次后续请求。独立测试按需求的生效区间检查功能在交付时是否仍然有效。
+  sources:
+  - https://arxiv.org/abs/2612.41291
+  - https://3dgameagentbench.github.io/
+  - https://github.com/suyoumo/3DGameAgentBench
+  - https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/
+- id: '2612.41332'
+  title: 'CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows'
+  url: https://arxiv.org/abs/2612.41332
+  date: '2026.12'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: CADFlow checks whether agents deliver working CAD projects by combining automated constraint tests with independent
+      inspection inside FreeCAD and KiCad.
+    zh: CADFlow 结合自动约束检查与独立审查，在 FreeCAD 和 KiCad 中检验智能体交付的工程能否实际使用。
+    ja: CADFlow は制約の自動検査と第三者による検証を組み合わせ、エージェントが納品した設計が FreeCAD や KiCad で実用に耐えるかを調べる。
+  verification:
+    en: Sections 3–4 and Figures 12–13 · Agents can use Python, MCP and rendered views across 130 assignments. An independent
+      evaluator probes native geometry, detecting a blocked outlet that looks clear from outside.
+    zh: 第 3–4 节、图 12–13 · 130 项任务允许智能体使用 Python、MCP 和渲染视图。独立评测器直接探查原生几何，发现外观看似通畅的排水口实际被土体堵住。
+  sources:
+  - https://arxiv.org/abs/2612.41332
+  - https://cadflowbench.github.io/
+  - https://github.com/wangyuchi369/CADFlow_Bench
+  - https://huggingface.co/datasets/YuchiWang/CADFlow_Bench

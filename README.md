@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1002-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -61,17 +61,17 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
   - [2.4 Generative world models × interactive environments](#s2-4) (28)
   - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
-  - [2.6 Action models × robot manipulation](#s2-6) (54)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (34)
+  - [2.6 Action models × robot manipulation](#s2-6) (56)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (37)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (143)
+  - [3.1 Embodied harnesses](#s3-1) (144)
   - [3.2 Simulator construction](#s3-2) (75)
   - [3.3 Simulator quality evaluation](#s3-3) (33)
   - [3.4 Data](#s3-4) (19)
-  - [3.5 Training and capability improvement](#s3-5) (118)
+  - [3.5 Training and capability improvement](#s3-5) (120)
   - [3.6 Physical applications and experiments](#s3-6) (57)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
-  - [3.7 Efficiency and real-time execution](#s3-7) (14)
+  - [3.7 Efficiency and real-time execution](#s3-7) (15)
   - [Simulation engines at a glance](#s3-engines)
 - [Surveys and related collections](#related)
 - [Contact and contributing](#contact) · [Citation](#citation)
@@ -2564,6 +2564,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > Lets a vision-language agent steer predicted point trajectories so a world model can regenerate the plan and corresponding actions.
 
+<!-- mmac-record: {"id": "2611.25656", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25656"></a>`2026.11` **[A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656)**
+  > A²-VLA tests where a new tool should make contact in simulation, revises its extraction skills and passes the resulting geometry to a robot policy.
+
 <!-- mmac-record: {"id": "2611.25529", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-25529"></a>`2026.11` **[CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529)** [[Project page]](https://tlxhlll.github.io/CoachSI/)
@@ -2583,6 +2588,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   > Lets a vision-language agent specify target poses, inspect a VLA’s proposed motion and revise requests or motion segments.
+
+<!-- mmac-record: {"id": "2611.25679", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25679"></a>`2026.11` **[LeCompass: Task-Level Execution through State-Indexed Interfaces](https://arxiv.org/abs/2611.25679)**
+  > LeCompass uses a frozen world model to rank short action sequences and tracks visual progress to recover when a grasp slips.
 
 <!-- mmac-record: {"id": "2611.25105", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -2994,6 +3004,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 #### Callable models
 
+<!-- mmac-record: {"id": "2612.40640", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-40640"></a>`2026.12` **[ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](https://arxiv.org/abs/2612.40640)** [[Code]](https://github.com/ACE-Music/ACE-Music-V1-Flash) [[Model]](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
+  > ACE Music v1 Flash turns a written plan and optional ABC notation into music tokens that a streaming renderer converts to audio.
+
 <!-- mmac-record: {"id": "2612.10648", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[Demo]](https://inseong00.github.io/ACMAudio/) [[Code]](https://github.com/inseong00/ACMAudio) [[Model]](https://huggingface.co/inseong00/ACMAudio)
@@ -3003,6 +3018,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-2611-07423"></a>`2026.11` **[ProCraft: Instruction-Driven Music Production from Free-Form Text](https://arxiv.org/abs/2611.07423)** [[Project page]](https://barry-mir.github.io/procraft-demo/) [[Code]](https://github.com/barry-mir/procraft) [[Model]](https://huggingface.co/barry-mir/procraft)
   > ProCraft edits a music mix from one written request, combining instrument changes with audio effects.
+
+<!-- mmac-record: {"id": "2606.03672", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-03672"></a>`2026.06` **[Foley-Omni: A Unified Multimodal Generation Model from Task-Level Audio Synthesis to Complete Video Soundtrack Generation](https://arxiv.org/abs/2606.03672)** [[Project page]](https://ty0402.github.io/Foley-omni-Web/) [[Code]](https://github.com/ty0402/Foley-Omni) [[Model]](https://huggingface.co/CocoBro/Foley-Omni)
+  > Foley-Omni generates dialogue, effects and music together from video and structured cues so the components share one timeline.
 
 <!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3025,6 +3045,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > Lets coding agents compose in Python or JSON, synthesize instruments and export the same score as WAV or MIDI.
+
+<!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[Model]](https://huggingface.co/marcosmaceo/orb-planner) [[Dataset]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
+  > ORB translates sound-effect prompts into editable JSON that agents can change and render as WAV files with a NumPy synthesizer.
 
 *See also:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3874,6 +3899,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 
 - <a id="paper-rosclaw"></a>**[ROSClaw](https://github.com/ros-claw/rosclaw)**
   > Connects coding agents to ROS workspaces through execution receipts, state interfaces and robot programs.
+
+<!-- mmac-record: {"id": "unitree-robotskills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-unitree-robotskills"></a>**[Unitree RobotSkills](https://github.com/unitreerobotics/unitree_robotskills)**
+  > Unitree pairs task instructions with camera and control scripts so coding agents can navigate, draw or fold clothes on supported robots.
 
 <!-- mmac-record: {"id": "vbot-lab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4981,6 +5011,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
   > Refines robot programs with requested demonstrations and on-demand simulation.<br>
   > 🦾 **Real** AgileX PIPER X
 
+<!-- mmac-record: {"id": "2611.26376", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26376"></a>`2026.11` **[Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](https://arxiv.org/abs/2611.26376)**
+  > UniCraft aligns robot interfaces so agents can reuse Python skills.<br>
+  > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, ARX X5, Sawyer, Baxter, Tiago)
+
 <!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
@@ -5344,6 +5380,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
   > Turns egocentric human recordings into simulation-verified humanoid training trajectories.<br>
   > 🖥️ **Sim** MuJoCo · 🦾 **Real** Unitree G1
+
+<!-- mmac-record: {"id": "2611.26196", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26196"></a>`2026.11` **[EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL](https://arxiv.org/abs/2611.26196)**
+  > EmbodyAgent learns when to request images while writing robot control code.<br>
+  > 🖥️ **Sim** MuJoCo
 
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5842,6 +5884,12 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Plans the next skills while the robot is still moving, with a compact local planner trained to decide within motion windows.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN · 🦾 **Real** Franka, RealMan, ReBot
 
+<!-- mmac-record: {"id": "2611.26341", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26341"></a>`2026.11` **[Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2611.26341)** [[Project page]](https://exploreing2333.github.io/RoC/) [[Code]](https://github.com/exploreing2333/RoC)
+  > RoC monitors progress and calls a reasoning agent when the robot needs a motion correction or a change of plan.<br>
+  > 🖥️ **Sim** SAPIEN · 🦾 **Real** SO-ARM101
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -5871,7 +5919,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

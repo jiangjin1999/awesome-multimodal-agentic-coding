@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1002-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -61,17 +61,17 @@
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (16)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (28)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (54)
-  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (34)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (56)
+  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (37)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (143)
+  - [3.1 具身框架（Harness）](#s3-1) (144)
   - [3.2 仿真器构建](#s3-2) (75)
   - [3.3 仿真器质量评估](#s3-3) (33)
   - [3.4 数据](#s3-4) (19)
-  - [3.5 训练与能力提升](#s3-5) (118)
+  - [3.5 训练与能力提升](#s3-5) (120)
   - [3.6 物理应用与实验](#s3-6) (57)
     - [科学实验（AI4Science）](#s3-6-experiments) (28)
-  - [3.7 效率与实时执行](#s3-7) (14)
+  - [3.7 效率与实时执行](#s3-7) (15)
   - [仿真引擎一览](#s3-engines)
 - [综述与相关合集](#related)
 - [联系与贡献](#contact) · [引用](#citation)
@@ -2564,6 +2564,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > 让视觉语言 Agent 调整预测点轨迹，再由世界模型重新生成计划与对应动作。
 
+<!-- mmac-record: {"id": "2611.25656", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25656"></a>`2026.11` **[A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656)**
+  > A²-VLA 在仿真中试出新工具该用哪一部分接触物体，改进提取方法，再把几何特征交给机器人策略。
+
 <!-- mmac-record: {"id": "2611.25529", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-25529"></a>`2026.11` **[CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529)** [[项目页]](https://tlxhlll.github.io/CoachSI/)
@@ -2583,6 +2588,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   > 让视觉语言 Agent 指定目标位姿、查看 VLA 建议的动作，再调整请求或局部轨迹。
+
+<!-- mmac-record: {"id": "2611.25679", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25679"></a>`2026.11` **[LeCompass: Task-Level Execution through State-Indexed Interfaces](https://arxiv.org/abs/2611.25679)**
+  > LeCompass 用冻结的世界模型给短动作序列排序，结合视觉进度判断何时回退，重新抓取滑落的物体。
 
 <!-- mmac-record: {"id": "2611.25105", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -2994,6 +3004,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 #### 可调用模型
 
+<!-- mmac-record: {"id": "2612.40640", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-40640"></a>`2026.12` **[ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](https://arxiv.org/abs/2612.40640)** [[代码]](https://github.com/ACE-Music/ACE-Music-V1-Flash) [[模型]](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
+  > ACE Music v1 Flash 从文字方案和可选的 ABC 记谱生成音乐词元，由流式渲染器分段输出音频。
+
 <!-- mmac-record: {"id": "2612.10648", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[Demo]](https://inseong00.github.io/ACMAudio/) [[代码]](https://github.com/inseong00/ACMAudio) [[模型]](https://huggingface.co/inseong00/ACMAudio)
@@ -3003,6 +3018,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-2611-07423"></a>`2026.11` **[ProCraft: Instruction-Driven Music Production from Free-Form Text](https://arxiv.org/abs/2611.07423)** [[项目页]](https://barry-mir.github.io/procraft-demo/) [[代码]](https://github.com/barry-mir/procraft) [[模型]](https://huggingface.co/barry-mir/procraft)
   > ProCraft 根据一条文字指令编辑混音，能同时调整指定乐器并添加音效。
+
+<!-- mmac-record: {"id": "2606.03672", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-03672"></a>`2026.06` **[Foley-Omni: A Unified Multimodal Generation Model from Task-Level Audio Synthesis to Complete Video Soundtrack Generation](https://arxiv.org/abs/2606.03672)** [[项目页]](https://ty0402.github.io/Foley-omni-Web/) [[代码]](https://github.com/ty0402/Foley-Omni) [[模型]](https://huggingface.co/CocoBro/Foley-Omni)
+  > Foley-Omni 根据视频和分项提示，在同一时间轴上联合生成对白、音效与配乐。
 
 <!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3025,6 +3045,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > 让编程 Agent 用 Python 或 JSON 写乐谱、合成乐器声，并从同一份乐谱导出 WAV 或 MIDI。
+
+<!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[模型]](https://huggingface.co/marcosmaceo/orb-planner) [[数据集]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
+  > ORB 把音效描述转成可编辑的 JSON，智能体可修改参数，再用 NumPy 合成器渲染成 WAV 文件。
 
 *另见:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3874,6 +3899,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-rosclaw"></a>**[ROSClaw](https://github.com/ros-claw/rosclaw)**
   > 把 Codex、Claude 等 Agent 接入 ROS 工作区，通过执行回执和状态接口组织机器人任务及程序运行。
+
+<!-- mmac-record: {"id": "unitree-robotskills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-unitree-robotskills"></a>**[Unitree RobotSkills](https://github.com/unitreerobotics/unitree_robotskills)**
+  > 宇树把任务说明与相机和控制脚本配套提供，让编程智能体在支持的机器人上执行导航、绘画和叠衣任务。
 
 <!-- mmac-record: {"id": "vbot-lab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4981,6 +5011,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 按需请求示范和调用仿真，迭代改进可独立运行的机器人程序。<br>
   > 🦾 **真机** AgileX PIPER X
 
+<!-- mmac-record: {"id": "2611.26376", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26376"></a>`2026.11` **[Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](https://arxiv.org/abs/2611.26376)**
+  > UniCraft 统一不同机器人的感知和控制接口，让智能体跨平台复用 Python 技能。<br>
+  > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、ARX X5、Sawyer、Baxter、Tiago）
+
 <!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
@@ -5344,6 +5380,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
   > 将人类第一视角示范转成经仿真检验的人形机器人训练轨迹。<br>
   > 🖥️ **仿真** MuJoCo · 🦾 **真机** Unitree G1
+
+<!-- mmac-record: {"id": "2611.26196", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26196"></a>`2026.11` **[EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL](https://arxiv.org/abs/2611.26196)**
+  > EmbodyAgent 在编写机器人控制代码时学会判断何时需要再看一眼。<br>
+  > 🖥️ **仿真** MuJoCo
 
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5842,6 +5884,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让规划与机器人运动并行进行，并训练能在动作执行间隙内完成决策的本地小型规划器。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN · 🦾 **真机** Franka、RealMan、ReBot
 
+<!-- mmac-record: {"id": "2611.26341", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26341"></a>`2026.11` **[Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2611.26341)** [[项目页]](https://exploreing2333.github.io/RoC/) [[代码]](https://github.com/exploreing2333/RoC)
+  > RoC 持续跟踪任务进度，在需要纠正动作或调整计划时才调用推理智能体。<br>
+  > 🖥️ **仿真** SAPIEN · 🦾 **真机** SO-ARM101
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -5871,7 +5919,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

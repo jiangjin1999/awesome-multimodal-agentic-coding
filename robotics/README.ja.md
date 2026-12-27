@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-513-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-519-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -48,9 +48,9 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (143)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (53) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (55) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (16)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (14)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (54) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (144)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (53) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (55) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (15)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (56) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (75)<br>**[3.3 シミュレータ品質評価](#s3-3)** (33) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (118)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (64) · [コーディングエージェントの事後学習](#s3-5-post-training) (20) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (120)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (65) · [コーディングエージェントの事後学習](#s3-5-post-training) (21) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (57)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (15) · [科学実験（AI4Science）](#s3-6-experiments) (28) · [物理設計・製造・検証](#s3-6-physical-design) (14) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
@@ -78,9 +78,9 @@ gitGraph
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
   commit id: "3.7 効率とリアルタイム実行"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 513 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 519 件"
   checkout main
-  commit id: "…" tag: "上流 1002 件"
+  commit id: "…" tag: "上流 1011 件"
 ```
 
 <a id="stage-3"></a>
@@ -930,6 +930,11 @@ gitGraph
 
 - <a id="paper-rosclaw"></a>**[ROSClaw](https://github.com/ros-claw/rosclaw)**
   > Codex や Claude などを ROS ワークスペースへ接続し、実行結果と状態インターフェースでロボットタスクとプログラム実行を整理する。
+
+<!-- mmac-record: {"id": "unitree-robotskills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-unitree-robotskills"></a>**[Unitree RobotSkills](https://github.com/unitreerobotics/unitree_robotskills)**
+  > Unitree は作業手順とカメラ・制御用スクリプトを組み合わせ、対応機種での移動、描画、衣類たたみを支援する。
 
 <!-- mmac-record: {"id": "vbot-lab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -2025,6 +2030,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 必要に応じて実演を求め、シミュレーションを使って自律実行できるロボットプログラムを磨く。<br>
   > 🦾 **実機** AgileX PIPER X
 
+<!-- mmac-record: {"id": "2611.26376", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26376"></a>`2026.11` **[Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](https://arxiv.org/abs/2611.26376)**
+  > UniCraft はロボットごとの知覚・制御インターフェースをそろえ、Python で書いたスキルを別の機体でも使えるようにする。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、ARX X5、Sawyer、Baxter、Tiago）
+
 <!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
@@ -2390,6 +2401,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
   > 人の一人称視点の実演から、シミュレーションで検証した人型ロボットの学習軌跡を作る。<br>
   > 🖥️ **シミュレーション** MuJoCo · 🦾 **実機** Unitree G1
+
+<!-- mmac-record: {"id": "2611.26196", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26196"></a>`2026.11` **[EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL](https://arxiv.org/abs/2611.26196)**
+  > EmbodyAgent はロボットの制御コードを書きながら、いつ画像を取り直すかを学ぶ。<br>
+  > 🖥️ **シミュレーション** MuJoCo
 
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2889,6 +2906,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > ロボットの動作中に次のスキルを計画し、動作の合間に判断を終えられる小型ローカル計画器を学習する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN · 🦾 **実機** Franka、RealMan、ReBot
 
+<!-- mmac-record: {"id": "2611.26341", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26341"></a>`2026.11` **[Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2611.26341)** [[プロジェクトページ]](https://exploreing2333.github.io/RoC/) [[コード]](https://github.com/exploreing2333/RoC)
+  > RoC は作業の進み具合を監視し、動作の修正や計画の見直しが必要なときに推論エージェントを呼び出す。<br>
+  > 🖥️ **シミュレーション** SAPIEN · 🦾 **実機** SO-ARM101
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -2918,7 +2941,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -2964,6 +2987,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > 視覚言語エージェントが予測された点の軌跡を調整し、世界モデルが計画と対応する動作を再生成する。
 
+<!-- mmac-record: {"id": "2611.25656", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25656"></a>`2026.11` **[A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656)**
+  > A²-VLA は新しい道具のどこを物体に当てるかをシミュレーションで試し、抽出手順を修正して得た形状情報をロボットの方策に渡す。
+
 <!-- mmac-record: {"id": "2611.25529", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-25529"></a>`2026.11` **[CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529)** [[プロジェクトページ]](https://tlxhlll.github.io/CoachSI/)
@@ -2983,6 +3011,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   > 視覚言語エージェントが目標姿勢を指定し、VLA の動作案を確認して、要求や軌道の一部を修正できるようにする。
+
+<!-- mmac-record: {"id": "2611.25679", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25679"></a>`2026.11` **[LeCompass: Task-Level Execution through State-Indexed Interfaces](https://arxiv.org/abs/2611.25679)**
+  > LeCompass は固定した世界モデルで短い動作列を順位付けし、映像から進み具合を追って、物体を取り落としたときに把持をやり直す。
 
 <!-- mmac-record: {"id": "2611.25105", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3274,4 +3307,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-26</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-27</sub></p>

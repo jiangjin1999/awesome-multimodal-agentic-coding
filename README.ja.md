@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1002-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -64,17 +64,17 @@
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (16)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (28)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (54)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (34)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (56)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (37)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (143)
+  - [3.1 身体性ハーネス](#s3-1) (144)
   - [3.2 シミュレータ構築](#s3-2) (75)
   - [3.3 シミュレータ品質評価](#s3-3) (33)
   - [3.4 データ](#s3-4) (19)
-  - [3.5 学習と能力向上](#s3-5) (118)
+  - [3.5 学習と能力向上](#s3-5) (120)
   - [3.6 物理応用と実験](#s3-6) (57)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
-  - [3.7 効率とリアルタイム実行](#s3-7) (14)
+  - [3.7 効率とリアルタイム実行](#s3-7) (15)
   - [シミュレーションエンジン一覧](#s3-engines)
 - [サーベイと関連コレクション](#related)
 - [連絡とコントリビュート](#contact) · [引用](#citation)
@@ -2567,6 +2567,11 @@
 - <a id="paper-2612-19475"></a>`2026.12` **[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475)**
   > 視覚言語エージェントが予測された点の軌跡を調整し、世界モデルが計画と対応する動作を再生成する。
 
+<!-- mmac-record: {"id": "2611.25656", "scope": "Core", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25656"></a>`2026.11` **[A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656)**
+  > A²-VLA は新しい道具のどこを物体に当てるかをシミュレーションで試し、抽出手順を修正して得た形状情報をロボットの方策に渡す。
+
 <!-- mmac-record: {"id": "2611.25529", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-25529"></a>`2026.11` **[CoachSI: Self-Improvement of Robot Policies with a Language Coach](https://arxiv.org/abs/2611.25529)** [[プロジェクトページ]](https://tlxhlll.github.io/CoachSI/)
@@ -2586,6 +2591,11 @@
 
 - <a id="paper-2611-22584"></a>`2026.11` **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   > 視覚言語エージェントが目標姿勢を指定し、VLA の動作案を確認して、要求や軌道の一部を修正できるようにする。
+
+<!-- mmac-record: {"id": "2611.25679", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25679"></a>`2026.11` **[LeCompass: Task-Level Execution through State-Indexed Interfaces](https://arxiv.org/abs/2611.25679)**
+  > LeCompass は固定した世界モデルで短い動作列を順位付けし、映像から進み具合を追って、物体を取り落としたときに把持をやり直す。
 
 <!-- mmac-record: {"id": "2611.25105", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -2997,6 +3007,11 @@
 
 #### 呼び出し可能なモデル
 
+<!-- mmac-record: {"id": "2612.40640", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2612-40640"></a>`2026.12` **[ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation](https://arxiv.org/abs/2612.40640)** [[コード]](https://github.com/ACE-Music/ACE-Music-V1-Flash) [[モデル]](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
+  > ACE Music v1 Flash は文章で書いた構成案と任意の ABC 記譜から音楽トークンを作り、順次音声に変換する。
+
 <!-- mmac-record: {"id": "2612.10648", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-2612-10648"></a>`2026.12` **[ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation](https://arxiv.org/abs/2612.10648)** [[デモ]](https://inseong00.github.io/ACMAudio/) [[コード]](https://github.com/inseong00/ACMAudio) [[モデル]](https://huggingface.co/inseong00/ACMAudio)
@@ -3006,6 +3021,11 @@
 
 - <a id="paper-2611-07423"></a>`2026.11` **[ProCraft: Instruction-Driven Music Production from Free-Form Text](https://arxiv.org/abs/2611.07423)** [[プロジェクトページ]](https://barry-mir.github.io/procraft-demo/) [[コード]](https://github.com/barry-mir/procraft) [[モデル]](https://huggingface.co/barry-mir/procraft)
   > ProCraft は文章による一度の指示でミックス音源を編集し、楽器ごとの調整とエフェクト処理を組み合わせる。
+
+<!-- mmac-record: {"id": "2606.03672", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2606-03672"></a>`2026.06` **[Foley-Omni: A Unified Multimodal Generation Model from Task-Level Audio Synthesis to Complete Video Soundtrack Generation](https://arxiv.org/abs/2606.03672)** [[プロジェクトページ]](https://ty0402.github.io/Foley-omni-Web/) [[コード]](https://github.com/ty0402/Foley-Omni) [[モデル]](https://huggingface.co/CocoBro/Foley-Omni)
+  > Foley-Omni は映像と要素ごとの指示から、せりふ、効果音、音楽を一つの時間軸に合わせて生成する。
 
 <!-- mmac-record: {"id": "2604.01929", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3028,6 +3048,11 @@
 
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[デモ]](https://audioascode.com/)
   > エージェントが Python や JSON で楽譜を書き、楽器の音を合成して同じ楽譜から WAV や MIDI を出力できる。
+
+<!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[モデル]](https://huggingface.co/marcosmaceo/orb-planner) [[データセット]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
+  > ORB は効果音の説明を編集可能な JSON に変換し、エージェントがパラメーターを変えて NumPy で WAV ファイルに書き出せるようにする。
 
 *関連:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3877,6 +3902,11 @@
 
 - <a id="paper-rosclaw"></a>**[ROSClaw](https://github.com/ros-claw/rosclaw)**
   > Codex や Claude などを ROS ワークスペースへ接続し、実行結果と状態インターフェースでロボットタスクとプログラム実行を整理する。
+
+<!-- mmac-record: {"id": "unitree-robotskills", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-unitree-robotskills"></a>**[Unitree RobotSkills](https://github.com/unitreerobotics/unitree_robotskills)**
+  > Unitree は作業手順とカメラ・制御用スクリプトを組み合わせ、対応機種での移動、描画、衣類たたみを支援する。
 
 <!-- mmac-record: {"id": "vbot-lab", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
 
@@ -4984,6 +5014,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 必要に応じて実演を求め、シミュレーションを使って自律実行できるロボットプログラムを磨く。<br>
   > 🦾 **実機** AgileX PIPER X
 
+<!-- mmac-record: {"id": "2611.26376", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26376"></a>`2026.11` **[Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience](https://arxiv.org/abs/2611.26376)**
+  > UniCraft はロボットごとの知覚・制御インターフェースをそろえ、Python で書いたスキルを別の機体でも使えるようにする。<br>
+  > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、ARX X5、Sawyer、Baxter、Tiago）
+
 <!-- mmac-record: {"id": "2611.22321", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-22321"></a>`2026.11` **[Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation](https://arxiv.org/abs/2611.22321)**
@@ -5347,6 +5383,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-19196"></a>`2026.11` **[Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196)**
   > 人の一人称視点の実演から、シミュレーションで検証した人型ロボットの学習軌跡を作る。<br>
   > 🖥️ **シミュレーション** MuJoCo · 🦾 **実機** Unitree G1
+
+<!-- mmac-record: {"id": "2611.26196", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26196"></a>`2026.11` **[EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL](https://arxiv.org/abs/2611.26196)**
+  > EmbodyAgent はロボットの制御コードを書きながら、いつ画像を取り直すかを学ぶ。<br>
+  > 🖥️ **シミュレーション** MuJoCo
 
 <!-- mmac-record: {"id": "2611.18176", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5845,6 +5887,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > ロボットの動作中に次のスキルを計画し、動作の合間に判断を終えられる小型ローカル計画器を学習する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN · 🦾 **実機** Franka、RealMan、ReBot
 
+<!-- mmac-record: {"id": "2611.26341", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26341"></a>`2026.11` **[Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation](https://arxiv.org/abs/2611.26341)** [[プロジェクトページ]](https://exploreing2333.github.io/RoC/) [[コード]](https://github.com/exploreing2333/RoC)
+  > RoC は作業の進み具合を監視し、動作の修正や計画の見直しが必要なときに推論エージェントを呼び出す。<br>
+  > 🖥️ **シミュレーション** SAPIEN · 🦾 **実機** SO-ARM101
+
 <!-- mmac-record: {"id": "2610.18874", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-18874"></a>`2026.10` **[ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874)**
@@ -5874,7 +5922,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

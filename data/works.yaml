@@ -23381,3 +23381,211 @@
   - https://cadflowbench.github.io/
   - https://github.com/wangyuchi369/CADFlow_Bench
   - https://huggingface.co/datasets/YuchiWang/CADFlow_Bench
+- id: '2611.25656'
+  title: 'A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery'
+  url: https://arxiv.org/abs/2611.25656
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: core
+  tldr:
+    en: A²-VLA tests where a new tool should make contact in simulation, revises its extraction skills and passes the
+      resulting geometry to a robot policy.
+    zh: A²-VLA 在仿真中试出新工具该用哪一部分接触物体，改进提取方法，再把几何特征交给机器人策略。
+    ja: A²-VLA は新しい道具のどこを物体に当てるかをシミュレーションで試し、抽出手順を修正して得た形状情報をロボットの方策に渡す。
+  verification:
+    en: Sections 4.2–4.4 and Figure 3 · The agent runs executable extraction skills, checks contacts and diagnostic
+      views, then revises and retests the proposed region. Table 1 reports 86.1% mean retargeting success in simulation
+      versus 37.8% for direct VLM prediction. Table 3 reports 35.3% real task success with unseen tools on Dobot Nova
+      2.
+    zh: 第 4.2–4.4 节、图 3 · 智能体运行提取技能，查看接触信息与诊断图，修正接触区域后重试。表 1 中仿真轨迹重定向平均成功率为 86.1%，直接用视觉语言模型预测为 37.8%。表 3 中 Dobot Nova
+      2 真机用未见工具完成任务的平均成功率为 35.3%。
+  sources:
+  - https://arxiv.org/abs/2611.25656
+- id: '2611.25679'
+  title: 'LeCompass: Task-Level Execution through State-Indexed Interfaces'
+  url: https://arxiv.org/abs/2611.25679
+  date: '2026.11'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: LeCompass uses a frozen world model to rank short action sequences and tracks visual progress to recover when
+      a grasp slips.
+    zh: LeCompass 用冻结的世界模型给短动作序列排序，结合视觉进度判断何时回退，重新抓取滑落的物体。
+    ja: LeCompass は固定した世界モデルで短い動作列を順位付けし、映像から進み具合を追って、物体を取り落としたときに把持をやり直す。
+  verification:
+    en: Sections 4 and 6.3–6.4 · Visual readouts guide recovery. On 1,000 simulated Cube trials with forced gripper
+      opening, completion rises from 5.8% without recovery to 80.4% with it (Fig. 3). Table 5 reports rollout time,
+      which also depends on stopping criteria.
+    zh: 第 4、6.3–6.4 节 · 策略依据视觉读数恢复抓取。图 3 在 1,000 次强制松爪的 Cube 仿真中比较恢复机制，关掉时完成率为 5.8%，开启后为 80.4%。表 5 的执行耗时还受停止条件影响。
+  sources:
+  - https://arxiv.org/abs/2611.25679
+  see_also:
+  - '3.7'
+- id: '2611.26196'
+  title: 'EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL'
+  url: https://arxiv.org/abs/2611.26196
+  date: '2026.11'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: core
+  tldr:
+    en: EmbodyAgent learns when to request images while writing robot control code.
+    zh: EmbodyAgent 在编写机器人控制代码时学会判断何时需要再看一眼。
+    ja: EmbodyAgent はロボットの制御コードを書きながら、いつ画像を取り直すかを学ぶ。
+  verification:
+    en: Sections 3.1 and 5.1–5.4 · Python returns requested camera views, proprioception and exceptions to the next
+      coding turn. On 100 held-out LIBERO Spatial starts, Qwen3.5-9B succeeds on 14 after supervised training and 84
+      after reinforcement learning. Median time per successful episode rises from 117 to 136 seconds (Fig. 4).
+    zh: 第 3.1、5.1–5.4 节 · Python 将按需获取的相机图像、本体状态和异常信息送回下一轮编程。在 LIBERO Spatial 的 100 个留出初始状态中，Qwen3.5-9B 监督微调后成功 14 次，强化学习后成功
+      84 次。成功回合耗时中位数从 117 秒升至 136 秒（图 4）。
+  sources:
+  - https://arxiv.org/abs/2611.26196
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - MuJoCo
+- id: '2611.26341'
+  title: 'Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation'
+  url: https://arxiv.org/abs/2611.26341
+  date: '2026.11'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: RoC monitors progress and calls a reasoning agent when the robot needs a motion correction or a change of plan.
+    zh: RoC 持续跟踪任务进度，在需要纠正动作或调整计划时才调用推理智能体。
+    ja: RoC は作業の進み具合を監視し、動作の修正や計画の見直しが必要なときに推論エージェントを呼び出す。
+  verification:
+    en: Sections 3.3 and 4 · A monitor uses visual history to trigger review. On RMBench, RoC with GPT-6.1 Sol gains
+      24.0 percentage points in success and uses 65.3% fewer tokens than GPT-as-Policy with GPT-6 Astra (Table 1). On
+      SO-ARM101, RoC averages 73.3% versus 30.0% for the policy alone across three tasks with ten trials each (Fig.
+      6).
+    zh: 第 3.3、4 节 · 监控器根据历史画面触发复核。表 1 中使用 GPT-6.1 Sol 的 RoC 在 RMBench 上比使用 GPT-6 Astra 的 GPT-as-Policy 成功率高 24.0 个百分点，词元用量低
+      65.3%。图 6 中 SO-ARM101 真机三项任务各试十次，平均成功率为 73.3%，仅用底层策略为 30.0%。
+  sources:
+  - https://arxiv.org/abs/2611.26341
+  - https://exploreing2333.github.io/RoC/
+  - https://github.com/exploreing2333/RoC
+  setup:
+    engines:
+    - SAPIEN
+    real_robots:
+    - SO-ARM101
+- id: '2611.26376'
+  title: 'Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience'
+  url: https://arxiv.org/abs/2611.26376
+  date: '2026.11'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: UniCraft aligns robot interfaces so agents can reuse Python skills.
+    zh: UniCraft 统一不同机器人的感知和控制接口，让智能体跨平台复用 Python 技能。
+    ja: UniCraft はロボットごとの知覚・制御インターフェースをそろえ、Python で書いたスキルを別の機体でも使えるようにする。
+  verification:
+    en: Sections 3.2–3.3 and 4.4 · The agent uses requested images and grasp checks to write the next Python program.
+      With fixed skills and new robot bindings, GPT-6 Astra reaches 74.0% success on the held-out dual ARX X5 split
+      versus 88.5% across training embodiments (Table 3). All tests are simulated.
+    zh: 第 3.2–3.3、4.4 节 · 智能体读取按需获取的画面和抓取检查结果，编写下一段 Python。表 3 中，固定技能、替换机器人接口后，GPT-6 Astra 在留出的双臂 ARX X5 上成功率为 74.0%，训练所用机型平均为
+      88.5%。全部为仿真测试。
+  sources:
+  - https://arxiv.org/abs/2611.26376
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+    - Isaac Sim
+    sim_robots:
+    - Franka Panda
+    - AgileX ALOHA
+    - ARX X5
+    - Sawyer
+    - Baxter
+    - Tiago
+- id: '2606.03672'
+  title: 'Foley-Omni: A Unified Multimodal Generation Model from Task-Level Audio Synthesis to Complete Video Soundtrack
+    Generation'
+  url: https://arxiv.org/abs/2606.03672
+  date: '2026.06'
+  section: '2.7'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Foley-Omni generates dialogue, effects and music together from video and structured cues so the components share
+      one timeline.
+    zh: Foley-Omni 根据视频和分项提示，在同一时间轴上联合生成对白、音效与配乐。
+    ja: Foley-Omni は映像と要素ごとの指示から、せりふ、効果音、音楽を一つの時間軸に合わせて生成する。
+  verification:
+    en: Sections 3–4 · A shared latent process combines soundtrack components. V2ST-Bench evaluates the resulting audio
+      separately from synthesis.
+    zh: 第 3–4 节 · 各声音成分在共享的潜空间中联合生成，V2ST-Bench 用于独立评测成品。
+  sources:
+  - https://arxiv.org/abs/2606.03672
+  - https://ty0402.github.io/Foley-omni-Web/
+  - https://github.com/ty0402/Foley-Omni
+  - https://huggingface.co/CocoBro/Foley-Omni
+- id: '2612.40640'
+  title: 'ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation'
+  url: https://arxiv.org/abs/2612.40640
+  date: '2026.12'
+  section: '2.7'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: ACE Music v1 Flash turns a written plan and optional ABC notation into music tokens that a streaming renderer
+      converts to audio.
+    zh: ACE Music v1 Flash 从文字方案和可选的 ABC 记谱生成音乐词元，由流式渲染器分段输出音频。
+    ja: ACE Music v1 Flash は文章で書いた構成案と任意の ABC 記譜から音楽トークンを作り、順次音声に変換する。
+  verification:
+    en: Sections 3.1–3.4 and 4.5 · The model reuses Transformer layers during generation. The renderer decodes overlapping
+      windows, with latency and boundary quality evaluated separately.
+    zh: 第 3.1–3.4、4.5 节 · 模型生成时复用网络层，渲染器按重叠窗口解码，实验分别考察启动延迟和片段衔接质量。
+  sources:
+  - https://arxiv.org/abs/2612.40640
+  - https://github.com/ACE-Music/ACE-Music-V1-Flash
+  - https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+- id: res:orb-audio
+  title: ORB
+  url: https://github.com/stdevMac/orb-audio
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: ORB translates sound-effect prompts into editable JSON that agents can change and render as WAV files with a
+      NumPy synthesizer.
+    zh: ORB 把音效描述转成可编辑的 JSON，智能体可修改参数，再用 NumPy 合成器渲染成 WAV 文件。
+    ja: ORB は効果音の説明を編集可能な JSON に変換し、エージェントがパラメーターを変えて NumPy で WAV ファイルに書き出せるようにする。
+  verification:
+    en: The repository includes a planner, a DSP renderer, a spec-editing example and an MCP server. The JSON exposes
+      timing and synthesis parameters.
+    zh: 仓库提供规划器、数字信号处理渲染器、参数编辑示例与 MCP 服务，JSON 中可以调整事件时间和合成参数。
+  sources:
+  - https://github.com/stdevMac/orb-audio
+  - https://huggingface.co/marcosmaceo/orb-planner
+  - https://huggingface.co/datasets/marcosmaceo/orb-planner-data
+- id: unitree-robotskills
+  title: Unitree RobotSkills
+  url: https://github.com/unitreerobotics/unitree_robotskills
+  section: '3.1'
+  sub: skills-runtime
+  type: resource
+  scope: resource
+  tldr:
+    en: Unitree pairs task instructions with camera and control scripts so coding agents can navigate, draw or fold
+      clothes on supported robots.
+    zh: 宇树把任务说明与相机和控制脚本配套提供，让编程智能体在支持的机器人上执行导航、绘画和叠衣任务。
+    ja: Unitree は作業手順とカメラ・制御用スクリプトを組み合わせ、対応機種での移動、描画、衣類たたみを支援する。
+  verification:
+    en: The official repository provides per-task SKILL.md files and robot-specific tools. Each skill lists compatible
+      hardware.
+    zh: 官方仓库按任务提供 SKILL.md 与机器人专用脚本，各项技能分别说明支持的硬件。
+  sources:
+  - https://github.com/unitreerobotics/unitree_robotskills

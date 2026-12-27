@@ -585,6 +585,17 @@ runs:
   note: Added 7 papers, including two November queue entries. Recorded one scope exclusion and queued 103 leads. Partial
     coverage. December 25 remained the latest visible arXiv list and HF returned HTTP 400 for December 26. Some project
     and audio sources were unavailable. Remaining full texts, revisions and reference identification carry forward.
+- date: '2026-12-27'
+  trigger: sweep
+  covered: December 13–27 overlap across cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL, cs.SE, cs.HC, cs.MM, cs.SD and eess.AS.
+    Compared announcements, cross-lists, revisions and HF Daily Papers with prior inventories. Reviewed robot titles,
+    suggestions, benchmark feeds, project releases and recent references. Searched visual code repair, CAD, 3D, game
+    playtests, SVG, visual judges, model composition, PBR, programmable sound, robot skills, policy feedback, execution
+    cost and physical calibration.
+  note: Backfilled five November papers and added four resources. Queued 11 leads. AgenticTask (2611.26046) remains
+    pending for task-construction versus data placement and evidence of released records. Coverage partial. The latest
+    visible arXiv and HF batches remained December 25. HF December 26 was empty and December 27 returned HTTP 400. Some
+    project and audio sources, reference checks, historical revisions and queued full texts remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2734,17 +2745,24 @@ candidates:
   url: https://arxiv.org/abs/2611.25656
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The feedback loop revises executable affordance extraction in simulation. The action policy consumes the resulting
+    features on hardware.
+  decided: '2026-12-27'
+  precedent:
+  - '2611.35981'
+  - '2611.32245'
 - id: '2611.25679'
   title: 'LeCompass: Task-Level Execution through State-Indexed Interfaces'
   url: https://arxiv.org/abs/2611.25679
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Frozen prediction and a fixed recovery controller guide actions, with no agent-written program revision.
+  decided: '2026-12-27'
+  precedent:
+  - '2611.25134'
+  - '2611.25105'
 - id: '2611.26046'
   title: Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation
   url: https://arxiv.org/abs/2611.26046
@@ -2758,25 +2776,37 @@ candidates:
   url: https://arxiv.org/abs/2611.26196
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The model writes Python, requests images and conditions later code on execution history. The study separates
+    training safeguards from test execution.
+  decided: '2026-12-27'
+  precedent:
+  - '2610.40799'
+  - '2610.28589'
 - id: '2611.26341'
   title: 'Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation'
   url: https://arxiv.org/abs/2611.26341
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Event-triggered control changes action prefixes, poses and subtasks. The study measures token cost and success
+    with different reasoning backbones.
+  decided: '2026-12-27'
+  precedent:
+  - '2612.29072'
+  - '2612.38446'
 - id: '2611.26376'
   title: 'Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience'
   url: https://arxiv.org/abs/2611.26376
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Online Python revision uses visual observations within a rollout. Shared skill changes occur between batches,
+    with fixed skills at transfer.
+  decided: '2026-12-27'
+  precedent:
+  - '2612.02290'
+  - '2612.27471'
 - id: '2611.26444'
   title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic
     Manipulation'
@@ -10904,9 +10934,13 @@ candidates:
   url: https://arxiv.org/abs/2606.03672
   found: '2026-12-17'
   via: Cited by 2612.17710, 2612.03517
-  decision: pending
-  note: Check the primary contribution, released interfaces and the role of audio in generation or evaluation before
-    placement.
+  decision: added
+  note: Callable video soundtrack model with inference code and weights. Independent evaluation does not establish listening-based
+    revision.
+  decided: '2026-12-27'
+  precedent:
+  - '2612.10648'
+  - '2604.01929'
 - id: '2606.17006'
   title: 'TuneJury: An Open Metric for Improving Music Generation Preference Alignment'
   url: https://arxiv.org/abs/2606.17006
@@ -15665,7 +15699,13 @@ candidates:
   url: https://arxiv.org/abs/2612.40640
   found: '2026-12-26'
   via: December 12–26 arXiv and HF overlap
-  decision: pending
+  decision: added
+  decided: '2026-12-27'
+  precedent:
+  - '2611.07423'
+  - '2612.10648'
+  note: Looping refers to layer reuse within a generative model. There is no evidence of an agent listening and revising
+    its output.
 - id: '2612.40781'
   title: 'PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation'
   url: https://arxiv.org/abs/2612.40781
@@ -16034,4 +16074,94 @@ candidates:
   url: https://arxiv.org/abs/2605.07442
   found: '2026-12-26'
   via: References of arXiv:2612.41291
+  decision: pending
+- id: res:orb-audio
+  title: ORB
+  url: https://github.com/stdevMac/orb-audio
+  found: '2026-12-27'
+  via: Sunday skills and model capability review, official GitHub repository
+  decision: added
+  decided: '2026-12-27'
+  precedent:
+  - res:audio-as-code
+  - '2111.09931'
+  note: The editable sound specification and renderer are reusable tools. The editing example alone does not establish
+    autonomous feedback.
+- id: unitree-robotskills
+  title: Unitree RobotSkills
+  url: https://github.com/unitreerobotics/unitree_robotskills
+  found: '2026-12-27'
+  via: Sunday skills and model capability review, official GitHub repository
+  decision: added
+  decided: '2026-12-27'
+  precedent:
+  - nvidia-robot-skills
+  - robouse
+  note: Official skill implementations with per-device interfaces. Hardware compatibility is distinct from evaluated
+    success.
+- id: '2609.30715'
+  title: 'RoboMonitor: Label-Efficient Runtime Monitoring of Robot Task Execution via Predictive Representation Learning'
+  url: https://arxiv.org/abs/2609.30715
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2610.31613'
+  title: 'Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2610.31613
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2609.20791'
+  title: 'StageGuard: Learning Stage Transitions for Long-Horizon Robot Tasks via Agentic Distillation'
+  url: https://arxiv.org/abs/2609.20791
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2609.36808'
+  title: 'Spotter: Let the Embodied Model Lead, and the VLM Reflect for It'
+  url: https://arxiv.org/abs/2609.36808
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2610.29329'
+  title: 'Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control'
+  url: https://arxiv.org/abs/2610.29329
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2610.14117'
+  title: 'PICA: Make $π_{0.5}$ Learn to Call Astra for Reliable and Efficient Robot Manipulation'
+  url: https://arxiv.org/abs/2610.14117
+  found: '2026-12-27'
+  via: References of arXiv:2611.26341
+  decision: pending
+- id: '2609.29768'
+  title: 'Depth through recurrence: Looped transformers for flow-matching TTS'
+  url: https://arxiv.org/abs/2609.29768
+  found: '2026-12-27'
+  via: References of arXiv:2612.40640
+  decision: pending
+- id: '2610.05336'
+  title: 'SheetSage2: Coherent Lead-Sheet Transcription with Synthetic Supervision'
+  url: https://arxiv.org/abs/2610.05336
+  found: '2026-12-27'
+  via: References of arXiv:2612.40640
+  decision: pending
+- id: '2608.19843'
+  title: 'Fourier is Frontier: Frequency-Aware Autoencoding for High-Fidelity Music Reconstruction'
+  url: https://arxiv.org/abs/2608.19843
+  found: '2026-12-27'
+  via: References of arXiv:2612.40640
+  decision: pending
+- id: hf:wildsongbench
+  title: WildSongBench
+  url: https://huggingface.co/datasets/m-a-p/WildSongBench
+  found: '2026-12-27'
+  via: References of arXiv:2612.40640
+  decision: pending
+- id: isca:songbench
+  title: 'SongBench: A Fine-Grained Multi-Aspect Benchmark for Song Quality Assessment'
+  url: https://www.isca-archive.org/interspeech_2026/wu26h_interspeech.html
+  found: '2026-12-27'
+  via: References of arXiv:2612.40640
   decision: pending

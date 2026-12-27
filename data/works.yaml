@@ -14748,6 +14748,21 @@
     ja: build123d の部品とアセンブリを構築し、多視点 PNG を MCP の画像として返す。実測した設計仕様の結果と、幾何を考慮したレビュー手順を提供する。
   sources:
   - https://github.com/n3r/AgentCAD
+- id: res:itwalks
+  title: itwalks
+  url: https://github.com/abdumutalipabay0/itwalks
+  date: ''
+  section: '1.5'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Changes a parametric, 3D-printable quadruped through MCP or an Agent Skill and returns before/after renders, collision
+      and strength checks, and a MuJoCo walking exam in 100 varied worlds; results are in simulation.
+    zh: 通过 MCP 或 Agent Skill 修改可 3D 打印的参数化四足机器人，返回修改前后的对比图、零件干涉与强度检查，以及在 100 个不同条件的 MuJoCo 环境中的行走测试；结果均来自仿真。
+    ja: MCP または Agent Skill から、3D プリントできる四足ロボットのパラメトリック設計を変更し、変更前後の画像、部品の干渉と強度の検査、条件の異なる 100 通りの MuJoCo 環境での歩行試験の結果を返す。結果はすべてシミュレーションによるもの。
+  sources:
+  - https://github.com/abdumutalipabay0/itwalks
 - id: res:bpy-dev-blender-mcp
   title: bpy.dev Blender MCP
   url: https://github.com/bpy-dev/blender-mcp

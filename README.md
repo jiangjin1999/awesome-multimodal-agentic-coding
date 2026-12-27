@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1012-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,7 +52,7 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (17)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (43)
-  - [1.5 3D and CAD](#s1-5) (113)
+  - [1.5 3D and CAD](#s1-5) (114)
   - [1.6 Games and executable game worlds](#s1-6) (53)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
@@ -1514,6 +1514,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-res-img2threejs"></a>**[img2threejs](https://github.com/img2threejs/img2threejs)**
   > Reconstructs a reference image as editable TypeScript geometry, combining specification checks with reference-versus-render review and targeted refinement.
+
+<!-- mmac-record: {"id": "res:itwalks", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-res-itwalks"></a>**[itwalks](https://github.com/abdumutalipabay0/itwalks)**
+  > Changes a parametric, 3D-printable quadruped through MCP or an Agent Skill and returns before/after renders, collision and strength checks, and a MuJoCo walking exam in 100 varied worlds; results are in simulation.
 
 <!-- mmac-record: {"id": "app:mcp-slicer", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "resource"} -->
 

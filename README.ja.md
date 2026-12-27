@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1012-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,7 +55,7 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (17)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (43)
-  - [1.5 3D と CAD](#s1-5) (113)
+  - [1.5 3D と CAD](#s1-5) (114)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (53)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
@@ -1517,6 +1517,11 @@
 
 - <a id="paper-res-img2threejs"></a>**[img2threejs](https://github.com/img2threejs/img2threejs)**
   > 参照画像を編集可能な TypeScript の幾何へ再構成し、仕様確認、参照と描画の比較、対象を絞った修正を組み合わせる。
+
+<!-- mmac-record: {"id": "res:itwalks", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-res-itwalks"></a>**[itwalks](https://github.com/abdumutalipabay0/itwalks)**
+  > MCP または Agent Skill から、3D プリントできる四足ロボットのパラメトリック設計を変更し、変更前後の画像、部品の干渉と強度の検査、条件の異なる 100 通りの MuJoCo 環境での歩行試験の結果を返す。結果はすべてシミュレーションによるもの。
 
 <!-- mmac-record: {"id": "app:mcp-slicer", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "resource"} -->
 

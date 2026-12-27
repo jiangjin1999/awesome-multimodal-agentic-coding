@@ -77,7 +77,7 @@ gitGraph
   commit id: "3.7 Efficiency and real-time execution"
   commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "519 works here"
   checkout main
-  commit id: "…" tag: "1011 works upstream"
+  commit id: "…" tag: "1012 works upstream"
 ```
 
 <a id="stage-3"></a>

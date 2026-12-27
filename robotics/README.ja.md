@@ -80,7 +80,7 @@ gitGraph
   commit id: "3.7 効率とリアルタイム実行"
   commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 519 件"
   checkout main
-  commit id: "…" tag: "上流 1011 件"
+  commit id: "…" tag: "上流 1012 件"
 ```
 
 <a id="stage-3"></a>

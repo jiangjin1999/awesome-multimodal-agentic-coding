@@ -11,7 +11,7 @@
 
 Multimodal coding agents for robots: they write code to act, build the simulators they practise in, and improve from what they observe, in simulation and reality.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-519-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-523-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Each row is a step of the loop above. Section numbers are the upstream ones; the
 
 | Step | Sections |
 |---|---|
-| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (144)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (53) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (55) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (17)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (15)<br>**[2.6 Action models × robot manipulation](#s2-6)** (56) <sub>⤴ cherry-picked from Stage 2</sub> |
-| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (75)<br>**[3.3 Simulator quality evaluation](#s3-3)** (33) |
-| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (120)<br>[Program and policy development](#s3-5-program-policy) (34) · [Experience, memory and skill learning](#s3-5-experience-skill) (65) · [Post-training the coding agent](#s3-5-post-training) (21) |
+| **1 · ACT**<br>Drive robots with code | **[3.1 Embodied harnesses](#s3-1)** (146)<br>[Tools and control interfaces](#s3-1-tools-interfaces) (53) · [Delegation to existing policies](#s3-1-delegation) (19) · [Agent capability evaluation](#s3-1-capability-eval) (57) · [Skills, bridges and runtime resources](#s3-1-skills-runtime) (17)<br>**[3.7 Efficiency and real-time execution](#s3-7)** (15)<br>**[2.6 Action models × robot manipulation](#s2-6)** (56) <sub>⤴ cherry-picked from Stage 2</sub> |
+| **2 · BUILD**<br>Build worlds to practise in | **[3.2 Simulator construction](#s3-2)** (75)<br>**[3.3 Simulator quality evaluation](#s3-3)** (34) |
+| **3 · LEARN**<br>Improve from experience | **[3.4 Data](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 Training and capability improvement](#s3-5)** (120)<br>[Program and policy development](#s3-5-program-policy) (34) · [Experience, memory and skill learning](#s3-5-experience-skill) (65) · [Post-training the coding agent](#s3-5-post-training) (21) |
 | **4 · APPLY**<br>Reach the physical world | **[3.6 Physical applications and experiments](#s3-6)** (57)<br>[Robot interaction and manipulation](#s3-6-robot-interaction) (15) · [Scientific experiments (AI4Science)](#s3-6-experiments) (28) · [Physical design, fabrication and validation](#s3-6-physical-design) (14) |
 
 🧭 [Simulation engines at a glance](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 Training and capability improvement"
   commit id: "3.6 Physical applications and experiments"
   commit id: "3.7 Efficiency and real-time execution"
-  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "519 works here"
+  commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "523 works here"
   checkout main
-  commit id: "…" tag: "1011 works upstream"
+  commit id: "…" tag: "1021 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -584,6 +584,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Evaluates whether robot agents intervene during process-dependent action windows, charging decision and motion time to the same simulation clock.<br>
   > 🖥️ **Sim** Isaac Sim (AgileX PiPER)
 
+<!-- mmac-record: {"id": "2611.26613", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26613"></a>`2026.11` **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** [[Article]](https://adu2021.github.io/blog/AgentRoboCritic/) [[Code]](https://github.com/cxcscmu/AgentRoboCritic)
+  > AgentRoboCritic compares each robot action with its stated intent to pinpoint failures that an episode score hides.
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -613,6 +618,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
   > TARS compares how commercial robots interpret requests with what they physically do.<br>
   > 🦾 **Real** AgiBot X2, Unitree G1, Unitree Go2, Booster K1
+
+<!-- mmac-record: {"id": "2611.26444", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26444"></a>`2026.11` **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)** [[Project page]](https://mind2act-world.com/) [[Code]](https://github.com/Mind2Act/Mind2Act_World)
+  > Mind2Act World separates remembering what to do from executing a motion, then tests both together in the same simulated task.<br>
+  > 🖥️ **Sim** Isaac Sim (ARX X5)
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1473,6 +1484,12 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
 - <a id="paper-2611-02928"></a>`2026.11` **[Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments](https://arxiv.org/abs/2611.02928)** [[Project page]](https://black1948.github.io/lab2sim) [[Demo]](https://black1948.github.io/lab2sim/#demo)
   > Benchmarks interactive browser reconstructions of filmed experiments and uses a separate verifier to compare replayed states with video evidence before revising assets or state-machine logic.
 
+<!-- mmac-record: {"id": "2611.25179", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25179"></a>`2026.11` **[Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179)**
+  > SimAudit stages cases where a simulator may reward unfinished work or reject a valid solution, then checks the verdict against multiple camera views.<br>
+  > 🖥️ **Sim** SAPIEN + MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.13576", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-13576"></a>`2026.11` **[PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576)** [[Code]](https://github.com/chenyil6/phyRubric) [[Dataset]](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) [[Dataset]](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) [[Model]](https://huggingface.co/kittyhy/PhyRubric-Judge)
@@ -1703,6 +1720,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[Project page]](https://zhuyf456.github.io/InterHarness/) [[Dataset]](https://huggingface.co/datasets/yufeizhu/InterHarness)
   > InterHarness turns critiques of rendered humanoid motion into reusable checks and repairs the programs that generate manipulation trajectories.<br>
   > 🖥️ **Sim** MuJoCo (Unitree G1, Unitree H2)
+
+<!-- mmac-record: {"id": "2611.26046", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26046"></a>`2026.11` **[Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation](https://arxiv.org/abs/2611.26046)**
+  > AgenticTask varies objects and starting conditions in RoboCasa, repairs invalid configurations from diagnostics and separately tests whether a robot can complete the tasks.<br>
+  > 🖥️ **Sim** MuJoCo
 
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -3304,4 +3327,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-27</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-28</sub></p>

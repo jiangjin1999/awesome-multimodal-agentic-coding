@@ -596,6 +596,19 @@ runs:
     pending for task-construction versus data placement and evidence of released records. Coverage partial. The latest
     visible arXiv and HF batches remained December 25. HF December 26 was empty and December 27 returned HTTP 400. Some
     project and audio sources, reference checks, historical revisions and queued full texts remain open.
+- date: '2026-12-28'
+  trigger: sweep
+  covered: November 28–December 28 Monday backfill, including the daily overlap. arXiv cs.RO, cs.CV, cs.GR, cs.AI, cs.LG,
+    cs.CL, cs.SE, cs.HC, cs.MM, cs.SD and eess.AS. Compared new, cross-listed and revised records, all cs.RO titles
+    and HF Daily Papers with earlier inventories. Reviewed suggestions, benchmark submissions, official releases and
+    recent references. Queries included UI reconstruction, visual code repair, GUI environments, CAD simulation, playtesting,
+    3D materials, programmable sound, tools for model composition, visual verification, embodied planning and sim-to-real
+    evaluation.
+  note: Backfilled seven November papers from the oldest pending entries and added three audio tools. Queued 53 leads.
+    For the simulator evaluation guide, consider SimAudit (2611.25179) on checker errors. New replay labels include
+    Galbot_RUA and SimplEvo, the latter linked for review to existing 2611.11509. Coverage partial. Latest visible arXiv
+    and HF lists were December 25. HF December 26–27 empty and December 28 HTTP 400 on recheck. Some releases, reference
+    identities, revision changes and full texts remain open.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2768,9 +2781,14 @@ candidates:
   url: https://arxiv.org/abs/2611.26046
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Synthetic task construction. Diagnostic configuration edits and downstream skill execution are distinct. Saved
+    instances do not establish released trajectories.
+  decided: '2026-12-28'
+  precedent:
+  - '2410.03645'
+  - '2612.29980'
+  - '2506.18088'
 - id: '2611.26196'
   title: 'EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL'
   url: https://arxiv.org/abs/2611.26196
@@ -2808,54 +2826,76 @@ candidates:
   - '2612.02290'
   - '2612.27471'
 - id: '2611.26444'
-  title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic
-    Manipulation'
+  title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in
+    Robotic Manipulation'
   url: https://arxiv.org/abs/2611.26444
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The agent interface exposes structured motion calls. Hidden simulator events are used for scoring.
+  decided: '2026-12-28'
+  precedent:
+  - '2612.37516'
+  - '2611.24100'
 - id: '2611.26519'
   title: 'ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents'
   url: https://arxiv.org/abs/2611.26519
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Visual state estimation for manipulation from recorded observations, with offline query evaluation.
+  decided: '2026-12-28'
+  precedent:
+  - '2611.35306'
+  - '2611.23010'
 - id: '2611.26613'
   title: 'AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control'
   url: https://arxiv.org/abs/2611.26613
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The acting model emits numerical actions. A separate critic labels intent and execution from recorded camera
+    observations.
+  decided: '2026-12-28'
+  precedent:
+  - '2612.02930'
+  - '2612.37516'
 - id: '2611.25179'
   title: 'Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks'
   url: https://arxiv.org/abs/2611.25179
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Audits simulator scoring logic. Visual review filters proposed defects without establishing visual revision
+    by the probe author.
+  decided: '2026-12-28'
+  precedent:
+  - '2609.13194'
+  - '2611.13576'
 - id: '2611.26003'
   title: AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations
   url: https://arxiv.org/abs/2611.26003
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The agent writes analysis code, inspects plots of executed finite-element results and changes the next parametric
+    design within the session.
+  decided: '2026-12-28'
+  precedent:
+  - '2609.07434'
+  - '2611.22307'
 - id: '2611.26624'
   title: 'PlayCraft: Designing Engaging Games from Agent Play Experience'
   url: https://arxiv.org/abs/2611.26624
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The crafter inspects rendered gameplay and corrects implementation discrepancies in addition to acting on player
+    reports.
+  decided: '2026-12-28'
+  precedent:
+  - '2612.31544'
+  - '2611.33457'
 - id: '2611.26595'
   title: 'Coda-DaVinci: Reimagining Video Generation with Code2Video'
   url: https://arxiv.org/abs/2611.26595
@@ -16165,3 +16205,359 @@ candidates:
   found: '2026-12-27'
   via: References of arXiv:2612.40640
   decision: pending
+- id: res:procedural-sfx
+  title: procedural-sfx
+  url: https://github.com/bianbianzhu/procedural-sfx
+  found: '2026-12-28'
+  via: Programmable sound and synthesis tools, GitHub project review
+  decision: added
+  decided: '2026-12-28'
+  precedent:
+  - res:orb-audio
+  - res:audio-as-code
+  note: The skill exposes event scheduling, synthesis and measured feedback to a coding agent.
+- id: res:text-to-sfx-gen
+  title: Text-to-SFX Generation (Procedural Audio)
+  url: https://github.com/softwarewrighter/text-to-sfx-gen
+  found: '2026-12-28'
+  via: Programmable sound and synthesis tools, GitHub project review
+  decision: added
+  decided: '2026-12-28'
+  precedent:
+  - res:orb-audio
+  - res:audio-as-code
+  note: Reusable procedural examples and source code. Reference analysis alone does not establish autonomous listening.
+- id: res:genny
+  title: genny
+  url: https://github.com/ogomez92/genny
+  found: '2026-12-28'
+  via: Programmable sound and synthesis tools, GitHub project review
+  decision: added
+  decided: '2026-12-28'
+  precedent:
+  - res:audio-as-code
+  - res:orb-audio
+  note: A programmable renderer with an agent interface and signal measurements.
+- id: '2609.34210'
+  title: 'RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers'
+  url: https://arxiv.org/abs/2609.34210
+  found: '2026-12-28'
+  via: References of arXiv:2611.26444
+  decision: pending
+- id: '2611.12175'
+  title: 'GeoMind: A Benchmark for Spatial Understanding in Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.12175
+  found: '2026-12-28'
+  via: References of arXiv:2611.26444
+  decision: pending
+- id: '2610.00604'
+  title: 'MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation'
+  url: https://arxiv.org/abs/2610.00604
+  found: '2026-12-28'
+  via: References of arXiv:2611.26444
+  decision: pending
+- id: '2607.02604'
+  title: 'DynaWM: A Base-VLA-Guided World Foundation Model for Moving-Object Manipulation'
+  url: https://arxiv.org/abs/2607.02604
+  found: '2026-12-28'
+  via: References of arXiv:2611.26444
+  decision: pending
+- id: '2609.27656'
+  title: 'InternW0: A Foundational Physical World Model for Efficient Real-World Interactions'
+  url: https://arxiv.org/abs/2609.27656
+  found: '2026-12-28'
+  via: References of arXiv:2611.26444
+  decision: pending
+- id: '2609.14973'
+  title: 'PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models'
+  url: https://arxiv.org/abs/2609.14973
+  found: '2026-12-28'
+  via: References of arXiv:2611.26519
+  decision: pending
+- id: '2610.27040'
+  title: 'ACE-Brain-0.6: Scaling Spatial Grounding for Physical Foundation Models'
+  url: https://arxiv.org/abs/2610.27040
+  found: '2026-12-28'
+  via: References of arXiv:2611.26519
+  decision: pending
+- id: '2607.04426'
+  title: 'ACE-Brain-0.5: A Unified Embodied Foundational Model for Physical Agentic AI'
+  url: https://arxiv.org/abs/2607.04426
+  found: '2026-12-28'
+  via: References of arXiv:2611.26519
+  decision: pending
+- id: '2607.12894'
+  title: 'Hy-Embodied-VLM-1.0: Efficient Physical-World Agents'
+  url: https://arxiv.org/abs/2607.12894
+  found: '2026-12-28'
+  via: References of arXiv:2611.26519
+  decision: pending
+- id: '2609.03611'
+  title: 'FailBench: How Reliable are VLMs at Judging Robot Task Success?'
+  url: https://arxiv.org/abs/2609.03611
+  found: '2026-12-28'
+  via: References of arXiv:2611.26613
+  decision: pending
+- id: '2610.24512'
+  title: 'ContactBench 1.0: A Benchmark for Everyday Contact-Rich Robotic Manipulation'
+  url: https://arxiv.org/abs/2610.24512
+  found: '2026-12-28'
+  via: References of arXiv:2611.26613
+  decision: pending
+- id: '2610.26846'
+  title: GPT-6 Astra Is a Native Visuo-Tactile Policy for Contact-Rich Manipulation
+  url: https://arxiv.org/abs/2610.26846
+  found: '2026-12-28'
+  via: References of arXiv:2611.26613
+  decision: pending
+- id: '2609.36518'
+  title: 'LIBERO-MAX: Do Robot Policies Adapt When the World Changes?'
+  url: https://arxiv.org/abs/2609.36518
+  found: '2026-12-28'
+  via: References of arXiv:2611.26613
+  decision: pending
+- id: '2609.37771'
+  title: Faster and Better? Benchmark Bugs and Design Limitations Distort the Evaluation of Vision-Language-Action Acceleration
+  url: https://arxiv.org/abs/2609.37771
+  found: '2026-12-28'
+  via: References of arXiv:2611.25179
+  decision: pending
+- id: '2609.09250'
+  title: 'No Free Checker: A Survey of Verifiers for Robot Policies'
+  url: https://arxiv.org/abs/2609.09250
+  found: '2026-12-28'
+  via: References of arXiv:2611.25179
+  decision: pending
+- id: '2610.35160'
+  title: 'AutoEnergyDesign: An LLM-Driven Agent for Automatic Energy System Design Optimization'
+  url: https://arxiv.org/abs/2610.35160
+  found: '2026-12-28'
+  via: References of arXiv:2611.26003
+  decision: pending
+- id: '2607.01812'
+  title: 'TO-Master: an LLM-agent framework for automated topology optimization'
+  url: https://arxiv.org/abs/2607.01812
+  found: '2026-12-28'
+  via: References of arXiv:2611.26003
+  decision: pending
+- id: '2610.22379'
+  title: When is a large language model a good calibration agent? Physics-labeled prompting for budgeted engineering
+    simulator calibration
+  url: https://arxiv.org/abs/2610.22379
+  found: '2026-12-28'
+  via: References of arXiv:2611.26003
+  decision: pending
+- id: '2610.08215'
+  title: 'Learn2Play Bench: How Well Do LLM Agents Learn from Experience in Unfamiliar Environments?'
+  url: https://arxiv.org/abs/2610.08215
+  found: '2026-12-28'
+  via: References of arXiv:2611.26624
+  decision: pending
+- id: '2611.03685'
+  title: 'LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends'
+  url: https://arxiv.org/abs/2611.03685
+  found: '2026-12-28'
+  via: References of arXiv:2611.26624
+  decision: pending
+- id: '2609.35639'
+  title: 'GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation'
+  url: https://arxiv.org/abs/2609.35639
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2610.38740'
+  title: Automated Parameter Sensitivity Ranking in Audio Synthesis
+  url: https://arxiv.org/abs/2610.38740
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.20489'
+  title: 'SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps'
+  url: https://arxiv.org/abs/2612.20489
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.22564'
+  title: '4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling'
+  url: https://arxiv.org/abs/2612.22564
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.38157'
+  title: Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision
+  url: https://arxiv.org/abs/2612.38157
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.40423'
+  title: 'Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts'
+  url: https://arxiv.org/abs/2612.40423
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2510.25850'
+  title: 'Debate2Create: Robot Co-design via Multi-Agent LLM Debate'
+  url: https://arxiv.org/abs/2510.25850
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2511.06804'
+  title: 'AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language
+    Models'
+  url: https://arxiv.org/abs/2511.06804
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2512.17853'
+  title: 'AnyTask: an Automated Task and Data Generation Framework for Advancing Sim-to-Real Policy Learning'
+  url: https://arxiv.org/abs/2512.17853
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2609.18996'
+  title: 'Compiled Agency: Coding Agents as Game AI Researchers -- from a Roguelike to StarCraft II and Civilization'
+  url: https://arxiv.org/abs/2609.18996
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2609.23841'
+  title: Structured World-State Reasoning for Agentic Robotic Search
+  url: https://arxiv.org/abs/2609.23841
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2610.08432'
+  title: 'EMHO: EMbodied Agent Harness Optimization via Experience Traces'
+  url: https://arxiv.org/abs/2610.08432
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2610.10388'
+  title: 'RoboQuest: Generalist Physical Agents that Search, Inspect and Test'
+  url: https://arxiv.org/abs/2610.10388
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2611.31117'
+  title: Self-Upgrading Embodied Agents
+  url: https://arxiv.org/abs/2611.31117
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2611.37262'
+  title: 'CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation'
+  url: https://arxiv.org/abs/2611.37262
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2611.38609'
+  title: 'WorldSmith: Unified Agentic 3D and 4D Content Creation'
+  url: https://arxiv.org/abs/2611.38609
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.00384'
+  title: Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot
+  url: https://arxiv.org/abs/2612.00384
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.00691'
+  title: 'From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge'
+  url: https://arxiv.org/abs/2612.00691
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.01798'
+  title: 'GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation'
+  url: https://arxiv.org/abs/2612.01798
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.05022'
+  title: Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning
+  url: https://arxiv.org/abs/2612.05022
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.06105'
+  title: 'DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation'
+  url: https://arxiv.org/abs/2612.06105
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.07823'
+  title: Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
+  url: https://arxiv.org/abs/2612.07823
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.10313'
+  title: 'PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation'
+  url: https://arxiv.org/abs/2612.10313
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.10959'
+  title: '3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing'
+  url: https://arxiv.org/abs/2612.10959
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.19868'
+  title: 'Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction'
+  url: https://arxiv.org/abs/2612.19868
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.20904'
+  title: 'RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching'
+  url: https://arxiv.org/abs/2612.20904
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.32888'
+  title: 'Code2Anything: Agent Harness and World Model Co-Evolution'
+  url: https://arxiv.org/abs/2612.32888
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.33372'
+  title: 'FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks'
+  url: https://arxiv.org/abs/2612.33372
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.34164'
+  title: 'GRACE-Bench: Can Coding Agents Make Game Systems Work Together?'
+  url: https://arxiv.org/abs/2612.34164
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: '2612.34655'
+  title: 'Beyond Code Generation: Evaluating LLM Agents'' Software Engineering Capabilities via Board Game Digitization'
+  url: https://arxiv.org/abs/2612.34655
+  found: '2026-12-28'
+  via: Monday overlap, arXiv OAI dated overlap
+  decision: pending
+- id: res:itwalks
+  title: itwalks
+  url: https://github.com/abdumutalipabay0/itwalks
+  found: '2026-12-28'
+  via: 'Open contribution #28'
+  decision: pending
+  note: Review the CAD checks and locomotion tools with the existing pull request. Keep one catalog entry.
+- id: web:galbot-rua
+  title: Galbot_RUA
+  url: https://robodojo-benchmark.com/leaderboard?bench=sim
+  found: '2026-12-28'
+  via: RoboDojo simulation replay manifest
+  decision: pending
+  note: Resolve the submission to a model release, implementation or paper before assigning an identity.
+- id: demo:hermes-agent-music
+  title: Hermes Agent Music
+  url: https://github.com/jlaiii/hermes-agent-music
+  found: '2026-12-28'
+  via: Programmable audio project search
+  decision: pending
+  note: Check the browser implementation and original demo attribution.

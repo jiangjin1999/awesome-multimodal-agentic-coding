@@ -23589,3 +23589,211 @@
     zh: 官方仓库按任务提供 SKILL.md 与机器人专用脚本，各项技能分别说明支持的硬件。
   sources:
   - https://github.com/unitreerobotics/unitree_robotskills
+- id: '2611.26046'
+  title: Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation
+  url: https://arxiv.org/abs/2611.26046
+  date: '2026.11'
+  section: '3.4'
+  sub: sim-data
+  type: paper
+  scope: adjacent
+  tldr:
+    en: AgenticTask varies objects and starting conditions in RoboCasa, repairs invalid configurations from diagnostics
+      and separately tests whether a robot can complete the tasks.
+    zh: AgenticTask 在 RoboCasa 中更换物体和初始条件，根据诊断修正配置，再单独测试机器人能否完成任务。
+    ja: AgenticTask は RoboCasa で物体や初期条件を変え、診断結果から設定を修正した上で、ロボットがタスクを達成できるかを別途調べる。
+  verification:
+    en: Sections 3.2–3.3 and Table 1 · Of 20,323 construction attempts, 16,450 instances were saved and 62.26% of attempts
+      passed physical screening. The execution agent tests a separate stage in simulation.
+    zh: 第 3.2–3.3 节、表 1 · 20,323 次构建尝试留下 16,450 个任务实例，通过物理筛查的尝试占 62.26%。另一个智能体在仿真中测试任务能否完成。
+  sources:
+  - https://arxiv.org/abs/2611.26046
+  setup:
+    engines:
+    - MuJoCo
+- id: '2611.26444'
+  title: 'Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in
+    Robotic Manipulation'
+  url: https://arxiv.org/abs/2611.26444
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Mind2Act World separates remembering what to do from executing a motion, then tests both together in the same
+      simulated task.
+    zh: Mind2Act World 分别测机器人能否记住下一步、能否做对动作，再把两种要求放进同一个仿真任务。
+    ja: Mind2Act World は次の手順を覚える力と動作を実行する力を別々に測り、両方が必要なシミュレーション課題でも評価する。
+  verification:
+    en: Figure 5 and Table 4 · Agents receive camera views and call motion tools. GPT-6 Astra achieves 52.7% success
+      on Mind, 39.0% on Act and 12.0% on combined tasks in Isaac Sim.
+    zh: 图 5、表 4 · 智能体看相机画面，调用运动工具。GPT-6 Astra 在 Isaac Sim 中的 Mind、Act 和组合任务成功率分别为 52.7%、39.0% 和 12.0%。
+  sources:
+  - https://arxiv.org/abs/2611.26444
+  - https://mind2act-world.com/
+  - https://github.com/Mind2Act/Mind2Act_World
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - ARX X5
+- id: '2611.26519'
+  title: 'ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents'
+  url: https://arxiv.org/abs/2611.26519
+  date: '2026.11'
+  section: '2.5'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: ACE-Brain-0.7 uses visual history to locate objects, estimate task progress and infer which step should come
+      next.
+    zh: ACE-Brain-0.7 从连续画面中定位物体，估计任务进度，判断下一步该做什么。
+    ja: ACE-Brain-0.7 は映像の履歴から物体の位置と作業の進み具合を捉え、次の手順を推定する。
+  verification:
+    en: Sections 4–5 and Table 2 · The model averages 76.5 across six reasoning benchmarks. The evaluation measures
+      answers about recorded states and progress rather than robot execution success.
+    zh: 第 4–5 节、表 2 · 六项推理评测平均得分为 76.5。评测考查模型能否读懂已记录的状态和进度，未据此测量机器人任务成功率。
+  sources:
+  - https://arxiv.org/abs/2611.26519
+- id: '2611.26613'
+  title: 'AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control'
+  url: https://arxiv.org/abs/2611.26613
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: AgentRoboCritic compares each robot action with its stated intent to pinpoint failures that an episode score
+      hides.
+    zh: AgentRoboCritic 把每个动作的结果与智能体事先说的目标对照，找出整局得分掩盖的失误。
+    ja: AgentRoboCritic はロボットの各動作を事前に述べた意図と照らし合わせ、最終スコアだけでは分からない失敗を特定する。
+  verification:
+    en: Sections 3–5 and Table 1 · On a human-annotated test set of 400 actions, fine-tuning Muse-Glimmer-30B raises
+      failure-mode accuracy on failed actions from 32.58% to 74.24%. This measures critic accuracy.
+    zh: 第 3–5 节、表 1 · 在含 400 个动作的人工标注测试集上，微调使 Muse-Glimmer-30B 对失败动作的原因分类准确率从 32.58% 升至 74.24%。指标衡量评判器的判断能力。
+  sources:
+  - https://arxiv.org/abs/2611.26613
+  - https://adu2021.github.io/blog/AgentRoboCritic/
+  - https://github.com/cxcscmu/AgentRoboCritic
+- id: '2611.25179'
+  title: 'Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks'
+  url: https://arxiv.org/abs/2611.25179
+  date: '2026.11'
+  section: '3.3'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: SimAudit stages cases where a simulator may reward unfinished work or reject a valid solution, then checks the
+      verdict against multiple camera views.
+    zh: SimAudit 在仿真中复现没做完却得分、做对了却判失败的情形，再用多视角画面核对评分。
+    ja: SimAudit は未完了の作業が成功扱いになる例や正解が失敗扱いになる例を再現し、複数の視点から判定を検証する。
+  verification:
+    en: Sections 3–4, Table 1 and Figure 3 · A separate visual reviewer checks probe replays. The audit finds 40 false
+      successes and 21 false failures across RoboTwin 2.0, RoboCasa365 and RoboDojo.
+    zh: 第 3–4 节、表 1、图 3 · 独立视觉评审复核探测脚本的回放，在 RoboTwin 2.0、RoboCasa365 和 RoboDojo 中发现 40 处误判成功和 21 处误判失败。
+  sources:
+  - https://arxiv.org/abs/2611.25179
+  setup:
+    engines:
+    - SAPIEN
+    - MuJoCo
+    - Isaac Sim
+- id: '2611.26003'
+  title: AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations
+  url: https://arxiv.org/abs/2611.26003
+  date: '2026.11'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: An agent plots simulated strain fields in Python, traces hot spots to named CAD features and revises the geometry
+      of a stent.
+    zh: 智能体用 Python 绘制仿真应变场，定位应变集中的支架弯折处，再修改对应的 CAD 参数。
+    ja: エージェントが Python でシミュレーションのひずみ分布を描き、ひずみが集中する箇所に対応するステントの CAD パラメータを修正する。
+  verification:
+    en: Sections 3.1–3.4 and 5.1 · The agent inspects plots of solver fields and submits JSON geometry edits. In the
+      clean run the simulated strain objective falls from 0.1604 to 0.1085. The tests are computational.
+    zh: 第 3.1–3.4、5.1 节 · 智能体查看求解结果绘制的图，用 JSON 提交几何修改。独立运行中应变目标值从 0.1604 降至 0.1085，结果来自数值仿真。
+  sources:
+  - https://arxiv.org/abs/2611.26003
+- id: '2611.26624'
+  title: 'PlayCraft: Designing Engaging Games from Agent Play Experience'
+  url: https://arxiv.org/abs/2611.26624
+  date: '2026.11'
+  section: '1.6'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: PlayCraft watches agents learn a game across repeated attempts and rewrites the rules to give players more room
+      to improve.
+    zh: PlayCraft 观察智能体多轮试玩时如何学会游戏，再修改规则，让玩家有更多靠练习进步的空间。
+    ja: PlayCraft はエージェントが試行を重ねてゲームに慣れる過程を調べ、練習が上達につながるようにルールを書き換える。
+  verification:
+    en: Sections 3.2 and 4.1–4.3, Tables 2–3 · The crafter tests its edits in the renderer and corrects discrepancies.
+      Fresh agent runs on ten Three.js games measure learning gain and slope, not human enjoyment.
+    zh: 第 3.2、4.1–4.3 节、表 2–3 · 开发智能体在渲染器中检查改动并修复偏差。独立智能体在十款 Three.js 游戏中测试学习增益和斜率，未直接测量真人的乐趣。
+  sources:
+  - https://arxiv.org/abs/2611.26624
+  - https://xt4d.github.io/playcraft-web/
+  - https://github.com/xt4d/PlayCraft
+- id: res:procedural-sfx
+  title: procedural-sfx
+  url: https://github.com/bianbianzhu/procedural-sfx
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: An agent can place synthesized effects on a video timeline and inspect a report showing where other sounds mask
+      them.
+    zh: 智能体可按视频时间轴合成和摆放音效，再查报告，看哪些声音被其他音轨盖住了。
+    ja: 動画のタイムラインに合わせて効果音を合成・配置し、ほかの音に埋もれた箇所をレポートで確認できる。
+  verification:
+    en: The Python mixer reads timed JSON events and exports a mix and stems. Masking and peak measurements provide
+      numerical checks, without establishing an agent listening loop.
+    zh: Python 混音器读取带时间戳的 JSON 事件，输出混音和分轨。掩蔽和峰值检测提供数值反馈，未证明智能体会回听并修改。
+  sources:
+  - https://github.com/bianbianzhu/procedural-sfx
+  - https://github.com/bianbianzhu/procedural-sfx/blob/main/skills/procedural-sfx/scripts/mix.py
+- id: res:text-to-sfx-gen
+  title: Text-to-SFX Generation (Procedural Audio)
+  url: https://github.com/softwarewrighter/text-to-sfx-gen
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Coding agents build sound effects from physical descriptions, including a squeaky hinge reconstructed from measured
+      pitch changes and clicks.
+    zh: 编程智能体从发声原理出发写音效程序，例如根据实测的音高跳变和咔嗒声还原门轴吱响。
+    ja: 発音の仕組みをもとにエージェントが効果音をプログラムする。蝶番のきしみでは、実測した音高の跳びやクリック音を再現する。
+  verification:
+    en: The project documents Python generators and a Rust hinge simulator. The measured reconstruction and the interactive
+      friction model are separate implementations.
+    zh: 项目提供 Python 音效生成器和 Rust 门轴模拟器。按实测信号重建吱响和用摩擦模型交互合成是两套实现。
+  sources:
+  - https://github.com/softwarewrighter/text-to-sfx-gen
+  - https://github.com/softwarewrighter/text-to-sfx-gen/blob/main/button_click_generator.py
+- id: res:genny
+  title: genny
+  url: https://github.com/ogomez92/genny
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: A command-line synthesizer and agent skill turn game sound cues and timed note sequences into WAV assets with
+      loudness and brightness reports.
+    zh: 通过命令行或智能体技能，把游戏提示音和带时值的音符序列合成为 WAV，并检查响度和明亮度。
+    ja: コマンドラインやエージェントのスキルでゲームの効果音や音符列を WAV に書き出し、音量や音色の明るさを調べられる。
+  verification:
+    en: The CLI implements sound-effect rendering, sequencing and signal inspection. Its skill documents how an agent
+      can invoke these commands.
+    zh: 命令行工具支持音效渲染、编排和信号分析，配套技能说明智能体如何调用这些命令。
+  sources:
+  - https://github.com/ogomez92/genny
+  - https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md

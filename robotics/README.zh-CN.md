@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-519-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-523-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,9 +45,9 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (144)<br>[工具与控制接口](#s3-1-tools-interfaces) (53) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (55) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[3.7 效率与实时执行](#s3-7)** (15)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (56) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
-| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (75)<br>**[3.3 仿真器质量评估](#s3-3)** (33) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (19)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (8) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (120)<br>[程序与策略研发](#s3-5-program-policy) (34) · [经验、记忆与技能学习](#s3-5-experience-skill) (65) · [Coding Agent 后训练](#s3-5-post-training) (21) |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (146)<br>[工具与控制接口](#s3-1-tools-interfaces) (53) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (57) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[3.7 效率与实时执行](#s3-7)** (15)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (56) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (75)<br>**[3.3 仿真器质量评估](#s3-3)** (34) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (120)<br>[程序与策略研发](#s3-5-program-policy) (34) · [经验、记忆与技能学习](#s3-5-experience-skill) (65) · [Coding Agent 后训练](#s3-5-post-training) (21) |
 | **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (57)<br>[机器人交互与操作](#s3-6-robot-interaction) (15) · [科学实验（AI4Science）](#s3-6-experiments) (28) · [物理设计、制造与验证](#s3-6-physical-design) (14) |
 
 🧭 [仿真引擎一览](#s3-engines)
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
   commit id: "3.7 效率与实时执行"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 519 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 523 项"
   checkout main
-  commit id: "…" tag: "上游 1011 项"
+  commit id: "…" tag: "上游 1021 项"
 ```
 
 <a id="stage-3"></a>
@@ -584,6 +584,11 @@ gitGraph
   > 将决策与动作耗时算进同一个仿真时钟，评估机器人 Agent 能否在物理过程决定的时间窗口内介入。<br>
   > 🖥️ **仿真** Isaac Sim（AgileX PiPER）
 
+<!-- mmac-record: {"id": "2611.26613", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26613"></a>`2026.11` **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** [[文章]](https://adu2021.github.io/blog/AgentRoboCritic/) [[代码]](https://github.com/cxcscmu/AgentRoboCritic)
+  > AgentRoboCritic 把每个动作的结果与智能体事先说的目标对照，找出整局得分掩盖的失误。
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -613,6 +618,12 @@ gitGraph
 - <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
   > TARS 对照机器人对请求的理解和实际动作，检查从语言理解到执行的偏差。<br>
   > 🦾 **真机** AgiBot X2、Unitree G1、Unitree Go2、Booster K1
+
+<!-- mmac-record: {"id": "2611.26444", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26444"></a>`2026.11` **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)** [[项目页]](https://mind2act-world.com/) [[代码]](https://github.com/Mind2Act/Mind2Act_World)
+  > Mind2Act World 分别测机器人能否记住下一步、能否做对动作，再把两种要求放进同一个仿真任务。<br>
+  > 🖥️ **仿真** Isaac Sim（ARX X5）
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1473,6 +1484,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-02928"></a>`2026.11` **[Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments](https://arxiv.org/abs/2611.02928)** [[项目页]](https://black1948.github.io/lab2sim) [[Demo]](https://black1948.github.io/lab2sim/#demo)
   > 逐步重放网页实验，将截图和状态与实拍视频对照，评测交互还原度，并根据独立验证器的诊断修正器材素材或状态机。
 
+<!-- mmac-record: {"id": "2611.25179", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25179"></a>`2026.11` **[Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179)**
+  > SimAudit 在仿真中复现没做完却得分、做对了却判失败的情形，再用多视角画面核对评分。<br>
+  > 🖥️ **仿真** SAPIEN + MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.13576", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-13576"></a>`2026.11` **[PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576)** [[代码]](https://github.com/chenyil6/phyRubric) [[数据集]](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) [[数据集]](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) [[模型]](https://huggingface.co/kittyhy/PhyRubric-Judge)
@@ -1703,6 +1720,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[项目页]](https://zhuyf456.github.io/InterHarness/) [[数据集]](https://huggingface.co/datasets/yufeizhu/InterHarness)
   > InterHarness 将人形机器人动作回放中发现的问题写成可复用的检查，再修正生成操作轨迹的技能或程序。<br>
   > 🖥️ **仿真** MuJoCo（Unitree G1、Unitree H2）
+
+<!-- mmac-record: {"id": "2611.26046", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26046"></a>`2026.11` **[Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation](https://arxiv.org/abs/2611.26046)**
+  > AgenticTask 在 RoboCasa 中更换物体和初始条件，根据诊断修正配置，再单独测试机器人能否完成任务。<br>
+  > 🖥️ **仿真** MuJoCo
 
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 
@@ -3304,4 +3327,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-27</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-28</sub></p>

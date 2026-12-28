@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1021-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -52,22 +52,22 @@
   - [1.2 GUI 与软件训练环境](#s1-2) (17)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (50)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (43)
-  - [1.5 3D 与 CAD](#s1-5) (113)
-  - [1.6 游戏与可执行游戏世界](#s1-6) (53)
+  - [1.5 3D 与 CAD](#s1-5) (114)
+  - [1.6 游戏与可执行游戏世界](#s1-6) (54)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (19)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
   - [2.1 图像生成模型 × 图像与视觉设计](#s2-1) (14)
   - [2.2 视频生成模型 × 视频创作与编辑](#s2-2) (26)
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (16)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (28)
-  - [2.5 感知模型 × 场景理解与重建](#s2-5) (17)
+  - [2.5 感知模型 × 场景理解与重建](#s2-5) (18)
   - [2.6 动作模型 × 机器人操作](#s2-6) (56)
-  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (37)
+  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (40)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (144)
+  - [3.1 具身框架（Harness）](#s3-1) (146)
   - [3.2 仿真器构建](#s3-2) (75)
-  - [3.3 仿真器质量评估](#s3-3) (33)
-  - [3.4 数据](#s3-4) (19)
+  - [3.3 仿真器质量评估](#s3-3) (34)
+  - [3.4 数据](#s3-4) (20)
   - [3.5 训练与能力提升](#s3-5) (120)
   - [3.6 物理应用与实验](#s3-6) (57)
     - [科学实验（AI4Science）](#s3-6-experiments) (28)
@@ -1025,6 +1025,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[项目页]](https://lllab.org/project/llscenes) [[数据集]](https://huggingface.co/datasets/lllab/LLScenes)
   > LLScenes 将实拍照片与可编辑的 Blender 场景配对，编程智能体对照同一视角的渲染图和原片反复修改脚本。
 
+<!-- mmac-record: {"id": "2611.26003", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26003"></a>`2026.11` **[AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations](https://arxiv.org/abs/2611.26003)**
+  > 智能体用 Python 绘制仿真应变场，定位应变集中的支架弯折处，再修改对应的 CAD 参数。
+
 <!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[项目页]](https://logic-al-al.github.io/LightHarness/)
@@ -1611,6 +1616,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-2612-31544"></a>`2026.11` **[GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](https://arxiv.org/abs/2612.31544)** [[项目页]](https://teawhite.cn/GameCrafter/)
   > GameCrafter 在同一个虚幻引擎世界里搭建探索与战斗玩法，再根据渲染画面和试玩结果定位并修复出错的资产。
+
+<!-- mmac-record: {"id": "2611.26624", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26624"></a>`2026.11` **[PlayCraft: Designing Engaging Games from Agent Play Experience](https://arxiv.org/abs/2611.26624)** [[项目页]](https://xt4d.github.io/playcraft-web/) [[代码]](https://github.com/xt4d/PlayCraft)
+  > PlayCraft 观察智能体多轮试玩时如何学会游戏，再修改规则，让玩家有更多靠练习进步的空间。
 
 <!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2468,6 +2478,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > 将感知工具组合成可执行程序，通过渲染对照或几何一致性检查，修订对位姿、运动与结构的估计。
 
+<!-- mmac-record: {"id": "2611.26519", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-26519"></a>`2026.11` **[ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519)**
+  > ACE-Brain-0.7 从连续画面中定位物体，估计任务进度，判断下一步该做什么。
+
 <!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
@@ -3046,10 +3061,25 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > 让编程 Agent 用 Python 或 JSON 写乐谱、合成乐器声，并从同一份乐谱导出 WAV 或 MIDI。
 
+<!-- mmac-record: {"id": "res:genny", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-genny"></a>**[genny](https://github.com/ogomez92/genny)** [[文档]](https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md)
+  > 通过命令行或智能体技能，把游戏提示音和带时值的音符序列合成为 WAV，并检查响度和明亮度。
+
 <!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[模型]](https://huggingface.co/marcosmaceo/orb-planner) [[数据集]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
   > ORB 把音效描述转成可编辑的 JSON，智能体可修改参数，再用 NumPy 合成器渲染成 WAV 文件。
+
+<!-- mmac-record: {"id": "res:procedural-sfx", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-procedural-sfx"></a>**[procedural-sfx](https://github.com/bianbianzhu/procedural-sfx)** [[代码]](https://github.com/bianbianzhu/procedural-sfx/blob/main/skills/procedural-sfx/scripts/mix.py)
+  > 智能体可按视频时间轴合成和摆放音效，再查报告，看哪些声音被其他音轨盖住了。
+
+<!-- mmac-record: {"id": "res:text-to-sfx-gen", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-text-to-sfx-gen"></a>**[Text-to-SFX Generation (Procedural Audio)](https://github.com/softwarewrighter/text-to-sfx-gen)** [[代码]](https://github.com/softwarewrighter/text-to-sfx-gen/blob/main/button_click_generator.py)
+  > 编程智能体从发声原理出发写音效程序，例如根据实测的音高跳变和咔嗒声还原门轴吱响。
 
 *另见:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3558,6 +3588,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
   > 将决策与动作耗时算进同一个仿真时钟，评估机器人 Agent 能否在物理过程决定的时间窗口内介入。<br>
   > 🖥️ **仿真** Isaac Sim（AgileX PiPER）
 
+<!-- mmac-record: {"id": "2611.26613", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26613"></a>`2026.11` **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** [[文章]](https://adu2021.github.io/blog/AgentRoboCritic/) [[代码]](https://github.com/cxcscmu/AgentRoboCritic)
+  > AgentRoboCritic 把每个动作的结果与智能体事先说的目标对照，找出整局得分掩盖的失误。
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -3587,6 +3622,12 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
   > TARS 对照机器人对请求的理解和实际动作，检查从语言理解到执行的偏差。<br>
   > 🦾 **真机** AgiBot X2、Unitree G1、Unitree Go2、Booster K1
+
+<!-- mmac-record: {"id": "2611.26444", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26444"></a>`2026.11` **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)** [[项目页]](https://mind2act-world.com/) [[代码]](https://github.com/Mind2Act/Mind2Act_World)
+  > Mind2Act World 分别测机器人能否记住下一步、能否做对动作，再把两种要求放进同一个仿真任务。<br>
+  > 🖥️ **仿真** Isaac Sim（ARX X5）
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4455,6 +4496,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-02928"></a>`2026.11` **[Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments](https://arxiv.org/abs/2611.02928)** [[项目页]](https://black1948.github.io/lab2sim) [[Demo]](https://black1948.github.io/lab2sim/#demo)
   > 逐步重放网页实验，将截图和状态与实拍视频对照，评测交互还原度，并根据独立验证器的诊断修正器材素材或状态机。
 
+<!-- mmac-record: {"id": "2611.25179", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25179"></a>`2026.11` **[Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179)**
+  > SimAudit 在仿真中复现没做完却得分、做对了却判失败的情形，再用多视角画面核对评分。<br>
+  > 🖥️ **仿真** SAPIEN + MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.13576", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-13576"></a>`2026.11` **[PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576)** [[代码]](https://github.com/chenyil6/phyRubric) [[数据集]](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) [[数据集]](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) [[模型]](https://huggingface.co/kittyhy/PhyRubric-Judge)
@@ -4687,6 +4734,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[项目页]](https://zhuyf456.github.io/InterHarness/) [[数据集]](https://huggingface.co/datasets/yufeizhu/InterHarness)
   > InterHarness 将人形机器人动作回放中发现的问题写成可复用的检查，再修正生成操作轨迹的技能或程序。<br>
   > 🖥️ **仿真** MuJoCo（Unitree G1、Unitree H2）
+
+<!-- mmac-record: {"id": "2611.26046", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26046"></a>`2026.11` **[Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation](https://arxiv.org/abs/2611.26046)**
+  > AgenticTask 在 RoboCasa 中更换物体和初始条件，根据诊断修正配置，再单独测试机器人能否完成任务。<br>
+  > 🖥️ **仿真** MuJoCo
 
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 

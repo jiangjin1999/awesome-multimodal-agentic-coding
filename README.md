@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1021-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,22 +52,22 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (17)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (43)
-  - [1.5 3D and CAD](#s1-5) (113)
-  - [1.6 Games and executable game worlds](#s1-6) (53)
+  - [1.5 3D and CAD](#s1-5) (114)
+  - [1.6 Games and executable game worlds](#s1-6) (54)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (14)
   - [2.2 Video generation models × video creation and editing](#s2-2) (26)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
   - [2.4 Generative world models × interactive environments](#s2-4) (28)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (17)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (18)
   - [2.6 Action models × robot manipulation](#s2-6) (56)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (37)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (40)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (144)
+  - [3.1 Embodied harnesses](#s3-1) (146)
   - [3.2 Simulator construction](#s3-2) (75)
-  - [3.3 Simulator quality evaluation](#s3-3) (33)
-  - [3.4 Data](#s3-4) (19)
+  - [3.3 Simulator quality evaluation](#s3-3) (34)
+  - [3.4 Data](#s3-4) (20)
   - [3.5 Training and capability improvement](#s3-5) (120)
   - [3.6 Physical applications and experiments](#s3-6) (57)
     - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
@@ -1025,6 +1025,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[Project page]](https://lllab.org/project/llscenes) [[Dataset]](https://huggingface.co/datasets/lllab/LLScenes)
   > LLScenes pairs real photographs with editable Blender scenes that coding agents refine by comparing rendered views with the originals.
 
+<!-- mmac-record: {"id": "2611.26003", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26003"></a>`2026.11` **[AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations](https://arxiv.org/abs/2611.26003)**
+  > An agent plots simulated strain fields in Python, traces hot spots to named CAD features and revises the geometry of a stent.
+
 <!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[Project page]](https://logic-al-al.github.io/LightHarness/)
@@ -1611,6 +1616,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2612-31544"></a>`2026.11` **[GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](https://arxiv.org/abs/2612.31544)** [[Project page]](https://teawhite.cn/GameCrafter/)
   > GameCrafter builds exploration and combat in one Unreal Engine world, then uses rendered views and playtests to repair the assets responsible for failures.
+
+<!-- mmac-record: {"id": "2611.26624", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26624"></a>`2026.11` **[PlayCraft: Designing Engaging Games from Agent Play Experience](https://arxiv.org/abs/2611.26624)** [[Project page]](https://xt4d.github.io/playcraft-web/) [[Code]](https://github.com/xt4d/PlayCraft)
+  > PlayCraft watches agents learn a game across repeated attempts and rewrites the rules to give players more room to improve.
 
 <!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2468,6 +2478,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > Composes perception tools into executable programs and checks rendered hypotheses or geometric consistency before revising estimates of pose, motion, or structure.
 
+<!-- mmac-record: {"id": "2611.26519", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-26519"></a>`2026.11` **[ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519)**
+  > ACE-Brain-0.7 uses visual history to locate objects, estimate task progress and infer which step should come next.
+
 <!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
@@ -3046,10 +3061,25 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[Demo]](https://audioascode.com/)
   > Lets coding agents compose in Python or JSON, synthesize instruments and export the same score as WAV or MIDI.
 
+<!-- mmac-record: {"id": "res:genny", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-genny"></a>**[genny](https://github.com/ogomez92/genny)** [[Documentation]](https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md)
+  > A command-line synthesizer and agent skill turn game sound cues and timed note sequences into WAV assets with loudness and brightness reports.
+
 <!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[Model]](https://huggingface.co/marcosmaceo/orb-planner) [[Dataset]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
   > ORB translates sound-effect prompts into editable JSON that agents can change and render as WAV files with a NumPy synthesizer.
+
+<!-- mmac-record: {"id": "res:procedural-sfx", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-procedural-sfx"></a>**[procedural-sfx](https://github.com/bianbianzhu/procedural-sfx)** [[Code]](https://github.com/bianbianzhu/procedural-sfx/blob/main/skills/procedural-sfx/scripts/mix.py)
+  > An agent can place synthesized effects on a video timeline and inspect a report showing where other sounds mask them.
+
+<!-- mmac-record: {"id": "res:text-to-sfx-gen", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-text-to-sfx-gen"></a>**[Text-to-SFX Generation (Procedural Audio)](https://github.com/softwarewrighter/text-to-sfx-gen)** [[Code]](https://github.com/softwarewrighter/text-to-sfx-gen/blob/main/button_click_generator.py)
+  > Coding agents build sound effects from physical descriptions, including a squeaky hinge reconstructed from measured pitch changes and clicks.
 
 *See also:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3558,6 +3588,11 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
   > Evaluates whether robot agents intervene during process-dependent action windows, charging decision and motion time to the same simulation clock.<br>
   > 🖥️ **Sim** Isaac Sim (AgileX PiPER)
 
+<!-- mmac-record: {"id": "2611.26613", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26613"></a>`2026.11` **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** [[Article]](https://adu2021.github.io/blog/AgentRoboCritic/) [[Code]](https://github.com/cxcscmu/AgentRoboCritic)
+  > AgentRoboCritic compares each robot action with its stated intent to pinpoint failures that an episode score hides.
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -3587,6 +3622,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
   > TARS compares how commercial robots interpret requests with what they physically do.<br>
   > 🦾 **Real** AgiBot X2, Unitree G1, Unitree Go2, Booster K1
+
+<!-- mmac-record: {"id": "2611.26444", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26444"></a>`2026.11` **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)** [[Project page]](https://mind2act-world.com/) [[Code]](https://github.com/Mind2Act/Mind2Act_World)
+  > Mind2Act World separates remembering what to do from executing a motion, then tests both together in the same simulated task.<br>
+  > 🖥️ **Sim** Isaac Sim (ARX X5)
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4455,6 +4496,12 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
 - <a id="paper-2611-02928"></a>`2026.11` **[Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments](https://arxiv.org/abs/2611.02928)** [[Project page]](https://black1948.github.io/lab2sim) [[Demo]](https://black1948.github.io/lab2sim/#demo)
   > Benchmarks interactive browser reconstructions of filmed experiments and uses a separate verifier to compare replayed states with video evidence before revising assets or state-machine logic.
 
+<!-- mmac-record: {"id": "2611.25179", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25179"></a>`2026.11` **[Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179)**
+  > SimAudit stages cases where a simulator may reward unfinished work or reject a valid solution, then checks the verdict against multiple camera views.<br>
+  > 🖥️ **Sim** SAPIEN + MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.13576", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-13576"></a>`2026.11` **[PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576)** [[Code]](https://github.com/chenyil6/phyRubric) [[Dataset]](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) [[Dataset]](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) [[Model]](https://huggingface.co/kittyhy/PhyRubric-Judge)
@@ -4687,6 +4734,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[Project page]](https://zhuyf456.github.io/InterHarness/) [[Dataset]](https://huggingface.co/datasets/yufeizhu/InterHarness)
   > InterHarness turns critiques of rendered humanoid motion into reusable checks and repairs the programs that generate manipulation trajectories.<br>
   > 🖥️ **Sim** MuJoCo (Unitree G1, Unitree H2)
+
+<!-- mmac-record: {"id": "2611.26046", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26046"></a>`2026.11` **[Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation](https://arxiv.org/abs/2611.26046)**
+  > AgenticTask varies objects and starting conditions in RoboCasa, repairs invalid configurations from diagnostics and separately tests whether a robot can complete the tasks.<br>
+  > 🖥️ **Sim** MuJoCo
 
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 

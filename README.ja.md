@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1011-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1021-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -55,22 +55,22 @@
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (17)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (50)
   - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (43)
-  - [1.5 3D と CAD](#s1-5) (113)
-  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (53)
+  - [1.5 3D と CAD](#s1-5) (114)
+  - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (54)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (14)
   - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (26)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (16)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (28)
-  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (17)
+  - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (18)
   - [2.6 行動モデル × ロボット操作](#s2-6) (56)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (37)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (40)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (144)
+  - [3.1 身体性ハーネス](#s3-1) (146)
   - [3.2 シミュレータ構築](#s3-2) (75)
-  - [3.3 シミュレータ品質評価](#s3-3) (33)
-  - [3.4 データ](#s3-4) (19)
+  - [3.3 シミュレータ品質評価](#s3-3) (34)
+  - [3.4 データ](#s3-4) (20)
   - [3.5 学習と能力向上](#s3-5) (120)
   - [3.6 物理応用と実験](#s3-6) (57)
     - [科学実験（AI4Science）](#s3-6-experiments) (28)
@@ -1028,6 +1028,11 @@
 - <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[プロジェクトページ]](https://lllab.org/project/llscenes) [[データセット]](https://huggingface.co/datasets/lllab/LLScenes)
   > LLScenes ではエージェントが同じ視点の写真と描画結果を見比べてスクリプトを修正し、編集可能な Blender シーンを構築する。
 
+<!-- mmac-record: {"id": "2611.26003", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26003"></a>`2026.11` **[AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations](https://arxiv.org/abs/2611.26003)**
+  > エージェントが Python でシミュレーションのひずみ分布を描き、ひずみが集中する箇所に対応するステントの CAD パラメータを修正する。
+
 <!-- mmac-record: {"id": "2611.24565", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2611-24565"></a>`2026.11` **[Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning](https://arxiv.org/abs/2611.24565)** [[プロジェクトページ]](https://logic-al-al.github.io/LightHarness/)
@@ -1614,6 +1619,11 @@
 
 - <a id="paper-2612-31544"></a>`2026.11` **[GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](https://arxiv.org/abs/2612.31544)** [[プロジェクトページ]](https://teawhite.cn/GameCrafter/)
   > GameCrafter は Unreal Engine で探索と戦闘を同じ世界に組み込み、描画結果とプレイテストから不具合の原因となったアセットを修正する。
+
+<!-- mmac-record: {"id": "2611.26624", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2611-26624"></a>`2026.11` **[PlayCraft: Designing Engaging Games from Agent Play Experience](https://arxiv.org/abs/2611.26624)** [[プロジェクトページ]](https://xt4d.github.io/playcraft-web/) [[コード]](https://github.com/xt4d/PlayCraft)
+  > PlayCraft はエージェントが試行を重ねてゲームに慣れる過程を調べ、練習が上達につながるようにルールを書き換える。
 
 <!-- mmac-record: {"id": "2611.33457", "scope": "Core", "primary": "1.6", "stage": 1, "type": "paper"} -->
 
@@ -2471,6 +2481,11 @@
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > 知覚ツールを実行可能なプログラムとして組み合わせ、仮説の描画結果や幾何学的な整合性を確認し、姿勢・動き・構造の推定を更新する。
 
+<!-- mmac-record: {"id": "2611.26519", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-26519"></a>`2026.11` **[ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519)**
+  > ACE-Brain-0.7 は映像の履歴から物体の位置と作業の進み具合を捉え、次の手順を推定する。
+
 <!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-23010"></a>`2026.11` **[PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory](https://arxiv.org/abs/2611.23010)**
@@ -3049,10 +3064,25 @@
 - <a id="paper-res-audio-as-code"></a>**[Audio as Code](https://github.com/joaoCarvalho1000/audio-as-code)** [[デモ]](https://audioascode.com/)
   > エージェントが Python や JSON で楽譜を書き、楽器の音を合成して同じ楽譜から WAV や MIDI を出力できる。
 
+<!-- mmac-record: {"id": "res:genny", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-genny"></a>**[genny](https://github.com/ogomez92/genny)** [[ドキュメント]](https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md)
+  > コマンドラインやエージェントのスキルでゲームの効果音や音符列を WAV に書き出し、音量や音色の明るさを調べられる。
+
 <!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[モデル]](https://huggingface.co/marcosmaceo/orb-planner) [[データセット]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
   > ORB は効果音の説明を編集可能な JSON に変換し、エージェントがパラメーターを変えて NumPy で WAV ファイルに書き出せるようにする。
+
+<!-- mmac-record: {"id": "res:procedural-sfx", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-procedural-sfx"></a>**[procedural-sfx](https://github.com/bianbianzhu/procedural-sfx)** [[コード]](https://github.com/bianbianzhu/procedural-sfx/blob/main/skills/procedural-sfx/scripts/mix.py)
+  > 動画のタイムラインに合わせて効果音を合成・配置し、ほかの音に埋もれた箇所をレポートで確認できる。
+
+<!-- mmac-record: {"id": "res:text-to-sfx-gen", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-text-to-sfx-gen"></a>**[Text-to-SFX Generation (Procedural Audio)](https://github.com/softwarewrighter/text-to-sfx-gen)** [[コード]](https://github.com/softwarewrighter/text-to-sfx-gen/blob/main/button_click_generator.py)
+  > 発音の仕組みをもとにエージェントが効果音をプログラムする。蝶番のきしみでは、実測した音高の跳びやクリック音を再現する。
 
 *関連:* [RESOURCE2SKILL](#paper-2606-29538)
 
@@ -3561,6 +3591,11 @@
   > 判断時間と動作時間を同じシミュレーション時計で計上し、物理過程に応じた時間内にロボットエージェントが介入できるかを評価する。<br>
   > 🖥️ **シミュレーション** Isaac Sim（AgileX PiPER）
 
+<!-- mmac-record: {"id": "2611.26613", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26613"></a>`2026.11` **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** [[記事]](https://adu2021.github.io/blog/AgentRoboCritic/) [[コード]](https://github.com/cxcscmu/AgentRoboCritic)
+  > AgentRoboCritic はロボットの各動作を事前に述べた意図と照らし合わせ、最終スコアだけでは分からない失敗を特定する。
+
 <!-- mmac-record: {"id": "system:aa-robotics-sim", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -3590,6 +3625,12 @@
 - <a id="paper-2611-24100"></a>`2026.11` **[Lost Between Mind, Model Collaboration, and Motion: Understanding and Measuring Cross-Model Action Misalignment in Commercial Robots](https://arxiv.org/abs/2611.24100)**
   > TARS は市販ロボットが指示をどう解釈したかと実際の動きを照合し、両者のずれを調べる。<br>
   > 🦾 **実機** AgiBot X2、Unitree G1、Unitree Go2、Booster K1
+
+<!-- mmac-record: {"id": "2611.26444", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26444"></a>`2026.11` **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444)** [[プロジェクトページ]](https://mind2act-world.com/) [[コード]](https://github.com/Mind2Act/Mind2Act_World)
+  > Mind2Act World は次の手順を覚える力と動作を実行する力を別々に測り、両方が必要なシミュレーション課題でも評価する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim（ARX X5）
 
 <!-- mmac-record: {"id": "2611.08209", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4458,6 +4499,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2611-02928"></a>`2026.11` **[Lab2Sim: Turning Real-World Experiment Videos into Interactive Virtual Experiments](https://arxiv.org/abs/2611.02928)** [[プロジェクトページ]](https://black1948.github.io/lab2sim) [[デモ]](https://black1948.github.io/lab2sim/#demo)
   > ウェブ上の実験を段階的に再生し、画面と状態を実写動画と照合して操作の再現性を評価する。独立した検証器の診断に基づいて、器具の素材や状態機械を修正する。
 
+<!-- mmac-record: {"id": "2611.25179", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25179"></a>`2026.11` **[Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks](https://arxiv.org/abs/2611.25179)**
+  > SimAudit は未完了の作業が成功扱いになる例や正解が失敗扱いになる例を再現し、複数の視点から判定を検証する。<br>
+  > 🖥️ **シミュレーション** SAPIEN + MuJoCo + Isaac Sim
+
 <!-- mmac-record: {"id": "2611.13576", "scope": "Adjacent", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-13576"></a>`2026.11` **[PhyRubric: Rubric-Grounded Diagnostic Evaluation of Physical Commonsense in Text-to-Video Generation](https://arxiv.org/abs/2611.13576)** [[コード]](https://github.com/chenyil6/phyRubric) [[データセット]](https://huggingface.co/datasets/kittyhy/PhyRubric-Bench) [[データセット]](https://huggingface.co/datasets/kittyhy/PhyRubric-Train) [[モデル]](https://huggingface.co/kittyhy/PhyRubric-Judge)
@@ -4690,6 +4737,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-29980"></a>`2026.12` **[InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.29980)** [[プロジェクトページ]](https://zhuyf456.github.io/InterHarness/) [[データセット]](https://huggingface.co/datasets/yufeizhu/InterHarness)
   > InterHarness はヒューマノイドの動作映像への指摘を再利用できる検査に変え、軌跡を生成するスキルやプログラムを修正する。<br>
   > 🖥️ **シミュレーション** MuJoCo（Unitree G1、Unitree H2）
+
+<!-- mmac-record: {"id": "2611.26046", "scope": "Adjacent", "primary": "3.4", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26046"></a>`2026.11` **[Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation](https://arxiv.org/abs/2611.26046)**
+  > AgenticTask は RoboCasa で物体や初期条件を変え、診断結果から設定を修正した上で、ロボットがタスクを達成できるかを別途調べる。<br>
+  > 🖥️ **シミュレーション** MuJoCo
 
 <!-- mmac-record: {"id": "2610.22362", "scope": "Core", "primary": "3.4", "stage": 3, "type": "paper"} -->
 

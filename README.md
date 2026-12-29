@@ -15,7 +15,7 @@
 
 A research map of multimodal agents that write code, observe what it does, and improve — from the digital world to the physical world.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1021-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1034-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **English** · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md)
 
@@ -52,25 +52,25 @@ From a coding perspective, we see three stages in multimodal agents' evolution f
   - [1.2 GUI and software training environments](#s1-2) (17)
   - [1.3 Charts, scientific visualization and editable graphics](#s1-3) (50)
   - [1.4 Documents, slides, posters and code-driven media](#s1-4) (43)
-  - [1.5 3D and CAD](#s1-5) (114)
+  - [1.5 3D and CAD](#s1-5) (117)
   - [1.6 Games and executable game worlds](#s1-6) (54)
   - [1.7 Cross-task: visual evaluators, experience and training](#s1-7) (19)
 - [Stage 2 · Orchestrating Models as Tools](#stage-2)
   - [2.1 Image generation models × image and visual design](#s2-1) (14)
   - [2.2 Video generation models × video creation and editing](#s2-2) (26)
   - [2.3 3D generation models × 3D assets and scenes](#s2-3) (16)
-  - [2.4 Generative world models × interactive environments](#s2-4) (28)
-  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (18)
-  - [2.6 Action models × robot manipulation](#s2-6) (56)
-  - [2.7 Audio models × programmable sound and music](#s2-7) (40)
+  - [2.4 Generative world models × interactive environments](#s2-4) (29)
+  - [2.5 Perception models × scene understanding and reconstruction](#s2-5) (20)
+  - [2.6 Action models × robot manipulation](#s2-6) (57)
+  - [2.7 Audio models × programmable sound and music](#s2-7) (41)
 - [Stage 3 · Bridging Digital & Physical Worlds](#stage-3)
-  - [3.1 Embodied harnesses](#s3-1) (146)
+  - [3.1 Embodied harnesses](#s3-1) (147)
   - [3.2 Simulator construction](#s3-2) (75)
-  - [3.3 Simulator quality evaluation](#s3-3) (34)
+  - [3.3 Simulator quality evaluation](#s3-3) (35)
   - [3.4 Data](#s3-4) (20)
-  - [3.5 Training and capability improvement](#s3-5) (120)
-  - [3.6 Physical applications and experiments](#s3-6) (57)
-    - [Scientific experiments (AI4Science)](#s3-6-experiments) (28)
+  - [3.5 Training and capability improvement](#s3-5) (121)
+  - [3.6 Physical applications and experiments](#s3-6) (59)
+    - [Scientific experiments (AI4Science)](#s3-6-experiments) (29)
   - [3.7 Efficiency and real-time execution](#s3-7) (15)
   - [Simulation engines at a glance](#s3-engines)
 - [Surveys and related collections](#related)
@@ -1010,6 +1010,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 - <a id="paper-2612-11712"></a>`2026.12` **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)** [[Project page]](https://dyfcalid.github.io/code-any-shape/) [[Code]](https://github.com/dyfcalid/code-any-shape) [[Dataset]](https://huggingface.co/datasets/Dyfcalid/CAS-600K)
   > Generates editable Blender geometry programs from one image using execution-grounded training and single-pass inference.
 
+<!-- mmac-record: {"id": "2612.20963", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-20963"></a>`2026.12` **[Dust: Small Open Models That Write 3D Assets as Code](https://arxiv.org/abs/2612.20963)** [[Project page]](https://sandflow.ai/dust/) [[Collection]](https://huggingface.co/collections/Sandflow/dust) [[Collection]](https://huggingface.co/collections/Sandflow/sand3d-datasets)
+  > Dust trains small models to write compact Sand3D programs and rewards them for building assets with the intended shape.
+
 <!-- mmac-record: {"id": "2612.11499", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2612-11499"></a>`2026.12` **[HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499)**
@@ -1024,6 +1029,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[Project page]](https://lllab.org/project/llscenes) [[Dataset]](https://huggingface.co/datasets/lllab/LLScenes)
   > LLScenes pairs real photographs with editable Blender scenes that coding agents refine by comparing rendered views with the originals.
+
+<!-- mmac-record: {"id": "2612.40423", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-40423"></a>`2026.12` **[Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts](https://arxiv.org/abs/2612.40423)**
+  > JunctionAgent compares cross-sections of a partial scan and a generated CAD part to find and repair faulty rib and wall joints.
 
 <!-- mmac-record: {"id": "2611.26003", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
@@ -1474,6 +1484,11 @@ The agent writes code, renders or runs what it built, **looks at the result**, a
 
 - <a id="paper-res-blender-to-web"></a>**[blender-to-web](https://github.com/cth9191/blender-to-web)**
   > Preserves concept → Blender geometry → GLB export → Three.js interaction → visual comparison and verification, with editable source assets and validation evidence.
+
+<!-- mmac-record: {"id": "res:blenderclaw", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-res-blenderclaw"></a>**[BlenderClaw](https://github.com/satyam-fp/blenderclaw)** [[Code]](https://github.com/satyam-fp/blenderclaw/blob/main/skills/blenderclaw/scripts/qa_checks.py)
+  > BlenderClaw helps agents assemble editable Blender scenes, render previews and check object names, material assignments and geometry budgets against a manifest.
 
 <!-- mmac-record: {"id": "res:bpy-dev-blender-mcp", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
 
@@ -2367,6 +2382,11 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2611-24925"></a>`2026.11` **[Render the Robot, Generate the World: One Video World Model Across Embodiments](https://arxiv.org/abs/2611.24925)** [[Project page]](https://doppelwm.github.io/) [[Code]](https://github.com/DoppelWM/Doppel)
   > Doppel combines numerical actions with camera-aligned renders of planned body motion to predict how objects move across robot and human embodiments.
 
+<!-- mmac-record: {"id": "2611.26211", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-26211"></a>`2026.11` **[SpecWM: Turning Verification into Refinement for Streaming World Models](https://arxiv.org/abs/2611.26211)**
+  > SpecWM reuses a larger world model’s verification signal to refine draft frames and adjusts the work spent on camera transitions.
+
 <!-- mmac-record: {"id": "2611.24408", "scope": "Adjacent", "primary": "2.4", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-24408"></a>`2026.11` **[StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model](https://arxiv.org/abs/2611.24408)** [[Code]](https://github.com/chuangwang123/strideworld) [[Dataset]](https://huggingface.co/datasets/strideworld-release/strideworld)
@@ -2478,10 +2498,20 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-2612-06322"></a>`2026.12` **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)**
   > Composes perception tools into executable programs and checks rendered hypotheses or geometric consistency before revising estimates of pose, motion, or structure.
 
+<!-- mmac-record: {"id": "2612.41456", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-41456"></a>`2026.12` **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456)** [[Code]](https://github.com/H-EmbodVis/Uspace)
+  > Uspace reconstructs depth and camera motion as video arrives and answers spatial questions once enough visual evidence has accumulated.
+
 <!-- mmac-record: {"id": "2611.26519", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2611-26519"></a>`2026.11` **[ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519)**
   > ACE-Brain-0.7 uses visual history to locate objects, estimate task progress and infer which step should come next.
+
+<!-- mmac-record: {"id": "2611.25868", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2611-25868"></a>`2026.11` **[Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding](https://arxiv.org/abs/2611.25868)**
+  > StarTV-Agent combines traffic perception tools to answer questions about road scenes and reuses successful workflows on similar queries.
 
 <!-- mmac-record: {"id": "2611.23010", "scope": "Adjacent", "primary": "2.5", "stage": 2, "type": "paper"} -->
 
@@ -2834,6 +2864,12 @@ The agent **calls other models through code** — image, video, 3D, audio and wo
 - <a id="paper-res-alpamayo-2-edge"></a>**[Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge)** [[Code]](https://github.com/NVlabs/alpamayo2-edge)
   > Combines a VLM backbone with a diffusion action expert; released weights and inference code support trajectory generation and simulation evaluation. Deployment latency and partner vehicle demonstrations have separate evidence from simulation scores.
 
+<!-- mmac-record: {"id": "res:anchorwam", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-anchorwam"></a>**[AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation](https://github.com/ZJU-OmniAI/AnchorWAM)** [[Project page]](https://happier-jm.github.io/AnchorWAM-page/) [[Code]](https://github.com/ZJU-OmniAI/AnchorWAM/blob/main/checkpoints/README.md)
+  > AnchorWAM predicts key moments such as grasps and releases so a robot can take larger steps between them while preserving finer contact motions.<br>
+  > 🖥️ **Sim** MuJoCo
+
 <!-- mmac-record: {"id": "res:bridgewam", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-bridgewam"></a>**[BridgeWAM](https://arxiv.org/abs/2610.14746)** [[Code]](https://github.com/jxfang04/BridgeWAM-code) [[Model]](https://huggingface.co/BridgeWAM/bridgewam)
@@ -3065,6 +3101,11 @@ Code can **synthesize a sound** or **direct a mix**. Compare the speech synthesi
 
 - <a id="paper-res-genny"></a>**[genny](https://github.com/ogomez92/genny)** [[Documentation]](https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md)
   > A command-line synthesizer and agent skill turn game sound cues and timed note sequences into WAV assets with loudness and brightness reports.
+
+<!-- mmac-record: {"id": "res:maxmsp-mcp-server", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-maxmsp-mcp-server"></a>**[MaxMSP-MCP Server](https://github.com/tiianhk/MaxMSP-MCP-Server)** [[Code]](https://github.com/tiianhk/MaxMSP-MCP-Server/blob/main/server.py)
+  > An agent can inspect a Max patch, look up object documentation and wire new audio nodes into an editable synthesizer.
 
 <!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3598,6 +3639,12 @@ The loop reaches simulation and reality: the agent **acts and observes in the re
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
   > Frontier models write Python for a simulated humanoid, check head-camera frames between commands, and reuse practice-written notes and code in fresh scenes.<br>
   > 🖥️ **Sim** Isaac Sim + Isaac Lab (Unitree G1)
+
+<!-- mmac-record: {"id": "2611.25543", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25543"></a>`2026.11` **[Efficient Multimodal Agents for Auditing 3D Worlds](https://arxiv.org/abs/2611.25543)**
+  > Small agents explore 3D worlds in parallel while a larger model reviews their recordings for glitches and supporting frames.<br>
+  > 🖥️ **Sim** Unreal Engine + Three.js
 
 <!-- mmac-record: {"id": "2611.31201", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -4468,6 +4515,12 @@ P0 is a pass-or-fail gate; the other levels each check a different failure mode 
   > Reconstructs interactive scenes from real images and writes simulator-state scorers for task success and incremental progress.<br>
   > 🖥️ **Sim** Genesis
 
+<!-- mmac-record: {"id": "2612.36639", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-36639"></a>`2026.12` **[Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets](https://arxiv.org/abs/2612.36639)**
+  > A vision-language model runs virtual drop, compression or collision tests, watches the motion and revises the physical properties of a 3D asset.<br>
+  > 🖥️ **Sim** Genesis
+
 <!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
@@ -5040,6 +5093,12 @@ Demonstrations = frames + robot actions. ↻ marks a closed loop: the generator 
 - <a id="paper-2612-02290"></a>`2026.12` **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
   > Revises robot controller code from failed rollouts and archives verified skills.<br>
   > 🖥️ **Sim** Isaac Sim + MuJoCo · 🦾 **Real** AgileX Cobot Magic
+
+<!-- mmac-record: {"id": "2612.40783", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-40783"></a>`2026.12` **[Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783)**
+  > Obs2Act turns failed robot attempts into reusable Python perception tools.<br>
+  > 🖥️ **Sim** Isaac Sim · 🦾 **Real** Flexiv Rizon
 
 <!-- mmac-record: {"id": "2612.27471", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -5644,6 +5703,11 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 - <a id="paper-2611-22136"></a>`2026.11` **[Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions](https://arxiv.org/abs/2611.22136)** [[Code]](https://github.com/grassyhilltop/pupavision)
   > Uses a coding agent to maintain a live imaging instrument while an independent capture service records the experiment.
 
+<!-- mmac-record: {"id": "2611.26248", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26248"></a>`2026.11` **[TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs](https://arxiv.org/abs/2611.26248)**
+  > TwinLab-Bench lets an agent design experiments and request follow-up measurements from a virtual lab grounded in real laboratory records.
+
 <!-- mmac-record: {"id": "2610.41383", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-41383"></a>`2026.10` **[BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols](https://arxiv.org/abs/2610.41383)**
@@ -5819,6 +5883,12 @@ Related digital demo · [Google DeepMind — Agentic cheminformatics](https://de
 - <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[Code]](https://github.com/kulibinai/millbill)
   > Pairs an agent's machining plan with a CAM harness that simulates the cut and returns geometric deviations for revision.
 
+<!-- mmac-record: {"id": "2611.26333", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26333"></a>`2026.11` **[OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering](https://arxiv.org/abs/2611.26333)**
+  > OceanCoder learns to write offshore engineering simulations by checking model inputs, solver execution and physical results separately.<br>
+  > 🖥️ **Sim** OrcaFlex
+
 <!-- mmac-record: {"id": "2611.08175", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-08175"></a>`2026.11` **[PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?](https://arxiv.org/abs/2611.08175)** [[Project page]](https://chip-ai-agent.github.io/research/pcbrouteagent) [[Code]](https://github.com/chip-ai-agent/PCBRouteAgent)
@@ -5972,7 +6042,7 @@ Works whose main contribution is a lower runtime cost for a robot agent (waiting
   > Keeps running robot policies from waiting on the model: picks policies from stored success records and consults the model only when a policy returns.<br>
   > 🖥️ **Sim** MuJoCo + SAPIEN + Isaac Sim (Franka Panda, AgileX ALOHA, Galaxea R1 Pro) · 🦾 **Real** Unitree G1
 
-*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*See also:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20Back%20to%20contents-30363d?style=flat-square" alt="↑ Back to contents" height="24"></a></p>
 

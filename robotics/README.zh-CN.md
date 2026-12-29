@@ -11,7 +11,7 @@
 
 面向机器人的多模态 Coding Agent：写代码去行动，搭建自己练习用的仿真，并根据观察到的结果在仿真与现实中不断改进。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-523-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--28-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-529-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--29-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -45,10 +45,10 @@ Switched to a new branch 'robotics'
 
 | 步骤 | 章节 |
 |---|---|
-| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (146)<br>[工具与控制接口](#s3-1-tools-interfaces) (53) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (57) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[3.7 效率与实时执行](#s3-7)** (15)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (56) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
-| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (75)<br>**[3.3 仿真器质量评估](#s3-3)** (34) |
-| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (120)<br>[程序与策略研发](#s3-5-program-policy) (34) · [经验、记忆与技能学习](#s3-5-experience-skill) (65) · [Coding Agent 后训练](#s3-5-post-training) (21) |
-| **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (57)<br>[机器人交互与操作](#s3-6-robot-interaction) (15) · [科学实验（AI4Science）](#s3-6-experiments) (28) · [物理设计、制造与验证](#s3-6-physical-design) (14) |
+| **1 · 行动**<br>用代码驱动机器人 | **[3.1 具身框架（Harness）](#s3-1)** (147)<br>[工具与控制接口](#s3-1-tools-interfaces) (53) · [委派已有策略](#s3-1-delegation) (19) · [Agent 能力评测](#s3-1-capability-eval) (58) · [Skills、工具桥与运行资源](#s3-1-skills-runtime) (17)<br>**[3.7 效率与实时执行](#s3-7)** (15)<br>**[2.6 动作模型 × 机器人操作](#s2-6)** (57) <sub>⤴ 从 Stage 2 cherry-pick</sub> |
+| **2 · 构建**<br>搭建练习用的仿真世界 | **[3.2 仿真器构建](#s3-2)** (75)<br>**[3.3 仿真器质量评估](#s3-3)** (35) |
+| **3 · 学习**<br>从经验中变强 | **[3.4 数据](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 训练与能力提升](#s3-5)** (121)<br>[程序与策略研发](#s3-5-program-policy) (34) · [经验、记忆与技能学习](#s3-5-experience-skill) (66) · [Coding Agent 后训练](#s3-5-post-training) (21) |
+| **4 · 应用**<br>走进物理世界 | **[3.6 物理应用与实验](#s3-6)** (59)<br>[机器人交互与操作](#s3-6-robot-interaction) (15) · [科学实验（AI4Science）](#s3-6-experiments) (29) · [物理设计、制造与验证](#s3-6-physical-design) (15) |
 
 🧭 [仿真引擎一览](#s3-engines)
 
@@ -75,9 +75,9 @@ gitGraph
   commit id: "3.5 训练与能力提升"
   commit id: "3.6 物理应用与实验"
   commit id: "3.7 效率与实时执行"
-  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 523 项"
+  commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 529 项"
   checkout main
-  commit id: "…" tag: "上游 1021 项"
+  commit id: "…" tag: "上游 1034 项"
 ```
 
 <a id="stage-3"></a>
@@ -594,6 +594,12 @@ gitGraph
 - <a id="paper-system-aa-robotics-sim"></a>`2026.11` **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
   > 前沿模型为仿真人形机器人编写 Python 控制代码，在指令之间查看头部相机画面，并把练习阶段写下的笔记和代码带到新场景中使用。<br>
   > 🖥️ **仿真** Isaac Sim + Isaac Lab（Unitree G1）
+
+<!-- mmac-record: {"id": "2611.25543", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-25543"></a>`2026.11` **[Efficient Multimodal Agents for Auditing 3D Worlds](https://arxiv.org/abs/2611.25543)**
+  > 多个小模型并行探索 3D 世界，大模型复查轨迹，找出异常和能证明问题的画面。<br>
+  > 🖥️ **仿真** Unreal Engine + Three.js
 
 <!-- mmac-record: {"id": "2611.31201", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -1456,6 +1462,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 从实拍图像重建可交互场景，并编写基于仿真状态的任务成功和过程进度评分器。<br>
   > 🖥️ **仿真** Genesis
 
+<!-- mmac-record: {"id": "2612.36639", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-36639"></a>`2026.12` **[Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets](https://arxiv.org/abs/2612.36639)**
+  > 视觉语言模型为 3D 物体选择跌落、挤压或碰撞试验，观察仿真视频，再修正材料参数。<br>
+  > 🖥️ **仿真** Genesis
+
 <!-- mmac-record: {"id": "2612.11851", "scope": "Core", "primary": "3.3", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-11851"></a>`2026.12` **[WorldTruth: Benchmarking Failure Fidelity in Robotic World Models](https://arxiv.org/abs/2612.11851)**
@@ -2026,6 +2038,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2612-02290"></a>`2026.12` **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**
   > 根据失败轨迹迭代机器人控制代码，并归档验证过的技能。<br>
   > 🖥️ **仿真** Isaac Sim + MuJoCo · 🦾 **真机** AgileX Cobot Magic
+
+<!-- mmac-record: {"id": "2612.40783", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-40783"></a>`2026.12` **[Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783)**
+  > Obs2Act 从机器人失败记录中找出感知误差，改写并验证可复用的 Python 工具。<br>
+  > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Flexiv Rizon
 
 <!-- mmac-record: {"id": "2612.27471", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2631,6 +2649,11 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-22136"></a>`2026.11` **[Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions](https://arxiv.org/abs/2611.22136)** [[代码]](https://github.com/grassyhilltop/pupavision)
   > 用编程 Agent 维护现场成像仪器，由独立的采集服务持续记录实验。
 
+<!-- mmac-record: {"id": "2611.26248", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26248"></a>`2026.11` **[TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs](https://arxiv.org/abs/2611.26248)**
+  > TwinLab-Bench 让智能体设计实验，再根据虚拟实验室从真实记录中推算的结果决定下一步测什么。
+
 <!-- mmac-record: {"id": "2610.41383", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-41383"></a>`2026.10` **[BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols](https://arxiv.org/abs/2610.41383)**
@@ -2808,6 +2831,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-2611-22565"></a>`2026.11` **[MillBill: A Machining Agent with Geometric Feedback](https://arxiv.org/abs/2611.22565)** [[代码]](https://github.com/kulibinai/millbill)
   > 将 Agent 的加工方案交给 CAM 系统模拟切削，再根据返回的几何偏差调整方案。
 
+<!-- mmac-record: {"id": "2611.26333", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2611-26333"></a>`2026.11` **[OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering](https://arxiv.org/abs/2611.26333)**
+  > OceanCoder 学习编写海洋工程仿真程序，分别检查建模输入、求解过程和物理结果。<br>
+  > 🖥️ **仿真** OrcaFlex
+
 <!-- mmac-record: {"id": "2611.08175", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-08175"></a>`2026.11` **[PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?](https://arxiv.org/abs/2611.08175)** [[项目页]](https://chip-ai-agent.github.io/research/pcbrouteagent) [[代码]](https://github.com/chip-ai-agent/PCBRouteAgent)
@@ -2961,7 +2990,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*另见:* [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -3264,6 +3293,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 - <a id="paper-res-alpamayo-2-edge"></a>**[Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge)** [[代码]](https://github.com/NVlabs/alpamayo2-edge)
   > 组合VLM骨干与扩散动作专家，公开权重和推理代码可用于轨迹生成及仿真评测；部署时延、合作方实车示范与仿真成绩分别理解。
 
+<!-- mmac-record: {"id": "res:anchorwam", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-anchorwam"></a>**[AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation](https://github.com/ZJU-OmniAI/AnchorWAM)** [[项目页]](https://happier-jm.github.io/AnchorWAM-page/) [[代码]](https://github.com/ZJU-OmniAI/AnchorWAM/blob/main/checkpoints/README.md)
+  > AnchorWAM 预测抓取、释放等关键时刻，让机器人在接近接触时细致操作，在其余路段加大动作步幅。<br>
+  > 🖥️ **仿真** MuJoCo
+
 <!-- mmac-record: {"id": "res:bridgewam", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-bridgewam"></a>**[BridgeWAM](https://arxiv.org/abs/2610.14746)** [[代码]](https://github.com/jxfang04/BridgeWAM-code) [[模型]](https://huggingface.co/BridgeWAM/bridgewam)
@@ -3327,4 +3362,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-28</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-29</sub></p>

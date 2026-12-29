@@ -609,6 +609,18 @@ runs:
     Galbot_RUA and SimplEvo, the latter linked for review to existing 2611.11509. Coverage partial. Latest visible arXiv
     and HF lists were December 25. HF December 26–27 empty and December 28 HTTP 400 on recheck. Some releases, reference
     identities, revision changes and full texts remain open.
+- date: '2026-12-29'
+  trigger: sweep
+  covered: December 15–29 overlap on cs.RO, cs.CV, cs.GR, cs.AI, cs.LG, cs.CL, cs.SE, cs.HC, cs.MM, cs.SD and eess.AS.
+    Checked new, cross-listed and replacement pages, rolling metadata, robot titles, HF Daily Papers, contribution issues,
+    benchmark feeds, official projects and recent citations. Queried visual code repair, CAD, Blender, articulated assets,
+    physical parameters, fabrication, game tests, slides, model orchestration, spatial perception, world models, robot
+    tools, audio mixing and programmable synthesis.
+  note: Backfilled 10 papers and added 3 resources. Queued 33 leads. Consider AgentAssemble (2611.40798) for 3.2 with
+    its construction chart and 2612.36639 for the material estimation guide. Partial coverage. The latest visible category
+    listings stayed at December 25 while OAI supplied later records. HF December 28 returned 21 entries and December
+    29 returned HTTP 400 twice. Some project reads, full texts, reference identities and historical revisions remain
+    unresolved.
 candidates:
 - id: resource:roboagentlab
   title: RoboAgentLab
@@ -2913,50 +2925,72 @@ candidates:
   url: https://arxiv.org/abs/2611.26248
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Experimental decisions are evaluated against a record-backed virtual environment. The actor does not control
+    laboratory equipment.
+  decided: '2026-12-29'
+  precedent:
+  - '2501.10385'
+  - '2611.22136'
 - id: '2611.25543'
   title: Efficient Multimodal Agents for Auditing 3D Worlds
   url: https://arxiv.org/abs/2611.25543
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Interactive auditing and offline evidence review. The reviewer does not edit world code. The cited GitHub tree
+    was empty on inspection.
+  decided: '2026-12-29'
+  precedent:
+  - '2609.40325'
+  - '2612.02930'
 - id: '2611.26296'
   title: 'SKILL.PNG: Learning Agent Skills in Pixel Space'
   url: https://arxiv.org/abs/2611.26296
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
+  decision: excluded
   note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
     entry.
+  decided: '2026-12-29'
+  reason: Section 4.1 evaluates optimized image prompts on text QA, tool selection, mathematical questions and travel
+    planning. The image encodes instructions. The tested workflows do not build or inspect a visual or physical artifact
+    or supply an artifact-specific tool.
 - id: '2611.26333'
   title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering'
   url: https://arxiv.org/abs/2611.26333
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The agent produces engineering simulation programs and receives training rewards. Evaluation is single attempt.
+  decided: '2026-12-29'
+  precedent:
+  - '2611.24880'
+  - '2609.08220'
 - id: '2611.25868'
-  title: 'Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario
-    Understanding'
+  title: 'Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic
+    Scenario Understanding'
   url: https://arxiv.org/abs/2611.25868
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: Orchestration of perception experts over existing scenes. The evaluation targets answers rather than authored
+    environments.
+  decided: '2026-12-29'
+  precedent:
+  - '2611.35306'
+  - '2611.26519'
 - id: '2611.26211'
   title: 'SpecWM: Turning Verification into Refinement for Streaming World Models'
   url: https://arxiv.org/abs/2611.26211
   found: '2026-11-21'
   via: 2026-11-20 arXiv new title/abstract and HF discovery
-  decision: pending
-  note: Title/abstract lead retained for full-text scope, feedback, release and primary-contribution review; not a formal
-    entry.
+  decision: added
+  note: The generator refines predicted frames internally. No physical navigation or agent code edits are inferred.
+  decided: '2026-12-29'
+  precedent:
+  - '2611.24869'
+  - '2611.23620'
 - id: '2611.26516'
   title: 'Plan4D: Generative Plannable 4D Worlds'
   url: https://arxiv.org/abs/2611.26516
@@ -15558,7 +15592,13 @@ candidates:
   url: https://arxiv.org/abs/2612.40783
   found: '2026-12-26'
   via: December 25 cs.RO listings
-  decision: pending
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2609.39018'
+  - '2611.26376'
+  note: The tool maker uses RGB-D failure evidence from execution to revise Python, validates the replacement and reuses
+    it. The frozen executor alone is not the learning loop.
 - id: '2612.40834'
   title: 'WorldPACE: Physically Aligned Post-Training for Reliable World Modeling'
   url: https://arxiv.org/abs/2612.40834
@@ -16394,7 +16434,12 @@ candidates:
   url: https://arxiv.org/abs/2612.40423
   found: '2026-12-28'
   via: Monday overlap, arXiv OAI dated overlap
-  decision: pending
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2609.07434'
+  - '2611.24565'
+  note: The agent checks executed geometry against observed scan sections, then edits the same candidate program.
 - id: '2510.25850'
   title: 'Debate2Create: Robot Co-design via Multi-Agent LLM Debate'
   url: https://arxiv.org/abs/2510.25850
@@ -16561,3 +16606,274 @@ candidates:
   via: Programmable audio project search
   decision: pending
   note: Check the browser implementation and original demo attribution.
+- id: '2612.41456'
+  title: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+  url: https://arxiv.org/abs/2612.41456
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2611.35306'
+  - '2611.26519'
+  note: Streaming perception and reasoning with no evidence of an acting agent revising the scene.
+- id: res:maxmsp-mcp-server
+  title: MaxMSP-MCP Server
+  url: https://github.com/tiianhk/MaxMSP-MCP-Server
+  found: '2026-12-29'
+  via: Official repository and implementation review
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - res:audio-as-code
+  - '2111.09931'
+  note: Programmable audio bridge verified in server.py. No independent paper count for the conference demo.
+- id: res:blenderclaw
+  title: BlenderClaw
+  url: https://github.com/satyam-fp/blenderclaw
+  found: '2026-12-29'
+  via: Official repository and implementation review
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - res:cc-blender-skill
+  - res:blender-agent-skills
+  note: Verified Blender scripts, skill and scene checks. No claim of autonomous repair.
+- id: res:anchorwam
+  title: 'AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation'
+  url: https://github.com/ZJU-OmniAI/AnchorWAM
+  found: '2026-12-29'
+  via: Official repository and implementation review
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2609.31394'
+  - '2607.26807'
+  note: Official project and implementation establish a reusable world-action model. No linked paper was available on
+    the project page.
+- id: '2612.36639'
+  title: 'Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets'
+  url: https://arxiv.org/abs/2612.36639
+  found: '2026-12-29'
+  via: arXiv overlap, 3D authoring and physical asset queries
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2605.19136'
+  - '2603.16432'
+  - '2606.01538'
+  note: The model sets material parameters, executes a simulation probe, observes multiview motion and revises the parameters
+    and next test. References are annotations, not live physical measurements.
+- id: '2612.20963'
+  title: 'Dust: Small Open Models That Write 3D Assets as Code'
+  url: https://arxiv.org/abs/2612.20963
+  found: '2026-12-29'
+  via: arXiv overlap, 3D authoring and physical asset queries
+  decision: added
+  decided: '2026-12-29'
+  precedent:
+  - '2610.03799'
+  - '2608.24020'
+  note: The main contribution is program generation for editable assets. Training with asset rewards differs from a
+    per-instance visual repair loop.
+- id: '2610.18449'
+  title: 'Autonomous Science Bench: Evaluating AI Agents for Autonomous Scientific Discovery'
+  url: https://arxiv.org/abs/2610.18449
+  found: '2026-12-29'
+  via: References of arXiv:2611.26248
+  decision: pending
+- id: '2607.25921'
+  title: Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA
+  url: https://arxiv.org/abs/2607.25921
+  found: '2026-12-29'
+  via: References of arXiv:2611.25543
+  decision: pending
+- id: '2608.17162'
+  title: 'OraclePhys: A Systematic Framework for LLM Fine-Tuning on Structural Mechanics'
+  url: https://arxiv.org/abs/2608.17162
+  found: '2026-12-29'
+  via: References of arXiv:2611.26333
+  decision: pending
+- id: '2608.25935'
+  title: 'TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding'
+  url: https://arxiv.org/abs/2608.25935
+  found: '2026-12-29'
+  via: References of arXiv:2611.25868
+  decision: pending
+- id: '2610.36729'
+  title: 'Hy-Nomas: Towards Free-form Interactive World Generation'
+  url: https://arxiv.org/abs/2610.36729
+  found: '2026-12-29'
+  via: References of arXiv:2611.26211
+  decision: pending
+- id: '2610.22347'
+  title: Speculative Forcing for Efficient Autoregressive Video Generation
+  url: https://arxiv.org/abs/2610.22347
+  found: '2026-12-29'
+  via: References of arXiv:2611.26211
+  decision: pending
+- id: '2610.03636'
+  title: 'LoGo: Local-Global Rewards for Consistent Long-Horizon Video Generation'
+  url: https://arxiv.org/abs/2610.03636
+  found: '2026-12-29'
+  via: References of arXiv:2611.26211
+  decision: pending
+- id: '2607.18436'
+  title: 'Surprise Forcing: What to Remember, When to Skip in Long Video Generation'
+  url: https://arxiv.org/abs/2607.18436
+  found: '2026-12-29'
+  via: References of arXiv:2611.26211
+  decision: pending
+- id: '2609.24972'
+  title: 'RRSI: Regularized Recursive Self-Improvement of Agent Harnesses'
+  url: https://arxiv.org/abs/2609.24972
+  found: '2026-12-29'
+  via: References of arXiv:2612.40783
+  decision: pending
+- id: '2608.01899'
+  title: 'SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models'
+  url: https://arxiv.org/abs/2608.01899
+  found: '2026-12-29'
+  via: References of arXiv:2612.41456
+  decision: pending
+- id: '2610.08713'
+  title: 'SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning'
+  url: https://arxiv.org/abs/2610.08713
+  found: '2026-12-29'
+  via: References of arXiv:2612.41456
+  decision: pending
+- id: '2610.01762'
+  title: 'OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction'
+  url: https://arxiv.org/abs/2610.01762
+  found: '2026-12-29'
+  via: References of arXiv:2612.41456
+  decision: pending
+- id: '2607.19865'
+  title: 'DocOps: A Verifiable Benchmark for Autonomous Agents in Complex Document Operations'
+  url: https://arxiv.org/abs/2607.19865
+  found: '2026-12-29'
+  via: References of arXiv:2612.40707
+  decision: pending
+- id: '2609.37539'
+  title: 'SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation'
+  url: https://arxiv.org/abs/2609.37539
+  found: '2026-12-29'
+  via: References of arXiv:2612.40707
+  decision: pending
+- id: '2610.04184'
+  title: 'EvalResearchBench: Can AI Agents Build Their Own Feedback for Recursive Self-Improvement?'
+  url: https://arxiv.org/abs/2610.04184
+  found: '2026-12-29'
+  via: References of arXiv:2612.40707
+  decision: pending
+- id: '2606.29955'
+  title: 'SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows'
+  url: https://arxiv.org/abs/2606.29955
+  found: '2026-12-29'
+  via: References of arXiv:2612.40707
+  decision: pending
+- id: '2609.32731'
+  title: 'SkillVine: Agent Skill Evolution via Branching Exploration'
+  url: https://arxiv.org/abs/2609.32731
+  found: '2026-12-29'
+  via: References of arXiv:2611.40798
+  decision: pending
+- id: '2609.14857'
+  title: 'ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement'
+  url: https://arxiv.org/abs/2609.14857
+  found: '2026-12-29'
+  via: References of arXiv:2611.40798
+  decision: pending
+- id: '2612.27098'
+  title: 'Skydive Duo: Bridge, Don''t Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex
+    Speech'
+  url: https://arxiv.org/abs/2612.27098
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.32646'
+  title: 'Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences'
+  url: https://arxiv.org/abs/2612.32646
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.35525'
+  title: 'TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models'
+  url: https://arxiv.org/abs/2612.35525
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.40707'
+  title: 'BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests'
+  url: https://arxiv.org/abs/2612.40707
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.40471'
+  title: 'HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction'
+  url: https://arxiv.org/abs/2612.40471
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.38166'
+  title: 'AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills'
+  url: https://arxiv.org/abs/2612.38166
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2612.40950'
+  title: 'SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos'
+  url: https://arxiv.org/abs/2612.40950
+  found: '2026-12-29'
+  via: HF Daily Papers, December 28
+  decision: pending
+- id: '2611.41423'
+  title: 'MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning'
+  url: https://arxiv.org/abs/2611.41423
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2609.32917'
+  title: 'Planner-as-Router: Joint Plan-Time Model Routing for Cost-Efficient Multi-Agent Workflows'
+  url: https://arxiv.org/abs/2609.32917
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2605.07385'
+  title: Velocity-Space 3D Asset Editing
+  url: https://arxiv.org/abs/2605.07385
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2611.40798'
+  title: 'AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly'
+  url: https://arxiv.org/abs/2611.40798
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+  note: Section 3.2 and the full construction chart should be reviewed together. See MARC (2610.33060) and Articulate-Anything
+    (2410.13882).
+- id: '2612.19799'
+  title: 'FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects'
+  url: https://arxiv.org/abs/2612.19799
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2612.19952'
+  title: 'VERA-3D: When Should an Agent Revise Its 3D Object Memory?'
+  url: https://arxiv.org/abs/2612.19952
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2612.41040'
+  title: 'Manicraft: Agentic Manipulation of Articulated Objects'
+  url: https://arxiv.org/abs/2612.41040
+  found: '2026-12-29'
+  via: arXiv rolling review, spatial reasoning, agent tools and articulated assets
+  decision: pending
+- id: '2611.32053'
+  title: 'EffectWAM: Learning Action-Grounded Effects for Robot Manipulation'
+  url: https://arxiv.org/abs/2611.32053
+  found: '2026-12-29'
+  via: RoboDojo simulation submission XX_WAM_MEM, identified by the haocui/xx-wam-mem-0.5-preview model card
+  decision: pending

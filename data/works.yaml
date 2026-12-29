@@ -23797,3 +23797,272 @@
   sources:
   - https://github.com/ogomez92/genny
   - https://github.com/ogomez92/genny/blob/main/skill/genny/SKILL.md
+- id: '2611.26248'
+  title: 'TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs'
+  url: https://arxiv.org/abs/2611.26248
+  date: '2026.11'
+  section: '3.6'
+  sub: experiments
+  type: paper
+  scope: adjacent
+  tldr:
+    en: TwinLab-Bench lets an agent design experiments and request follow-up measurements from a virtual lab grounded
+      in real laboratory records.
+    zh: TwinLab-Bench 让智能体设计实验，再根据虚拟实验室从真实记录中推算的结果决定下一步测什么。
+    ja: TwinLab-Bench では、エージェントが実験を設計し、実験記録に基づく仮想ラボの回答を見て次の測定を依頼する。
+  verification:
+    en: Figure 1 and Sections 3–4 · Across 52 tasks an actor proposes experiments in natural language. A separate agent
+      consults records and task-specific calculators. The evaluation does not run the proposed experiments on hardware.
+    zh: 图 1、第 3–4 节 · 在 52 项任务中，实验设计者用自然语言提出方案，另一个智能体查阅记录并调用专用计算程序。评测在虚拟实验室进行。
+  sources:
+  - https://arxiv.org/abs/2611.26248
+- id: '2611.25543'
+  title: Efficient Multimodal Agents for Auditing 3D Worlds
+  url: https://arxiv.org/abs/2611.25543
+  date: '2026.11'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Small agents explore 3D worlds in parallel while a larger model reviews their recordings for glitches and supporting
+      frames.
+    zh: 多个小模型并行探索 3D 世界，大模型复查轨迹，找出异常和能证明问题的画面。
+    ja: 複数の小型モデルが並行して 3D 世界を探索し、大型モデルがその記録から不具合と根拠になるフレームを探す。
+  verification:
+    en: Sections 3.4–3.5 and Table 1 · Six explorers and an offline reviewer solve 55.9% of 213 WorldAuditBench tasks
+      at $0.69 per task, versus 42.3% at $2.96 for the strongest prior auditor.
+    zh: 第 3.4–3.5 节、表 1 · 在 WorldAuditBench 的 213 项任务上，六个探索者和离线复核模型的成功率为 55.9%，每项花费 0.69 美元。此前最强基线为 42.3% 和 2.96 美元。
+  sources:
+  - https://arxiv.org/abs/2611.25543
+  setup:
+    engines:
+    - Unreal Engine
+    - Three.js
+- id: '2611.26333'
+  title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering'
+  url: https://arxiv.org/abs/2611.26333
+  date: '2026.11'
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: adjacent
+  tldr:
+    en: OceanCoder learns to write offshore engineering simulations by checking model inputs, solver execution and physical
+      results separately.
+    zh: OceanCoder 学习编写海洋工程仿真程序，分别检查建模输入、求解过程和物理结果。
+    ja: OceanCoder はモデルの入力、ソルバーの実行、物理的な結果を別々に検証しながら海洋工学のシミュレーションプログラムを学習する。
+  verification:
+    en: Sections 3.4–3.5, 4.3 and Table 9 · OrcaFlex checks supply training rewards. Single-attempt task success rises
+      from 46.77% after supervised training to 51.43% after GRPO. The test protocol gives no retry.
+    zh: 第 3.4–3.5、4.3 节、表 9 · OrcaFlex 仿真检查用于训练奖励。监督训练后单次任务成功率为 46.77%，经 GRPO 后为 51.43%。测试阶段不允许重试。
+  sources:
+  - https://arxiv.org/abs/2611.26333
+  setup:
+    engines:
+    - OrcaFlex
+- id: '2611.25868'
+  title: 'Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic
+    Scenario Understanding'
+  url: https://arxiv.org/abs/2611.25868
+  date: '2026.11'
+  section: '2.5'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: StarTV-Agent combines traffic perception tools to answer questions about road scenes and reuses successful workflows
+      on similar queries.
+    zh: StarTV-Agent 调用感知工具核对车辆、信号灯和停止线的关系，再把有效流程用于相似的交通问题。
+    ja: StarTV-Agent は複数の認識ツールで車両、信号、停止線の関係を確かめ、似た質問にはうまくいった手順を再利用する。
+  verification:
+    en: Figure 1, Section 3 and Table 5 · A verifier decides whether to gather more visual evidence. Workflow reuse
+      is evaluated on traffic question answering without vehicle control.
+    zh: 图 1、第 3 节、表 5 · 验证器决定是否还需采集视觉证据。实验用道路场景问答检验流程复用效果，没有控制车辆。
+  sources:
+  - https://arxiv.org/abs/2611.25868
+- id: '2611.26211'
+  title: 'SpecWM: Turning Verification into Refinement for Streaming World Models'
+  url: https://arxiv.org/abs/2611.26211
+  date: '2026.11'
+  section: '2.4'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: SpecWM reuses a larger world model’s verification signal to refine draft frames and adjusts the work spent on
+      camera transitions.
+    zh: SpecWM 让较大的世界模型在检查草稿帧时给出修正信息，再根据镜头变化调整细化步骤。
+    ja: SpecWM は大型の世界モデルが下書きフレームの検証時に得た補正情報を再利用し、カメラの動きに応じて処理量を変える。
+  verification:
+    en: Sections 4–5 and Table 1 · On WBench Navigation, SpecWM reaches a NavScore of 85.63 at 1.63× the speed of running
+      the target alone. Verification operates on model latents.
+    zh: 第 4–5 节、表 1 · 在 WBench Navigation 上，SpecWM 的 NavScore 为 85.63，运行速度为单独使用目标模型的 1.63 倍。验证发生在模型的潜空间。
+  sources:
+  - https://arxiv.org/abs/2611.26211
+- id: '2612.40423'
+  title: 'Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts'
+  url: https://arxiv.org/abs/2612.40423
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: JunctionAgent compares cross-sections of a partial scan and a generated CAD part to find and repair faulty rib
+      and wall joints.
+    zh: JunctionAgent 对照局部扫描和 CAD 模型的截面，找出加强筋与薄壁没有接好的地方，再修改建模代码。
+    ja: JunctionAgent は部分スキャンと CAD モデルの断面を照合し、リブと薄壁の接合不良を検出してモデリングコードを直す。
+  verification:
+    en: Figure 2, Section 3.1 and Table 3a · The agent executes CadQuery code, checks local geometry against the scan
+      and revises flagged junctions. On the main scan, episodes with a junction error fall from 52 to 26 out of 224.
+    zh: 图 2、第 3.1 节、表 3a · 智能体执行 CadQuery 程序，将局部截面与扫描结果比对后修正接缝。主扫描设置下，224 次重建中出现接缝错误的次数从 52 降至 26。
+  sources:
+  - https://arxiv.org/abs/2612.40423
+- id: '2612.40783'
+  title: 'Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback'
+  url: https://arxiv.org/abs/2612.40783
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Obs2Act turns failed robot attempts into reusable Python perception tools.
+    zh: Obs2Act 从机器人失败记录中找出感知误差，改写并验证可复用的 Python 工具。
+    ja: Obs2Act はロボットの失敗記録から知覚の誤りを見つけ、再利用できる Python ツールを修正して検証する。
+  verification:
+    en: Section 3.4 and Figure 4 · RGB-D records reveal faulty depth samples during USB insertion. A tool writer revises
+      and retests the Python estimator. Across 15 real trials per condition, success reaches 93.3% versus 53.3% for
+      RPent, with 44.3% fewer tokens per success.
+    zh: 第 3.4 节、图 4 · USB 插接记录中的深度异常促使智能体修改并复测 Python 定位工具。每种条件各 15 次真机试验，Obs2Act 成功率为 93.3%，RPent 为 53.3%，按成功次数摊算的
+      token 消耗降低 44.3%。
+  sources:
+  - https://arxiv.org/abs/2612.40783
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - Isaac Sim
+    real_robots:
+    - Flexiv Rizon
+- id: '2612.41456'
+  title: One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
+  url: https://arxiv.org/abs/2612.41456
+  date: '2026.12'
+  section: '2.5'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Uspace reconstructs depth and camera motion as video arrives and answers spatial questions once enough visual
+      evidence has accumulated.
+    zh: Uspace 边看视频边估计深度和相机位姿，积累足够的空间线索后再回答问题。
+    ja: Uspace は映像を受け取りながら奥行きとカメラ姿勢を推定し、空間関係を判断する材料がそろった時点で質問に答える。
+  verification:
+    en: Sections 3–4 and Table 2 · The same model predicts geometry and decides when to answer. Stream3D-Bench reports
+      96.1% answer-timing accuracy, a separate metric from answer correctness.
+    zh: 第 3–4 节、表 2 · 同一个模型预测几何信息并判断何时作答。Stream3D-Bench 上的 96.1% 衡量作答时机，回答内容另行计分。
+  sources:
+  - https://arxiv.org/abs/2612.41456
+  - https://github.com/H-EmbodVis/Uspace
+- id: res:maxmsp-mcp-server
+  title: MaxMSP-MCP Server
+  url: https://github.com/tiianhk/MaxMSP-MCP-Server
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: An agent can inspect a Max patch, look up object documentation and wire new audio nodes into an editable synthesizer.
+    zh: 智能体可以读取 Max 补丁、查阅对象文档，再连接音频节点，搭出可编辑的合成器。
+    ja: エージェントが Max のパッチを読み、オブジェクトの仕様を調べながらノードを接続して、編集可能なシンセサイザーを組み立てる。
+  verification:
+    en: The MCP server exposes patch inspection and object editing. The project demonstrates FM synthesis. Patch state
+      is visible to the agent, while listening-based correction is unverified.
+    zh: MCP 服务提供补丁查询与对象编辑接口，示例展示了调频合成器的搭建。智能体能读取补丁状态，示例未展示根据回听结果改写补丁。
+  sources:
+  - https://github.com/tiianhk/MaxMSP-MCP-Server
+  - https://github.com/tiianhk/MaxMSP-MCP-Server/blob/main/server.py
+- id: res:blenderclaw
+  title: BlenderClaw
+  url: https://github.com/satyam-fp/blenderclaw
+  section: '1.5'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: BlenderClaw helps agents assemble editable Blender scenes, render previews and check object names, material
+      assignments and geometry budgets against a manifest.
+    zh: BlenderClaw 帮助智能体组装可编辑的 Blender 场景、渲染预览，并按清单检查命名、材质和面数。
+    ja: BlenderClaw は編集可能な Blender シーンの組み立てとプレビューを支援し、一覧に照らして名前、マテリアル、ポリゴン数を確認する。
+  verification:
+    en: The Blender skill includes Python scripts for merging scenes, rendering and reporting quality checks. These
+      checks can run independently of visual review.
+    zh: 技能提供合并场景、渲染和质量检查的 Python 脚本，清单检查可独立于视觉复核运行。
+  sources:
+  - https://github.com/satyam-fp/blenderclaw
+  - https://github.com/satyam-fp/blenderclaw/blob/main/skills/blenderclaw/scripts/qa_checks.py
+- id: res:anchorwam
+  title: 'AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation'
+  url: https://github.com/ZJU-OmniAI/AnchorWAM
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: AnchorWAM predicts key moments such as grasps and releases so a robot can take larger steps between them while
+      preserving finer contact motions.
+    zh: AnchorWAM 预测抓取、释放等关键时刻，让机器人在接近接触时细致操作，在其余路段加大动作步幅。
+    ja: AnchorWAM は把持や解放のタイミングを予測し、接触時には細かく、それ以外では大きな刻みでロボットを動かす。
+  verification:
+    en: The official LIBERO adapter takes scene and wrist images plus robot state and decodes pose and gripper targets.
+      The repository documents checkpoints and benchmark-specific evaluation scripts.
+    zh: 官方 LIBERO 适配器接收场景图像、腕部图像和机器人状态，解码出位姿与夹爪目标。项目列出了模型权重入口及各基准的评测脚本。
+  sources:
+  - https://github.com/ZJU-OmniAI/AnchorWAM
+  - https://happier-jm.github.io/AnchorWAM-page/
+  - https://github.com/ZJU-OmniAI/AnchorWAM/blob/main/checkpoints/README.md
+  setup:
+    engines:
+    - MuJoCo
+- id: '2612.36639'
+  title: 'Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets'
+  url: https://arxiv.org/abs/2612.36639
+  date: '2026.12'
+  section: '3.3'
+  type: paper
+  scope: core
+  tldr:
+    en: A vision-language model runs virtual drop, compression or collision tests, watches the motion and revises the
+      physical properties of a 3D asset.
+    zh: 视觉语言模型为 3D 物体选择跌落、挤压或碰撞试验，观察仿真视频，再修正材料参数。
+    ja: 視覚言語モデルが落下、圧縮、衝突などの試験を選び、シミュレーション映像を見て 3D 物体の物性値を修正する。
+  verification:
+    en: Sections 3.3–3.4 and Table 2 · With contact friction fixed on 113 SOPHY assets, Genesis video feedback reduces
+      mean errors against annotations by 17.4% for Young’s modulus, 9.5% for density and 9.7% for Poisson’s ratio.
+    zh: 第 3.3–3.4 节、表 2 · 在固定接触摩擦的 113 个 SOPHY 物体上，使用 Genesis 视频反馈后，杨氏模量、密度、泊松比相对标注的平均误差分别降低 17.4%、9.5% 和 9.7%。
+  sources:
+  - https://arxiv.org/abs/2612.36639
+  setup:
+    engines:
+    - Genesis
+- id: '2612.20963'
+  title: 'Dust: Small Open Models That Write 3D Assets as Code'
+  url: https://arxiv.org/abs/2612.20963
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Dust trains small models to write compact Sand3D programs and rewards them for building assets with the intended
+      shape.
+    zh: Dust 让小模型学习编写紧凑的 Sand3D 程序，再根据程序能否构建出目标形状给予训练奖励。
+    ja: Dust は小型モデルに簡潔な Sand3D プログラムを学習させ、意図した形状を構築できたかに応じて報酬を与える。
+  verification:
+    en: Sections 3–5 · The authors compare program length, build success and geometric fidelity across training stages.
+      The executed asset supplies a training reward, separate from any inference-time repair.
+    zh: 第 3–5 节 · 作者比较程序长度，以及不同训练阶段的构建成功率和形状精度。程序执行后的资产用于计算训练奖励，未展示推理时回看并改写同一程序。
+  sources:
+  - https://arxiv.org/abs/2612.20963
+  - https://sandflow.ai/dust/
+  - https://huggingface.co/collections/Sandflow/dust
+  - https://huggingface.co/collections/Sandflow/sand3d-datasets

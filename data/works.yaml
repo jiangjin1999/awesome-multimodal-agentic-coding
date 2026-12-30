@@ -19471,27 +19471,41 @@
   - https://github.com/geyan21/flex-pi
   - https://huggingface.co/flex-pi/flexpi-robotwin
 - id: web:ora-robot-use-agents
-  title: 'ORA: Open Robot-Use Agents'
-  url: https://haoailab.com/blogs/ora/
-  date: '2026.10'
+  title: 'ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.45193
+  date: '2026.12'
   section: '3.1'
   sub: tools-interfaces
   scope: core
   type: paper
   tldr:
-    en: Lets open-weight models write and execute reusable Python robot routines that adapt to camera observations and
-      supervised motion receipts.
-    zh: 让开放权重模型编写和运行可复用的机器人 Python 程序，根据相机观测与受监督动作的回执调整操作。
-    ja: オープンウェイトモデルが再利用可能なロボット操作用 Python を書いて実行し、カメラ画像と監督付き動作の結果を次の操作に反映する。
+    en: ORA compares how open models control robots through tool calls or reusable Python programs with access to calibrated
+      measurements.
+    zh: ORA 比较开放权重模型如何利用标定后的测量结果，通过工具调用或可复用的 Python 程序控制机器人。
+    ja: ORA は校正済みの計測値を用いて、オープンウェイトモデルがツール呼び出しや再利用可能な Python コードでロボットを操作する方法を比較する。
   verification:
-    en: 'November v0.1 report, Code mode and Supervision: sandboxed Python calls shared perception and motion tools
-      · RoboDojo traces show scripts using measurements and motion replies to check placement and adapt later actions
-      · the October preview used individual tool calls, with operator approval in hardware demonstrations.'
-    zh: 11 月 v0.1 的 Code mode 与 Supervision：沙箱中的 Python 调用共享感知和运动工具 · RoboDojo 轨迹展示程序利用测量与动作回执检查放置并调整后续动作 · 10 月预览逐次调用工具，实机演示的每次动作经人批准。
+    en: Sections 3–4, 6 and 8 · In compose mode, Python routines inspect camera measurements and respond to motion refusals.
+      The study compares tokens and success. ORA uses depth on RoboDojo, unlike the RGB-only leaderboard. The hardware
+      examples are qualitative.
+    zh: 第 3–4、6、8 节 · compose 模式下，Python 程序读取相机测量结果，并在动作被拒绝时调整后续操作。论文比较成功率和 token 消耗。ORA 在 RoboDojo 中读取深度，公开榜仅用彩色图像。真机部分为定性展示。
   sources:
+  - https://arxiv.org/abs/2612.45193
+  - https://fastrua.ai/ORA
   - https://haoailab.com/blogs/ora/
   - https://fastrua.ai/blog/2026-11-code-mode/
   - https://github.com/fast-rua/ORA
+  aliases:
+  - '2612.45193'
+  see_also:
+  - '3.7'
+  setup:
+    engines:
+    - Isaac Sim
+    - Isaac Lab
+    - SAPIEN
+    - MuJoCo
+    real_robots:
+    - I2RT YAM
 - id: '2606.30457'
   title: What Enables In-Context Behavior Prompting for Manipulation?
   url: https://arxiv.org/abs/2606.30457
@@ -24002,7 +24016,7 @@
   - https://github.com/satyam-fp/blenderclaw/blob/main/skills/blenderclaw/scripts/qa_checks.py
 - id: res:anchorwam
   title: 'AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation'
-  url: https://github.com/ZJU-OmniAI/AnchorWAM
+  url: https://arxiv.org/abs/2612.42918
   section: '2.6'
   sub: models
   type: resource
@@ -24013,16 +24027,24 @@
     zh: AnchorWAM 预测抓取、释放等关键时刻，让机器人在接近接触时细致操作，在其余路段加大动作步幅。
     ja: AnchorWAM は把持や解放のタイミングを予測し、接触時には細かく、それ以外では大きな刻みでロボットを動かす。
   verification:
-    en: The official LIBERO adapter takes scene and wrist images plus robot state and decodes pose and gripper targets.
-      The repository documents checkpoints and benchmark-specific evaluation scripts.
-    zh: 官方 LIBERO 适配器接收场景图像、腕部图像和机器人状态，解码出位姿与夹爪目标。项目列出了模型权重入口及各基准的评测脚本。
+    en: Table 4 · In 20 hardware trials per method, AnchorWAM raised table-tidying success from 75% with Fast-WAM to
+      90%. Mean time on successful trials fell from 40.1 to 26.3 seconds.
+    zh: 表 4 · 每种方法各做 20 次真机桌面整理试验。与 Fast-WAM 相比，AnchorWAM 的成功率从 75% 提至 90%，成功试验的平均用时从 40.1 秒降至 26.3 秒。
   sources:
+  - https://arxiv.org/abs/2612.42918
   - https://github.com/ZJU-OmniAI/AnchorWAM
   - https://happier-jm.github.io/AnchorWAM-page/
   - https://github.com/ZJU-OmniAI/AnchorWAM/blob/main/checkpoints/README.md
   setup:
     engines:
     - MuJoCo
+    real_robots:
+    - AgileX PiPER
+  aliases:
+  - '2612.42918'
+  date: '2026.12'
+  see_also:
+  - '3.7'
 - id: '2612.36639'
   title: 'Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets'
   url: https://arxiv.org/abs/2612.36639
@@ -24066,3 +24088,320 @@
   - https://sandflow.ai/dust/
   - https://huggingface.co/collections/Sandflow/dust
   - https://huggingface.co/collections/Sandflow/sand3d-datasets
+- id: '2611.26516'
+  title: 'Plan4D: Generative Plannable 4D Worlds'
+  url: https://arxiv.org/abs/2611.26516
+  date: '2026.11'
+  section: '2.4'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Plan4D predicts how a scene will move after a described action, generating future video, depth, camera rays
+      and scene flow together.
+    zh: Plan4D 根据场景和动作描述，同时预测后续画面、深度、相机射线和场景流，重建随时间变化的三维场景。
+    ja: Plan4D は場面と動作の説明から、将来の映像、深度、カメラ光線、シーンフローを同時に予測し、立体的な動きを再構成する。
+  verification:
+    en: Sections 3–4 · A video generator feeds a geometry decoder. The evaluation compares predicted images and geometry
+      with recorded sequences. It does not execute the predicted actions on a robot.
+    zh: 第 3–4 节 · 视频生成器为几何解码器提供特征。论文用已有序列检验预测画面和几何信息，未让机器人执行预测动作。
+  sources:
+  - https://arxiv.org/abs/2611.26516
+  - https://fogradio.github.io/plan4d-project/
+  - https://github.com/AMAP-ML/plan4d
+  - https://huggingface.co/GD-ML/plan4d
+- id: '2611.26615'
+  title: 'ScaleWorld: High-Resolution World Generation through Shared Prediction and Refinement'
+  url: https://arxiv.org/abs/2611.26615
+  date: '2026.11'
+  section: '2.4'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: ScaleWorld shares one video model between predicting camera motion effects at low resolution and restoring detail
+      with a shorter visual history.
+    zh: ScaleWorld 用同一个模型先按相机轨迹预测低分辨率画面，再利用较短的历史片段补回细节。
+    ja: ScaleWorld はカメラ軌道に沿って低解像度の映像を予測し、同じモデルが直近の映像を参照して細部を補う。
+  verification:
+    en: Sections 3.1–3.3 and 4 · Prediction and refinement use separate memory windows. The evaluation measures streaming
+      video quality and cost without a robot control loop.
+    zh: 第 3.1–3.3 节、第 4 节 · 预测和细化使用不同长度的历史信息。评测考察流式视频质量与开销，未涉及机器人控制。
+  sources:
+  - https://arxiv.org/abs/2611.26615
+  - https://quyans.github.io/ScaleWorld/
+- id: '2611.26603'
+  title: 'Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth'
+  url: https://arxiv.org/abs/2611.26603
+  date: '2026.11'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Depth Pro 2 estimates metric depth from a single image or video while preserving sharp boundaries and stabilizing
+      depth across frames.
+    zh: Depth Pro 2 从单张图片或视频估计以米为单位的深度，在保留物体轮廓的同时减少帧间抖动。
+    ja: Depth Pro 2 は単眼の画像や映像からメートル単位の奥行きを推定し、物体の輪郭を保ちながらフレーム間の揺れを抑える。
+  verification:
+    en: Sections 3–4 · Evaluations distinguish metric accuracy, boundary sharpness and temporal consistency. The model
+      supplies depth maps to downstream applications.
+    zh: 第 3–4 节 · 分别评估深度数值的准确性、边缘锐度和时间一致性。下游应用可直接使用深度图。
+  sources:
+  - https://arxiv.org/abs/2611.26603
+  - https://apple-aiml-research.github.io/ml-depth-pro-2/
+  - https://github.com/apple-aiml-research/ml-depth-pro-2
+  - https://huggingface.co/apple/DepthPro2
+- id: '2611.26511'
+  title: 'Direct3D-V3: Latent-Free Diffusion Transformers in the Native Voxel Domain'
+  url: https://arxiv.org/abs/2611.26511
+  date: '2026.11'
+  section: '2.3'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Direct3D-V3 generates shapes from images by denoising signed distance grids directly, then uses surface normals
+      to align visible geometry.
+    zh: Direct3D-V3 直接在体素网格上对有符号距离场去噪，再用表面法线让模型的可见部分与输入图像对齐。
+    ja: Direct3D-V3 はボクセル上の符号付き距離場を直接生成し、表面法線を手掛かりに見えている形状を入力画像に合わせる。
+  verification:
+    en: Section 3.4 and Tables 2–3 · Image-conditioned generation produces a mesh. The reconstruction variant uses normal
+      guidance during sampling.
+    zh: 第 3.4 节、表 2–3 · 以图像为条件生成网格，重建时可在采样过程中加入法线引导。
+  sources:
+  - https://arxiv.org/abs/2611.26511
+  - https://dreamtechai.github.io/Direct3D-V3/
+  - https://github.com/DreamTechAI/Direct3D-V3
+  - https://huggingface.co/wushuang98/Direct3D-V3
+  - https://huggingface.co/spaces/wushuang98/Direct3D-V3
+- id: '2611.25328'
+  title: 'ReLay: Bidirectional Layout-Code Translation and Library Evolution for Reusable and Process-Portable Analog
+    Design'
+  url: https://arxiv.org/abs/2611.25328
+  date: '2026.11'
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: adjacent
+  tldr:
+    en: ReLay recovers Python layout generators from analog chip layouts and extracts reusable functions that coding
+      agents can call for new designs.
+    zh: ReLay 将模拟芯片版图还原为 Python 生成程序，提取可复用函数，供编程智能体设计新版图。
+    ja: ReLay はアナログ回路のレイアウトから生成用の Python コードを復元し、新しい設計でエージェントが呼び出せる関数を抽出する。
+  verification:
+    en: Sections II–V and Fig. 4b · Agents receive layout checker feedback. The comparison covers design rules, connectivity
+      and electrical quality without a fabrication test.
+    zh: 第 II–V 节、图 4b · 智能体收到版图检查结果，实验比较设计规则、连通性和电气性能，未验证芯片实物。
+  sources:
+  - https://arxiv.org/abs/2611.25328
+- id: '2612.43061'
+  title: 'RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves'
+  url: https://arxiv.org/abs/2612.43061
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: RUA-RSI rehearses robot programs in reconstructed scenes and repairs skills before deployment.
+    zh: RUA-RSI 从相机画面重建场景，先在场景副本中排练和修改技能，再让机器人执行。
+    ja: RUA-RSI はカメラ映像から再現した環境で動作を試し、スキルを修正してからロボットを動かす。
+  verification:
+    en: Sections 3.3–3.6 and 4.2, Table 1 · Agents repair scripts after simulated failures, then inspect camera views
+      and checks between live steps. On 640 held-out LIBERO scenes, Opus 5.5 succeeded on 79.7% with rehearsal versus
+      67.8% with live execution alone. Section 4.6 reports hardware separately.
+    zh: 第 3.3–3.6、4.2 节、表 1 · 智能体根据排练失败修改脚本，实际执行时逐步查看相机画面和检查结果。在 640 个留出 LIBERO 场景中，Opus 5.5 排练后的成功率为 79.7%，只在线执行为 67.8%。第
+      4.6 节另报真机试验。
+  sources:
+  - https://arxiv.org/abs/2612.43061
+  - https://rua-rsi.github.io/
+  - https://github.com/RUA-RSI/RUA-RSI
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    sim_robots:
+    - Franka Panda
+    - ARX X5
+    real_robots:
+    - Franka FR3
+- id: '2612.44558'
+  title: 'ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation'
+  url: https://arxiv.org/abs/2612.44558
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: ActBridge lets a bimanual agent run Python cells, inspect camera views and motion replies, then adjust its next
+      move without advancing simulation during deliberation.
+    zh: ActBridge 让双臂智能体分段执行 Python，查看相机画面和动作返回值后调整下一步。智能体思考时仿真暂停。
+    ja: ActBridge では双腕ロボットのエージェントが Python を順次実行し、映像と動作結果を見て次の操作を調整する。推論中はシミュレーションが進まない。
+  verification:
+    en: Sections 3–4 and Fig. 2 · In RoboDojo simulation, the model can request RGB images with robo.show and use them
+      alongside motion replies in subsequent Python cells. No depth or privileged scene state is supplied.
+    zh: 第 3–4 节、图 2 · 在 RoboDojo 仿真中，模型可用 robo.show 调取彩色图像，结合动作返回值编写后续 Python 代码。环境不提供深度或隐藏场景状态。
+  sources:
+  - https://arxiv.org/abs/2612.44558
+  - https://github.com/yaowu-ai/actbridge-robodojo-submission
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - ARX X5
+- id: '2612.42338'
+  title: 'Code2World2Action: Code-Guided World Action Models'
+  url: https://arxiv.org/abs/2612.42338
+  date: '2026.12'
+  section: '2.6'
+  type: paper
+  scope: core
+  tldr:
+    en: Coding-WAM tests a manipulation program in a digital twin and turns the successful simulation into a reference
+      video for a world action model.
+    zh: Coding-WAM 先在数字孪生中调试操作程序，再把成功的仿真过程录成参考视频，交给世界动作模型执行。
+    ja: Coding-WAM はデジタルツインで操作プログラムを修正し、成功した試行の映像を世界行動モデルの手本にする。
+  verification:
+    en: Sections 3.2 and 4.4, Table 4 · The agent revises code using measured simulation outcomes and perturbed replays.
+      The action model follows the resulting video. Hardware placement succeeded in 24 of 30 trials. Real success signals
+      do not reach the coding agent.
+    zh: 第 3.2、4.4 节、表 4 · 智能体用仿真测量值和扰动重放结果修改代码，动作模型按视频执行。真机放置任务 30 次成功 24 次，真机成败信号没有回传给编程智能体。
+  sources:
+  - https://arxiv.org/abs/2612.42338
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+    real_robots:
+    - AgileX PiPER
+- id: '2612.44940'
+  title: Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation
+  url: https://arxiv.org/abs/2612.44940
+  date: '2026.12'
+  section: '2.2'
+  type: paper
+  scope: core
+  tldr:
+    en: GIFGen turns a frame plan into a sprite sheet, inspects the extracted frames in order and repairs cropping,
+      timing or motion.
+    zh: GIFGen 按分镜生成一张多帧拼图，切分后依次检查画面，按问题类型重新裁剪、调整时长或重画动作。
+    ja: GIFGen は絵コンテからスプライトシートを作り、切り出した各コマを順に確認して、切り抜きや表示時間、動きを修正する。
+  verification:
+    en: Sections 4.1–4.2 and Fig. 2 · A controller executes the structured storyboard and encodes the GIF. The multimodal
+      agent reviews ordered frames and the contact sheet, flags faults by frame and revises actions when a new sheet
+      is needed.
+    zh: 第 4.1–4.2 节、图 2 · 控制器执行结构化分镜并编码 GIF。多模态智能体检查顺序帧和总览图，指出有问题的帧，需要重绘时修改分镜动作。
+  sources:
+  - https://arxiv.org/abs/2612.44940
+  - https://github.com/Met4physics/GIFGen
+- id: '2612.44518'
+  title: 'CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback'
+  url: https://arxiv.org/abs/2612.44518
+  date: '2026.12'
+  section: '2.4'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: CodeWM-RL learns Python world models from play logs, training state transitions separately from reward and termination
+      prediction.
+    zh: CodeWM-RL 从交互记录学习编写 Python 世界模型，分别训练状态转移和奖励、终止条件预测。
+    ja: CodeWM-RL はプレイ記録から Python の世界モデルを書く方法を学習し、状態遷移と報酬・終了条件の予測を別々に訓練する。
+  verification:
+    en: Sections 4–6 · Replay checks program outputs against recorded transitions. The planner tests the resulting programs
+      on new seeds. Training rewards do not establish visual feedback during generation.
+    zh: 第 4–6 节 · 通过重放比对程序输出和已记录的状态转移，再用新随机种子测试规划效果。训练奖励不能证明生成时存在视觉反馈。
+  sources:
+  - https://arxiv.org/abs/2612.44518
+  - https://github.com/HKBU-KnowComp/CodeWM-RL
+  - https://huggingface.co/HKBU-KnowComp/CodeWM-RL
+  - https://huggingface.co/datasets/HKBU-KnowComp/CodeWM-RL
+- id: '2612.45136'
+  title: 'Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference'
+  url: https://arxiv.org/abs/2612.45136
+  date: '2026.12'
+  section: '1.3'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Code2Pref edits SVG programs to construct image pairs with traceable differences and trains visual reward models
+      on the verified pairs.
+    zh: Code2Pref 修改 SVG 程序，构造差异可追溯的图像对，经代码和画面检查后用于训练视觉奖励模型。
+    ja: Code2Pref は SVG コードを編集して違いを追跡できる画像ペアを作り、コードと描画結果を検証して視覚報酬モデルの訓練に使う。
+  verification:
+    en: Sections 3.2–3.3 · Program and rendering checks filter preference pairs for reward training. The verifier screens
+      data without requiring same-trajectory repairs.
+    zh: 第 3.2–3.3 节 · 程序检查和渲染检查用于筛选偏好训练样本，未要求智能体在同一轨迹中修复原图。
+  sources:
+  - https://arxiv.org/abs/2612.45136
+  - https://tyxiong23.github.io/code2pref/
+- id: res:claude-collider
+  title: Claude Collider
+  url: https://github.com/jeremyruppel/claude-collider
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Claude Collider runs agent-written SuperCollider code and lets the agent inspect routing, synthesizers and effects
+      in the same session.
+    zh: Claude Collider 执行智能体编写的 SuperCollider 代码，并允许它在同一会话中查询音频路由、合成器和效果器。
+    ja: Claude Collider はエージェントが書いた SuperCollider コードを実行し、同じセッションで音声の経路やシンセ、エフェクトを確認できる。
+  verification:
+    en: The cc_execute and cc_status tools return interpreter and session information. These responses do not establish
+      that the agent listens to the sound.
+    zh: cc_execute 和 cc_status 返回解释器与会话信息。这些信息不能证明智能体回听了生成的声音。
+  sources:
+  - https://github.com/jeremyruppel/claude-collider
+- id: res:tok-supercollider-mcp
+  title: SuperCollider MCP
+  url: https://github.com/Tok/SuperColliderMCP
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: SuperCollider MCP translates structured instrument and timing requests into scheduled synthesis events on the
+      SuperCollider audio server.
+    zh: SuperCollider MCP 将乐器和时间参数转换成合成事件，按指定时刻交给音频服务器播放。
+    ja: SuperCollider MCP は楽器とタイミングの指定を合成イベントに変換し、オーディオサーバーで時刻に合わせて再生する。
+  verification:
+    en: The server sends timed OSC bundles to scsynth and reports playback and server status. The status report does
+      not evaluate the rendered sound.
+    zh: 服务向 scsynth 发送带时间戳的 OSC 消息组，并报告播放和服务器状态。状态报告不评价实际听感。
+  sources:
+  - https://github.com/Tok/SuperColliderMCP
+- id: '2609.07398'
+  title: 'OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining'
+  url: https://arxiv.org/abs/2609.07398
+  date: '2026.09'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: OpenWAM serves a world action model through one interface that maps camera views, instructions and optional
+      robot state to buffered actions.
+    zh: OpenWAM 通过统一接口接收相机画面、指令和可选的机器人状态，预测一段动作并逐步下发。
+    ja: OpenWAM はカメラ映像と指示、必要に応じてロボットの状態を受け取り、予測した一連の動作を共通のインターフェースから順に返す。
+  verification:
+    en: Revision 2, Sections 3.3–3.4 and 5.1, Appendix C · The policy server converts action chunks to robot units.
+      The report separates simulation benchmarks from hardware experiments on single arms, paired arms and dexterous
+      hands.
+    zh: 第 2 版，第 3.3–3.4、5.1 节和附录 C · 策略服务器把动作序列转换为机器人使用的实际单位。论文分别报告仿真基准与单臂、双臂和灵巧手真机实验。
+  sources:
+  - https://arxiv.org/abs/2609.07398
+  - https://openwam-official.github.io/
+  - https://github.com/OpenWAM-Official/OpenWAM
+  - https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model
+  setup:
+    engines:
+    - MuJoCo
+    - SAPIEN
+    - Isaac Sim
+    real_robots:
+    - Franka FR3
+    - AgileX PiPER
+    - AgileX PiPER-X
+    - ARX X5
+    - Tianji + Wuji Hand

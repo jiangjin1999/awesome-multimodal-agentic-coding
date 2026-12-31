@@ -15,7 +15,7 @@
 
 マルチモーダルエージェントがコードを書き、その結果を観察し、改善していく研究のマップ——デジタル世界から物理世界まで。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1048-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--30-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1056-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--31-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -54,24 +54,24 @@
   - [1.1 Web・UI・アプリケーション](#s1-1) (54)
   - [1.2 GUI・ソフトウェア学習環境](#s1-2) (17)
   - [1.3 チャート・科学可視化・編集可能なグラフィックス](#s1-3) (51)
-  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (43)
+  - [1.4 文書・スライド・ポスター・コード駆動メディア](#s1-4) (45)
   - [1.5 3D と CAD](#s1-5) (117)
   - [1.6 ゲームと実行可能なゲーム世界](#s1-6) (54)
   - [1.7 タスク横断：視覚評価器・経験・学習](#s1-7) (19)
 - [Stage 2 · モデルをツールとして編成する](#stage-2)
   - [2.1 画像生成モデル × 画像・ビジュアルデザイン](#s2-1) (14)
-  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (27)
+  - [2.2 動画生成モデル × 動画制作・編集](#s2-2) (28)
   - [2.3 3D 生成モデル × 3D アセット・シーン](#s2-3) (17)
   - [2.4 生成的世界モデル × インタラクティブ環境](#s2-4) (32)
   - [2.5 知覚モデル × シーン理解・再構成](#s2-5) (21)
-  - [2.6 行動モデル × ロボット操作](#s2-6) (59)
-  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (43)
+  - [2.6 行動モデル × ロボット操作](#s2-6) (61)
+  - [2.7 音響モデル × プログラムでつくる音と音楽](#s2-7) (44)
 - [Stage 3 · デジタルと物理世界の架け橋](#stage-3)
-  - [3.1 身体性ハーネス](#s3-1) (148)
+  - [3.1 身体性ハーネス](#s3-1) (149)
   - [3.2 シミュレータ構築](#s3-2) (75)
   - [3.3 シミュレータ品質評価](#s3-3) (35)
   - [3.4 データ](#s3-4) (20)
-  - [3.5 学習と能力向上](#s3-5) (122)
+  - [3.5 学習と能力向上](#s3-5) (123)
   - [3.6 物理応用と実験](#s3-6) (60)
     - [科学実験（AI4Science）](#s3-6-experiments) (29)
   - [3.7 効率とリアルタイム実行](#s3-7) (15)
@@ -775,6 +775,16 @@
 
 - <a id="paper-2612-11425"></a>`2026.12` **[Code2LiveDeck: Agentic Generation of Dynamic Presentations](https://arxiv.org/abs/2612.11425)** [[プロジェクトページ]](https://ruize-ma.github.io/Code2LiveDeck/) [[コード]](https://github.com/Ruize-Ma/Code2LiveDeck) [[コード]](https://github.com/ZUOHS/LiveDeckBench)
   > インタラクティブな HTML スライドをページごとに実装し、ブラウザー画像と操作テストの結果を見て修正する。
+
+<!-- mmac-record: {"id": "2612.43775", "scope": "Adjacent", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-43775"></a>`2026.12` **[DesignX: Coding and Generation for Recommendation-Based Visual Design](https://arxiv.org/abs/2612.43775)** [[プロジェクトページ]](https://zj-binxia.github.io/designx-project-page/) [[コード]](https://github.com/Aixio-AI/DesignX)
+  > DesignX はテンプレートを提案し、生成したデザインを文字、図形、画像ごとに編集可能なレイヤーへ分解する。
+
+<!-- mmac-record: {"id": "2612.47147", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-47147"></a>`2026.12` **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147)** [[プロジェクトページ]](https://spherelab.ai/PixelWorld) [[コード]](https://github.com/Sphere-AI-Lab/PixelWorld)
+  > PixelWorld は Python で運動を計算して画素を直接描き、試しに描画したフレームを見てプログラムを修正する。
 
 <!-- mmac-record: {"id": "2612.36288", "scope": "Core", "primary": "1.4", "stage": 1, "type": "paper"} -->
 
@@ -2124,6 +2134,11 @@
 - <a id="paper-2612-07890"></a>`2026.12` **[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)** [[プロジェクトページ]](https://codev-project.github.io/) [[コード]](https://github.com/robingg1/CodeV)
   > 見え方を確かめながら動画の下地となるシーンをコードで作って直し、そのタイミング、動き、カメラ指示に沿って拡散モデルが写実的な動画を生成する。
 
+<!-- mmac-record: {"id": "2612.45348", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-45348"></a>`2026.12` **[CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](https://arxiv.org/abs/2612.45348)** [[プロジェクトページ]](https://yimu-vidgen.github.io/CodeWorld-Bench/) [[コード]](https://github.com/YiMu-VidGen/CodeWorld-Bench) [[データセット]](https://huggingface.co/datasets/YiMu-VidGen/CodeWorld-Bench)
+  > CodeWorld-Bench はシーンのプログラムを再生し、動作の欠落、カメラからの死角、映像生成時の誤りを切り分ける。
+
 <!-- mmac-record: {"id": "2612.37753", "scope": "Adjacent", "primary": "2.2", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2612-37753"></a>`2026.12` **[UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation](https://arxiv.org/abs/2612.37753)** [[コード]](https://github.com/UniVA-Verse/Univa-Skill)
@@ -2761,6 +2776,11 @@
 - <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
   > タスクに依存しない事前の相互作用を方策に与え、未知のカメラやロボットの構成に適応する。
 
+<!-- mmac-record: {"id": "2606.17846", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-17846"></a>`2026.06` **[Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](https://arxiv.org/abs/2606.17846)** [[プロジェクトページ]](https://qwen.ai/blog?id=qwen-robotmanip)
+  > 人とロボットの実演から操作を学び、実機デモでは Qwen-Omni がその場で音声で出した課題を実行する。
+
 <!-- mmac-record: {"id": "2509.19571", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2509-19571"></a>`2025.09` **[Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action](https://arxiv.org/abs/2509.19571)** [[コード]](https://github.com/montrealrobotics/agentic-scene-policies) [[プロジェクトページ]](https://montrealrobotics.ca/agentic-scene-policies.github.io/)
@@ -2869,6 +2889,11 @@
 
 - <a id="paper-2605-03269"></a>`2026.05` **[RLDX-1 Technical Report](https://arxiv.org/abs/2605.03269)** [[コード]](https://github.com/RLWRLD/RLDX-1) [[コレクション]](https://huggingface.co/collections/RLWRLD/rldx-1)
   > モダリティ別の注意経路で視覚、言語、ロボットの信号を融合し、器用な操作の動作を生成する。
+
+<!-- mmac-record: {"id": "2605.30877", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2605-30877"></a>`2026.05` **[Wall-OSS-0.5 Technical Report](https://arxiv.org/abs/2605.30877)** [[プロジェクトページ]](https://x2robot.com/en/oss) [[コード]](https://github.com/X-Square-Robot/wall-x) [[モデル]](https://huggingface.co/x-square-robot/wall-oss-0.5)
+  > Wall-OSS-0.5 はカメラ映像と言語指示を受け取り、フローマッチングでロボットの連続動作を生成する。
 
 <!-- mmac-record: {"id": "2604.05014", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3171,6 +3196,11 @@
 
 - <a id="paper-res-procedural-sfx"></a>**[procedural-sfx](https://github.com/bianbianzhu/procedural-sfx)** [[コード]](https://github.com/bianbianzhu/procedural-sfx/blob/main/skills/procedural-sfx/scripts/mix.py)
   > 動画のタイムラインに合わせて効果音を合成・配置し、ほかの音に埋もれた箇所をレポートで確認できる。
+
+<!-- mmac-record: {"id": "res:w3sami-strudel-mcp", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-w3sami-strudel-mcp"></a>**[Strudel MCP](https://github.com/w3sami/strudel-mcp)**
+  > エージェントが Strudel のエディタで音楽コードを読み書きし、再生と停止を操作できる。
 
 <!-- mmac-record: {"id": "res:tok-supercollider-mcp", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3919,6 +3949,12 @@
 
 - <a id="paper-2607-04434"></a>`2026.07` **[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434)** [[プロジェクトページ]](http://robodojo-benchmark.com/) [[コード]](https://github.com/RoboDojo-Benchmark/RoboDojo) [[プロジェクトページ]](https://robodojo-benchmark.com/) [[リーダーボード]](https://robodojo-benchmark.com/leaderboard)
   > 統一した仮想・実機操作の評価手順を提供し、CaPtain などのコーディングエージェント研究でタスク・環境をまたぐ性能の検査に使われている。
+
+<!-- mmac-record: {"id": "2606.18239", "scope": "Resource", "primary": "3.1", "stage": 3, "type": "resource"} -->
+
+- <a id="paper-2606-18239"></a>`2026.06` **[EBench: Elemental Diagnosis of Generalist Mobile Manipulation Policies](https://arxiv.org/abs/2606.18239)** [[プロジェクトページ]](https://sage-physicalai.github.io/EBench-doc/) [[コード]](https://github.com/InternRobotics/EBench) [[データセット]](https://huggingface.co/datasets/InternRobotics/EBench-Assets) [[データセット]](https://huggingface.co/datasets/InternRobotics/EBench-Dataset)
+  > EBench は移動マニピュレーションの各段階を採点し、物体や環境の変化でどの技能が失敗したかを切り分ける。<br>
+  > 🖥️ **シミュレーション** Isaac Sim
 
 <!-- mmac-record: {"id": "2605.26820", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -5548,6 +5584,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 失敗したロールアウトを手がかりに実演生成コードを書き直し、ロボット方策の学習を改善する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN
 
+<!-- mmac-record: {"id": "2612.45377", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-45377"></a>`2026.12` **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)** [[プロジェクトページ]](https://chongyu-fan.netlify.app/posts/poderua/)
+  > 小型モデルがつかみ損ねた物体を再び捉え、Python でつかみ直すよう訓練する。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** Franka FR3
+
 <!-- mmac-record: {"id": "2611.24077", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-24077"></a>`2026.11` **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077)** [[コード]](https://github.com/starsholic/AeroRSI)
@@ -6120,7 +6162,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 

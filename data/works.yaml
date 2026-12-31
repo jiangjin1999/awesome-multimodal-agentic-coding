@@ -24405,3 +24405,176 @@
     - AgileX PiPER-X
     - ARX X5
     - Tianji + Wuji Hand
+- id: '2605.30877'
+  title: Wall-OSS-0.5 Technical Report
+  url: https://arxiv.org/abs/2605.30877
+  date: '2026.05'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: Wall-OSS-0.5 turns camera views and language instructions into continuous robot actions with a flow-matching
+      head.
+    zh: Wall-OSS-0.5 根据相机画面和语言指令，通过流匹配动作头生成连续控制动作。
+    ja: Wall-OSS-0.5 はカメラ映像と言語指示を受け取り、フローマッチングでロボットの連続動作を生成する。
+  verification:
+    en: §§2 and 4 distinguish action tokens used in training from continuous control at deployment and separate zero-shot
+      trials from real-robot fine-tuning.
+    zh: 第 2、4 节区分训练用动作词元与部署时的连续控制，并分别评估零样本执行和实机微调。
+  sources:
+  - https://arxiv.org/abs/2605.30877
+  - https://x2robot.com/en/oss
+  - https://github.com/X-Square-Robot/wall-x
+  - https://huggingface.co/x-square-robot/wall-oss-0.5
+- id: '2606.17846'
+  title: 'Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models'
+  url: https://arxiv.org/abs/2606.17846
+  date: '2026.06'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Qwen-RobotManip learns from human and robot demonstrations and executes spoken tasks proposed by Qwen-Omni in
+      a live demonstration.
+    zh: Qwen-RobotManip 从人类和机器人示范中学习操作，在实机演示中执行 Qwen-Omni 现场提出的口头任务。
+    ja: 人とロボットの実演から操作を学び、実機デモでは Qwen-Omni がその場で音声で出した課題を実行する。
+  verification:
+    en: §3 describes action chunks conditioned on observations and state. In the official demo Qwen-Omni proposes and
+      judges tasks while the action model controls the robot.
+    zh: 第 3 节介绍如何根据观测和状态生成动作序列。官方演示由 Qwen-Omni 出题并判断结果，动作模型控制机器人。
+  sources:
+  - https://arxiv.org/abs/2606.17846
+  - https://qwen.ai/blog?id=qwen-robotmanip
+- id: '2606.18239'
+  title: 'EBench: Elemental Diagnosis of Generalist Mobile Manipulation Policies'
+  url: https://arxiv.org/abs/2606.18239
+  date: '2026.06'
+  section: '3.1'
+  sub: capability-eval
+  type: resource
+  scope: resource
+  tldr:
+    en: EBench scores intermediate steps in mobile manipulation to reveal which skills fail when objects or surroundings
+      change.
+    zh: EBench 逐步评估移动操作任务，定位物体或环境变化后最容易失效的技能。
+    ja: EBench は移動マニピュレーションの各段階を採点し、物体や環境の変化でどの技能が失敗したかを切り分ける。
+  verification:
+    en: §§3.3–3.4 use simulator state to score ordered milestones under distribution shifts. The client receives observations
+      and issues actions in Isaac Sim.
+    zh: 第 3.3–3.4 节按仿真状态判定各阶段是否依次完成。客户端接收观测并发出动作，评测在 Isaac Sim 中完成。
+  sources:
+  - https://arxiv.org/abs/2606.18239
+  - https://sage-physicalai.github.io/EBench-doc/
+  - https://github.com/InternRobotics/EBench
+  - https://huggingface.co/datasets/InternRobotics/EBench-Assets
+  - https://huggingface.co/datasets/InternRobotics/EBench-Dataset
+  setup:
+    engines:
+    - Isaac Sim
+- id: '2612.45377'
+  title: 'PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.45377
+  date: '2026.12'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: core
+  tldr:
+    en: Trains a small model to regrasp with Python after a miss.
+    zh: 训练小模型在抓空后重新定位目标，编写 Python 代码再抓取。
+    ja: 小型モデルがつかみ損ねた物体を再び捉え、Python でつかみ直すよう訓練する。
+  verification:
+    en: §§3.2 and 4.3 connect fresh RGB views and gripper state to the next Python cell. Table 4 pairs decoding time
+      with LIBERO-PRO success. Table 7 reports separate Franka FR3 trials.
+    zh: 第 3.2、4.3 节说明模型如何根据新画面和夹爪状态编写下一段 Python。表 4 对照解码耗时与 LIBERO-PRO 成功率，表 7 单列 Franka FR3 实机结果。
+  sources:
+  - https://arxiv.org/abs/2612.45377
+  - https://chongyu-fan.netlify.app/posts/poderua/
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    real_robots:
+    - Franka FR3
+  see_also:
+  - '3.7'
+- id: '2612.47147'
+  title: 'PixelWorld: Physically Consistent Video Generation with Pixel Programming'
+  url: https://arxiv.org/abs/2612.47147
+  date: '2026.12'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: PixelWorld writes Python to simulate motion and draw pixels directly, then inspects draft frames to revise the
+      program.
+    zh: PixelWorld 用 Python 模拟运动并直接绘制像素，再查看渲染出的草稿帧修改程序。
+    ja: PixelWorld は Python で運動を計算して画素を直接描き、試しに描画したフレームを見てプログラムを修正する。
+  verification:
+    en: §3 and Fig. 8 compare the first executable draft with the revised submission in the same session. Visual revision
+      sometimes fixes seams but adds little to overall physical accuracy.
+    zh: 第 3 节与图 8 对比同次运行的可执行初稿和终稿。目视修订有时能消除拼接痕迹，对整体物理准确率的提升有限。
+  sources:
+  - https://arxiv.org/abs/2612.47147
+  - https://spherelab.ai/PixelWorld
+  - https://github.com/Sphere-AI-Lab/PixelWorld
+- id: '2612.45348'
+  title: 'CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis'
+  url: https://arxiv.org/abs/2612.45348
+  date: '2026.12'
+  section: '2.2'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: CodeWorld-Bench replays scene programs to separate missing actions from camera occlusions and errors introduced
+      during video synthesis.
+    zh: CodeWorld-Bench 回放场景程序，区分动作未发生、被镜头遮挡和视频生成时引入的错误。
+    ja: CodeWorld-Bench はシーンのプログラムを再生し、動作の欠落、カメラからの死角、映像生成時の誤りを切り分ける。
+  verification:
+    en: §§3–4 and Table 1 track events through execution, guide frames and generated video. Scoring the replay does
+      not establish that the coding agent received the verdict.
+    zh: 第 3–4 节和表 1 追踪事件在执行、引导帧及成片中的表现。回放评分由评测端完成，未据此推断编程智能体收到结果并修改代码。
+  sources:
+  - https://arxiv.org/abs/2612.45348
+  - https://yimu-vidgen.github.io/CodeWorld-Bench/
+  - https://github.com/YiMu-VidGen/CodeWorld-Bench
+  - https://huggingface.co/datasets/YiMu-VidGen/CodeWorld-Bench
+- id: '2612.43775'
+  title: 'DesignX: Coding and Generation for Recommendation-Based Visual Design'
+  url: https://arxiv.org/abs/2612.43775
+  date: '2026.12'
+  section: '1.4'
+  sub: method
+  type: paper
+  scope: adjacent
+  tldr:
+    en: DesignX recommends templates and reconstructs generated designs as editable layers of text, graphics and images.
+    zh: DesignX 推荐设计模板，把生成的画面拆为可分别编辑的文字、图形和图像层。
+    ja: DesignX はテンプレートを提案し、生成したデザインを文字、図形、画像ごとに編集可能なレイヤーへ分解する。
+  verification:
+    en: §§3.1–3.2 distinguish user template selection from automatic layer recovery. Simple vectors are represented
+      by code and text remains editable.
+    zh: 第 3.1–3.2 节区分用户选择模板与系统自动还原图层，简单矢量图形由代码表示，文字保留可编辑性。
+  sources:
+  - https://arxiv.org/abs/2612.43775
+  - https://zj-binxia.github.io/designx-project-page/
+  - https://github.com/Aixio-AI/DesignX
+- id: res:w3sami-strudel-mcp
+  title: Strudel MCP
+  url: https://github.com/w3sami/strudel-mcp
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: Lets an agent read and replace live music code in the Strudel editor, start playback and stop it.
+    zh: 让智能体在 Strudel 编辑器中读取、改写音乐代码，并控制播放和停止。
+    ja: エージェントが Strudel のエディタで音楽コードを読み書きし、再生と停止を操作できる。
+  verification:
+    en: The server maps editor reads, writes, evaluation and stop to browser commands. Its status response carries no
+      rendered audio for the agent to hear.
+    zh: 服务端把读取、写入、执行和停止映射到浏览器命令。状态接口没有把渲染音频送回智能体试听。
+  sources:
+  - https://github.com/w3sami/strudel-mcp

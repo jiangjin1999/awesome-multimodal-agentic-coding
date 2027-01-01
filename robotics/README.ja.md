@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-538-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2026--12--31-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-547-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -48,9 +48,9 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (149)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (54) · [既存ポリシーへの委任](#s3-1-delegation) (19) · [エージェント能力の評価](#s3-1-capability-eval) (59) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (15)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (61) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (151)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (54) · [既存ポリシーへの委任](#s3-1-delegation) (20) · [エージェント能力の評価](#s3-1-capability-eval) (60) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (17)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (64) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (75)<br>**[3.3 シミュレータ品質評価](#s3-3)** (35) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (123)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (67) · [コーディングエージェントの事後学習](#s3-5-post-training) (22) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (125)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (67) · [コーディングエージェントの事後学習](#s3-5-post-training) (24) |
 | **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (60)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (15) · [科学実験（AI4Science）](#s3-6-experiments) (29) · [物理設計・製造・検証](#s3-6-physical-design) (16) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
@@ -78,9 +78,9 @@ gitGraph
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
   commit id: "3.7 効率とリアルタイム実行"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 538 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 547 件"
   checkout main
-  commit id: "…" tag: "上流 1056 件"
+  commit id: "…" tag: "上流 1071 件"
 ```
 
 <a id="stage-3"></a>
@@ -424,6 +424,12 @@ gitGraph
 
 #### 既存ポリシーへの委任
 
+<!-- mmac-record: {"id": "2612.47752", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-47752"></a>`2026.12` **[CellRUA: A shared runtime for industrial robot-use agents](https://arxiv.org/abs/2612.47752)**
+  > CellRUA ではエージェントが共有スケジューラに作業を委ね、必要なセンサー確認と古い報告の除外を任せる。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
 <!-- mmac-record: {"id": "2612.06958", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-06958"></a>`2026.12` **[Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](https://arxiv.org/abs/2612.06958)**
@@ -558,6 +564,12 @@ gitGraph
 - <a id="paper-2612-12064"></a>`2026.12` **[RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064)** [[プロジェクトページ]](https://robo-commons.github.io) [[コード]](https://github.com/robo-commons/robocommons)
   > ユーザーの要望を実行可能なロボット評価タスクに変換し、難易度を考慮して方策を比較する。<br>
   > 🖥️ **シミュレーション** MuJoCo
+
+<!-- mmac-record: {"id": "2612.47970", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-47970"></a>`2026.12` **[RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](https://arxiv.org/abs/2612.47970)** [[プロジェクトページ]](https://FudanCVL.github.io/robotics/robomurphy/) [[コード]](https://github.com/FudanCVL/RoboMurphy)
+  > RoboMurphy は引き出しの引っ掛かりなどを予告なく起こし、ロボットが異常を検出して作業を再開できるかを測る。<br>
+  > 🖥️ **シミュレーション** Isaac Sim（Franka Panda）
 
 <!-- mmac-record: {"id": "2612.15352", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2444,11 +2456,23 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 失敗したロールアウトを手がかりに実演生成コードを書き直し、ロボット方策の学習を改善する。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN
 
+<!-- mmac-record: {"id": "2612.44628", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-44628"></a>`2026.12` **[GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628)**
+  > 失敗しやすい配置を優先し、教師の修正動作からロボットエージェントを学習させる。<br>
+  > 🖥️ **シミュレーション** MuJoCo
+
 <!-- mmac-record: {"id": "2612.45377", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-45377"></a>`2026.12` **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)** [[プロジェクトページ]](https://chongyu-fan.netlify.app/posts/poderua/)
   > 小型モデルがつかみ損ねた物体を再び捉え、Python でつかみ直すよう訓練する。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** Franka FR3
+
+<!-- mmac-record: {"id": "2612.48731", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-48731"></a>`2026.12` **[VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code](https://arxiv.org/abs/2612.48731)**
+  > 物体のシミュレーションコードを書き、修正しながら物理的な推論を学ぶ。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim + SAPIEN
 
 <!-- mmac-record: {"id": "2611.24077", "scope": "Adjacent", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
@@ -2940,6 +2964,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 視覚言語モデルのロボット方策を事後学習して推論を短くし、デコードも高速化する。<br>
   > 🖥️ **シミュレーション** MuJoCo + Isaac Sim + Isaac Lab（Franka、ARX X5）
 
+<!-- mmac-record: {"id": "2612.46283", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-46283"></a>`2026.12` **[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283)** [[コード]](https://github.com/chenkangjie1123/Instant-RUA)
+  > Instant-RUA は成功したプログラムの接触点を新しい場面に合わせ、局所的な修正で復旧できない場合に言語エージェントに引き継ぐ。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim（Franka Panda、Sawyer、PandaOmron、ARX X5）
+
 <!-- mmac-record: {"id": "2612.38446", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-38446"></a>`2026.12` **[JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://arxiv.org/abs/2612.38446)** [[プロジェクトページ]](https://aigeeksgroup.github.io/JevBot/) [[コード]](https://github.com/AIGeeksGroup/JevBot) [[モデル]](https://huggingface.co/AIGeeksGroup/JevBot)
@@ -2951,6 +2981,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2612-18627"></a>`2026.12` **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** [[ドキュメント]](https://github.com/RLinf/RPent/blob/main/docs/source-en/rst_source/resources/lento.rst)
   > 短い Python の動作セル、最新の視覚フィードバック、クラウドとエッジの協調処理を組み合わせ、ロボット制御の遅延を抑える。<br>
   > 🦾 **実機** Franka、ARX X5、YAM
+
+<!-- mmac-record: {"id": "2612.49170", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-49170"></a>`2026.12` **[Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170)** [[プロジェクトページ]](https://molinx.com/research/neso-flash/) [[コード]](https://github.com/molinx-ai/Neso) [[コレクション]](https://huggingface.co/collections/molinx-ai/neso)
+  > Neso-Flash はサブタスクの計画と実行を分離し、実行側は最新のカメラ画像から直接ツールを呼び出す。<br>
+  > 🖥️ **シミュレーション** MuJoCo + Isaac Sim · 🦾 **実機** AgileX PiPER
 
 <!-- mmac-record: {"id": "2612.29072", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
@@ -3023,7 +3059,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [VisionCoder](#paper-2612-48731) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -3178,6 +3214,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 - <a id="paper-2608-11739"></a>`2026.08` **[G0.5: One Autoregressive Stream for Robot Reasoning and Action](https://arxiv.org/abs/2608.11739)**
   > 視覚記憶を備えた一つの自己回帰モデルで、言語推論とロボット動作のトークンを交互に生成する。
 
+<!-- mmac-record: {"id": "2607.26789", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-26789"></a>`2026.07` **[CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2607.26789)**
+  > CheckVLA は実行中に予測と観測を照合し、推論の遅延を考慮してまだ差し替えられる動作だけを更新する。
+
 <!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
@@ -3187,6 +3228,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2606-17846"></a>`2026.06` **[Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](https://arxiv.org/abs/2606.17846)** [[プロジェクトページ]](https://qwen.ai/blog?id=qwen-robotmanip)
   > 人とロボットの実演から操作を学び、実機デモでは Qwen-Omni がその場で音声で出した課題を実行する。
+
+<!-- mmac-record: {"id": "2606.21386", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2606-21386"></a>`2026.06` **[VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models](https://arxiv.org/abs/2606.21386)** [[プロジェクトページ]](https://vla-fail.github.io/vla-fail-2026/)
+  > VLA-FAIL は方策の内部特徴の異常と、連続する動作列の重複部分のずれから、失敗の兆候を検出する。
 
 <!-- mmac-record: {"id": "2509.19571", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3258,6 +3304,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2608-26103"></a>`2026.08` **[Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization](https://arxiv.org/abs/2608.26103)** [[プロジェクトページ]](https://robbyant-research.github.io/Zero-WAM/) [[コード]](https://github.com/robbyant-research/Zero-WAM) [[モデル]](https://huggingface.co/Robbyant-Research/zero-wam-posttrain-robotwin) [[データセット]](https://huggingface.co/datasets/Robbyant-Research/HumanGen)
   > 人の実演動画とロボットの現在の観測から、未経験の課題での将来画像と実行可能な一連の動作を予測する。
+
+<!-- mmac-record: {"id": "2607.00678", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-2607-00678"></a>`2026.07` **[ABot-M0.5: Unified Mobility-and-Manipulation World Action Model](https://arxiv.org/abs/2607.00678)** [[コード]](https://github.com/amap-cvlab/ABot-Manipulation)
+  > ABot-M0.5 は将来の映像を予測し、台車の移動とアームの動作を分けてモデル化することで移動しながら作業できる。
 
 <!-- mmac-record: {"id": "web:dm0-5", "scope": "Resource", "primary": "2.6", "stage": 2, "type": "resource"} -->
 
@@ -3417,4 +3468,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2026-12-31</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2027-01-01</sub></p>

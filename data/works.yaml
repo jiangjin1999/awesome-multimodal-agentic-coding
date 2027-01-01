@@ -24578,3 +24578,332 @@
     zh: 服务端把读取、写入、执行和停止映射到浏览器命令。状态接口没有把渲染音频送回智能体试听。
   sources:
   - https://github.com/w3sami/strudel-mcp
+- id: '2606.21386'
+  title: 'VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2606.21386
+  date: '2026.06'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: VLA-FAIL flags likely failures by combining unusual policy activations with disagreement between overlapping
+      action chunks.
+    zh: VLA-FAIL 同时检查策略内部特征是否异常、相邻动作序列在重叠部分是否一致，提前提示失败风险。
+    ja: VLA-FAIL は方策の内部特徴の異常と、連続する動作列の重複部分のずれから、失敗の兆候を検出する。
+  verification:
+    en: §§3–4 · Compares last-layer features with successful demonstrations and checks overlapping action predictions
+      in simulation and on hardware · Recovery after an alarm is future work.
+    zh: 第 3–4 节 · 在仿真和实机上检查末层特征偏移与重叠动作预测的分歧 · 论文将报警后的自动恢复列为后续研究。
+  sources:
+  - https://arxiv.org/abs/2606.21386
+  - https://vla-fail.github.io/vla-fail-2026/
+- id: '2607.00678'
+  title: 'ABot-M0.5: Unified Mobility-and-Manipulation World Action Model'
+  url: https://arxiv.org/abs/2607.00678
+  date: '2026.07'
+  section: '2.6'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: ABot-M0.5 predicts video and separates mobile base motion from arm actions so a robot can move and manipulate
+      together.
+    zh: ABot-M0.5 预测后续画面，分开建模底盘运动和机械臂动作，让机器人边移动边操作。
+    ja: ABot-M0.5 は将来の映像を予測し、台車の移動とアームの動作を分けてモデル化することで移動しながら作業できる。
+  verification:
+    en: §3 · Intermediate latent actions connect predicted video with control · The official repository provides inference
+      and evaluation code for mobile manipulation.
+    zh: 第 3 节 · 用中间隐动作衔接视频预测与控制 · 官方仓库提供移动操作推理和评测代码。
+  sources:
+  - https://arxiv.org/abs/2607.00678
+  - https://github.com/amap-cvlab/ABot-Manipulation
+- id: '2607.24744'
+  title: 'Data Pyramid for Embodied Manipulation: A Survey'
+  url: https://arxiv.org/abs/2607.24744
+  date: '2026.07'
+  section: SV
+  type: paper
+  scope: survey
+  tldr:
+    en: Compares robot demonstrations, simulation and human video by how easily they scale and how closely they match
+      robot actions.
+    zh: 按采集规模和动作对应程度，比较机器人示范、仿真轨迹与人类视频各自适合训练哪些能力。
+    ja: ロボットの実演、シミュレーション、人の動画を、収集のしやすさとロボット動作との対応関係から比較する。
+  verification:
+    en: Sections II–VII distinguish source modalities, collection and transfer · The accompanying catalog includes data
+      conversion scripts.
+    zh: 第 II–VII 节比较数据来源、采集方式与迁移条件 · 配套目录提供数据转换脚本。
+  sources:
+  - https://arxiv.org/abs/2607.24744
+  - https://jasper-aaa.github.io/embodied-data-pyramid/
+  - https://github.com/worldbench/awesome-embodied-data-pyramid
+  - https://www.modelscope.cn/datasets/jasper0519/DataPyramid
+- id: '2607.26789'
+  title: 'CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation'
+  url: https://arxiv.org/abs/2607.26789
+  date: '2026.07'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: CheckVLA compares predicted and observed motion during execution and rewrites only the actions that can still
+      be changed in time.
+    zh: CheckVLA 边执行边比对预测画面与实际观测，只改写考虑推理延迟后仍来得及调整的动作。
+    ja: CheckVLA は実行中に予測と観測を照合し、推論の遅延を考慮してまだ差し替えられる動作だけを更新する。
+  verification:
+    en: Method, Suffix Rewriting · A frozen world model predicts observations conditioned on committed actions · RoboCasa365
+      experiments compare action-aware and observation-only triggers in simulation.
+    zh: 方法中的动作后缀改写 · 冻结的世界模型根据已下发动作预测观测 · RoboCasa365 仿真比较使用动作条件和仅看观测的干预策略。
+  sources:
+  - https://arxiv.org/abs/2607.26789
+- id: '2612.43824'
+  title: 'BlenderWorks: Can Multimodal Agents Do Real Work in Blender?'
+  url: https://arxiv.org/abs/2612.43824
+  date: '2026.12'
+  section: '1.5'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: BlenderWorks checks whether Blender scenes match engineering records, animate correctly and preserve unaffected
+      parts during repairs.
+    zh: BlenderWorks 检查场景是否符合工程资料、动画能否按要求运行，以及修复时是否保留了无关部件。
+    ja: BlenderWorks は設計資料との整合性、アニメーションの動作、修正対象外の部品が維持されたかを検証する。
+  verification:
+    en: Table 1 and §3 · The verifier binds parts in submitted Blender files and probes geometry and motion across 67
+      tasks · Its orthographic views are evaluator evidence.
+    zh: 表 1 和第 3 节 · 验证器在 67 个任务中匹配提交文件中的部件，再检测几何与运动 · 正交视图用于评测，不能据此推断智能体看图返工。
+  sources:
+  - https://arxiv.org/abs/2612.43824
+  - https://nopnor.github.io/BlenderWorks/
+  - https://github.com/nopnor/BlenderWorks
+  - https://huggingface.co/datasets/rentianfei122/BlenderWorks
+- id: '2612.44628'
+  title: 'GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents'
+  url: https://arxiv.org/abs/2612.44628
+  date: '2026.12'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Trains robot agents on difficult layouts and teacher corrections.
+    zh: 优先训练容易出错的场景，让学生智能体从教师的纠错动作中学习。
+    ja: 失敗しやすい配置を優先し、教師の修正動作からロボットエージェントを学習させる。
+  verification:
+    en: §§3.1–3.3 and Table 2 · Teacher sees camera views and tool feedback from failed student rollouts · GoodRUA and
+      Fast-RUA share the initial checkpoint · Training speed is distinct from execution latency.
+    zh: 第 3.1–3.3 节及表 2 · 教师根据学生失败时的相机画面与工具反馈给出纠正动作 · 与 Fast-RUA 从相同检查点开始训练 · 加速指标针对训练过程。
+  sources:
+  - https://arxiv.org/abs/2612.44628
+  setup:
+    engines:
+    - MuJoCo
+- id: '2612.45391'
+  title: 'Reelvolve: Recursively Self-Evolving Code-Video Agents'
+  url: https://arxiv.org/abs/2612.45391
+  date: '2026.12'
+  section: '2.2'
+  type: paper
+  scope: core
+  tldr:
+    en: Reelvolve replays video production steps to find when a rough animation constrains appearance too much, then
+      revises the renderer and video prompts.
+    zh: Reelvolve 回放生成过程，检查成片是否照搬粗模外观，再调整渲染代码和视频提示词。
+    ja: Reelvolve は生成過程を再実行して仮の映像の外観が完成版に残る原因を探り、描画コードと動画生成の指示を修正する。
+  verification:
+    en: §3 and Tables 1–2 · The improver inspects renders, replays grayscale proxies and revises shared tools and prompts
+      across tasks · GPT-6.2 Sol with MiniMax H3 improves from 71.7 to 76.8 overall on CVRSI-Bench.
+    zh: 第 3 节及表 1–2 · 改进智能体检查渲染结果、回放灰度引导视频，再修改跨任务共用的工具和提示词 · GPT-6.2 Sol 配合 MiniMax H3 在 CVRSI-Bench 的总分从 71.7 提升到 76.8。
+  sources:
+  - https://arxiv.org/abs/2612.45391
+  - https://reelvolve.github.io/
+  - https://github.com/merrick-lei/reelvolve
+- id: '2612.46283'
+  title: 'Instant-RUA: Less Reasoning through Skill and Program Reuse'
+  url: https://arxiv.org/abs/2612.46283
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: core
+  tldr:
+    en: Instant-RUA adapts successful programs to new contact points and calls the language agent when local repair
+      fails.
+    zh: Instant-RUA 把成功程序中的接触点逐个对齐到新场景，局部修复失败时再请语言智能体接手。
+    ja: Instant-RUA は成功したプログラムの接触点を新しい場面に合わせ、局所的な修正で復旧できない場合に言語エージェントに引き継ぐ。
+  verification:
+    en: §3.3 and Fig. 1 · A missed grasp interrupts execution and fresh views and gripper state go to the agent · On
+      368 simulated starts success rises from 82.6% with Fast-RUA⋆ to 95.9% · The 8.44× speedup covers 301 shared successes.
+    zh: 第 3.3 节和图 1 · 抓空会中断程序，智能体接收新画面与夹爪状态 · 368 次仿真起始条件下成功率从 Fast-RUA⋆ 的 82.6% 提升到 95.9% · 8.44 倍加速仅统计双方均成功的 301 次。
+  sources:
+  - https://arxiv.org/abs/2612.46283
+  - https://github.com/chenkangjie1123/Instant-RUA
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    sim_robots:
+    - Franka Panda
+    - Sawyer
+    - PandaOmron
+    - ARX X5
+- id: '2612.48731'
+  title: 'VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code'
+  url: https://arxiv.org/abs/2612.48731
+  date: '2026.12'
+  section: '3.5'
+  sub: post-training
+  type: paper
+  scope: core
+  tldr:
+    en: Learns physical reasoning by coding and revising simulated objects.
+    zh: 通过编写和修正物体仿真程序来学习物理推理。
+    ja: 物体のシミュレーションコードを書き、修正しながら物理的な推論を学ぶ。
+  verification:
+    en: '§3.2 · Qwen4-35B-A3B inspects multiview MuJoCo renders and edits object programs before independent scoring
+      · Table 2 and Fig. 9: RoboTwin 2.0 success rises from 54.9% to 60.1% over 750 simulated episodes with 43% fewer
+      reasoning tokens.'
+    zh: 第 3.2 节 · Qwen4-35B-A3B 在独立评分前查看 MuJoCo 多视角渲染并修改物体程序 · 表 2 和图 9：RoboTwin 2.0 的 750 次仿真中成功率从 54.9% 提升至 60.1%，推理词元减少
+      43%。
+  sources:
+  - https://arxiv.org/abs/2612.48731
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    - SAPIEN
+  see_also:
+  - '3.7'
+- id: '2612.47752'
+  title: 'CellRUA: A shared runtime for industrial robot-use agents'
+  url: https://arxiv.org/abs/2612.47752
+  date: '2026.12'
+  section: '3.1'
+  sub: delegation
+  type: paper
+  scope: adjacent
+  tldr:
+    en: CellRUA lets a robot agent release a job to a shared scheduler that requests sensor checks and filters outdated
+      reports.
+    zh: CellRUA 让智能体把工单交给共享调度器，后者按需请求感知并过滤过期的工序报告。
+    ja: CellRUA ではエージェントが共有スケジューラに作業を委ね、必要なセンサー確認と古い報告の除外を任せる。
+  verification:
+    en: §§3.2–3.4 and Table 1 · Qwen3-VL-2B reads an order image and calls robo.release once · The runtime checks reports
+      against the current operation on a simulated production line.
+    zh: 第 3.2–3.4 节和表 1 · Qwen3-VL-2B 读取订单图像并调用一次 robo.release · 运行时在仿真产线上核对报告是否仍对应当前工序。
+  sources:
+  - https://arxiv.org/abs/2612.47752
+  setup:
+    engines:
+    - MuJoCo
+- id: '2612.47970'
+  title: 'RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps'
+  url: https://arxiv.org/abs/2612.47970
+  date: '2026.12'
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: RoboMurphy tests whether robot agents detect and recover from hidden obstacles such as a stuck drawer.
+    zh: RoboMurphy 把抽屉卡住等意外藏进任务，检查机器人能否发现异常并恢复执行。
+    ja: RoboMurphy は引き出しの引っ掛かりなどを予告なく起こし、ロボットが異常を検出して作業を再開できるかを測る。
+  verification:
+    en: §§3–5 · Paired simulated tasks with and without hidden disruptions · Agents receive three views and proprioception
+      and issue continuous motor commands.
+    zh: 第 3–5 节 · 对照正常和暗含故障的仿真任务 · 智能体根据三个视角和本体感知发出连续运动指令。
+  sources:
+  - https://arxiv.org/abs/2612.47970
+  - https://FudanCVL.github.io/robotics/robomurphy/
+  - https://github.com/FudanCVL/RoboMurphy
+  setup:
+    engines:
+    - Isaac Sim
+    sim_robots:
+    - Franka Panda
+- id: '2612.49170'
+  title: 'Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent'
+  url: https://arxiv.org/abs/2612.49170
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Neso-Flash separates subtask planning from fast tool calls guided by fresh camera views.
+    zh: Neso-Flash 把子任务规划与动作执行分开，执行器根据最新画面直接调用工具。
+    ja: Neso-Flash はサブタスクの計画と実行を分離し、実行側は最新のカメラ画像から直接ツールを呼び出す。
+  verification:
+    en: §2 and Table 1 · The Actor returns fresh observations to the Thinker for replanning · §§3.2–3.4 compare success
+      and runtime with Neso-27B in LIBERO and RoboDojo · Fig. 6 shows hardware demonstrations.
+    zh: 第 2 节和表 1 · 执行器将新观测交回规划器 · 第 3.2–3.4 节在 LIBERO 和 RoboDojo 中与 Neso-27B 比较成功率和耗时 · 图 6 为实机演示。
+  sources:
+  - https://arxiv.org/abs/2612.49170
+  - https://molinx.com/research/neso-flash/
+  - https://github.com/molinx-ai/Neso
+  - https://huggingface.co/collections/molinx-ai/neso
+  setup:
+    engines:
+    - MuJoCo
+    - Isaac Sim
+    real_robots:
+    - AgileX PiPER
+- id: '2612.47191'
+  title: 'PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models'
+  url: https://arxiv.org/abs/2612.47191
+  date: '2026.12'
+  section: '2.1'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: PreciseGen uses object boxes and captions to control where details appear when generating or editing images.
+    zh: PreciseGen 用物体框和逐物体描述控制生图与编辑时细节出现的位置。
+    ja: PreciseGen は物体ごとの矩形と説明文を使い、画像生成や編集で細部を描く位置を指定できる。
+  verification:
+    en: Method and released weights · Object-level layout and text condition synthesis and edits · The authors also
+      release PreciseGen360K.
+    zh: 方法与发布权重 · 物体布局和描述共同引导生成与编辑 · 作者另发布 PreciseGen360K 数据集。
+  sources:
+  - https://arxiv.org/abs/2612.47191
+  - https://luo0207.github.io/PreciseGen/
+  - https://github.com/luo0207/PreciseGen
+  - https://huggingface.co/yawenluo/PreciseGen
+  - https://huggingface.co/datasets/yawenluo/PreciseGen360K
+- id: '2612.46057'
+  title: From Pixels to Sounds -- Towards Native Omni-Modal Understanding
+  url: https://arxiv.org/abs/2612.46057
+  date: '2026.12'
+  section: '2.5'
+  sub: models
+  type: resource
+  scope: resource
+  tldr:
+    en: NEO-Omni interleaves synchronized audio and video tokens to answer questions about what happens on screen and
+      what can be heard.
+    zh: NEO-Omni 按时间交织音频与画面词元，结合看到和听到的内容回答问题。
+    ja: NEO-Omni は音声と映像のトークンを時系列に沿って交互に並べ、画面の出来事と音に関する質問に答える。
+  verification:
+    en: §2 and inference code · Time-aligned audiovisual input supports question answering · No sound synthesis or autonomous
+      revision is assumed.
+    zh: 第 2 节与推理代码 · 输入时间对齐的音视频进行问答 · 评测的是感知能力，未将其视为声音生成或自主返工。
+  sources:
+  - https://arxiv.org/abs/2612.46057
+  - https://beierlab.github.io/NEO-Omni
+  - https://github.com/BeierLab/NEO-Omni
+  - https://huggingface.co/nn-wang/Neo-Omni-v1-1226-2B
+- id: res:takeachangs-strudel-mcp
+  title: Strudel MCP Server
+  url: https://github.com/takeachangs/strudel-mcp
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: The takeachangs MCP server lets agents parse, generate and transform Strudel patterns as editable code.
+    zh: takeachangs 的 MCP 服务让智能体解析、生成和变换可编辑的 Strudel 节奏代码。
+    ja: takeachangs の MCP サーバーを使うと、エージェントが Strudel のパターンをコードとして解析、生成、変換できる。
+  verification:
+    en: src/index.ts · Tools operate on symbolic patterns · Editing a pattern alone gives the agent no auditory feedback.
+    zh: src/index.ts · 工具操作的是符号化节奏模式 · 代码层的改写本身不提供听觉反馈。
+  sources:
+  - https://github.com/takeachangs/strudel-mcp

@@ -15,7 +15,7 @@
 
 一份多模态智能体编程的研究地图：Agent 编写代码，观察代码运行的结果，并据此不断改进——从数字世界延伸到物理世界。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1071-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Works](https://img.shields.io/badge/works-1088-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2027--01--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commits/main) [![Robotics branch](https://img.shields.io/badge/branch-robotics-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · **简体中文** · [日本語](./README.ja.md)
 
@@ -48,11 +48,11 @@
 ## 目录
 
 - [Stage 1 · 视觉作为反馈](#stage-1)
-  - [1.1 网页、UI 与应用](#s1-1) (54)
+  - [1.1 网页、UI 与应用](#s1-1) (55)
   - [1.2 GUI 与软件训练环境](#s1-2) (17)
   - [1.3 图表、科学可视化与可编辑图形](#s1-3) (51)
   - [1.4 文档、幻灯片、海报与代码驱动的媒体](#s1-4) (45)
-  - [1.5 3D 与 CAD](#s1-5) (118)
+  - [1.5 3D 与 CAD](#s1-5) (122)
   - [1.6 游戏与可执行游戏世界](#s1-6) (54)
   - [1.7 跨任务：视觉评估器、经验与训练](#s1-7) (19)
 - [Stage 2 · 把模型当作工具来编排](#stage-2)
@@ -61,17 +61,17 @@
   - [2.3 3D 生成模型 × 3D 资产与场景](#s2-3) (17)
   - [2.4 生成式世界模型 × 可交互环境](#s2-4) (32)
   - [2.5 感知模型 × 场景理解与重建](#s2-5) (22)
-  - [2.6 动作模型 × 机器人操作](#s2-6) (64)
-  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (45)
+  - [2.6 动作模型 × 机器人操作](#s2-6) (65)
+  - [2.7 音频模型 × 可编程声音与音乐](#s2-7) (50)
 - [Stage 3 · 打通数字世界与物理世界](#stage-3)
-  - [3.1 具身框架（Harness）](#s3-1) (151)
+  - [3.1 具身框架（Harness）](#s3-1) (153)
   - [3.2 仿真器构建](#s3-2) (75)
   - [3.3 仿真器质量评估](#s3-3) (35)
   - [3.4 数据](#s3-4) (20)
-  - [3.5 训练与能力提升](#s3-5) (125)
-  - [3.6 物理应用与实验](#s3-6) (60)
-    - [科学实验（AI4Science）](#s3-6-experiments) (29)
-  - [3.7 效率与实时执行](#s3-7) (17)
+  - [3.5 训练与能力提升](#s3-5) (126)
+  - [3.6 物理应用与实验](#s3-6) (62)
+    - [科学实验（AI4Science）](#s3-6-experiments) (30)
+  - [3.7 效率与实时执行](#s3-7) (18)
   - [仿真引擎一览](#s3-engines)
 - [综述与相关合集](#related)
 - [联系与贡献](#contact) · [引用](#citation)
@@ -238,6 +238,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
   > 联合推理前端源码和渲染视图，并使用设计规范指导迭代式视觉修复。
 
 #### 评测与数据
+
+<!-- mmac-record: {"id": "2612.44359", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-44359"></a>`2026.12` **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** [[代码]](https://github.com/NJUNLP/webProgramBench)
+  > webProgramBench 隐藏源码，让智能体通过操作网站重建应用，再检查功能能否真正运行。
 
 <!-- mmac-record: {"id": "2612.39766", "scope": "Adjacent", "primary": "1.1", "stage": 1, "type": "paper"} -->
 
@@ -1045,6 +1050,16 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-2612-34577"></a>`2026.12` **[LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](https://arxiv.org/abs/2612.34577)** [[项目页]](https://lllab.org/project/llscenes) [[数据集]](https://huggingface.co/datasets/lllab/LLScenes)
   > LLScenes 将实拍照片与可编辑的 Blender 场景配对，编程智能体对照同一视角的渲染图和原片反复修改脚本。
 
+<!-- mmac-record: {"id": "2612.49288", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-49288"></a>`2026.12` **[MatDuet: Agentic Procedural Material Extraction from Generative Video Models](https://arxiv.org/abs/2612.49288)** [[项目页]](https://matduet-agent.github.io/) [[代码]](https://github.com/iamNCJ/MatDuet)
+  > MatDuet 让视频模型生成不同视角与光照的参考图，再交替改写着色器和拟合参数，还原材质外观。
+
+<!-- mmac-record: {"id": "2612.48539", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
+
+- <a id="paper-2612-48539"></a>`2026.12` **[ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539)**
+  > ReconViaGen-Agent 将重建的物体网格嵌入房间程序，根据深度误差决定优先修正哪些表面。
+
 <!-- mmac-record: {"id": "2612.40423", "scope": "Core", "primary": "1.5", "stage": 1, "type": "paper"} -->
 
 - <a id="paper-2612-40423"></a>`2026.12` **[Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts](https://arxiv.org/abs/2612.40423)**
@@ -1515,6 +1530,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 - <a id="paper-res-bpy-dev-blender-mcp"></a>**[bpy.dev Blender MCP](https://github.com/bpy-dev/blender-mcp)** [[项目页]](https://bpy.dev/) [[结果]](https://huggingface.co/datasets/michaelgold/blenderbench-direct-results/blob/7c2c43be4517aee4d76d2b445578988de186970c/results/results-summary.json)
   > 增加保存 .blend 的子进程执行、渲染／检查与运行时 API 查询，Agent 可利用返回的渲染继续编辑；超时与输出限制是进程防护，不是操作系统沙箱或修复性能保证。 公开运行记录包含 27 题、270 个渲染检查点：Agent 可看渲染结果，离线 CLIP 分数不回传。
 
+<!-- mmac-record: {"id": "web:philinhphan-cad-agent", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-web-philinhphan-cad-agent"></a>**[cad-gen — Agentic Drawing → CAD](https://github.com/philinhphan/cad-agent)**
+  > cad-gen 把实体重新投影到工程图上，视觉评审模型据此指出下一轮 CadQuery 代码要改的位置。
+
 <!-- mmac-record: {"id": "res:cadagent-toreleon", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
 
 - <a id="paper-res-cadagent-toreleon"></a>**[CADAgent (toreleon)](https://github.com/toreleon/CADAgent)**
@@ -1554,6 +1574,11 @@ Agent 编写代码，渲染或运行构建出的产物，**观察结果**，再�
 
 - <a id="paper-res-img2threejs"></a>**[img2threejs](https://github.com/img2threejs/img2threejs)**
   > 将参考图重建为可编辑的 TypeScript 几何，结合规格检查、参考图与渲染对照及针对性修订。
+
+<!-- mmac-record: {"id": "web:materialililil", "scope": "Resource", "primary": "1.5", "stage": 1, "type": "resource"} -->
+
+- <a id="paper-web-materialililil"></a>**[materialililil — PBR texture map generator](https://github.com/dev-doshi/materialililil)**
+  > 这个本地图像工具从单张纹理提取法线、粗糙度和高度等可调的 PBR 贴图。
 
 <!-- mmac-record: {"id": "app:mcp-slicer", "scope": "Adjacent", "primary": "1.5", "stage": 1, "type": "resource"} -->
 
@@ -2372,7 +2397,7 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-res-videomatgen"></a>**[VideoMatGen](https://arxiv.org/abs/2603.16566)** [[项目页]](https://research.nvidia.com/labs/rtr/publication/hasselgren2026videomatgen/)
   > 带 UV 的 mesh + 文本，可选参考图 → 基色、粗糙度、金属度和高度贴图。用视频扩散模型联合生成材质本征属性的多视图，再烘焙为可渲染纹理；是已有文档说明的资产生成能力，不等于 Agent 自主修复或真实物理迁移。
 
-*另见:* [SceneBloom](#paper-2610-32978) · [SAGE](#paper-2602-10116) · [Gen2Sim](#paper-2310-18308) · [PhysX-Omni](#paper-2605-21572) · [HARMONY](#paper-2609-26793) · [GATOR](#paper-2610-11215) · [3AGameFactory](#paper-system-3agamefactory) · [Lucida](#paper-2608-30821)
+*另见:* [SceneBloom](#paper-2610-32978) · [SAGE](#paper-2602-10116) · [Gen2Sim](#paper-2310-18308) · [PhysX-Omni](#paper-2605-21572) · [HARMONY](#paper-2609-26793) · [GATOR](#paper-2610-11215) · [3AGameFactory](#paper-system-3agamefactory) · [Lucida](#paper-2608-30821) · [MatDuet](#paper-2612-49288) · [ReconViaGen-Agent](#paper-2612-48539)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 
@@ -2793,6 +2818,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2607-26789"></a>`2026.07` **[CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2607.26789)**
   > CheckVLA 边执行边比对预测画面与实际观测，只改写考虑推理延迟后仍来得及调整的动作。
 
+<!-- mmac-record: {"id": "2607.28251", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-28251"></a>`2026.07` **[Policy-Level Recursive Self-Improvement for Embodied AI with a Criticality World Model](https://arxiv.org/abs/2607.28251)**
+  > 风险模型从执行结果中学习，筛选专项训练场景，再决定何时调用专项策略或原有的冻结策略。
+
 <!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
 - <a id="paper-2606-26025"></a>`2026.06` **[In-Context World Modeling for Robotic Control](https://arxiv.org/abs/2606.26025)**
@@ -3014,6 +3044,16 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 #### 用代码发声
 
+<!-- mmac-record: {"id": "2612.48314", "scope": "Core", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-48314"></a>`2026.12` **[Compiling Omni-Modality via Unified Programmatic Representation](https://arxiv.org/abs/2612.48314)** [[项目页]](https://Omni-Galaxies.github.io/UniPR)
+  > UniPR 用同一组事件驱动画面和声音，对照事件时刻检查声音起点，再审阅草稿、局部修改程序。
+
+<!-- mmac-record: {"id": "2612.38842", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2612-38842"></a>`2026.12` **[From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs](https://arxiv.org/abs/2612.38842)** [[项目页]](https://zmk5566.github.io/InvDSP/) [[代码]](https://github.com/zmk5566/InvDSP)
+  > InvDSP 比较处理前后的声音，交替改写信号处理结构和拟合参数，得到可编辑的 Faust 程序。
+
 <!-- mmac-record: {"id": "demo:hush-winter-wind", "scope": "Demo", "primary": "2.7", "stage": 2, "type": "demo"} -->
 
 - <a id="paper-demo-hush-winter-wind"></a>`2026.12` **[Hush, Winter Wind — Alex Getman](https://alexgetman.com/posts/627/astra-6-3-made-hush-winter-wind-a-little-fairy-tale/)**
@@ -3038,6 +3078,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-2608-03032"></a>`2026.08` **[DDSynth-RL: Audio Synthesizer Inversion via Discrete Diffusion with Reinforcement Learning](https://arxiv.org/abs/2608.03032)** [[代码]](https://github.com/DDSynth-RL/DDSynthRL) [[模型]](https://huggingface.co/MINNE-WU/DDSynth-RL)
   > 从参考声音推断 Dexed 合成器参数，再用实际合成声与参考声的相似度训练模型。
+
+<!-- mmac-record: {"id": "nime:2026-89", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-nime-2026-89"></a>`2026.06` **[Autonomous Listening-Based Synthesizer Control with Reinforcement Learning for Live Sound Matching](https://nime.org/proc/nime2026_89/index.html)** [[项目页]](https://vincenzomadaghiele.github.io/sound-matching-RL-NIME/) [[代码]](https://github.com/vincenzomadaghiele/RL-synth-control) [[论文]](https://doi.org/10.5281/zenodo.20784273)
+  > 强化学习智能体随现场演奏连续调整合成器参数，让输出跟随目标声音的指定特征。
 
 <!-- mmac-record: {"id": "2508.05473", "scope": "Adjacent", "primary": "2.7", "stage": 2, "type": "paper"} -->
 
@@ -3219,6 +3264,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-res-maxmsp-mcp-server"></a>**[MaxMSP-MCP Server](https://github.com/tiianhk/MaxMSP-MCP-Server)** [[代码]](https://github.com/tiianhk/MaxMSP-MCP-Server/blob/main/server.py)
   > 智能体可以读取 Max 补丁、查阅对象文档，再连接音频节点，搭出可编辑的合成器。
 
+<!-- mmac-record: {"id": "res:music-perception-mcp", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-music-perception-mcp"></a>**[music-perception-mcp](https://github.com/AnqiPinku/music-perception-mcp)**
+  > MCP 服务测量响度、削波和速度，供智能体检查已经渲染的混音。
+
 <!-- mmac-record: {"id": "res:orb-audio", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
 - <a id="paper-res-orb-audio"></a>**[ORB](https://github.com/stdevMac/orb-audio)** [[模型]](https://huggingface.co/marcosmaceo/orb-planner) [[数据集]](https://huggingface.co/datasets/marcosmaceo/orb-planner-data)
@@ -3238,6 +3288,11 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 
 - <a id="paper-res-takeachangs-strudel-mcp"></a>**[Strudel MCP Server](https://github.com/takeachangs/strudel-mcp)**
   > takeachangs 的 MCP 服务让智能体解析、生成和变换可编辑的 Strudel 节奏代码。
+
+<!-- mmac-record: {"id": "res:strudel-tui", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
+
+- <a id="paper-res-strudel-tui"></a>**[strudel-tui](https://github.com/thedavidweng/strudel-tui)**
+  > 智能体可以在终端里编辑 Strudel 代码，并控制浏览器播放或停止。
 
 <!-- mmac-record: {"id": "res:tok-supercollider-mcp", "scope": "Resource", "primary": "2.7", "stage": 2, "type": "resource"} -->
 
@@ -3277,6 +3332,12 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2612-44558"></a>`2026.12` **[ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](https://arxiv.org/abs/2612.44558)** [[代码]](https://github.com/yaowu-ai/actbridge-robodojo-submission)
   > ActBridge 让双臂智能体分段执行 Python，查看相机画面和动作返回值后调整下一步。智能体思考时仿真暂停。<br>
   > 🖥️ **仿真** Isaac Sim（ARX X5）
+
+<!-- mmac-record: {"id": "2612.49914", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-49914"></a>`2026.12` **[Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents](https://arxiv.org/abs/2612.49914)**
+  > Auto-Adapter 根据机器人描述编写 Python 驱动，检查仿真中的关节运动和末端位姿后修改代码。<br>
+  > 🖥️ **仿真** MuJoCo（SO-101、AgileX PiPER、UR5e、Franka Panda、KUKA iiwa14、Unitree Go2、Unitree A1、ANYmal-C、Skydio X2、Unitree H1）
 
 <!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -3850,6 +3911,12 @@ Agent **通过代码调用其他模型**——图像、视频、3D、音频和�
 - <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[项目页]](https://changxuanfan.github.io/RoboTeam/) [[代码]](https://github.com/changxuanfan/RoboTeam)
   > 在连续运行的仿真中评估仅凭相机画面进行多臂协作的 Agent，记录任务完成、失败尝试、耗时和 token 成本。<br>
   > 🖥️ **仿真** MuJoCo（Franka Panda）
+
+<!-- mmac-record: {"id": "system:robowild", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-system-robowild"></a>`2026.11` **[RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?](https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf)** [[项目页]](https://robowild.xlang.ai) [[代码]](https://github.com/xlang-ai/RoboWild) [[代码]](https://github.com/xlang-ai/RoboWild-Harness) [[数据集]](https://huggingface.co/datasets/xlangai/RoboWild)
+  > RoboWild 在布置完整的仿真场景中评测机器人智能体，并单独比较深度信息与 Python 编程对 Dexmate 任务的影响。<br>
+  > 🖥️ **仿真** Isaac Sim + Isaac Lab（Dexmate Vega-1、Mobile ALOHA、Franka Mobile、Unitree G1）
 
 <!-- mmac-record: {"id": "2611.06881", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -5252,6 +5319,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > Obs2Act 从机器人失败记录中找出感知误差，改写并验证可复用的 Python 工具。<br>
   > 🖥️ **仿真** Isaac Sim · 🦾 **真机** Flexiv Rizon
 
+<!-- mmac-record: {"id": "2612.49828", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-49828"></a>`2026.12` **[Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](https://arxiv.org/abs/2612.49828)**
+  > 把示范提炼成可复用的笔记，物体滑脱时中断 Python 程序并重新规划。<br>
+  > 🖥️ **仿真** MuJoCo（PandaOmron）
+
 <!-- mmac-record: {"id": "2612.43061", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-43061"></a>`2026.12` **[RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061)** [[项目页]](https://rua-rsi.github.io/) [[代码]](https://github.com/RUA-RSI/RUA-RSI)
@@ -5895,6 +5968,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 检验对模拟物理规律的开放探索。<br>
   > 🖥️ **仿真** MuJoCo
 
+<!-- mmac-record: {"id": "2610.13643", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-13643"></a>`2026.10` **[DexBioLab: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories](https://arxiv.org/abs/2610.13643)** [[项目页]](https://cumulusalpha.github.io/DexBioLabWebPage/) [[代码]](https://github.com/CumulusAlpha/DexBioLab) [[数据集]](https://huggingface.co/datasets/22364yiqun/DexBioLab)
+  > DexBioLab 在有动态视觉变化的仿真实验室中评测灵巧操作，并用实机试管转移任务检验迁移效果。<br>
+  > 🖥️ **仿真** MuJoCo（UR5e、Aloha） · 🦾 **真机** UR5e
+
 <!-- mmac-record: {"id": "2610.35385", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-35385"></a>`2026.10` **[EmbodiedLab: Benchmarking Embodied Agents That Act to Know](https://arxiv.org/abs/2610.35385)** [[代码]](https://github.com/HexaFuture/EmbodiedLab) [[项目页]](https://hexafuture.ai/benchmarks/embodiedlab/)
@@ -6104,6 +6183,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 用物理反馈改进连续体机器人设计。<br>
   > 🖥️ **仿真** MuJoCo
 
+<!-- mmac-record: {"id": "web:power-converter-design-2026", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-web-power-converter-design-2026"></a>`2026.06` **[An Accessible Large-Language-Model-Based Framework for Power Converter Design](https://doi.org/10.1049/pel2.70259)** [[项目页]](https://upcommons.upc.edu/entities/publication/569aeb3c-35fe-4b22-b6ef-b50cad371112)
+  > 定制 GPT 把变换器设计写成仿真程序，供工程师在硬件测试前核对波形。<br>
+  > 🖥️ **仿真** Simulink
+
 <!-- mmac-record: {"id": "2605.17448", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2605-17448"></a>`2026.05` **[Self-Improving CAD Generation Agents with Finite Element Analysis as Feedback](https://arxiv.org/abs/2605.17448)** [[代码]](https://github.com/3dlg-hcvc/s2o)
@@ -6188,6 +6273,12 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 监控已编译的机器人程序，出现故障时调用 Agent 修复，并从可恢复阶段继续执行。<br>
   > 🦾 **真机** xArm7
 
+<!-- mmac-record: {"id": "2612.47935", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-47935"></a>`2026.12` **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)**
+  > Reflex-RUA 让快速策略执行动作，在子任务完成、停滞或失败时再调用大模型规划。<br>
+  > 🖥️ **仿真** Isaac Sim
+
 <!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[项目页]](https://projects.zxhezexin.com/acap/)
@@ -6235,7 +6326,7 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
   > 让运行中的机器人策略不必等待大模型：依据预存的成功记录挑选策略，只在策略返回时才咨询模型。<br>
   > 🖥️ **仿真** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **真机** Unitree G1
 
-*另见:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [VisionCoder](#paper-2612-48731) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*另见:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [Read, Act, Check](#paper-2612-49828) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [VisionCoder](#paper-2612-48731) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [RoboWild](#paper-system-robowild) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E8%BF%94%E5%9B%9E%E7%9B%AE%E5%BD%95-30363d?style=flat-square" alt="↑ 返回目录" height="24"></a></p>
 

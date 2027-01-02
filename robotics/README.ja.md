@@ -11,7 +11,7 @@
 
 ロボットのためのマルチモーダル・コーディングエージェント：コードを書いて行動し、練習用のシミュレータを構築し、観察した結果からシミュレーションと現実の中で改善していきます。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-547-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Branched from](https://img.shields.io/badge/branched_from-awesome--multimodal--agentic--coding-f05032?logo=git&logoColor=white)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding) [![Works](https://img.shields.io/badge/works-554-blue.svg)](#contents) [![Last updated](https://img.shields.io/badge/updated-2027--01--02-brightgreen.svg)](https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics/commits/main) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · **日本語**
 
@@ -48,10 +48,10 @@ Switched to a new branch 'robotics'
 
 | ステップ | 節 |
 |---|---|
-| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (151)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (54) · [既存ポリシーへの委任](#s3-1-delegation) (20) · [エージェント能力の評価](#s3-1-capability-eval) (60) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (17)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (64) <sub>⤴ Stage 2 から cherry-pick</sub> |
+| **1 · 行動**<br>コードでロボットを動かす | **[3.1 身体性ハーネス](#s3-1)** (153)<br>[ツールと制御インターフェース](#s3-1-tools-interfaces) (55) · [既存ポリシーへの委任](#s3-1-delegation) (20) · [エージェント能力の評価](#s3-1-capability-eval) (61) · [スキル・ブリッジ・ランタイム資源](#s3-1-skills-runtime) (17)<br>**[3.7 効率とリアルタイム実行](#s3-7)** (18)<br>**[2.6 行動モデル × ロボット操作](#s2-6)** (65) <sub>⤴ Stage 2 から cherry-pick</sub> |
 | **2 · 構築**<br>練習用の世界を構築する | **[3.2 シミュレータ構築](#s3-2)** (75)<br>**[3.3 シミュレータ品質評価](#s3-3)** (35) |
-| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (125)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (67) · [コーディングエージェントの事後学習](#s3-5-post-training) (24) |
-| **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (60)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (15) · [科学実験（AI4Science）](#s3-6-experiments) (29) · [物理設計・製造・検証](#s3-6-physical-design) (16) |
+| **3 · 学習**<br>経験から上達する | **[3.4 データ](#s3-4)** (20)<br>[Real](#s3-4-real-data) (6) · [Sim](#s3-4-sim-data) (9) · [Real+Sim](#s3-4-mixed-data) (5)<br>**[3.5 学習と能力向上](#s3-5)** (126)<br>[プログラムとポリシーの開発](#s3-5-program-policy) (34) · [経験・記憶・スキル学習](#s3-5-experience-skill) (68) · [コーディングエージェントの事後学習](#s3-5-post-training) (24) |
+| **4 · 応用**<br>物理世界で使う | **[3.6 物理応用と実験](#s3-6)** (62)<br>[ロボットのインタラクションと操作](#s3-6-robot-interaction) (15) · [科学実験（AI4Science）](#s3-6-experiments) (30) · [物理設計・製造・検証](#s3-6-physical-design) (17) |
 
 🧭 [シミュレーションエンジン一覧](#s3-engines)
 
@@ -78,9 +78,9 @@ gitGraph
   commit id: "3.5 学習と能力向上"
   commit id: "3.6 物理応用と実験"
   commit id: "3.7 効率とリアルタイム実行"
-  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 547 件"
+  commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 554 件"
   checkout main
-  commit id: "…" tag: "上流 1071 件"
+  commit id: "…" tag: "上流 1088 件"
 ```
 
 <a id="stage-3"></a>
@@ -104,6 +104,12 @@ gitGraph
 - <a id="paper-2612-44558"></a>`2026.12` **[ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation](https://arxiv.org/abs/2612.44558)** [[コード]](https://github.com/yaowu-ai/actbridge-robodojo-submission)
   > ActBridge では双腕ロボットのエージェントが Python を順次実行し、映像と動作結果を見て次の操作を調整する。推論中はシミュレーションが進まない。<br>
   > 🖥️ **シミュレーション** Isaac Sim（ARX X5）
+
+<!-- mmac-record: {"id": "2612.49914", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-49914"></a>`2026.12` **[Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents](https://arxiv.org/abs/2612.49914)**
+  > Auto-Adapter はロボットの記述から Python ドライバを生成し、シミュレーションで関節の動きと手先の姿勢を確かめて修正する。<br>
+  > 🖥️ **シミュレーション** MuJoCo（SO-101、AgileX PiPER、UR5e、Franka Panda、KUKA iiwa14、Unitree Go2、Unitree A1、ANYmal-C、Skydio X2、Unitree H1）
 
 <!-- mmac-record: {"id": "2612.01893", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -681,6 +687,12 @@ gitGraph
 - <a id="paper-2611-22138"></a>`2026.11` **[RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time](https://arxiv.org/abs/2611.22138)** [[プロジェクトページ]](https://changxuanfan.github.io/RoboTeam/) [[コード]](https://github.com/changxuanfan/RoboTeam)
   > 止まらないシミュレーションでカメラ画像だけを使うエージェントの多腕協調を評価し、完遂、失敗、所要時間、トークン消費を測る。<br>
   > 🖥️ **シミュレーション** MuJoCo（Franka Panda）
+
+<!-- mmac-record: {"id": "system:robowild", "scope": "Core", "primary": "3.1", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-system-robowild"></a>`2026.11` **[RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?](https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf)** [[プロジェクトページ]](https://robowild.xlang.ai) [[コード]](https://github.com/xlang-ai/RoboWild) [[コード]](https://github.com/xlang-ai/RoboWild-Harness) [[データセット]](https://huggingface.co/datasets/xlangai/RoboWild)
+  > RoboWild は家具や道具のあるシミュレーションでロボットを評価し、Dexmate で深度情報と Python 実行の効果を比較する。<br>
+  > 🖥️ **シミュレーション** Isaac Sim + Isaac Lab（Dexmate Vega-1、Mobile ALOHA、Franka Mobile、Unitree G1）
 
 <!-- mmac-record: {"id": "2611.06881", "scope": "Adjacent", "primary": "3.1", "stage": 3, "type": "paper"} -->
 
@@ -2073,6 +2085,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > Obs2Act はロボットの失敗記録から知覚の誤りを見つけ、再利用できる Python ツールを修正して検証する。<br>
   > 🖥️ **シミュレーション** Isaac Sim · 🦾 **実機** Flexiv Rizon
 
+<!-- mmac-record: {"id": "2612.49828", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-49828"></a>`2026.12` **[Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations](https://arxiv.org/abs/2612.49828)**
+  > 実演を再利用できるメモにまとめ、物体が滑り落ちたら Python を中断して計画を立て直す。<br>
+  > 🖥️ **シミュレーション** MuJoCo（PandaOmron）
+
 <!-- mmac-record: {"id": "2612.43061", "scope": "Core", "primary": "3.5", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2612-43061"></a>`2026.12` **[RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061)** [[プロジェクトページ]](https://rua-rsi.github.io/) [[コード]](https://github.com/RUA-RSI/RUA-RSI)
@@ -2717,6 +2735,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 模擬的な物理法則に対する開放的な探索を評価する。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "2610.13643", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2610-13643"></a>`2026.10` **[DexBioLab: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories](https://arxiv.org/abs/2610.13643)** [[プロジェクトページ]](https://cumulusalpha.github.io/DexBioLabWebPage/) [[コード]](https://github.com/CumulusAlpha/DexBioLab) [[データセット]](https://huggingface.co/datasets/22364yiqun/DexBioLab)
+  > DexBioLab は見た目が動的に変わる模擬実験室で器用な操作を評価し、試験管を移す課題で実機への転移を確かめる。<br>
+  > 🖥️ **シミュレーション** MuJoCo（UR5e、Aloha） · 🦾 **実機** UR5e
+
 <!-- mmac-record: {"id": "2610.35385", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2610-35385"></a>`2026.10` **[EmbodiedLab: Benchmarking Embodied Agents That Act to Know](https://arxiv.org/abs/2610.35385)** [[コード]](https://github.com/HexaFuture/EmbodiedLab) [[プロジェクトページ]](https://hexafuture.ai/benchmarks/embodiedlab/)
@@ -2928,6 +2952,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 物理的なフィードバックによって連続体ロボットの設計を改善する。<br>
   > 🖥️ **シミュレーション** MuJoCo
 
+<!-- mmac-record: {"id": "web:power-converter-design-2026", "scope": "Adjacent", "primary": "3.6", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-web-power-converter-design-2026"></a>`2026.06` **[An Accessible Large-Language-Model-Based Framework for Power Converter Design](https://doi.org/10.1049/pel2.70259)** [[プロジェクトページ]](https://upcommons.upc.edu/entities/publication/569aeb3c-35fe-4b22-b6ef-b50cad371112)
+  > 専用の GPT が電力変換器の設計をシミュレーションコードに変換し、技術者が実機試験前に波形を確認できるようにする。<br>
+  > 🖥️ **シミュレーション** Simulink
+
 <!-- mmac-record: {"id": "2605.17448", "scope": "Core", "primary": "3.6", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2605-17448"></a>`2026.05` **[Self-Improving CAD Generation Agents with Finite Element Analysis as Feedback](https://arxiv.org/abs/2605.17448)** [[コード]](https://github.com/3dlg-hcvc/s2o)
@@ -3012,6 +3042,12 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > コンパイル済みのロボットプログラムを監視し、障害時だけエージェントで復旧して再開可能な段階から実行を続ける。<br>
   > 🦾 **実機** xArm7
 
+<!-- mmac-record: {"id": "2612.47935", "scope": "Adjacent", "primary": "3.7", "stage": 3, "type": "paper"} -->
+
+- <a id="paper-2612-47935"></a>`2026.12` **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)**
+  > Reflex-RUA は動作を高速な方策に任せ、サブタスクの完了、停滞、失敗を検出したときに大規模モデルを呼び戻す。<br>
+  > 🖥️ **シミュレーション** Isaac Sim
+
 <!-- mmac-record: {"id": "2611.31205", "scope": "Core", "primary": "3.7", "stage": 3, "type": "paper"} -->
 
 - <a id="paper-2611-31205"></a>`2026.11` **[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205)** [[プロジェクトページ]](https://projects.zxhezexin.com/acap/)
@@ -3059,7 +3095,7 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
   > 実行中のロボット方策が大モデルを待たないようにする。事前に記録した成功率で方策を選び、方策が戻ったときだけモデルに判断を仰ぐ。<br>
   > 🖥️ **シミュレーション** MuJoCo + SAPIEN + Isaac Sim（Franka Panda、AgileX ALOHA、Galaxea R1 Pro） · 🦾 **実機** Unitree G1
 
-*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [VisionCoder](#paper-2612-48731) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
+*関連:* [AnchorWAM](#paper-res-anchorwam) · [Cléo](#paper-2612-07934) · [CoSiT](#paper-2612-34071) · [Kinex](#paper-kinex) · [LoopRUA](#paper-2612-40549) · [Native-RUA](#paper-2612-28879) · [Obs2Act](#paper-2612-40783) · [ORA](#paper-web-ora-robot-use-agents) · [PodeRUA](#paper-2612-45377) · [Read, Act, Check](#paper-2612-49828) · [RUA-Arena](#paper-2612-37516) · [SCALPEL](#paper-2612-23648) · [VisionCoder](#paper-2612-48731) · [WEDex](#paper-2612-40532) · [What Makes a Good Harness for Robot-Use Agents?](#paper-2612-38661) · [WorldRUA](#paper-2612-38306) · [Action Windows Are Inherently Temporal](#paper-2611-29558) · [EmbodyAgent](#paper-2611-26196) · [LeCompass](#paper-2611-25679) · [RePlan-VLA](#paper-2611-23843) · [RoboClock](#paper-2611-32233) · [RoboTeam](#paper-2611-22138) · [RoboWild](#paper-system-robowild) · [Route Anything](#paper-2611-05275) · [SOLVE](#paper-2611-34750) · [Training Reasoning Models in Simulation to…](#paper-2611-18562) · [BT-Agent](#paper-2610-13862) · [CaPtain](#paper-2610-40799) · [OmniBrain-0](#paper-2610-36013) · [Pretraining Knows What, Simulation Teaches How](#paper-2610-35817) · [TinyAstral](#paper-2610-41216) · [Zetta $ζ$](#paper-2608-16590) · [Retriever](#paper-2607-17213) · [Guava](#paper-2606-18363)
 
 <p align="right"><a href="#contents"><img src="https://img.shields.io/badge/%E2%86%91%20%E7%9B%AE%E6%AC%A1%E3%81%AB%E6%88%BB%E3%82%8B-30363d?style=flat-square" alt="↑ 目次に戻る" height="24"></a></p>
 
@@ -3218,6 +3254,11 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 - <a id="paper-2607-26789"></a>`2026.07` **[CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2607.26789)**
   > CheckVLA は実行中に予測と観測を照合し、推論の遅延を考慮してまだ差し替えられる動作だけを更新する。
+
+<!-- mmac-record: {"id": "2607.28251", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
+
+- <a id="paper-2607-28251"></a>`2026.07` **[Policy-Level Recursive Self-Improvement for Embodied AI with a Criticality World Model](https://arxiv.org/abs/2607.28251)**
+  > 実行結果からリスクを学び、専門方策の訓練に使う場面を選ぶとともに、専門方策と固定した元の方策を使い分ける。
 
 <!-- mmac-record: {"id": "2606.26025", "scope": "Adjacent", "primary": "2.6", "stage": 2, "type": "paper"} -->
 
@@ -3468,4 +3509,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2027-01-01</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/tree/main"><code>upstream@main</code></a> · 2027-01-02</sub></p>

@@ -24907,3 +24907,385 @@
     zh: src/index.ts · 工具操作的是符号化节奏模式 · 代码层的改写本身不提供听觉反馈。
   sources:
   - https://github.com/takeachangs/strudel-mcp
+- id: '2610.13643'
+  title: 'DexBioLab: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories'
+  url: https://arxiv.org/abs/2610.13643
+  date: '2026.10'
+  section: '3.6'
+  sub: experiments
+  type: paper
+  scope: adjacent
+  tldr:
+    en: DexBioLab tests dexterous manipulation in simulated labs with changing visual effects and checks transfer on
+      a physical tube-handling task.
+    zh: DexBioLab 在有动态视觉变化的仿真实验室中评测灵巧操作，并用实机试管转移任务检验迁移效果。
+    ja: DexBioLab は見た目が動的に変わる模擬実験室で器用な操作を評価し、試験管を移す課題で実機への転移を確かめる。
+  verification:
+    en: §§III–V · The benchmark extends AutoBio with dynamic scenes and dexterous hands · §V.B compares simulated backgrounds
+      under matched real and simulated demonstration counts on a UR5e with XHand.
+    zh: 第 III–V 节 · 在 AutoBio 基础上增加动态场景和灵巧手 · 第 V.B 节固定真实与仿真示范数量，在装有 XHand 的 UR5e 上比较仿真背景的影响。
+  sources:
+  - https://arxiv.org/abs/2610.13643
+  - https://cumulusalpha.github.io/DexBioLabWebPage/
+  - https://github.com/CumulusAlpha/DexBioLab
+  - https://huggingface.co/datasets/22364yiqun/DexBioLab
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - UR5e
+    - Aloha
+    real_robots:
+    - UR5e
+- id: web:philinhphan-cad-agent
+  title: cad-gen — Agentic Drawing → CAD
+  url: https://github.com/philinhphan/cad-agent
+  section: '1.5'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: cad-gen projects a rendered solid back onto its drawing so a reviewer can point out errors for the next CadQuery
+      edit.
+    zh: cad-gen 把实体重新投影到工程图上，视觉评审模型据此指出下一轮 CadQuery 代码要改的位置。
+    ja: cad-gen は立体を図面に重ねて投影し、視覚モデルが次の CadQuery コードで修正する箇所を指摘する。
+  verification:
+    en: src/cad_gen/orchestrator.py · Executes CadQuery and passes the reprojection overlay and accumulated issues to
+      the next generation step.
+    zh: src/cad_gen/orchestrator.py · 执行 CadQuery，把重投影叠图和累计问题交给下一轮生成步骤。
+  sources:
+  - https://github.com/philinhphan/cad-agent
+- id: web:materialililil
+  title: materialililil — PBR texture map generator
+  url: https://github.com/dev-doshi/materialililil
+  section: '1.5'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: This local image processor derives editable PBR maps such as normal, roughness and height maps from a single
+      texture.
+    zh: 这个本地图像工具从单张纹理提取法线、粗糙度和高度等可调的 PBR 贴图。
+    ja: 手元のテクスチャ画像から、法線、粗さ、高さなどの調整可能な PBR マップを生成する。
+  verification:
+    en: src/engine/mapGenerators.ts · Deterministic image operations compute maps from pixels and adjustable parameters.
+    zh: src/engine/mapGenerators.ts · 用确定性图像运算，根据像素和可调参数计算各类贴图。
+  sources:
+  - https://github.com/dev-doshi/materialililil
+- id: web:power-converter-design-2026
+  title: An Accessible Large-Language-Model-Based Framework for Power Converter Design
+  url: https://doi.org/10.1049/pel2.70259
+  section: '3.6'
+  sub: physical-design
+  type: paper
+  scope: adjacent
+  tldr:
+    en: A customized GPT encodes power converters as simulation code so engineers can check waveforms before testing
+      hardware.
+    zh: 定制 GPT 把变换器设计写成仿真程序，供工程师在硬件测试前核对波形。
+    ja: 専用の GPT が電力変換器の設計をシミュレーションコードに変換し、技術者が実機試験前に波形を確認できるようにする。
+  verification:
+    en: §§2 and 4 · GPT-4 writes simulation code and users refine prompts after review · §6 reports separate hardware
+      tests.
+    zh: 第 2、4 节 · GPT-4 编写仿真代码，用户审阅后调整提示词 · 第 6 节另报硬件实验。
+  sources:
+  - https://doi.org/10.1049/pel2.70259
+  - https://upcommons.upc.edu/entities/publication/569aeb3c-35fe-4b22-b6ef-b50cad371112
+  setup:
+    engines:
+    - Simulink
+  date: '2026.06'
+- id: system:robowild
+  title: 'RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?'
+  url: https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf
+  section: '3.1'
+  sub: capability-eval
+  type: paper
+  scope: core
+  tldr:
+    en: RoboWild tests robot agents in furnished simulations and isolates how depth sensing and Python access affect
+      performance on Dexmate.
+    zh: RoboWild 在布置完整的仿真场景中评测机器人智能体，并单独比较深度信息与 Python 编程对 Dexmate 任务的影响。
+    ja: RoboWild は家具や道具のあるシミュレーションでロボットを評価し、Dexmate で深度情報と Python 実行の効果を比較する。
+  verification:
+    en: '§§2.4, 4.2 and Appendix E · The Dexmate coding agent runs SDK scripts and uses new camera frames to replan
+      · Table 3: Opus 5.5 with RGB succeeds on 12.13% under Claude Code versus 6.28% with ReAct, at higher mean cost.'
+    zh: 第 2.4、4.2 节与附录 E · Dexmate 编程智能体执行 SDK 脚本，用新相机画面调整计划 · 表 3 中 Opus 5.5 仅用 RGB 时，Claude Code 成功率为 12.13%，ReAct
+      为 6.28%，前者平均成本更高。
+  sources:
+  - https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf
+  - https://robowild.xlang.ai
+  - https://github.com/xlang-ai/RoboWild
+  - https://github.com/xlang-ai/RoboWild-Harness
+  - https://huggingface.co/datasets/xlangai/RoboWild
+  setup:
+    engines:
+    - Isaac Sim
+    - Isaac Lab
+    sim_robots:
+    - Dexmate Vega-1
+    - Mobile ALOHA
+    - Franka Mobile
+    - Unitree G1
+  date: '2026.11'
+  see_also:
+  - '3.7'
+- id: '2612.48314'
+  title: Compiling Omni-Modality via Unified Programmatic Representation
+  url: https://arxiv.org/abs/2612.48314
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: core
+  tldr:
+    en: UniPR compiles motion and sound from shared events, checks audio onsets against event times and patches the
+      program after reviewing the draft.
+    zh: UniPR 用同一组事件驱动画面和声音，对照事件时刻检查声音起点，再审阅草稿、局部修改程序。
+    ja: UniPR は共通のイベントから動きと音を生成し、発音のタイミングを照合して試作結果をもとにプログラムを部分修正する。
+  verification:
+    en: §§3.2 and 4.3 · Event-driven sound synthesis and speech use distinct paths · The reviewer sees the compiled
+      draft and diagnostics before patching · Onset checks alone do not establish listening.
+    zh: 第 3.2、4.3 节 · 事件音效与语音分别合成 · 评审模型根据编译草稿和诊断信息修改程序 · 起音检测本身不能证明模型回听了音频。
+  sources:
+  - https://arxiv.org/abs/2612.48314
+  - https://Omni-Galaxies.github.io/UniPR
+- id: '2612.38842'
+  title: 'From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs'
+  url: https://arxiv.org/abs/2612.38842
+  date: '2026.12'
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: InvDSP infers editable Faust programs from audio pairs by alternating signal graph revisions with numerical
+      parameter fitting.
+    zh: InvDSP 比较处理前后的声音，交替改写信号处理结构和拟合参数，得到可编辑的 Faust 程序。
+    ja: InvDSP は処理前後の音から信号処理の構成を推定し、構成の修正とパラメータ調整を繰り返して編集可能な Faust コードを作る。
+  verification:
+    en: §3.3 · The outer model receives residuals and parameter saturation flags after fitting · Raw audio is optional,
+      so numerical feedback is distinct from listening.
+    zh: 第 3.3 节 · 内层拟合后把残差和参数触及边界的标记交给外层模型 · 原始音频为可选输入，数值反馈与回听须分开理解。
+  sources:
+  - https://arxiv.org/abs/2612.38842
+  - https://zmk5566.github.io/InvDSP/
+  - https://github.com/zmk5566/InvDSP
+- id: nime:2026-89
+  title: Autonomous Listening-Based Synthesizer Control with Reinforcement Learning for Live Sound Matching
+  url: https://nime.org/proc/nime2026_89/index.html
+  section: '2.7'
+  sub: sound-code
+  type: paper
+  scope: adjacent
+  tldr:
+    en: A reinforcement learning agent adjusts synthesizer controls as a live performance unfolds to match selected
+      features of the incoming sound.
+    zh: 强化学习智能体随现场演奏连续调整合成器参数，让输出跟随目标声音的指定特征。
+    ja: 強化学習エージェントが生演奏に合わせてシンセサイザーのつまみを動かし、入力音の指定した特徴に出力を近づける。
+  verification:
+    en: §§3–4 · A policy selects parameter changes from audio features · The experiments compare sound matching rewards,
+      without generating new DSP code.
+    zh: 第 3–4 节 · 策略根据音频特征选择参数变化 · 实验比较声音匹配奖励，未生成新的信号处理程序。
+  sources:
+  - https://nime.org/proc/nime2026_89/index.html
+  - https://vincenzomadaghiele.github.io/sound-matching-RL-NIME/
+  - https://github.com/vincenzomadaghiele/RL-synth-control
+  - https://doi.org/10.5281/zenodo.20784273
+  date: '2026.06'
+- id: res:music-perception-mcp
+  title: music-perception-mcp
+  url: https://github.com/AnqiPinku/music-perception-mcp
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: An MCP server measures loudness, clipping and tempo so an agent can check a rendered mix.
+    zh: MCP 服务测量响度、削波和速度，供智能体检查已经渲染的混音。
+    ja: MCP サーバーがラウドネス、クリッピング、テンポを測り、エージェントによるミックスの確認を支援する。
+  verification:
+    en: server/music_perception_server.py · Returns audio measurements to the caller · Any mix changes are up to the
+      caller.
+    zh: server/music_perception_server.py · 返回音频测量结果，是否修改混音由调用方决定。
+  sources:
+  - https://github.com/AnqiPinku/music-perception-mcp
+- id: res:strudel-tui
+  title: strudel-tui
+  url: https://github.com/thedavidweng/strudel-tui
+  section: '2.7'
+  sub: tools
+  type: resource
+  scope: resource
+  tldr:
+    en: A terminal interface lets an agent edit Strudel code and start or stop playback in a browser.
+    zh: 智能体可以在终端里编辑 Strudel 代码，并控制浏览器播放或停止。
+    ja: 端末からエージェントが Strudel コードを編集し、ブラウザでの再生や停止を操作できる。
+  verification:
+    en: src/agent/ToolExecutor.ts and src/audio/AudioController.ts · Playback status is separate from acoustic analysis.
+    zh: src/agent/ToolExecutor.ts 和 src/audio/AudioController.ts · 播放状态不同于对音频内容的分析。
+  sources:
+  - https://github.com/thedavidweng/strudel-tui
+- id: '2612.49288'
+  title: 'MatDuet: Agentic Procedural Material Extraction from Generative Video Models'
+  url: https://arxiv.org/abs/2612.49288
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: MatDuet uses a video model to imagine new views and lighting, then alternates shader rewrites with numerical
+      fitting to match the material.
+    zh: MatDuet 让视频模型生成不同视角与光照的参考图，再交替改写着色器和拟合参数，还原材质外观。
+    ja: MatDuet は動画モデルで視点や照明を変えた参照画像を作り、シェーダーの書き換えと数値調整を繰り返して質感を再現する。
+  verification:
+    en: §§3.2–3.5 · The writer receives Cycles renders, perceptual distances and visual critique for the next shader
+      revision · Generated references constrain appearance without identifying a unique physical material.
+    zh: 第 3.2–3.5 节 · 编写智能体根据 Cycles 渲染图、感知距离和视觉评语修改着色器 · 生成的参考图能约束外观，无法唯一确定真实材质。
+  sources:
+  - https://arxiv.org/abs/2612.49288
+  - https://matduet-agent.github.io/
+  - https://github.com/iamNCJ/MatDuet
+  see_also:
+  - '2.3'
+- id: '2612.48539'
+  title: 'ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction'
+  url: https://arxiv.org/abs/2612.48539
+  date: '2026.12'
+  section: '1.5'
+  sub: method
+  type: paper
+  scope: core
+  tldr:
+    en: ReconViaGen-Agent combines reconstructed object meshes with room code and uses depth errors to decide which
+      surfaces to fix first.
+    zh: ReconViaGen-Agent 将重建的物体网格嵌入房间程序，根据深度误差决定优先修正哪些表面。
+    ja: ReconViaGen-Agent は復元した物体メッシュを室内のコードに組み込み、奥行きの誤差から先に直す面を選ぶ。
+  verification:
+    en: §5 and Fig. 1 · A coding agent renders the room and compares depth with measured RGB-D views · First-hit rays
+      locate misplaced geometry for edits before appearance refinement.
+    zh: 第 5 节及图 1 · 编程智能体渲染房间，将深度与 RGB-D 实测值比较 · 用光线首次命中的表面定位几何偏差，修正后再调整外观。
+  sources:
+  - https://arxiv.org/abs/2612.48539
+  see_also:
+  - '2.3'
+- id: '2612.44359'
+  title: 'webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?'
+  url: https://arxiv.org/abs/2612.44359
+  date: '2026.12'
+  section: '1.1'
+  sub: eval
+  type: paper
+  scope: adjacent
+  tldr:
+    en: webProgramBench tests whether agents can rebuild a working web application by exploring it without access to
+      its source.
+    zh: webProgramBench 隐藏源码，让智能体通过操作网站重建应用，再检查功能能否真正运行。
+    ja: webProgramBench はソースを見ずにサイトを操作してアプリを再構築させ、機能が実際に動くかを評価する。
+  verification:
+    en: §3 and Appendix A · Agents explore deployed applications · Hidden tests run after submission and check behavior
+      across application layers.
+    zh: 第 3 节和附录 A · 智能体探索已部署的应用 · 提交后运行隐藏测试，跨应用层检查行为。
+  sources:
+  - https://arxiv.org/abs/2612.44359
+  - https://github.com/NJUNLP/webProgramBench
+- id: '2612.47935'
+  title: 'Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies'
+  url: https://arxiv.org/abs/2612.47935
+  date: '2026.12'
+  section: '3.7'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: Reflex-RUA lets a fast policy handle motion and calls a larger planner when a subtask finishes, stalls or fails.
+    zh: Reflex-RUA 让快速策略执行动作，在子任务完成、停滞或失败时再调用大模型规划。
+    ja: Reflex-RUA は動作を高速な方策に任せ、サブタスクの完了、停滞、失敗を検出したときに大規模モデルを呼び戻す。
+  verification:
+    en: Tables 1–2 · A visual judge monitors frames while ReflexWAM runs · With GPT-6.3 Astra, Flash reaches 71.5% success
+      across five RoboDojo dimensions at 11.91 minutes per episode versus 17.42 for HexaShell · Simulation only.
+    zh: 表 1–2 · ReflexWAM 执行时由视觉判断器监看画面 · 搭配 GPT-6.3 Astra 的 Flash 在 RoboDojo 五个维度上成功率为 71.5%，每回合耗时 11.91 分钟，HexaShell
+      为 17.42 分钟 · 仅仿真。
+  sources:
+  - https://arxiv.org/abs/2612.47935
+  setup:
+    engines:
+    - Isaac Sim
+- id: '2612.49828'
+  title: 'Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations'
+  url: https://arxiv.org/abs/2612.49828
+  date: '2026.12'
+  section: '3.5'
+  sub: experience-skill
+  type: paper
+  scope: core
+  tldr:
+    en: Turns demonstrations into reusable notes and interrupts Python after slips.
+    zh: 把示范提炼成可复用的笔记，物体滑脱时中断 Python 程序并重新规划。
+    ja: 実演を再利用できるメモにまとめ、物体が滑り落ちたら Python を中断して計画を立て直す。
+  verification:
+    en: '§§3.2–3.4 · TermiAgent-RSI reads demonstration notes and receives updated observations after interrupted movements
+      · Table 1: GPT-6.3 Astra completes 1,398 of 1,500 simulated RoboCasa365 episodes · §4.1 breaks down runtime by
+      task group.'
+    zh: 第 3.2–3.4 节 · TermiAgent-RSI 检索示范笔记，动作中断后接收新观测并调整后续程序 · 表 1 中 GPT-6.3 Astra 完成 1,500 回合 RoboCasa365 仿真中的 1,398
+      回合 · 第 4.1 节按任务组报告耗时。
+  sources:
+  - https://arxiv.org/abs/2612.49828
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - PandaOmron
+  see_also:
+  - '3.7'
+- id: '2612.49914'
+  title: 'Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents'
+  url: https://arxiv.org/abs/2612.49914
+  date: '2026.12'
+  section: '3.1'
+  sub: tools-interfaces
+  type: paper
+  scope: core
+  tldr:
+    en: Auto-Adapter writes Python drivers from robot descriptions and revises them after checking simulated joint motion
+      and end-effector poses.
+    zh: Auto-Adapter 根据机器人描述编写 Python 驱动，检查仿真中的关节运动和末端位姿后修改代码。
+    ja: Auto-Adapter はロボットの記述から Python ドライバを生成し、シミュレーションで関節の動きと手先の姿勢を確かめて修正する。
+  verification:
+    en: '§§2.2–2.3 · The agent reads MuJoCo state after running its own driver · §4 and Appendix B: all eight robots
+      pass structural validation in one run each, but none passes the full strict suite.'
+    zh: 第 2.2–2.3 节 · 智能体执行自己写的驱动后读取 MuJoCo 状态 · 第 4 节和附录 B 中八种机器人各运行一次，均通过结构检查，但无一通过全部严格测试。
+  sources:
+  - https://arxiv.org/abs/2612.49914
+  setup:
+    engines:
+    - MuJoCo
+    sim_robots:
+    - SO-101
+    - AgileX PiPER
+    - UR5e
+    - Franka Panda
+    - KUKA iiwa14
+    - Unitree Go2
+    - Unitree A1
+    - ANYmal-C
+    - Skydio X2
+    - Unitree H1
+- id: '2607.28251'
+  title: Policy-Level Recursive Self-Improvement for Embodied AI with a Criticality World Model
+  url: https://arxiv.org/abs/2607.28251
+  date: '2026.07'
+  section: '2.6'
+  type: paper
+  scope: adjacent
+  tldr:
+    en: A risk model learns from rollout outcomes to target specialist training and choose between the specialist and
+      a frozen robot policy.
+    zh: 风险模型从执行结果中学习，筛选专项训练场景，再决定何时调用专项策略或原有的冻结策略。
+    ja: 実行結果からリスクを学び、専門方策の訓練に使う場面を選ぶとともに、専門方策と固定した元の方策を使い分ける。
+  verification:
+    en: §§4–5 and Fig. 5 · LIBERO and RoboTwin routing uses simulator state alongside images · The paper separately
+      tests physical pick-and-place on AgileX PiPER.
+    zh: 第 4–5 节及图 5 · LIBERO 与 RoboTwin 的策略选择除图像外还用到仿真器状态 · 另在 AgileX PiPER 实机上测试抓放。
+  sources:
+  - https://arxiv.org/abs/2607.28251
